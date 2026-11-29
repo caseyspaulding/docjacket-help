@@ -33,6 +33,8 @@ To set your default TC fee, go to **Settings > Default Fees** (it's in the **Tra
 
 The default fee is a standing transaction coordination fee that DocJacket posts automatically as a fee line on every new deal's **Fees & Payments** ledger (on the deal's **Payments** tab), so your expected TC income is already there instead of being typed in on each file.
 
+A client agent's own default TC fee replaces this default on new deals with that agent on your side; see [Add the agents you coordinate for](../contacts/add-your-client-agents.mdx#set-a-default-tc-fee-for-one-agent).
+
 - **Base fee:** the **Amount** and an optional **Description** (for example, *TC Fee*).
 - **Per-side overrides:** a different amount for **Buyer**, **Seller**, or **Dual** deals. Leave a side's amount blank to use the base fee. Enter **0** to charge no fee on that side.
 
