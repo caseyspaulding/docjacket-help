@@ -32,13 +32,33 @@ The builder has three steps:
 
 ## Building a form with Sofia {#building-a-form-with-ask-ai}
 
-You can also ask [Sofia](../ai-features/ask-ai-assistant.mdx#online-forms) (open her with **Ask Sofia** in the left sidebar), or an AI you have connected to DocJacket, to build a form for you: *"Build a buyer intake form with name, email, phone and price range."* It can create a form from your description or copy one of the **DocJacket Forms** starters, add fields, publish the form, create a share link, switch a link off, and delete a draft that was never published and has no submissions.
+You can also ask [Sofia](../ai-features/ask-ai-assistant.mdx#online-forms) (open her with **Ask Sofia** in the left sidebar), or an AI you have connected to DocJacket, to build a form for you: *"Build a buyer intake form with name, email, phone and price range."* It can create a form from your description or copy one of the **DocJacket Forms** starters, add fields, publish the form, create a share link, switch a link off, switch a form on or off, and delete a form.
 
-- **It asks first.** Sofia shows a preview: the purpose, every field, which answers are saved onto the deal and which are captured only on the submission, and for a share link, that anyone with the link can open it, plus its expiry and submission limit. With Sofia, nothing is created, published or shared until you reply **yes** in the conversation, and a preview is good for 30 minutes. If you use a connected AI, it must show you a preview and get your yes before it publishes, shares, switches off or deletes; making a draft follows your AI app's own approval step.
-- **The result is a normal form.** It appears under **My Forms**. Open it in the builder to change the fields, welcome message, theme or Playbook Binding, or to deactivate or delete it.
+### Change a form you already have
+
+You don't need the builder to edit a form. Open Sofia and say what you want changed, in your own words:
+
+- *"Add an upload field called 'Signed contract' to my New Transaction form, filed under Contract."*
+- *"Make 'Phone number' required on my buyer intake form."*
+- *"Change the wording of 'Text 1' to 'Preferred move-in date'."*
+- *"Add 'Condo' and 'Townhouse' to the property type choices."*
+- *"Remove the 'Nickname' question from my seller intake form."*
+- *"Move 'Email' above 'Phone' on my buyer intake form."*
+- *"Rename my buyer intake form to 'Buyer Intake 2027'."*
+
+She also changes a form's welcome and completion messages, theme (one of your brand presets, or your organization's brand), Playbook Binding, description, purpose, emailed receipt, section styles, embedding on your website, and switches the form on or off.
+
+Sofia shows you a preview of each change, including where each answer is saved (for an upload, the document category it is filed under), and nothing changes until you reply **yes**. When she's done she tells you what the form now holds, so you don't need to open the builder to check it.
+
+This works on the Free plan. Setting up forms through a connected AI isn't counted against a Free plan's allowance, and Sofia in the app is covered by the Free plan's question allowance.
+
+Prefer to do it by hand? Follow the [click-through guide for editing an online form](https://guides.docjacket.com/demo/cmx3vx2ak00aumv24nnmn58xs).
+
+- **It asks first.** Sofia shows a preview: the purpose, every field, which answers are saved onto the deal and which are captured only on the submission, and for a share link, that anyone with the link can open it, plus its expiry and submission limit. With Sofia, nothing is created, changed, published or shared until you reply **yes** in the conversation, and a preview is good for 30 minutes. If you use a connected AI, it must show you a preview and get your yes before it publishes, shares, switches off or deletes; making a draft follows your AI app's own approval step.
+- **The result is a normal form.** It appears under **My Forms**, and you can still open it in the builder to change anything. A **custom** theme can only be made in the builder.
 - **Some forms need you.** The assistant won't create a share link for a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields. It can build and publish the form; open the **Share** step in the builder to review it and create the link yourself.
 - **Limits.** It works for people who can change forms themselves (an Owner or Admin, or any team member when an Owner has turned on **Allow team members to edit Playbooks and settings**), not for view-only seats or members limited to their own deals. An organization can have the assistant create up to 20 forms and 20 share links in 24 hours.
-- **Undo.** Switch a link off, or delete a draft. It can't delete a published form or one that has a submission; use the form builder for those.
+- **Undo.** Switch a link off (turn it back on in the builder's **Share** step), switch a form off, or delete a form. Deleting works on a form in any state, after a preview that counts its submissions and links; the share links stop working and the submissions already received stay in your inbox.
 
 ## My Forms and DocJacket Forms
 
