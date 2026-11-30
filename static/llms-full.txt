@@ -8091,7 +8091,7 @@ Open the form and go to the builder's **Share** step. Create a link there first 
 
 - **Link** — the public form URL. **Copy link** puts it on your clipboard; **Open** previews it as a submitter sees it. This is the one to paste into an email or hand to an agent. Use a *tracked* link instead when you want to know which source a submission came from.
 - **QR code** — **Download PNG**, for yard signs, flyers, and open-house materials, so someone can scan straight to the form.
-- **Embed** — turn the toggle **On**, then copy the snippet to drop the form onto your own site (Wix, Squarespace, WordPress, or custom). Take the **script** snippet unless you have a reason not to — it auto-resizes to the form. An iframe snippet is offered as the fallback. For per-site steps (WordPress, Wix, Squarespace, GoDaddy, Webflow) and troubleshooting, see [Put a Form on Your Website](./put-a-form-on-your-website.md).
+- **Embed** — copy a snippet to drop the form onto your own site (Wix, Squarespace, WordPress, or custom). Copying turns embedding on for that form; the toggle is there to turn it off. Take the **script** snippet unless you have a reason not to — it auto-resizes to the form. An iframe snippet is offered as the fallback. For per-site steps (WordPress, Wix, Squarespace, GoDaddy, Webflow), sending people to your own page after they submit, campaign tracking, and troubleshooting, see [Put a Form on Your Website](./put-a-form-on-your-website.md).
 
 :::note Only Create Transaction forms get a standalone link
 If the **Share** step won't offer you a public link, check the form's purpose. **Update Transaction** and **Additive** forms are sent from a specific deal instead — see below.
@@ -9141,21 +9141,22 @@ The builder also warns when a task that checks whether a deal has something, suc
 
 An online form can live on your own website, so an agent can submit a contract or a listing straight from your "Submit a deal" page, with no DocJacket account. Each submission arrives in the same place as one from a shared link.
 
-This page covers three things: turning embedding on and choosing a snippet, pasting the snippet into your site builder, and fixing the usual problems.
+This page covers copying a snippet, pasting it into your site builder, sending people to your own page after they submit, seeing which campaign a submission came from, and fixing the usual problems.
 
 :::note Only Create Transaction forms can be put on a website
 A form that starts a new deal (purpose **Create Transaction**) has a standalone public link, so it can be embedded. **Update Transaction** and **Additive** forms are sent from a specific deal instead and have no website snippet. See [Online Forms](./online-forms.md#sharing-forms).
 :::
 
-## Step 1: Turn embedding on and copy a snippet
+## Step 1: Copy a snippet
 
 1. Open the form and go to the builder's **Share** step.
 2. If the card says to create a link first, create one. The public URL, the QR code, and the snippets all point at that link.
 3. Open the **Embed** tab.
-4. Turn the toggle **On**. Embedding is per form and starts off. Turning it on lets any HTTPS website show that one form, and adds a bot check (a short Cloudflare Turnstile challenge) to the form's submit button.
-5. Copy the snippet you want with its copy button.
+4. Copy the snippet you want with its copy button.
 
-If the toggle is greyed out, only someone who can change forms in your organization can turn embedding on or off.
+Embedding is per form and starts off. Copying a snippet turns it on for you, so there is no separate switch to find first. Turning it on lets any HTTPS website show that one form, and adds a bot check (a short Cloudflare Turnstile challenge) to the form's submit button. The **On**/**Off** toggle on the Embed tab is still there if you want to turn embedding off again.
+
+If you can't change forms in your organization, copying while embedding is off shows "Embedding is off. Ask someone who can change forms to turn it on, then copy the code." and copies nothing.
 
 ## Step 2: Choose a snippet
 
@@ -9238,6 +9239,22 @@ Webflow's own page: [Code Embed element](https://university.webflow.com/videos/c
 
 Any builder that lets you add a block of raw HTML will take the same snippet. Look for an element called Custom HTML, Embed, or Code.
 
+## Send people to your own page after they submit
+
+By default, someone who submits the form sees the form's completion message. To send them to a page on your own website instead, such as a thank-you page:
+
+1. Open the form's **Setup** step.
+2. In **After submitting, send people to**, enter the full address, for example `https://yourwebsite.com/thank-you`. It must start with `https://`.
+3. Click **Save & Continue**.
+
+This works with every way of sharing the form: the form link, the inline snippet, the popup button, and the basic iframe. With the inline snippet and the popup button, the whole page moves to your address. With the basic iframe, your page loads inside the frame. Leave the field blank to show the completion message again.
+
+## See which campaign a submission came from
+
+When the form is on your website through the inline snippet or the popup button, DocJacket records where the visitor came from: the `utm_` campaign tags and `ref` value in your page's address, and the address of the page itself. For example, if someone reaches `https://yourwebsite.com/submit?utm_source=newsletter&ref=jo` from your newsletter and submits the form, the submission shows **From the website:** with **Source:** newsletter, **Referral:** jo, and **Page:** with the address.
+
+You see this line on the submission in your **Inbox** and on the deal's **Forms** tab. It is information only. It never fills in or changes anything on the deal. The basic iframe and the plain form link don't record it.
+
 ## No-code alternative: a link or a QR code
 
 If you only want a button or a menu item that opens the form, you do not need a snippet. On the **Link** tab, click **Copy link**, then point a button or menu item on your site at that URL. The form opens on its own page with no DocJacket account needed. Link it from your "Submit a deal" menu item, or print the **QR code** tab's PNG for flyers.
@@ -9246,12 +9263,14 @@ If you only want a button or a menu item that opens the form, you do not need a 
 
 **The form does not show.** Check these in order:
 
-1. Embedding is still **Off**. Open the form's **Share** step, go to the **Embed** tab, and turn it **On**.
+1. Embedding is **Off**. Copying a snippet turns it on, but someone may have switched it off since. Open the form's **Share** step, go to the **Embed** tab, and turn it **On**.
 2. The form is switched off. A form that is turned off does not accept submissions.
 3. Your site builder is removing the snippet. Try the basic iframe, and check the plan notes in your builder's section above.
 4. The page is not on HTTPS. The form can only be shown on HTTPS sites.
 
 **The form is cut off or has an extra scrollbar.** Use the inline snippet, which resizes to fit. With the basic iframe, raise the `min-height` value in the snippet (it starts at 600 pixels). On Wix and GoDaddy, make the element or section taller.
+
+**People aren't sent to your page after submitting.** Check the address in **After submitting, send people to** on the form's **Setup** step. It must start with `https://`.
 
 **"Bot check failed. Please try again."** The bot check on an embedded form did not pass. Refresh the page and submit again.
 
