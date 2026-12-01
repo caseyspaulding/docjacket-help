@@ -53,7 +53,7 @@ Day-count auto-calculation happens when you map the number field to a **Periods 
 
 ## The contract comes later: approving now, and which dates win
 
-A common question: *can I approve an intake form now and upload the contract later, and will the contract's dates override the form's dates?* Yes, you can approve without the contract. Which date wins once the contract arrives depends on how the contract reaches the deal.
+A common question: *can I approve an intake form now and upload the contract later, and will contract dates override form dates?* Yes, you can approve without the contract. Which date wins once the contract arrives depends on how the contract reaches the deal.
 
 **Approve without the contract.** Approving a submission does not require a contract on the deal. You can approve the form and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in.
 
