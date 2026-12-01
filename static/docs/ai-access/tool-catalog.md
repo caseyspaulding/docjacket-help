@@ -1,20 +1,20 @@
 ---
-sidebar_label: Tool Catalog (all 216 tools)
+sidebar_label: Tool Catalog (all 218 tools)
 sidebar_position: 8
-description: Every tool on the DocJacket MCP server — all 216, grouped by scope tier, with descriptions, gotchas, pairings, and example calls. Generated from the live catalog.
+description: Every tool on the DocJacket MCP server — all 218, grouped by scope tier, with descriptions, gotchas, pairings, and example calls. Generated from the live catalog.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/ai-access/tool-catalog -->
 <!-- Source: docs/ai-access/tool-catalog.mdx -->
 
 {/* GENERATED FILE — do not edit by hand.
-     Source: spec/mcp-catalog.json (216 tools)
+     Source: spec/mcp-catalog.json (218 tools)
      Regenerate: npm run fetch-mcp-catalog && npm run gen-tool-catalog
      Generator: scripts/gen-tool-catalog.mjs */}
 
-# MCP tool catalog — all 216 tools
+# MCP tool catalog — all 218 tools
 
-This is the complete inventory of what an AI assistant can do with DocJacket over the [Model Context Protocol](./index.mdx): **216 tools** — **93** read · **42** draft · **81** actions.
+This is the complete inventory of what an AI assistant can do with DocJacket over the [Model Context Protocol](./index.mdx): **218 tools** — **93** read · **42** draft · **83** actions.
 
 You do not need to connect anything to read this page. It is generated from the live catalog and rendered as static HTML, so a person comparing platforms — or an agent answering *"what can DocJacket actually do?"* — can see the whole surface first.
 
@@ -26,7 +26,7 @@ You pick a permission level when you connect, and it is enforced at the token, n
 |---|---|---|
 | `read` | 93 | Look things up. Nothing in this tier changes a record or contacts anyone. A read-only connection is limited to exactly these tools. |
 | `draft` | 42 | Nothing in this tier deletes anything. Low-risk writes to your own records — tasks, key dates, checklists, activity notes. Tools in this tier can't write or send an email themselves. When an assistant connected with draft access, and not actions access, marks a task done, the emails that would follow wait in your Review queue for a person to approve. Moving a date can still make an already-scheduled email go out sooner. |
-| `actions` | 81 | Side-effecting work: sending email to a real person, creating records, deleting tasks (kept 7 days so they can be undone), and exposing documents outside the organization. |
+| `actions` | 83 | Side-effecting work: sending email to a real person, creating records, deleting tasks (kept 7 days so they can be undone), and exposing documents outside the organization. |
 
 Every write, in either write tier, is confirmed by you in chat before it runs — the conversation itself is the approval step. Every call is recorded in your [activity log](https://app.docjacket.com/settings/ai-access/activity). See [Permissions & scopes](./permissions.mdx) for how to choose.
 
@@ -39,7 +39,7 @@ Every write, in either write tier, is confirmed by you in chat before it runs �
 
 Calling `mcp_catalog` from a connected assistant returns this same inventory, filtered to the scopes *your* token holds.
 
-**Prefer structured data?** The full inventory is also served as JSON at [help.docjacket.com/mcp-catalog.json](https://help.docjacket.com/mcp-catalog.json) — same 216 tools with per-tool scope, gotchas, pairings, and example calls, generated from the same source as this page.
+**Prefer structured data?** The full inventory is also served as JSON at [help.docjacket.com/mcp-catalog.json](https://help.docjacket.com/mcp-catalog.json) — same 218 tools with per-tool scope, gotchas, pairings, and example calls, generated from the same source as this page.
 
 ## Read — 93 tools
 
@@ -1050,22 +1050,22 @@ List the email templates this organization can use: its own templates and DocJac
 
 ### `list_form_links`
 
-List the form links sent on a transaction: intake forms, disclosures and BYOF templates. For questions such as which forms are still outstanding on a deal, or the public URL of one. Returns each link's share URL (the URL the agent or client opens to fill the form), submission count, expiry, max submission cap, and computed status ('Active' / 'Expired' / 'Maxed' / 'Inactive'). It changes nothing.
+List the share links of one online form (pass formDefinitionId) or the form links sent on a transaction (pass transactionId): intake forms, disclosures and BYOF templates. For questions such as which forms are still outstanding on a deal, which links a form has and which are switched off, or the public URL of one. Returns each link's linkId, name, channel, share URL (the URL the agent or client opens to fill the form), submission count, expiry, max submission cap, and computed status ('Active' / 'Expired' / 'Maxed' / 'Paused'). It changes nothing.
 
 *Requires `read`.*
 
 **Gotchas**
 
-- Returns links scoped to the supplied transactionId — not an org-wide list. Use list_form_submissions (no transactionId) for org-wide submission visibility.
+- Pass formDefinitionId for every link on one form (deal-attached or not, switched-off ones included), or transactionId for the links on one deal. Pass at least one; with both, only the form's links on that deal. Use list_form_submissions (no transactionId) for org-wide submission visibility.
 - shareUrl is rendered on the org's public-share host — the verified custom domain when active, else https://\{subdomain\}.docjacket.com/forms/\{token\}.
-- An 'Active' status doesn't mean unsubmitted — submissionCount can be >0 while the link still accepts more.
+- An 'Active' status doesn't mean unsubmitted — submissionCount can be >0 while the link still accepts more. 'Paused' means switched off.
 
-**Pairs with** [`list_form_submissions`](#list_form_submissions) · [`get_form_definition`](#get_form_definition)
+**Pairs with** [`list_form_submissions`](#list_form_submissions) · [`get_form_definition`](#get_form_definition) · [`list_form_templates`](#list_form_templates)
 
 **Example call**
 
 ```json
-{"transactionId": "0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8"}
+{"formDefinitionId": "0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8"}
 ```
 
 ### `list_form_submissions`
@@ -1380,7 +1380,7 @@ Work out the draft's dates for a sample effective date, holiday aware. For check
 
 ### `preview_form`
 
-Preview a form change without making it and return the confirmToken the change needs. For when the user asks for a form to be built and published or shared, published, shared, deleted, switched off, or its existing fields or settings changed. Takes action (create, clone, add_fields, update_fields, remove_fields, reorder_fields, update_settings, set_active, delete_form, publish, create_link, delete_draft or deactivate_link) plus the exact arguments of that change, and returns what will happen in plain words (fields, conditional rules, where each answer goes, who can fill a shared form, before and after for each changed field or setting, whether embedding opens the form to websites) and a question for the person. Nothing is created, published or shared by this call, and a token is only good for those exact arguments for 30 minutes. Action 'deactivate_link' with only the form's formDefinitionId finds the link and returns the exact writeArguments, or lists the links when there is more than one. A draft-only create, a clone and added fields need no token. When a create_transaction form does not map the person filling it (Buyer / BuyerEmail / BuyerPhone, or the Seller targets), the preview asks which side they are on.
+Preview a form change without making it and return the confirmToken the change needs. For when the user asks for a form to be built and published or shared, published, shared, deleted, switched off, or its existing fields or settings changed. Takes action (create, clone, add_fields, update_fields, remove_fields, reorder_fields, update_settings, set_active, delete_form, publish, create_link, delete_draft, deactivate_link, activate_link or update_link) plus the exact arguments of that change, and returns what will happen in plain words (fields, conditional rules, where each answer goes, who can fill a shared form, before and after for each changed field or setting, whether embedding opens the form to websites) and a question for the person. Nothing is created, published or shared by this call, and a token is only good for those exact arguments for 30 minutes. Action 'deactivate_link' with only the form's formDefinitionId finds the link and returns the exact writeArguments, or lists the links when there is more than one. A draft-only create, a clone and added fields need no token. When a create_transaction form does not map the person filling it (Buyer / BuyerEmail / BuyerPhone, or the Seller targets), the preview asks which side they are on.
 
 *Requires `read`.*
 
@@ -1394,7 +1394,7 @@ Preview a form change without making it and return the confirmToken the change n
 - Share link previews state who can fill the form, the expiry and the cap. If none is set it says so: offer to add one.
 - deactivate_link takes formLinkId, or formDefinitionId when the link id is unknown (a create-a-deal form's link has no deal, so list_form_links can't find it). By form, the preview resolves the one active link and returns writeArguments; with two or more it lists them and mints no token.
 
-**Pairs with** [`create_form_template`](#create_form_template) · [`publish_form`](#publish_form) · [`create_form_link`](#create_form_link) · [`delete_draft_form`](#delete_draft_form) · [`deactivate_form_link`](#deactivate_form_link) · [`update_form_template_fields`](#update_form_template_fields) · [`remove_form_template_fields`](#remove_form_template_fields) · [`reorder_form_template_fields`](#reorder_form_template_fields) · [`update_form_template`](#update_form_template) · [`set_form_template_active`](#set_form_template_active) · [`delete_form_template`](#delete_form_template)
+**Pairs with** [`create_form_template`](#create_form_template) · [`publish_form`](#publish_form) · [`create_form_link`](#create_form_link) · [`delete_draft_form`](#delete_draft_form) · [`deactivate_form_link`](#deactivate_form_link) · [`update_form_template_fields`](#update_form_template_fields) · [`remove_form_template_fields`](#remove_form_template_fields) · [`reorder_form_template_fields`](#reorder_form_template_fields) · [`update_form_template`](#update_form_template) · [`set_form_template_active`](#set_form_template_active) · [`delete_form_template`](#delete_form_template) · [`activate_form_link`](#activate_form_link) · [`update_form_link`](#update_form_link)
 
 **Example call**
 
@@ -2126,7 +2126,7 @@ Change one task's details: rename it, change its description, instructions or pr
 {"taskId":"5b7d9f1a-2c3e-4a5b-8c7d-9e0f1a2b3c4d","showOnReport":false,"distribution":[{"role":"Agent","sent":true}]}
 ```
 
-## Actions — 81 tools
+## Actions — 83 tools
 
 Side-effecting work: sending email to a real person, creating records, deleting tasks (kept 7 days so they can be undone), and exposing documents outside the organization.
 
@@ -2137,6 +2137,29 @@ Switch a Draft disclosure package to Active so its recipient links start resolvi
 *Requires `actions`.*
 
 *Optional toolset `disclosures`: listed only when it is ticked on the consent screen; callable either way.*
+
+### `activate_form_link`
+
+Switch a paused form share link back on so people can open and submit the form through it again; the same link and URL come back, and nothing is created. For when the user wants a link they switched off to work again. Refused without the confirmToken from the form preview of this exact change (action 'activate_link'), which is good for those arguments for 30 minutes. It does not switch the form itself on, and an expired or full link stays closed; the result says which. It refuses forms with file uploads or contact pickers (FORM_NEEDS_REVIEW); those links are managed in the form builder.
+
+*Requires `actions`.*
+
+*Optional toolset `forms`: listed only when it is ticked on the consent screen; callable either way.*
+
+**Gotchas**
+
+- Switching a link on does not switch its form on: a form that is off still shows 'not accepting responses' on every link. Use set_form_template_active for that.
+- An expired link or one that reached its submission cap is switched on but still closed; the result's status says 'expired' or 'maxed'.
+- Get the linkId from list_form_links (pass the form's formDefinitionId to see every link on it, paused ones included).
+- Switching on a link that is already on succeeds and says so.
+
+**Pairs with** [`preview_form`](#preview_form) · [`list_form_links`](#list_form_links) · [`deactivate_form_link`](#deactivate_form_link) · [`update_form_link`](#update_form_link)
+
+**Example call**
+
+```json
+{"formLinkId":"0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8","confirmToken":"CfDJ8..."}
+```
 
 ### `add_contact_to_transaction`
 
@@ -3353,6 +3376,28 @@ Replace the documents in a disclosure package with the given list (in order). Fo
 *Requires `actions`.*
 
 *Optional toolset `disclosures`: listed only when it is ticked on the consent screen; callable either way.*
+
+### `update_form_link`
+
+Rename a form share link and/or set its channel (where it is posted: zillow, website, open_house, email, print or direct), so submissions can be told apart by source. Only the label changes: who can open the link and its URL stay the same. Omit name or channel to keep it; an empty string clears it. Refused without the confirmToken from the form preview of this exact change (action 'update_link'), which is good for those arguments for 30 minutes.
+
+*Requires `actions`.*
+
+*Optional toolset `forms`: listed only when it is ticked on the consent screen; callable either way.*
+
+**Gotchas**
+
+- Only name and channel change. Expiry, submission cap and on or off are not touched; use activate_form_link or deactivate_form_link for on and off.
+- channel is one of zillow, website, open_house, email, print, direct. Anything else is refused.
+- Setting the same values the link already has succeeds and changes nothing.
+
+**Pairs with** [`preview_form`](#preview_form) · [`list_form_links`](#list_form_links) · [`activate_form_link`](#activate_form_link) · [`deactivate_form_link`](#deactivate_form_link)
+
+**Example call**
+
+```json
+{"formLinkId":"0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8","name":"Zillow leads","channel":"zillow","confirmToken":"CfDJ8..."}
+```
 
 ### `update_form_template`
 

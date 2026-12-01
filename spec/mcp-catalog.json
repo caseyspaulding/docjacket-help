@@ -1,6 +1,6 @@
 {
   "fetchedFrom": "https://mcp.docjacket.com/mcp/catalog.json",
-  "totalCount": 216,
+  "totalCount": 218,
   "tools": [
     {
       "name": "activate_disclosure_package",
@@ -11,6 +11,28 @@
       "gotchas": [],
       "pairsWith": [],
       "toolset": "disclosures",
+      "listed": true
+    },
+    {
+      "name": "activate_form_link",
+      "description": "Switch a paused form share link back on so people can open and submit the form through it again; the same link and URL come back, and nothing is created. For when the user wants a link they switched off to work again. Refused without the confirmToken from the form preview of this exact change (action 'activate_link'), which is good for those arguments for 30 minutes. It does not switch the form itself on, and an expired or full link stays closed; the result says which. It refuses forms with file uploads or contact pickers (FORM_NEEDS_REVIEW); those links are managed in the form builder.",
+      "requiredScope": "actions",
+      "requiredGranularScope": "",
+      "hasOutputSchema": false,
+      "gotchas": [
+        "Switching a link on does not switch its form on: a form that is off still shows 'not accepting responses' on every link. Use set_form_template_active for that.",
+        "An expired link or one that reached its submission cap is switched on but still closed; the result's status says 'expired' or 'maxed'.",
+        "Get the linkId from list_form_links (pass the form's formDefinitionId to see every link on it, paused ones included).",
+        "Switching on a link that is already on succeeds and says so."
+      ],
+      "pairsWith": [
+        "preview_form",
+        "list_form_links",
+        "deactivate_form_link",
+        "update_form_link"
+      ],
+      "exampleCall": "{\"formLinkId\":\"0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8\",\"confirmToken\":\"CfDJ8...\"}",
+      "toolset": "forms",
       "listed": true
     },
     {
@@ -2006,20 +2028,21 @@
     },
     {
       "name": "list_form_links",
-      "description": "List the form links sent on a transaction: intake forms, disclosures and BYOF templates. For questions such as which forms are still outstanding on a deal, or the public URL of one. Returns each link's share URL (the URL the agent or client opens to fill the form), submission count, expiry, max submission cap, and computed status ('Active' / 'Expired' / 'Maxed' / 'Inactive'). It changes nothing.",
+      "description": "List the share links of one online form (pass formDefinitionId) or the form links sent on a transaction (pass transactionId): intake forms, disclosures and BYOF templates. For questions such as which forms are still outstanding on a deal, which links a form has and which are switched off, or the public URL of one. Returns each link's linkId, name, channel, share URL (the URL the agent or client opens to fill the form), submission count, expiry, max submission cap, and computed status ('Active' / 'Expired' / 'Maxed' / 'Paused'). It changes nothing.",
       "requiredScope": "read",
       "requiredGranularScope": "",
       "hasOutputSchema": false,
       "gotchas": [
-        "Returns links scoped to the supplied transactionId — not an org-wide list. Use list_form_submissions (no transactionId) for org-wide submission visibility.",
+        "Pass formDefinitionId for every link on one form (deal-attached or not, switched-off ones included), or transactionId for the links on one deal. Pass at least one; with both, only the form's links on that deal. Use list_form_submissions (no transactionId) for org-wide submission visibility.",
         "shareUrl is rendered on the org's public-share host — the verified custom domain when active, else https://{subdomain}.docjacket.com/forms/{token}.",
-        "An 'Active' status doesn't mean unsubmitted — submissionCount can be >0 while the link still accepts more."
+        "An 'Active' status doesn't mean unsubmitted — submissionCount can be >0 while the link still accepts more. 'Paused' means switched off."
       ],
       "pairsWith": [
         "list_form_submissions",
-        "get_form_definition"
+        "get_form_definition",
+        "list_form_templates"
       ],
-      "exampleCall": "{\"transactionId\": \"0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8\"}",
+      "exampleCall": "{\"formDefinitionId\": \"0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8\"}",
       "toolset": "core",
       "listed": true
     },
@@ -2483,7 +2506,7 @@
     },
     {
       "name": "preview_form",
-      "description": "Preview a form change without making it and return the confirmToken the change needs. For when the user asks for a form to be built and published or shared, published, shared, deleted, switched off, or its existing fields or settings changed. Takes action (create, clone, add_fields, update_fields, remove_fields, reorder_fields, update_settings, set_active, delete_form, publish, create_link, delete_draft or deactivate_link) plus the exact arguments of that change, and returns what will happen in plain words (fields, conditional rules, where each answer goes, who can fill a shared form, before and after for each changed field or setting, whether embedding opens the form to websites) and a question for the person. Nothing is created, published or shared by this call, and a token is only good for those exact arguments for 30 minutes. Action 'deactivate_link' with only the form's formDefinitionId finds the link and returns the exact writeArguments, or lists the links when there is more than one. A draft-only create, a clone and added fields need no token. When a create_transaction form does not map the person filling it (Buyer / BuyerEmail / BuyerPhone, or the Seller targets), the preview asks which side they are on.",
+      "description": "Preview a form change without making it and return the confirmToken the change needs. For when the user asks for a form to be built and published or shared, published, shared, deleted, switched off, or its existing fields or settings changed. Takes action (create, clone, add_fields, update_fields, remove_fields, reorder_fields, update_settings, set_active, delete_form, publish, create_link, delete_draft, deactivate_link, activate_link or update_link) plus the exact arguments of that change, and returns what will happen in plain words (fields, conditional rules, where each answer goes, who can fill a shared form, before and after for each changed field or setting, whether embedding opens the form to websites) and a question for the person. Nothing is created, published or shared by this call, and a token is only good for those exact arguments for 30 minutes. Action 'deactivate_link' with only the form's formDefinitionId finds the link and returns the exact writeArguments, or lists the links when there is more than one. A draft-only create, a clone and added fields need no token. When a create_transaction form does not map the person filling it (Buyer / BuyerEmail / BuyerPhone, or the Seller targets), the preview asks which side they are on.",
       "requiredScope": "read",
       "requiredGranularScope": "",
       "hasOutputSchema": false,
@@ -2505,7 +2528,9 @@
         "reorder_form_template_fields",
         "update_form_template",
         "set_form_template_active",
-        "delete_form_template"
+        "delete_form_template",
+        "activate_form_link",
+        "update_form_link"
       ],
       "exampleCall": "{\"action\":\"create_link\",\"formDefinitionId\":\"0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8\",\"name\":\"Open house sign-in\",\"maxSubmissions\":100}",
       "toolset": "forms",
@@ -3606,6 +3631,27 @@
       "gotchas": [],
       "pairsWith": [],
       "toolset": "disclosures",
+      "listed": true
+    },
+    {
+      "name": "update_form_link",
+      "description": "Rename a form share link and/or set its channel (where it is posted: zillow, website, open_house, email, print or direct), so submissions can be told apart by source. Only the label changes: who can open the link and its URL stay the same. Omit name or channel to keep it; an empty string clears it. Refused without the confirmToken from the form preview of this exact change (action 'update_link'), which is good for those arguments for 30 minutes.",
+      "requiredScope": "actions",
+      "requiredGranularScope": "",
+      "hasOutputSchema": false,
+      "gotchas": [
+        "Only name and channel change. Expiry, submission cap and on or off are not touched; use activate_form_link or deactivate_form_link for on and off.",
+        "channel is one of zillow, website, open_house, email, print, direct. Anything else is refused.",
+        "Setting the same values the link already has succeeds and changes nothing."
+      ],
+      "pairsWith": [
+        "preview_form",
+        "list_form_links",
+        "activate_form_link",
+        "deactivate_form_link"
+      ],
+      "exampleCall": "{\"formLinkId\":\"0e1c2b3a-4d5e-6f70-8192-a3b4c5d6e7f8\",\"name\":\"Zillow leads\",\"channel\":\"zillow\",\"confirmToken\":\"CfDJ8...\"}",
+      "toolset": "forms",
       "listed": true
     },
     {
