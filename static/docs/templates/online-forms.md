@@ -46,7 +46,7 @@ You don't need the builder to edit a form. Open Sofia and say what you want chan
 - *"Move 'Email' above 'Phone' on my buyer intake form."*
 - *"Rename my buyer intake form to 'Buyer Intake 2027'."*
 
-She also changes a form's welcome and completion messages, theme (one of your brand presets, or your organization's brand), Playbook Binding, description, purpose, emailed receipt, section styles, embedding on your website, and switches the form on or off.
+She also changes a form's welcome and completion messages, the page people go to after they submit (an `https://` address on your own site, or none to show the completion message again), theme (one of your brand presets, or your organization's brand), Playbook Binding, description, purpose, emailed receipt, section styles, embedding on your website, and switches the form on or off. When embedding is on, she hands you the embed code to paste on your site, the same inline and basic iframe snippets the Embed tab shows.
 
 Sofia shows you a preview of each change, including where each answer is saved (for an upload, the document category it is filed under), and nothing changes until you reply **yes**. When she's done she tells you what the form now holds, so you don't need to open the builder to check it.
 
