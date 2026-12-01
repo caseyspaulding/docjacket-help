@@ -3828,6 +3828,16 @@ The Contacts grid also supports inline editing for common fields such as name, e
 
 The column menu lets you show, hide, reorder, resize, and reset columns. Saved views preserve reusable grid layouts for repeat workflows.
 
+## Review contacts added through a form link {#unverified-contacts}
+
+When someone filling in a public [Online Form](../templates/online-forms.md) adds a contact through a **Contact Picker**, the contact is saved to your contacts straight away and marked **Unverified**. Other people with the link are not shown it in the picker until you verify it. The person who added it keeps their own pick on their submission.
+
+- On **Contacts > People**, choose the **Unverified** view. A count shows while any are waiting, and each one carries an **Unverified** badge.
+- Click the **Verify** button on a row to release the contact. This is for owners and admins; other team members can see the badge but not the button.
+- Organizations added through a form link are reviewed the same way in the **Organizations** view's **Unverified** tab.
+
+Contacts that already came in through a form link before this review step existed were marked Unverified too.
+
 ## Bulk actions
 
 Select contacts from the grid to:
@@ -8032,8 +8042,8 @@ Prefer to do it by hand? Follow the [click-through guide for editing an online f
 
 - **It asks first.** Sofia shows a preview: the purpose, every field, which answers are saved onto the deal and which are captured only on the submission, and for a share link, that anyone with the link can open it, plus its expiry and submission limit. With Sofia, nothing is created, changed, published or shared until you reply **yes** in the conversation, and a preview is good for 30 minutes. If you use a connected AI, it must show you a preview and get your yes before it publishes, shares, switches a link off or back on, or deletes; making a draft follows your AI app's own approval step.
 - **The result is a normal form.** It appears under **My Forms**, and you can still open it in the builder to change anything. Uploading a header image or logo for the theme is done in the builder.
-- **Some forms need you.** The assistant won't create a share link for a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields. It can build and publish the form; open the **Share** step in the builder to review it and create the link yourself.
-- **Limits.** It works for people who can change forms themselves (an Owner or Admin, or any team member when an Owner has turned on **Allow team members to edit Playbooks and settings**), not for view-only seats or members limited to their own deals. An organization can have the assistant create up to 20 forms and 20 share links in 24 hours.
+- **Upload and picker fields.** Sofia can create or switch on a share link for a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields. Before you say yes, the preview states what someone with the link can see or do through each field. See [What the preview says about upload and picker fields](../ai-features/ask-ai-assistant.mdx#link-exposure).
+- **Limits.** It works for people who can change forms themselves (an Owner or Admin, or any team member when an Owner has turned on **Allow team members to edit Playbooks and settings**), not for view-only seats or members limited to their own deals. An organization can have the assistant create up to 20 forms and 20 share links in 24 hours. A form has no limit on sections or fields.
 - **Undo.** Switch a link off (ask the assistant to switch it back on, or use **Activate** in the builder's **Share** step), switch a form off, or delete a form. Deleting works on a form in any state, after a preview that counts its submissions and links; the share links stop working and the submissions already received stay in your inbox.
 
 ## My Forms and DocJacket Forms
@@ -8069,7 +8079,7 @@ Online Forms support:
 - Dropdown, radio, yes/no, checkbox, and multi-select fields
 - Address and participant fields
 - Contact picker fields
-- File uploads
+- File uploads (up to 100 MB per file; each file uploads straight to storage and shows its progress)
 - Signature fields
 - Rich text
 
@@ -8077,6 +8087,10 @@ For each field you can set the label, required status, section, placeholder, hel
 
 :::tip Capturing a person's email on an intake form
 The Contact Picker is for selecting a contact you *already* have — it doesn't collect a new person's email. To gather contact details from an outside respondent, add dedicated Email and Phone fields. See [Collecting Contacts on Forms](./collecting-contacts-on-forms.md).
+:::
+
+:::note Pickers on a public link
+Through a public share link, a **Contact Picker** shows only names, companies, office addresses and tags, never email or phone. If someone filling in the form adds a contact (or an organization) that isn't in the list, it is saved straight away but marked **Unverified**, and other people with the link are not shown it until you verify it. Verify it from **Contacts > People** (the **Unverified** view) or **Organizations**. See [Review contacts added through a form link](../contacts/managing-contacts.mdx#unverified-contacts). If someone types an email that already belongs to one of your contacts, they are not shown that contact's name.
 :::
 
 ## Sections and branding
@@ -9885,6 +9899,7 @@ The assistant never creates, publishes or shares a form on its first reply. It s
 - Every field, in order, with its section. A field that shows only when another answer matches says so in words, for example *Show 'Lender name' only when 'Pre-approved' equals 'yes'*.
 - Which answers are saved onto the deal and which are **captured only** on the submission. If an answer is captured only, the preview says so.
 - For a share link: who can fill it in (anyone who has the link), when it expires, and how many submissions it takes. If you didn't set an expiry or a limit, the preview says **it never expires** and **there is no cap on submissions**, so you can ask for one before you say yes.
+- For a share link on a form with file upload, **Contact Picker**, **Organization Picker** or **Participant** fields: what someone with the link can see or do through each one. The preview states it in words, and you answer yes to it like the rest. See [What the preview says about upload and picker fields](#link-exposure).
 - Anything that looks wrong, such as a form where no field would be saved as the property address, a buyer or a seller.
 
 Change your mind or want an edit? Say so instead of yes, and the assistant previews again. Your yes applies only to the exact preview you were shown. If the preview is more than 30 minutes old, or you ask for something different, the assistant shows a new preview first.
@@ -9894,6 +9909,17 @@ When it's done, the assistant gives you the share link in the chat. The link use
 :::note A published form is not the same as a shared form
 Publishing saves the form's fields as its live version. It's the share link that lets people open the form, and a form with a link can be filled in whether or not it is published. Publishing can't be undone, so the assistant says that in its preview.
 :::
+
+### What the preview says about upload and picker fields {#link-exposure}
+
+When a form has any of these fields, the preview for a share link (creating one, or switching an existing one back on) says what people with the link can see or do through each:
+
+- **File upload:** they can upload files, up to 100 MB each, into their own submission.
+- **Contact Picker:** they can see the names, companies, office addresses and tags of the contacts the picker offers, never their email or phone. The preview names which contacts those are: a search across all of your contacts (or one contact type), the members of a saved contact group, or a list you chose in the form builder. They can also add a new contact. It is added to your contacts straight away and marked for your review, and other people with the link are not shown it until you verify it. If they type an email that already belongs to one of your contacts, they are not shown that contact's name; they get back only what they typed.
+- **Organization Picker:** they can see the names and types of your active organizations (or one type), and can add a new one. It is added straight away and marked for your review, and other people with the link are not shown it until you verify it.
+- **Participant:** they type a name and an email. No data from your organization is shown through it.
+
+If you'd rather not expose that, say no and change the form first. To release a contact or organization someone added through a link, see [Review contacts added through a form link](../contacts/managing-contacts.mdx#unverified-contacts).
 
 ### Changing, removing and reordering fields {#editing-fields}
 
@@ -9907,12 +9933,11 @@ The assistant previews these like everything else, and waits for your yes.
 
 ### What it won't do with forms
 
-- **Share a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields.** The assistant can still create and publish that form, but it refuses to create the share link and says why. Open the form in the builder, review it, and create the link in the **Share** step yourself.
 - **Upload a header image or a logo.** She can set a custom theme's colours, fonts and header image height, but uploading an image is done in the form builder. She can switch the header image on only when the form already has one.
 - **Change rules other than Playbook rules.** **When answered** rules that flag an answer for review, add a task or add a TC fee are set up by DocJacket. She can list them, but not change or delete them. Change those in the form builder.
 - **Edit a DocJacket starter form.** Starters are read-only. The assistant copies one into **My Forms** and works on the copy.
 - **Work for everyone.** Changing forms takes the same permission as changing them yourself: an Owner or Admin, or any other team member when an Owner has turned on **Allow team members to edit Playbooks and settings**. A view-only seat can't. A member limited to their own deals can't use the assistant for forms.
-- **Run without limits.** Each organization can have the assistant create up to 20 forms and 20 share links in 24 hours, and a form can have up to 12 sections and 80 fields. Past that, build in the form builder or try again later.
+- **Run without limits.** Each organization can have the assistant create up to 20 forms and 20 share links in 24 hours. A form has no limit on sections or fields. Past the daily limits, build in the form builder or try again later.
 
 ### Undoing it
 
@@ -11300,6 +11325,9 @@ Explains which checklist (Playbook) DocJacket would choose for one deal as it st
 - The extraction review screen's default suggestion is a different path and is not explained; an applied checklist may have come from it.
 - undoneAt is set when Playbook Undo took an apply back, removedAt when the checklist was removed from the deal, by hand or by a re-apply that replaced it.
 - A removal or replacement made before it was recorded sets neither, so that apply still reads as applied.
+- carried lists what the deal holds that no activity record accounts for, so an apply with no record still shows.
+- bundled is the organization's bundled Playbook for these facts; with appliesOnAutomaticSetup true, a deal created by an assistant or the API gets it before any checklist.
+- The dates written in reason are calendar days in timeZone; every at value is UTC.
 - A property's state is only what the user says or a classified document on the deal; the address and ZIP code are not a source.
 
 **Pairs with** [`simulate_playbook_selection`](#simulate_playbook_selection) · [`update_deal`](#update_deal) · [`apply_playbook`](#apply_playbook) · [`list_playbooks`](#list_playbooks)
@@ -12048,7 +12076,7 @@ Get the full state of a single transaction by ID: the whole deal record in one r
 
 ### `get_transaction_context`
 
-Get curated, purpose-shaped context for a single transaction in ONE call: the deal graph (address, parties, status, key dates, tasks, missing documents) plus semantically relevant document excerpts. For a full picture of one deal, such as before writing a client update or reviewing compliance. Takes a transactionId, a 'purpose' (e.g. next_best_action, client_update, compliance_review; default next_best_action) that shapes which slices lead, and an optional query for the excerpts.
+Get curated, purpose-shaped context for a single transaction in ONE call: the deal graph (address, parties, status, key dates, tasks, missing documents) plus semantically relevant document excerpts. For a full picture of one deal, such as before writing a client update or reviewing compliance. Takes a transactionId, a 'purpose' (e.g. next_best_action, client_update, compliance_review; default next_best_action) that shapes which slices lead, and an optional query for the excerpts. Also returns organizationMemory, what the organization asked Sofia to remember about this deal and its people, when there is any.
 
 *Requires `read`.*
 
@@ -12626,7 +12654,7 @@ Preview a form change without making it and return the confirmToken the change n
 - Pass the SAME arguments you will give the write, plus action. Changing anything after the preview (a label, publish, a link setting) invalidates the token.
 - The token proves this exact change was previewed, not that the user said yes. Ask first.
 - A preview that finds a problem returns the error and no token; fix it and preview again.
-- Share link previews state who can fill the form, the expiry and the cap. If none is set it says so: offer to add one.
+- Share link previews state who can fill the form, the expiry and the cap, and for a form with upload or picker fields what the link lets people do through each (whatThePeopleWithTheLinkCanDo): show all of it. If no expiry or cap is set it says so: offer to add one.
 - deactivate_link takes formLinkId, or formDefinitionId when the link id is unknown (a create-a-deal form's link has no deal, so list_form_links can't find it). By form, the preview resolves the one active link and returns writeArguments; with two or more it lists them and mints no token.
 
 **Pairs with** [`create_form_template`](#create_form_template) · [`publish_form`](#publish_form) · [`create_form_link`](#create_form_link) · [`delete_draft_form`](#delete_draft_form) · [`deactivate_form_link`](#deactivate_form_link) · [`update_form_template_fields`](#update_form_template_fields) · [`remove_form_template_fields`](#remove_form_template_fields) · [`reorder_form_template_fields`](#reorder_form_template_fields) · [`update_form_template`](#update_form_template) · [`set_form_template_active`](#set_form_template_active) · [`delete_form_template`](#delete_form_template) · [`activate_form_link`](#activate_form_link) · [`update_form_link`](#update_form_link) · [`save_form_automation_rule`](#save_form_automation_rule) · [`delete_form_automation_rule`](#delete_form_automation_rule) · [`list_form_automation_rules`](#list_form_automation_rules)
@@ -13375,7 +13403,7 @@ Switch a Draft disclosure package to Active so its recipient links start resolvi
 
 ### `activate_form_link`
 
-Switch a paused form share link back on so people can open and submit the form through it again; the same link and URL come back, and nothing is created. For when the user wants a link they switched off to work again. Refused without the confirmToken from the form preview of this exact change (action 'activate_link'), which is good for those arguments for 30 minutes. It does not switch the form itself on, and an expired or full link stays closed; the result says which. It refuses forms with file uploads or contact pickers (FORM_NEEDS_REVIEW); those links are managed in the form builder.
+Switch a paused form share link back on so people can open and submit the form through it again; the same link and URL come back, and nothing is created. For when the user wants a link they switched off to work again. Refused without the confirmToken from the form preview of this exact change (action 'activate_link'), which is good for those arguments for 30 minutes. It does not switch the form itself on, and an expired or full link stays closed; the result says which. For a form with upload or picker fields the preview says what the link lets people do through them.
 
 *Requires `actions`.*
 
@@ -13759,7 +13787,7 @@ Create a reusable email template in the organization, for when the user wants a 
 
 ### `create_form_link`
 
-Create the public share link for an existing online form and return its shareUrl; anyone who has the link can open and submit the form, whether or not it is published. For when the user wants to send a form out. A form that creates a deal needs no deal; a form that updates or adds to a deal takes that deal's transactionId. Refused without the confirmToken from the form preview of this exact change (action 'create_link'), which is good for those arguments for 30 minutes. It refuses forms with file uploads or contact pickers (FORM_NEEDS_REVIEW); those links are made in the form builder.
+Create the public share link for an existing online form and return its shareUrl; anyone who has the link can open and submit the form, whether or not it is published. For when the user wants to send a form out. A form that creates a deal needs no deal; a form that updates or adds to a deal takes that deal's transactionId. Refused without the confirmToken from the form preview of this exact change (action 'create_link'), which is good for those arguments for 30 minutes. For a form with upload or picker fields the preview says what the link lets people do through them.
 
 *Requires `actions`.*
 

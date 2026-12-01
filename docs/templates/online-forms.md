@@ -64,8 +64,8 @@ Prefer to do it by hand? Follow the [click-through guide for editing an online f
 
 - **It asks first.** Sofia shows a preview: the purpose, every field, which answers are saved onto the deal and which are captured only on the submission, and for a share link, that anyone with the link can open it, plus its expiry and submission limit. With Sofia, nothing is created, changed, published or shared until you reply **yes** in the conversation, and a preview is good for 30 minutes. If you use a connected AI, it must show you a preview and get your yes before it publishes, shares, switches a link off or back on, or deletes; making a draft follows your AI app's own approval step.
 - **The result is a normal form.** It appears under **My Forms**, and you can still open it in the builder to change anything. Uploading a header image or logo for the theme is done in the builder.
-- **Some forms need you.** The assistant won't create a share link for a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields. It can build and publish the form; open the **Share** step in the builder to review it and create the link yourself.
-- **Limits.** It works for people who can change forms themselves (an Owner or Admin, or any team member when an Owner has turned on **Allow team members to edit Playbooks and settings**), not for view-only seats or members limited to their own deals. An organization can have the assistant create up to 20 forms and 20 share links in 24 hours.
+- **Upload and picker fields.** Sofia can create or switch on a share link for a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields. Before you say yes, the preview states what someone with the link can see or do through each field. See [What the preview says about upload and picker fields](../ai-features/ask-ai-assistant.mdx#link-exposure).
+- **Limits.** It works for people who can change forms themselves (an Owner or Admin, or any team member when an Owner has turned on **Allow team members to edit Playbooks and settings**), not for view-only seats or members limited to their own deals. An organization can have the assistant create up to 20 forms and 20 share links in 24 hours. A form has no limit on sections or fields.
 - **Undo.** Switch a link off (ask the assistant to switch it back on, or use **Activate** in the builder's **Share** step), switch a form off, or delete a form. Deleting works on a form in any state, after a preview that counts its submissions and links; the share links stop working and the submissions already received stay in your inbox.
 
 ## My Forms and DocJacket Forms
@@ -101,7 +101,7 @@ Online Forms support:
 - Dropdown, radio, yes/no, checkbox, and multi-select fields
 - Address and participant fields
 - Contact picker fields
-- File uploads
+- File uploads (up to 100 MB per file; each file uploads straight to storage and shows its progress)
 - Signature fields
 - Rich text
 
@@ -109,6 +109,10 @@ For each field you can set the label, required status, section, placeholder, hel
 
 :::tip Capturing a person's email on an intake form
 The Contact Picker is for selecting a contact you *already* have — it doesn't collect a new person's email. To gather contact details from an outside respondent, add dedicated Email and Phone fields. See [Collecting Contacts on Forms](./collecting-contacts-on-forms.md).
+:::
+
+:::note Pickers on a public link
+Through a public share link, a **Contact Picker** shows only names, companies, office addresses and tags, never email or phone. If someone filling in the form adds a contact (or an organization) that isn't in the list, it is saved straight away but marked **Unverified**, and other people with the link are not shown it until you verify it. Verify it from **Contacts > People** (the **Unverified** view) or **Organizations**. See [Review contacts added through a form link](../contacts/managing-contacts.mdx#unverified-contacts). If someone types an email that already belongs to one of your contacts, they are not shown that contact's name.
 :::
 
 ## Sections and branding
