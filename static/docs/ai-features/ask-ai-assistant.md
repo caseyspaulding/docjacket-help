@@ -215,6 +215,7 @@ The assistant never creates, publishes or shares a form on its first reply. It s
 - Every field, in order, with its section. A field that shows only when another answer matches says so in words, for example *Show 'Lender name' only when 'Pre-approved' equals 'yes'*.
 - Which answers are saved onto the deal and which are **captured only** on the submission. If an answer is captured only, the preview says so.
 - For a share link: who can fill it in (anyone who has the link), when it expires, and how many submissions it takes. If you didn't set an expiry or a limit, the preview says **it never expires** and **there is no cap on submissions**, so you can ask for one before you say yes.
+- For a share link on a form with file upload, **Contact Picker**, **Organization Picker** or **Participant** fields: what someone with the link can see or do through each one. The preview states it in words, and you answer yes to it like the rest. See [What the preview says about upload and picker fields](#link-exposure).
 - Anything that looks wrong, such as a form where no field would be saved as the property address, a buyer or a seller.
 
 Change your mind or want an edit? Say so instead of yes, and the assistant previews again. Your yes applies only to the exact preview you were shown. If the preview is more than 30 minutes old, or you ask for something different, the assistant shows a new preview first.
@@ -224,6 +225,17 @@ When it's done, the assistant gives you the share link in the chat. The link use
 :::note A published form is not the same as a shared form
 Publishing saves the form's fields as its live version. It's the share link that lets people open the form, and a form with a link can be filled in whether or not it is published. Publishing can't be undone, so the assistant says that in its preview.
 :::
+
+### What the preview says about upload and picker fields {#link-exposure}
+
+When a form has any of these fields, the preview for a share link (creating one, or switching an existing one back on) says what people with the link can see or do through each:
+
+- **File upload:** they can upload files, up to 100 MB each, into their own submission.
+- **Contact Picker:** they can see the names, companies, office addresses and tags of the contacts the picker offers, never their email or phone. The preview names which contacts those are: a search across all of your contacts (or one contact type), the members of a saved contact group, or a list you chose in the form builder. They can also add a new contact. It is added to your contacts straight away and marked for your review, and other people with the link are not shown it until you verify it. If they type an email that already belongs to one of your contacts, they are not shown that contact's name; they get back only what they typed.
+- **Organization Picker:** they can see the names and types of your active organizations (or one type), and can add a new one. It is added straight away and marked for your review, and other people with the link are not shown it until you verify it.
+- **Participant:** they type a name and an email. No data from your organization is shown through it.
+
+If you'd rather not expose that, say no and change the form first. To release a contact or organization someone added through a link, see [Review contacts added through a form link](../contacts/managing-contacts.mdx#unverified-contacts).
 
 ### Changing, removing and reordering fields {#editing-fields}
 
@@ -237,12 +249,11 @@ The assistant previews these like everything else, and waits for your yes.
 
 ### What it won't do with forms
 
-- **Share a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields.** The assistant can still create and publish that form, but it refuses to create the share link and says why. Open the form in the builder, review it, and create the link in the **Share** step yourself.
 - **Upload a header image or a logo.** She can set a custom theme's colours, fonts and header image height, but uploading an image is done in the form builder. She can switch the header image on only when the form already has one.
 - **Change rules other than Playbook rules.** **When answered** rules that flag an answer for review, add a task or add a TC fee are set up by DocJacket. She can list them, but not change or delete them. Change those in the form builder.
 - **Edit a DocJacket starter form.** Starters are read-only. The assistant copies one into **My Forms** and works on the copy.
 - **Work for everyone.** Changing forms takes the same permission as changing them yourself: an Owner or Admin, or any other team member when an Owner has turned on **Allow team members to edit Playbooks and settings**. A view-only seat can't. A member limited to their own deals can't use the assistant for forms.
-- **Run without limits.** Each organization can have the assistant create up to 20 forms and 20 share links in 24 hours, and a form can have up to 12 sections and 80 fields. Past that, build in the form builder or try again later.
+- **Run without limits.** Each organization can have the assistant create up to 20 forms and 20 share links in 24 hours. A form has no limit on sections or fields. Past the daily limits, build in the form builder or try again later.
 
 ### Undoing it
 

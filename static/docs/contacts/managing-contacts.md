@@ -74,6 +74,16 @@ The Contacts grid also supports inline editing for common fields such as name, e
 
 The column menu lets you show, hide, reorder, resize, and reset columns. Saved views preserve reusable grid layouts for repeat workflows.
 
+## Review contacts added through a form link {#unverified-contacts}
+
+When someone filling in a public [Online Form](../templates/online-forms.md) adds a contact through a **Contact Picker**, the contact is saved to your contacts straight away and marked **Unverified**. Other people with the link are not shown it in the picker until you verify it. The person who added it keeps their own pick on their submission.
+
+- On **Contacts > People**, choose the **Unverified** view. A count shows while any are waiting, and each one carries an **Unverified** badge.
+- Click the **Verify** button on a row to release the contact. This is for owners and admins; other team members can see the badge but not the button.
+- Organizations added through a form link are reviewed the same way in the **Organizations** view's **Unverified** tab.
+
+Contacts that already came in through a form link before this review step existed were marked Unverified too.
+
 ## Bulk actions
 
 Select contacts from the grid to:

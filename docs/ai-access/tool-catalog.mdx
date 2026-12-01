@@ -113,6 +113,9 @@ Explains which checklist (Playbook) DocJacket would choose for one deal as it st
 - The extraction review screen's default suggestion is a different path and is not explained; an applied checklist may have come from it.
 - undoneAt is set when Playbook Undo took an apply back, removedAt when the checklist was removed from the deal, by hand or by a re-apply that replaced it.
 - A removal or replacement made before it was recorded sets neither, so that apply still reads as applied.
+- carried lists what the deal holds that no activity record accounts for, so an apply with no record still shows.
+- bundled is the organization's bundled Playbook for these facts; with appliesOnAutomaticSetup true, a deal created by an assistant or the API gets it before any checklist.
+- The dates written in reason are calendar days in timeZone; every at value is UTC.
 - A property's state is only what the user says or a classified document on the deal; the address and ZIP code are not a source.
 
 **Pairs with** [`simulate_playbook_selection`](#simulate_playbook_selection) · [`update_deal`](#update_deal) · [`apply_playbook`](#apply_playbook) · [`list_playbooks`](#list_playbooks)
@@ -861,7 +864,7 @@ Get the full state of a single transaction by ID: the whole deal record in one r
 
 ### `get_transaction_context`
 
-Get curated, purpose-shaped context for a single transaction in ONE call: the deal graph (address, parties, status, key dates, tasks, missing documents) plus semantically relevant document excerpts. For a full picture of one deal, such as before writing a client update or reviewing compliance. Takes a transactionId, a 'purpose' (e.g. next_best_action, client_update, compliance_review; default next_best_action) that shapes which slices lead, and an optional query for the excerpts.
+Get curated, purpose-shaped context for a single transaction in ONE call: the deal graph (address, parties, status, key dates, tasks, missing documents) plus semantically relevant document excerpts. For a full picture of one deal, such as before writing a client update or reviewing compliance. Takes a transactionId, a 'purpose' (e.g. next_best_action, client_update, compliance_review; default next_best_action) that shapes which slices lead, and an optional query for the excerpts. Also returns organizationMemory, what the organization asked Sofia to remember about this deal and its people, when there is any.
 
 *Requires `read`.*
 
@@ -1439,7 +1442,7 @@ Preview a form change without making it and return the confirmToken the change n
 - Pass the SAME arguments you will give the write, plus action. Changing anything after the preview (a label, publish, a link setting) invalidates the token.
 - The token proves this exact change was previewed, not that the user said yes. Ask first.
 - A preview that finds a problem returns the error and no token; fix it and preview again.
-- Share link previews state who can fill the form, the expiry and the cap. If none is set it says so: offer to add one.
+- Share link previews state who can fill the form, the expiry and the cap, and for a form with upload or picker fields what the link lets people do through each (whatThePeopleWithTheLinkCanDo): show all of it. If no expiry or cap is set it says so: offer to add one.
 - deactivate_link takes formLinkId, or formDefinitionId when the link id is unknown (a create-a-deal form's link has no deal, so list_form_links can't find it). By form, the preview resolves the one active link and returns writeArguments; with two or more it lists them and mints no token.
 
 **Pairs with** [`create_form_template`](#create_form_template) · [`publish_form`](#publish_form) · [`create_form_link`](#create_form_link) · [`delete_draft_form`](#delete_draft_form) · [`deactivate_form_link`](#deactivate_form_link) · [`update_form_template_fields`](#update_form_template_fields) · [`remove_form_template_fields`](#remove_form_template_fields) · [`reorder_form_template_fields`](#reorder_form_template_fields) · [`update_form_template`](#update_form_template) · [`set_form_template_active`](#set_form_template_active) · [`delete_form_template`](#delete_form_template) · [`activate_form_link`](#activate_form_link) · [`update_form_link`](#update_form_link) · [`save_form_automation_rule`](#save_form_automation_rule) · [`delete_form_automation_rule`](#delete_form_automation_rule) · [`list_form_automation_rules`](#list_form_automation_rules)
@@ -2188,7 +2191,7 @@ Switch a Draft disclosure package to Active so its recipient links start resolvi
 
 ### `activate_form_link`
 
-Switch a paused form share link back on so people can open and submit the form through it again; the same link and URL come back, and nothing is created. For when the user wants a link they switched off to work again. Refused without the confirmToken from the form preview of this exact change (action 'activate_link'), which is good for those arguments for 30 minutes. It does not switch the form itself on, and an expired or full link stays closed; the result says which. It refuses forms with file uploads or contact pickers (FORM_NEEDS_REVIEW); those links are managed in the form builder.
+Switch a paused form share link back on so people can open and submit the form through it again; the same link and URL come back, and nothing is created. For when the user wants a link they switched off to work again. Refused without the confirmToken from the form preview of this exact change (action 'activate_link'), which is good for those arguments for 30 minutes. It does not switch the form itself on, and an expired or full link stays closed; the result says which. For a form with upload or picker fields the preview says what the link lets people do through them.
 
 *Requires `actions`.*
 
@@ -2572,7 +2575,7 @@ Create a reusable email template in the organization, for when the user wants a 
 
 ### `create_form_link`
 
-Create the public share link for an existing online form and return its shareUrl; anyone who has the link can open and submit the form, whether or not it is published. For when the user wants to send a form out. A form that creates a deal needs no deal; a form that updates or adds to a deal takes that deal's transactionId. Refused without the confirmToken from the form preview of this exact change (action 'create_link'), which is good for those arguments for 30 minutes. It refuses forms with file uploads or contact pickers (FORM_NEEDS_REVIEW); those links are made in the form builder.
+Create the public share link for an existing online form and return its shareUrl; anyone who has the link can open and submit the form, whether or not it is published. For when the user wants to send a form out. A form that creates a deal needs no deal; a form that updates or adds to a deal takes that deal's transactionId. Refused without the confirmToken from the form preview of this exact change (action 'create_link'), which is good for those arguments for 30 minutes. For a form with upload or picker fields the preview says what the link lets people do through them.
 
 *Requires `actions`.*
 
