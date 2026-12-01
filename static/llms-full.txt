@@ -8017,6 +8017,17 @@ Sofia shows you a preview of each change, including where each answer is saved (
 
 This works on the Free plan. Setting up forms through a connected AI isn't counted against a Free plan's allowance, and Sofia in the app is covered by the Free plan's question allowance.
 
+### Import a form from a PDF with Sofia {#import-a-form-from-a-pdf}
+
+If you have a blank brokerage form (a listing agreement, an intake sheet), Sofia can read its printed blanks and build an online form from them, the same import as **Import from PDF** at the top of **Templates > Online Forms**. Click the attach button in Sofia's panel, choose the PDF (one file, up to 25 MB), and say *"Build an intake form from this PDF."* A new PDF takes about a minute to read. If Sofia is still reading, ask *"Is it ready?"* A connected AI that can upload a file does the same.
+
+Sofia then shows you what the form would hold: each question, where its answer is saved (a deal field, one of your custom fields, or a new custom field she would create, named in the preview), the signature blocks she skipped, and what the import doesn't set. Reply **yes** and she creates the form as a **draft**. Nothing is published and no share link is made. To change it first, say so in your own words (*"yes, but leave out the signature question"*, *"call the first question 'Seller name'"*) and she shows you the preview again.
+
+- **New custom fields.** A blank that matches nothing you have becomes a new custom field on your account. The preview names each one, and your yes covers them.
+- **Printed blanks only.** The import doesn't set which questions are required, help text, conditional rules, or who fills the form in, and a form built this way always creates a deal. A group of checkboxes where you choose one comes in as separate yes/no questions. Merge them into one dropdown, retype or re-map a question on the review page; the preview links to it.
+- **Only for building forms.** Sofia uses an attached PDF for nothing else. To have a contract read, use **Upload**.
+- **Cost and limits.** Reading a new PDF is the one forms step that isn't free to run, so on the Free plan it counts as one of a connected AI's monthly calls. An organization can start up to 10 PDF imports in 24 hours. Asking for the same PDF again picks up the same import and doesn't count again. It works for Owners and Admins, and for a Broker or Transaction Coordinator when an Owner has turned on **Allow team members to edit Playbooks and settings**.
+
 Prefer to do it by hand? Follow the [click-through guide for editing an online form](https://guides.docjacket.com/demo/cmx3vx2ak00aumv24nnmn58xs).
 
 - **It asks first.** Sofia shows a preview: the purpose, every field, which answers are saved onto the deal and which are captured only on the submission, and for a share link, that anyone with the link can open it, plus its expiry and submission limit. With Sofia, nothing is created, changed, published or shared until you reply **yes** in the conversation, and a preview is good for 30 minutes. If you use a connected AI, it must show you a preview and get your yes before it publishes, shares, switches off or deletes; making a draft follows your AI app's own approval step.
