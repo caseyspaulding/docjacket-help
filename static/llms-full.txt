@@ -8307,6 +8307,21 @@ There are two ways to get contingency deadlines onto a transaction from a form �
 Day-count auto-calculation happens when you map the number field to a **Periods (days)** target above — a number mapped to a plain custom field just stays a number. If you need a day-count deadline that isn't in that list, use a [Playbook / timeline template](./timeline-templates.md) with an anchor + offset rule (e.g. *Inspection Deadline = Effective Date + 10 calendar days*). See [Contingencies & Repairs](../transactions/contingencies-and-repairs.mdx).
 :::
 
+## The contract comes later: approving now, and which dates win
+
+A common question: *can I approve an intake form now and upload the contract later, and will the contract's dates override the form's dates?* Yes, you can approve without the contract. Which date wins once the contract arrives depends on how the contract reaches the deal.
+
+**Approve without the contract.** Approving a submission does not require a contract on the deal. You can approve the form and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in.
+
+**Upload the contract later: which date wins.** When the contract is ready, open the deal's **Documents** tab, choose **Extract Data**, and finish on the review screen with **Update Transaction**. Only the dates you leave ticked are applied. Then:
+
+- **A calendar date printed in the contract replaces the form's date.** If the contract prints "Inspection deadline: March 3" and you leave that date ticked, the contract's date overrides the date the form filled in. Untick it to keep the form's date.
+- **A deadline the contract gives as a number of days does not replace a form date.** If the contract says "inspection within 10 days" and the form already filled an Inspection date, the day-count deadline is not applied over it. The form's date stays until you edit it on the deal yourself.
+- **A contract that arrives by email, attached to a deal that already exists, only fills empty dates.** When DocJacket attaches an emailed contract to an existing deal, it fills dates that are still empty and never replaces one, so the form's dates stay.
+- **A contract uploaded on the form itself is filed on the deal as a document but is not read for dates.** DocJacket does not pull dates from that file automatically, so enter them on the deal yourself. <!-- until: docjacket-v3#3669 -->
+
+So for "which date wins": a printed calendar date you tick wins over the form's date, while a day-count deadline and an emailed contract never override a date the form already filled.
+
 ## Tips
 
 - Map **contacts, financials, and deadlines** on the Forms tab of an existing deal — they apply immediately.
