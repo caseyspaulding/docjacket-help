@@ -194,8 +194,13 @@ It can:
 - Reorder fields and move them between sections.
 - Publish a form.
 - Create a share link, with an expiry date or a limit on submissions if you ask for one.
-- Switch a share link off.
-- Change the form's settings: name, description, purpose, who fills it in, the emailed receipt, the welcome and completion messages, section styles, theme (a brand preset or your organization's brand), Playbook Binding, and embedding on a website.
+- List a form's share links, with each one's name, channel, submission count and status.
+- Switch a share link off, and switch a paused one back on.
+- Rename a share link or set its channel (Zillow, Website, Open House, Email, Print / QR or Direct), the same label and source the **Share** step shows.
+- Change the form's settings: name, description, purpose, who fills it in, the emailed receipt, the welcome and completion messages, the page people go to after they submit, section styles, Playbook Binding, and embedding on a website. When embedding is on, it gives you the embed code.
+- Set the theme: a brand preset, your organization's brand, or a custom theme with your own primary, accent, background and text colours (as `#RRGGBB`), a heading font and a body font from the builder's seven fonts, and the header image switched off or set to short, medium or tall.
+- List, create, change, switch off and delete the form's **When answered** rules that add a Playbook to the deal a submission creates.
+- Build a form from a blank PDF you attach in Sofia's panel, with the same import as **Import from PDF**. See [Import a form from a PDF with Sofia](../templates/online-forms.md#import-a-form-from-a-pdf).
 - Switch a form on or off.
 - Delete a form, published or not, after a preview that counts its submissions and share links. The submissions it already received stay in your inbox.
 - Delete a draft that was never published and has no submissions.
@@ -226,20 +231,22 @@ The assistant previews these like everything else, and waits for your yes.
 
 - **On a published form, the change is live straight away.** The public form shows it as soon as you say yes, and a new version is recorded.
 - **A field's type can't be changed.** To turn a text field into a dropdown, for example, ask the assistant to remove it and add a new one.
+- **A field's key can't be changed.** The key is fixed when the field is created, and it is the label that you rename. The builder's Field Key box is read-only too. To end up with a different key, the assistant adds a new field and removes the old one. Answers already submitted stay under the old key, and a **When answered** rule that tests the old field keeps pointing at it. Ask the assistant to check the form's rules and point any that use the old field at the new one before the old field is removed.
 - **Removing a field can't be undone by the assistant.** The field stops collecting answers, but answers already submitted under it stay on those submissions. The preview says how many submissions hold answers to it. If other fields only show based on the one you're removing, the preview says so and asks before clearing those rules, so the other fields stay visible.
 - **To restore a removed field,** add it again, through the assistant or in the form builder.
 
 ### What it won't do with forms
 
 - **Share a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields.** The assistant can still create and publish that form, but it refuses to create the share link and says why. Open the form in the builder, review it, and create the link in the **Share** step yourself.
-- **Make a custom theme.** Sofia can pick a brand preset or your organization's brand. A custom theme is made in the form builder.
+- **Upload a header image or a logo.** She can set a custom theme's colours, fonts and header image height, but uploading an image is done in the form builder. She can switch the header image on only when the form already has one.
+- **Change rules other than Playbook rules.** **When answered** rules that flag an answer for review, add a task or add a TC fee are set up by DocJacket. She can list them, but not change or delete them. Change those in the form builder.
 - **Edit a DocJacket starter form.** Starters are read-only. The assistant copies one into **My Forms** and works on the copy.
 - **Work for everyone.** Changing forms takes the same permission as changing them yourself: an Owner or Admin, or any other team member when an Owner has turned on **Allow team members to edit Playbooks and settings**. A view-only seat can't. A member limited to their own deals can't use the assistant for forms.
 - **Run without limits.** Each organization can have the assistant create up to 20 forms and 20 share links in 24 hours, and a form can have up to 12 sections and 80 fields. Past that, build in the form builder or try again later.
 
 ### Undoing it
 
-- **Switch a share link off.** Ask Sofia to turn off the link. People who have it can no longer open the form. You can turn it back on later: in the form builder's **Share** step, hover the link's button and choose **Activate**.
+- **Switch a share link off.** Ask Sofia to turn off the link. People who have it can no longer open the form. To turn it back on, ask Sofia to switch the link back on: she shows a preview and waits for your yes, and the link and its web address are the same as before. You can also do it in the form builder's **Share** step: hover the link's button and choose **Activate**. If the form itself is switched off, or the link has expired or reached its submission limit, switching the link on doesn't open it, and Sofia says which it is.
 - **Switch a form off or delete it.** Ask the assistant to switch a form off, or to delete it. A delete works on a published form too, after a preview that counts its submissions and share links; the links stop working and the submissions stay in your inbox. Only the separate draft delete is limited to a draft that was never published and has no submissions.
 - **Anything else.** Open the form under **Templates > Online Forms** and edit, deactivate or delete it there. See [Online Forms](../templates/online-forms.md).
 

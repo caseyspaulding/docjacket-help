@@ -32,7 +32,7 @@ The builder has three steps:
 
 ## Building a form with Sofia {#building-a-form-with-ask-ai}
 
-You can also ask [Sofia](../ai-features/ask-ai-assistant.mdx#online-forms) (open her with **Ask Sofia** in the left sidebar), or an AI you have connected to DocJacket, to build a form for you: *"Build a buyer intake form with name, email, phone and price range."* It can create a form from your description or copy one of the **DocJacket Forms** starters, add fields, publish the form, create a share link, switch a link off, switch a form on or off, and delete a form.
+You can also ask [Sofia](../ai-features/ask-ai-assistant.mdx#online-forms) (open her with **Ask Sofia** in the left sidebar), or an AI you have connected to DocJacket, to build a form for you: *"Build a buyer intake form with name, email, phone and price range."* It can create a form from your description or copy one of the **DocJacket Forms** starters, add fields, publish the form, create a share link, switch a link off or back on, rename a link, set a form's theme colours and fonts, manage its **When answered** Playbook rules, switch a form on or off, and delete a form.
 
 ### Change a form you already have
 
@@ -46,7 +46,7 @@ You don't need the builder to edit a form. Open Sofia and say what you want chan
 - *"Move 'Email' above 'Phone' on my buyer intake form."*
 - *"Rename my buyer intake form to 'Buyer Intake 2027'."*
 
-She also changes a form's welcome and completion messages, the page people go to after they submit (an `https://` address on your own site, or none to show the completion message again), theme (one of your brand presets, or your organization's brand), Playbook Binding, description, purpose, emailed receipt, section styles, embedding on your website, and switches the form on or off. When embedding is on, she hands you the embed code to paste on your site, the same inline and basic iframe snippets the Embed tab shows.
+She also changes a form's welcome and completion messages, the page people go to after they submit (an `https://` address on your own site, or none to show the completion message again), theme (one of your brand presets, your organization's brand, or your own colours, heading and body fonts, and header image height), Playbook Binding, description, purpose, emailed receipt, section styles, embedding on your website, and switches the form on or off. When embedding is on, she hands you the embed code to paste on your site, the same inline and basic iframe snippets the Embed tab shows.
 
 Sofia shows you a preview of each change, including where each answer is saved (for an upload, the document category it is filed under), and nothing changes until you reply **yes**. When she's done she tells you what the form now holds, so you don't need to open the builder to check it.
 
@@ -65,11 +65,11 @@ Sofia then shows you what the form would hold: each question, where its answer i
 
 Prefer to do it by hand? Follow the [click-through guide for editing an online form](https://guides.docjacket.com/demo/cmx3vx2ak00aumv24nnmn58xs).
 
-- **It asks first.** Sofia shows a preview: the purpose, every field, which answers are saved onto the deal and which are captured only on the submission, and for a share link, that anyone with the link can open it, plus its expiry and submission limit. With Sofia, nothing is created, changed, published or shared until you reply **yes** in the conversation, and a preview is good for 30 minutes. If you use a connected AI, it must show you a preview and get your yes before it publishes, shares, switches off or deletes; making a draft follows your AI app's own approval step.
-- **The result is a normal form.** It appears under **My Forms**, and you can still open it in the builder to change anything. A **custom** theme can only be made in the builder.
+- **It asks first.** Sofia shows a preview: the purpose, every field, which answers are saved onto the deal and which are captured only on the submission, and for a share link, that anyone with the link can open it, plus its expiry and submission limit. With Sofia, nothing is created, changed, published or shared until you reply **yes** in the conversation, and a preview is good for 30 minutes. If you use a connected AI, it must show you a preview and get your yes before it publishes, shares, switches a link off or back on, or deletes; making a draft follows your AI app's own approval step.
+- **The result is a normal form.** It appears under **My Forms**, and you can still open it in the builder to change anything. Uploading a header image or logo for the theme is done in the builder.
 - **Some forms need you.** The assistant won't create a share link for a form with file uploads, **Contact Picker**, **Organization Picker** or **Participant** fields. It can build and publish the form; open the **Share** step in the builder to review it and create the link yourself.
 - **Limits.** It works for people who can change forms themselves (an Owner or Admin, or any team member when an Owner has turned on **Allow team members to edit Playbooks and settings**), not for view-only seats or members limited to their own deals. An organization can have the assistant create up to 20 forms and 20 share links in 24 hours.
-- **Undo.** Switch a link off (turn it back on in the builder's **Share** step), switch a form off, or delete a form. Deleting works on a form in any state, after a preview that counts its submissions and links; the share links stop working and the submissions already received stay in your inbox.
+- **Undo.** Switch a link off (ask the assistant to switch it back on, or use **Activate** in the builder's **Share** step), switch a form off, or delete a form. Deleting works on a form in any state, after a preview that counts its submissions and links; the share links stop working and the submissions already received stay in your inbox.
 
 ## My Forms and DocJacket Forms
 
