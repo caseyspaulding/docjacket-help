@@ -55,16 +55,16 @@ Day-count auto-calculation happens when you map the number field to a **Periods 
 
 A common question: *can I approve an intake form now and upload the contract later, and will contract dates override form dates?* Yes, you can approve without the contract. Which date wins once the contract arrives depends on how the contract reaches the deal.
 
-**Approve without the contract.** Approving a submission does not require a contract on the deal. You can approve the form and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in.
+**Approve without the contract.** An intake submission in the **Inbox** shows **Looks like a new deal** with **Create transaction**, **Attach to existing**, **Review & edit** and **Dismiss**. Creating the transaction from it does not require a contract, so you can approve the form now and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in.
 
-**Upload the contract later: which date wins.** When the contract is ready, open the deal's **Documents** tab, choose **Extract Data**, and finish on the review screen with **Update Transaction**. Only the dates you leave ticked are applied. Then:
+**Upload the contract later: which date wins.** When the contract is ready, open the deal's **Documents** tab, choose **Extract Data**, and upload the contract, and go to **Review Results**. The **Changes Detected** table lists each field with its **Current Value** and **New Value**, and every change starts ticked. Only the changes you leave ticked are applied when you choose **Update Transaction**. Then:
 
 - **A calendar date printed in the contract replaces the form's date.** If the contract prints "Inspection deadline: March 3" and you leave that date ticked, the contract's date overrides the date the form filled in. Untick it to keep the form's date.
-- **A deadline the contract gives as a number of days does not replace a form date.** If the contract says "inspection within 10 days" and the form already filled an Inspection date, the day-count deadline is not applied over it. The form's date stays until you edit it on the deal yourself.
+- **A deadline the contract gives as a number of days can replace the date you already have.** If the contract says "inspection within 10 days", the review shows the new date with **(calculated)** next to it. It is ticked like every other change, so untick it if you want to keep the date the form (or you) already set.
 - **A contract that arrives by email, attached to a deal that already exists, only fills empty dates.** When DocJacket attaches an emailed contract to an existing deal, it fills dates that are still empty and never replaces one, so the form's dates stay.
 - **A contract uploaded on the form itself is filed on the deal as a document but is not read for dates.** DocJacket does not pull dates from that file automatically, so enter them on the deal yourself. <!-- until: docjacket-v3#3669 -->
 
-So for "which date wins": a printed calendar date you tick wins over the form's date, while a day-count deadline and an emailed contract never override a date the form already filled.
+So for "which date wins": a printed calendar date you tick wins over the form's date, and a day-count deadline shown as **(calculated)** does too unless you untick it. An emailed contract attached to an existing deal never overrides a date that is already filled.
 
 ## Tips
 
