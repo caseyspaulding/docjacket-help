@@ -594,14 +594,31 @@ When the preview looks right, click **Import N deals** and confirm. The results 
 
 **No.** If you re-upload (reupload) a file of past deals or past transactions, or upload again after fixing a few rows, DocJacket recognizes the address and the deals it already has by **property address and closing date**:
 
-- A row whose address and closing date match a deal **already in DocJacket** is marked **Duplicate** in the preview, with the note "Duplicate of an existing deal ... it is left unchanged." On import it is **skipped**. No second deal is created.
+- A row whose address and closing date match a deal **already in DocJacket** never creates a second deal. It is either marked **Duplicate** and skipped, or, if it carries a TC fee the existing deal is missing, marked **Will add fee** (see below).
 - Address matching ignores spacing and capitalization, so `123 Main St` and `123  main st` are the same address.
 - Two identical rows in the **same file** (same address and same closing date) import **once**; the second is marked Duplicate.
 - The **same address with a different closing date** is a separate deal. That's how a property that sold twice stays as two deals.
 
-Re-uploading is safe, but a skipped row **does not add a TC fee, payment, or contact to the deal that is already there**. The existing deal is left exactly as it was. So if you imported past deals without a TC fee column, uploading the file again with a fee column does not fill in the fees on the deals you already imported.
+## Add TC fees to past deals you already imported
 
-To add the fees you were paid to deals that are already in DocJacket, add a fee on each deal's Payments tab. See [Add a TC fee to a deal and record that it was paid](../transactions/adding-a-tc-fee-to-a-deal.mdx).
+If you imported past deals or past transactions **without a TC fee column**, you can fix your closed files and your reports by re-uploading. Add a **TC fee** column (and **Paid date** and **Payment method** if you have them) to the same file and upload it again. Re-uploading fills in the fees paid to the TC on the deals already in DocJacket, without duplicating them.
+
+A matched row gets its fee added only when **all** of these are true:
+
+- The row has a TC fee.
+- The existing deal has **no TC fee yet**.
+- The row's closing date matches the existing deal's closing date **exactly**.
+
+In the preview, those rows show **Will add fee**, with the note "Matches an existing deal at 123 Main St. Its TC fee will be added; nothing else on the deal changes." A chip shows how many fees will be added to existing deals and their total. The button reads **Add N fees** (or **Import N deals and add N fees** when the file also has new deals). After you confirm, those rows show **Fee added**, with a link to the deal.
+
+- If the row has a **Paid date**, the payment is recorded too, so the fee counts as paid. With no Paid date, the fee is added as outstanding.
+- Nothing else on the existing deal changes: no contacts, dates, or other fields.
+- A deal that **already has a TC fee** is left unchanged. Its row is marked Duplicate with the note "... already has a TC fee, so the file's fee was not added."
+- If the closing date doesn't match exactly, the row is marked Duplicate with the note "Its closing date doesn't match exactly, so the fee was not added; add it on the deal's Payments tab."
+- A row with no TC fee that matches an existing deal is a plain Duplicate: "Duplicate of an existing deal at 123 Main St; it is left unchanged."
+- Uploading the same corrected file again adds nothing twice, because those deals now have a fee.
+
+To change a fee that's already on a deal, or to fix a deal whose closing date doesn't match, use the deal's Payments tab. See [Add a TC fee to a deal and record that it was paid](../transactions/adding-a-tc-fee-to-a-deal.mdx). After the fees are in, Reports › Payouts shows the income.
 
 ## What imported deals get
 
@@ -2669,7 +2686,7 @@ That's the system working as intended rather than an error. See [Security & Priv
 
 # Add a TC fee to a deal and record that it was paid
 
-Use a deal's **Payments** tab to add a **TC fee** line and record when it was **paid**. This is how you fix past or closed deals that came in without a fee, for example deals from an [import of past deals](../getting-started/importing-past-deals.mdx) or older transactions that never had the fees paid to the TC logged. It works on any deal, open or closed.
+Use a deal's **Payments** tab to add a **TC fee** line and record when it was **paid**. This is how you fix past or closed deals that came in without a fee, for example deals from an [import of past deals](../getting-started/importing-past-deals.mdx) or older transactions that never had the fees paid to the TC logged. It works on any deal, open or closed. If many imported deals are missing their fee, you can add them all at once by re-uploading your file with a TC fee column; see [Add TC fees to past deals you already imported](../getting-started/importing-past-deals.mdx#add-tc-fees-to-past-deals-you-already-imported).
 
 ## Add the fee
 

@@ -9,7 +9,7 @@ description: Add a TC fee to any transaction, including a past or closed one, fr
 
 # Add a TC fee to a deal and record that it was paid
 
-Use a deal's **Payments** tab to add a **TC fee** line and record when it was **paid**. This is how you fix past or closed deals that came in without a fee, for example deals from an [import of past deals](../getting-started/importing-past-deals.mdx) or older transactions that never had the fees paid to the TC logged. It works on any deal, open or closed.
+Use a deal's **Payments** tab to add a **TC fee** line and record when it was **paid**. This is how you fix past or closed deals that came in without a fee, for example deals from an [import of past deals](../getting-started/importing-past-deals.mdx) or older transactions that never had the fees paid to the TC logged. It works on any deal, open or closed. If many imported deals are missing their fee, you can add them all at once by re-uploading your file with a TC fee column; see [Add TC fees to past deals you already imported](../getting-started/importing-past-deals.mdx#add-tc-fees-to-past-deals-you-already-imported).
 
 ## Add the fee
 
