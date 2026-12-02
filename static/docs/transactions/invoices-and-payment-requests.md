@@ -11,6 +11,8 @@ description: Send an invoice or payment request to collect your transaction coor
 
 DocJacket lets a transaction coordinator (or org admin) bill their **transaction coordination fee** to the agent, broker, or team on a deal, and collect it online by card or bank transfer. Each invoice is a **payment request** — you create it, DocJacket emails a branded PDF with a **Pay Invoice** button, and the invoice flips to **Paid** automatically once the payer checks out.
 
+For a fee you were paid outside an invoice, such as a check or Zelle, see [Add a TC fee to a deal and record that it was paid](./adding-a-tc-fee-to-a-deal.mdx).
+
 ## Can I send an invoice without a transaction?
 
 **Yes, to a contact.** Most invoices are created from a deal's **Payments tab**, which puts the property, agent, and deal details on the invoice automatically and lets you see who has paid right on the deal.
