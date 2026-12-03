@@ -16697,7 +16697,7 @@ When a buyer or seller opens their portal link, they see a clean, branded overvi
 - **Key dates** — Important deadlines with progress, completion status, notes, and dates marked TBD, N/A, waived, overdue, pending, or in progress
 - **Calendar subscription** — A live calendar URL they can copy into Google Calendar, Outlook, or Apple Calendar
 - **Documents** — Documents marked visible for their portal contact, grouped by category, with preview and download controls only when downloads are allowed
-- **Summary** — Transaction type, side, contract date, estimated closing date, purchase price, and address details when available
+- **Summary** — Transaction type, side, contract date, estimated closing date, purchase price, financing type (for example Conventional, FHA, VA, USDA or Cash), and address details when available. Loan amount, earnest money and other dollar figures stay on agent links only.
 - **Tasks** — Tasks marked as portal-visible (things they might need to complete)
 - **Contacts** — Buyers, sellers, agents, title, lender, and other transaction contacts you choose to expose
 - **Service providers** — Inspectors, appraisers, and other vendors
@@ -16873,7 +16873,7 @@ From the agent hub, an agent can open a transaction card to see the full branded
 
 Agent transaction portals can show more deal detail than client portals, including:
 
-- Agent-facing financial fields such as loan amount, earnest money, down payment, seller concession, and financing type when available
+- Agent-facing financial fields such as loan amount, earnest money, down payment and seller concession when available. Financing type shows on both agent and client portals.
 - Title and lender details
 - Service-provider information that has been exposed to the portal
 - A recent activity card when activity is available
