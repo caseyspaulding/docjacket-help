@@ -14,15 +14,17 @@ DocJacket works with every OpenAI surface that speaks MCP:
 
 - **Codex CLI** — the open-source command-line tool for developers
 - **Codex for Work** — OpenAI's hosted Codex for teams
-- **ChatGPT** — with MCP connectors enabled in your account settings
+- **ChatGPT** — as a custom MCP server plugin, on the plans listed below
 
 The same DocJacket MCP server backs all three. Connect once per surface.
 
 ## Before you start
 
 - **A DocJacket account on any plan.** On DocJacket's Free plan, your organization gets 50 AI tool calls a month; paid plans have no monthly limit. See [Free plan limit](/docs/ai-access/use-from-your-assistant#free-plan-limit).
-- **For ChatGPT:** your ChatGPT plan must allow custom connectors. Not every plan does, and on a business workspace an admin may need to turn it on first.
-- **On some plans, ChatGPT only allows read-only connectors.** If DocJacket can read your deals from ChatGPT but can't make changes, check your ChatGPT plan.
+- **For ChatGPT, check your plan.** From [OpenAI's help article on custom MCP servers](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt), as of December 2026:
+  - **Business, Enterprise and Edu** get full connections, so DocJacket can draft and make changes at the access you choose. On Business, only an admin or owner can add a custom server; on Enterprise and Edu, admins can let selected members add one.
+  - **Pro** can connect with read access only. ChatGPT can answer from your deals but can't change anything, whatever access you pick in DocJacket.
+  - **Free, Go and Plus** aren't covered by that article. If ChatGPT's Plugins page has no **Add custom MCP server** option, your plan doesn't offer it. DocJacket also works in [Claude](/docs/ai-access/claude), including Claude's free plan.
 
 ## Quick start (Codex)
 
@@ -39,10 +41,11 @@ The plugin is on GitHub at [docjacket-inc/codex-plugin](https://github.com/docja
 
 ## Quick start (ChatGPT)
 
-1. In ChatGPT on the web, add a custom connector. ChatGPT also calls this a custom MCP server. Where this sits in ChatGPT's settings depends on your plan.
-2. Type a name, such as DocJacket, paste `https://mcp.docjacket.com/mcp`, and choose OAuth for sign-in.
-3. Sign in to DocJacket, choose the access you want, and click **Allow**.
-4. Start a new chat. DocJacket's tools are now available for the access you chose.
+1. In ChatGPT on the web, open **Plugins** (chatgpt.com/plugins). Click **Add**, then **Add custom MCP server**.
+2. Name it **DocJacket**. Under **Connection**, keep **Server URL** and paste `https://mcp.docjacket.com/mcp`. Leave **Authentication** set to **OAuth**.
+3. Read OpenAI's risk notice, tick **I understand and want to continue**, and click **Create as a plugin**.
+4. ChatGPT opens DocJacket. Sign in, choose the access you want, and click **Allow**.
+5. Start a new chat, type **@**, pick **DocJacket**, and ask your question.
 
 ## Try it
 
@@ -125,7 +128,7 @@ DocJacket adds new tools from time to time. ChatGPT keeps the list of DocJacket 
 
 ## Troubleshooting
 
-**"Authorization with the MCP server failed"** — Remove the connector from Codex / ChatGPT settings and re-add it to clear stale state. If the problem persists, send the reference ID the assistant shows to <a href="mailto:support@docjacket.com">support@docjacket.com</a>.
+**"Authorization with the MCP server failed"** — Remove DocJacket from Codex, or from ChatGPT's **Plugins** page, and add it again to clear stale state. If the problem persists, send the reference ID the assistant shows to <a href="mailto:support@docjacket.com">support@docjacket.com</a>.
 
 **Codex CLI auth keeps re-prompting** — Running several Codex processes against one saved credential no longer causes this; simultaneous refreshes are handled ([how rotation works](/docs/ai-access/oauth#refresh--rotation)). If you are still being asked to reconnect, the saved credential is stale or was revoked — delete the entry from `~/.codex/credentials` and re-consent.
 

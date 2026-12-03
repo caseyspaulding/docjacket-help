@@ -21,7 +21,7 @@ Use the one you already pay for. They all connect to the same DocJacket account.
 | AI | Plan needed | Can make changes? | Setup |
 |---|---|---|---|
 | **[Claude](/docs/ai-access/claude)** (web, Claude Desktop, [Cowork](/docs/ai-access/cowork)) | Any Claude plan. The Free plan allows one custom connector. On Team or Enterprise, an owner adds connectors. | Yes | Paste the address, sign in |
-| **[ChatGPT](/docs/ai-access/codex)** | A ChatGPT plan that allows custom connectors | Depends on your ChatGPT plan. Some plans allow read-only connectors only. | Paste the address, sign in |
+| **[ChatGPT](/docs/ai-access/codex)** | ChatGPT Business, Enterprise or Edu for a full connection; Pro for read-only | Business, Enterprise and Edu: yes. Pro: no, read only. | Add a custom MCP server in Plugins, sign in |
 | **[Codex](/docs/ai-access/codex)** | A ChatGPT plan that includes Codex | Yes | Install the DocJacket plugin, sign in |
 | **[Gemini](/docs/ai-access/gemini)** | Coming soon | Being verified | Steps coming soon |
 | **[Grok](/docs/ai-access/grok)** | Coming soon | Being verified | Steps coming soon |
@@ -70,13 +70,12 @@ On a Claude Team or Enterprise plan, an owner of your Claude organization may ne
 
 ### Connect ChatGPT
 
-1. In ChatGPT on the web, add a custom connector. ChatGPT also calls this a custom MCP server.
-2. Type a name, paste the address above, and choose OAuth for sign-in.
-3. Sign in to DocJacket, choose the access you want, and click **Allow**.
+1. In ChatGPT on the web, open **Plugins**. Click **Add**, then **Add custom MCP server**.
+2. Name it **DocJacket**, paste the address above as the **Server URL**, and leave **Authentication** set to **OAuth**.
+3. Tick **I understand and want to continue** and click **Create as a plugin**.
+4. Sign in to DocJacket, choose the access you want, and click **Allow**.
 
-Where this sits in ChatGPT's settings depends on your plan, and some plans and workspaces do not allow custom connectors. On a business workspace, an admin may need to turn it on first.
-
-On some plans, ChatGPT only allows read-only connectors. If ChatGPT can read your deals but can't make changes, check your ChatGPT plan.
+ChatGPT Business, Enterprise and Edu get a full connection; on Business, only an admin or owner can add it. ChatGPT Pro connects with read access only, so it can't make changes whatever access you choose. If Plugins has no **Add custom MCP server** option, your ChatGPT plan doesn't offer it. Details: [Connect Codex / ChatGPT](/docs/ai-access/codex).
 
 ## Not seeing a new tool?
 
