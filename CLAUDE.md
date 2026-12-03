@@ -29,6 +29,10 @@ DocJacket Help Center — a Docusaurus 3.8 static documentation site (TypeScript
 
 Getting Started, Transactions, Documents, Contacts, Calendar & Deadlines, Tasks, Messages & Email, Templates, Workflows, AI Features, Client Portal, Integrations, Reports, Settings & Account, Billing & Plans
 
+## Sofia in help articles
+
+Follow the "Sofia in help articles" section of `AGENTS.md` whenever an article names Sofia.
+
 ## Key Conventions
 
 - `onBrokenLinks: 'throw'` — broken doc links fail the build
