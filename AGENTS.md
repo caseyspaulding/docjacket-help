@@ -72,6 +72,22 @@ See `DEPLOYMENT.md` for the full deployment contract, production verification st
 - `src/components/HelpCategories/` - homepage category cards
 - `src/css/custom.css` - DocJacket app color palette and theme overrides
 
+## Sofia in help articles
+
+Sofia is DocJacket's AI assistant. Articles that name her follow these rules. The source of truth is the main app
+repo (`caseyspaulding/docjacket-v3`): `docs/strategy/sofia-strategy.md` and the brand section of
+`docs/strategy/docjacket-basis-direction-2026-11-24.md`. If this section and those disagree, those win.
+
+- **One name and one look** for every customer and under every white-label brand. Use `static/img/sofia/sofia-256.png`.
+- **Call her "Sofia" or "your AI assistant".** Never an "AI transaction coordinator", an "autonomous TC" or a
+  replacement for a TC.
+- **She is an AI and never claims to be human.** Emails and texts she drafts go out under the user's name.
+- **Say who approves.** Describe what Sofia prepares and where the user approves it ("Sofia preps. You approve.").
+  Do not write that she sends, files or changes something on her own unless the app really does that for that
+  action, and then name the setting that controls it.
+- **Only what ships today.** A help article describes current behaviour step by step. Planned capabilities and
+  strategy language ("digital human emulator", "AI coworker with responsibilities") stay out.
+
 ## Conventions
 
 - `onBrokenLinks: 'throw'` means broken doc links fail the build.
