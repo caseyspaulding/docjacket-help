@@ -82,7 +82,7 @@ Read the [retirement spec](https://github.com/caseyspaulding/docjacket-v3/blob/m
 Beyond the three scopes, every AI client lets you toggle individual tools off:
 
 - **Claude.ai / Claude Desktop:** Settings → Connectors → DocJacket → click any tool to toggle. Tools default to **Needs approval** for the first call; you can switch to auto-allow per-tool.
-- **ChatGPT:** Settings → Connectors → DocJacket → toggle individual tools. Same approval-first default.
+- **ChatGPT:** Settings → Plugins → DocJacket → toggle individual tools. Same approval-first default.
 - **Codex CLI:** Configure per-tool overrides in `~/.codex/connectors.json` or use `codex policy` to set defaults.
 
 DocJacket enforces the scope tier at the server. The per-tool toggle is enforced by the AI client. Both have to allow a tool for it to run.
