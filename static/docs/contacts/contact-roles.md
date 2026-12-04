@@ -23,7 +23,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 - When the buyer or seller is a company, trust, or LLC, add the company itself as the Buyer or Seller (an organization name alone is enough; see [Adding a company, trust, or LLC as a contact](./managing-contacts.mdx#adding-a-company-trust-or-llc-as-a-contact)). Add the officer, trustee, or manager who signs for it under Buyer's Representative (POA / Trustee) or Seller's Representative (POA / Trustee).
 
 **Professional (Agents)**
-- Listing Agent, Buyer Agent, cooperating agent roles
+- Listing Agent, Buying Agent, cooperating agent roles
 - Transaction Coordinator, and Coop TC (the co-op transaction coordinator on the other side)
 
 **Legal & Title**
@@ -42,11 +42,21 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 
 **Transaction Coordinator** and **Coop TC** are built-in roles, so you don't need to create them.
 
-1. Open the deal and go to the **Contacts** tab.
-2. Add yourself (or your coordinator) as a contact and give them the **Transaction Coordinator** role.
-3. Use **Coop TC** for the other side's coordinator.
+1. Open the deal and click the **Contacts** tab.
+2. Click **Add Contact** in the top-right corner. In the **Add Contact** drawer, pick yourself (or your coordinator) in the **Contact** field. If you aren't in your contacts yet, click **Create New Contact** first.
+3. Open the **Role** list, look under the **Transaction** group, and choose **Transaction Coordinator**.
+4. Click **Add Contact** to save.
+5. Use **Coop TC** (shown as "Coop TC (other side's TC)") for the other side's coordinator.
 
-To label a buyer-side or listing-side coordinator separately, add custom roles in **Settings > Transactions > Roles**. A custom role has a **Party group** (**Buyer side** or **Listing side**, among others) that sets where the role appears in the Assign Contacts dropdown. The built-in roles are marked **System** and can't be edited, so their party group stays as it is.
+A deal can hold two Transaction Coordinator contacts.
+
+This **Transaction Coordinator** role is a deal role. It is separate from the **Transaction Coordinator** team role you give a teammate in **Settings > Team Members**, which controls what they can do in DocJacket.
+
+:::note Showing up as the agent on the client portal?
+Adding yourself as a Transaction Coordinator contact puts you on the deal's contact list and in emails addressed to that role. It does not change the title on the client portal's **Agents** card. That title comes from the portal's branding and Team Member Card settings. See [Who shows as the agent or Transaction Coordinator](../client-portal/setting-up-the-portal.mdx#who-shows-as-the-agent-or-transaction-coordinator).
+:::
+
+To label a buyer-side or listing-side coordinator separately, add custom roles in **Settings > Transactions > Roles** (the page is titled **Transaction Roles**). A custom role has a **Party group** (**Buyer side** or **Listing side**, among others) that sets where the role appears in the Assign Contacts dropdown. The built-in roles are marked **System** and can't be edited, so their party group stays as it is.
 
 Your team role (Owner, Admin, and so on) is separate from deal roles and doesn't appear on deals.
 
@@ -136,7 +146,7 @@ Yes. In **Ask DocJacket**, on the transaction, say who should come off the deal,
 
 ## Custom roles
 
-If the built-in roles do not cover your workflow, create or edit roles in **Settings > Transaction Roles**. Roles can be grouped by party so the Add Contact drawer stays organized.
+If the built-in roles do not cover your workflow, create or edit roles in **Settings > Transactions > Roles**. Roles can be grouped by party so the Add Contact drawer stays organized.
 
 ## Primary contacts
 
