@@ -80,6 +80,27 @@ Available office roles are:
 - **Coordinator**
 - **Viewer**
 
+### Adding a member: "No matching team members" or "not found"
+
+Only people who are already on your team can be added to an office. **Add member** does not create a person and does not send an invitation. If the person you want isn't on your team yet, invite them first (see [User Management](./user-management.mdx)), then come back to the office.
+
+To add someone to an office:
+
+1. Open the office and go to the **Members** tab.
+2. Click **Add member**. A drawer opens.
+3. In **Team member**, start typing a name or email. The search starts after two characters.
+4. Click the person, choose their office role, and click **Add to office**.
+
+If the search says **No matching team members**, check these:
+
+- **They haven't accepted their invitation.** The search lists only active team members. Someone whose invitation is still pending does not appear until they accept it.
+- **They are already in this office.** People already on the office's **Members** tab are hidden from the search.
+- **The spelling.** The search matches part of the name or the email address, so try the email.
+
+If there is no **Add member** button, the **Members** tab shows a note that adding, changing or removing members needs a workspace Owner or Admin. Ask one of them to add the person.
+
+If a page says **Office not found or you don't have access**, the office link isn't one of your organization's offices, or you don't have access to it. Go back to **Offices** and open it from the list.
+
 ## States
 
 Use **Manage States** to select the states where an office operates and choose a primary state when applicable.

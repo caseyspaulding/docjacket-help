@@ -2870,6 +2870,39 @@ That's the system working as intended rather than an error. See [Security & Priv
 
 ---
 
+# Assign a Team Member to Many Deals at Once
+
+Need to add your transaction coordinator (TC) to every existing deal, or move a batch of deals to a different teammate? Use the **Assign** button in the bulk-action bar on the **Transactions** list. You don't have to open each deal.
+
+## Steps
+
+1. Open **Transactions**.
+2. Tick the checkbox on each deal you want to change. The checkbox in the header row ticks every deal on the current page.
+3. When the bulk-action bar appears (it shows how many are selected), click **Assign**.
+4. Pick the team member from the menu.
+
+DocJacket assigns each selected deal to that person and confirms with a message such as **Assigned 12 transactions**. If some fail, it reports the counts, for example **Assigned 10, 2 failed**.
+
+## What Assign changes
+
+- **A deal has one Assignee.** Bulk **Assign** sets the **Assignee** column on every selected deal to the person you pick. It replaces whoever was the Assignee before; it doesn't add a second person to the deal.
+- **Open tasks stay where they are.** Bulk **Assign** changes the deal's Assignee only. Tasks already assigned to someone stay with them. To move a single deal's open tasks along with it, change the Assignee on that deal (click the Assignee in the Transactions list); DocJacket then asks **Reassign open tasks?** and lets you choose **Yes, reassign tasks** or **No, owner only**.
+- **The new Assignee is notified** with a "Transaction assigned to you" notification for each deal.
+- Each change is recorded in the activity log.
+
+## Limits
+
+- **One page at a time.** The header checkbox selects the deals on the page you are looking at. To cover more than that, set the list's page size to 100, or repeat on each page. Use the list's filters first (for example by status) to narrow the list to the deals you mean.
+- **Active deals only.** The **Assign** button isn't shown while you are looking at archived deals. Restore them first (see [Restoring or Deleting an Archived Transaction](./restoring-an-archived-transaction.mdx)).
+- **Not available on a view-only seat.** Assigning needs a seat that can edit transactions.
+- **Only your team members appear in the menu.** To assign someone who isn't on your team yet, invite them first (see [User Management](../settings/user-management.mdx)).
+
+## Related
+
+- [Archiving a Transaction](./archiving-a-transaction.mdx), which uses the same bulk-action bar
+
+---
+
 # Add a TC fee to a deal and record that it was paid
 
 Use a deal's **Payments** tab to add a **TC fee** line and record when it was **paid**. This is how you fix past or closed deals that came in without a fee, for example deals from an [import of past deals](../getting-started/importing-past-deals.mdx) or older transactions that never had the fees paid to the TC logged. It works on any deal, open or closed. If many imported deals are missing their fee, you can add them all at once by re-uploading your file with a TC fee column; see [Add TC fees to past deals you already imported](../getting-started/importing-past-deals.mdx#add-tc-fees-to-past-deals-you-already-imported).
@@ -4112,6 +4145,15 @@ From the **Contacts** page, use the **People** view for individual contacts or t
 You can also create contacts while adding someone to a transaction.
 
 Adding the agents you coordinate for? Give them the **Agent** contact type, and see [Add the agents you coordinate for](./add-your-client-agents.mdx).
+
+### Where is Contact Type on the New Contact form?
+
+**Contact Type** is a required dropdown on the **New Contact** form, in the same block as the name fields (it comes after First Name, Last Name, Middle Name, Prefix, Suffix, Nickname and Household Name, next to **Group**). It is a list you pick from, not a box you type into, so you can't type "Agent" or "Lender" into it; open the dropdown and choose the type.
+
+- New contacts start as **Other**. Change it before you click **Create Contact** if the person is an agent, buyer, lender or anything else.
+- The built-in types are Buyer, Seller, Agent, Lead, Title Company, Escrow Company, Lender, Attorney, Inspector, Appraiser, Insurance Agent, Surveyor, Contractor and Other. Your own types appear in the same dropdown.
+- A type you don't see may be hidden: inactive types are left out of the dropdown. Add, rename, recolor or reactivate types in **Settings > Contacts**, on the **Contact Types** tab. See [Contact Settings](../settings/contact-settings.md).
+- To change the type of an existing contact, open the contact and edit it, or change **Type** right in the Contacts grid.
 
 A contact needs a first name, a last name, **or** an organization name. Any one of them is enough.
 
@@ -7048,6 +7090,20 @@ Your organization also has one **intake address** for all your deals. Set Gmail 
 Forwarding your **whole** mailbox works, but newsletters, marketing, and other non-deal mail will pile up in the Inbox for you to dismiss. A filter that only forwards deal-related mail keeps the Inbox short. Replies to emails you sent from DocJacket are filed on their deal either way.
 :::
 
+## Email rules: file incoming email into deals automatically {#email-rules}
+
+Looking for an **email rule**, **inbox rule** or **filter** that files incoming email into the right transaction on its own? DocJacket has no rule builder where you pick a sender or subject and a deal to file it to. The same result comes from three things working together:
+
+1. **A rule or filter in your own mail app** that forwards deal mail to your DocJacket **intake address**. In Gmail, that is the filter in [Option 3](#option-3-auto-forward-your-gmail-to-your-intake-address) above. In Outlook or another mail app, use that app's own rule or forwarding feature, pointed at the same address.
+2. **DocJacket matching the email to a deal.** Replies to emails you sent from DocJacket are filed on their deal with no sorting. Other mail is matched to a deal when DocJacket can, based on whether the sender has been linked to a deal before and what the message is about. It links automatically when it is confident and suggests a deal when it isn't.
+3. **The Inbox for the rest.** Anything DocJacket can't match waits in **More → Inbox**. Open the email and click **Assign transaction** to file it, attachments included.
+
+For a deal that is already running, the most dependable "rule" is to **CC the deal's DocDrop address** on your emails, or give it to the people who send you documents (see [Option 1](#option-1-cc-the-deals-docdrop-address)). Everything sent to a deal's DocDrop address is filed on that deal.
+
+:::note Not the same as Automation Rules
+**Settings > Automation Rules** sends or prepares emails when something happens on a deal (a status change, a completed task, or a document filed under a category). It doesn't read your incoming email or file it. See [Email & Automation](../settings/email-and-automation.md#automation-rules).
+:::
+
 ## Start a new deal from a contract
 
 To **start a deal**, don't use the intake address: forward the signed contract to your **new-deal address** (on the **Inbox** page next to **Start a deal from a signed contract**, and in **Settings → Profile** under **Start a Deal from a Contract**). DocJacket reads the contract and creates the deal, or asks you to approve it. Send one contract at a time — this address is not for mailbox rules. See [Start a Deal by Email](../transactions/start-a-deal-by-email.mdx).
@@ -8423,6 +8479,17 @@ Online Forms support:
 - Rich text
 
 For each field you can set the label, required status, section, placeholder, help text, width, options, and conditional display rules.
+
+### Percentage field (commission rate, split, percent)
+
+There is no **Percentage** field type in the form builder. To ask for a percentage, pick one of these:
+
+- **Number** — shows a plain numeric input. Put the unit in the label and the help text, for example the label **Commission rate (%)** and the help text **Enter 3 for 3%**. The Number field has no setting for a minimum, maximum, decimal places or a % sign, so it doesn't stop someone typing 150 or show a % next to the answer.
+- **Dropdown** or **Radio** — use this when only certain rates make sense. Add each rate as an option (for example **2%**, **2.5%**, **3%**), so people choose a value and can't type an out-of-range one.
+- **Text** — use this when the answer can be a range or a phrase, such as "2.5% plus $395 admin fee".
+- **Currency** is for dollar amounts only. It shows a **$** and two decimal places, so don't use it for a percent.
+
+Whatever you choose, preview the form before you share it to see how the question looks to the person filling it in.
 
 :::tip Capturing a person's email on an intake form
 The Contact Picker is for selecting a contact you *already* have — it doesn't collect a new person's email. To gather contact details from an outside respondent, add dedicated Email and Phone fields. See [Collecting Contacts on Forms](./collecting-contacts-on-forms.md).
@@ -18437,6 +18504,27 @@ Available office roles are:
 - **OfficeAdmin**
 - **Coordinator**
 - **Viewer**
+
+### Adding a member: "No matching team members" or "not found"
+
+Only people who are already on your team can be added to an office. **Add member** does not create a person and does not send an invitation. If the person you want isn't on your team yet, invite them first (see [User Management](./user-management.mdx)), then come back to the office.
+
+To add someone to an office:
+
+1. Open the office and go to the **Members** tab.
+2. Click **Add member**. A drawer opens.
+3. In **Team member**, start typing a name or email. The search starts after two characters.
+4. Click the person, choose their office role, and click **Add to office**.
+
+If the search says **No matching team members**, check these:
+
+- **They haven't accepted their invitation.** The search lists only active team members. Someone whose invitation is still pending does not appear until they accept it.
+- **They are already in this office.** People already on the office's **Members** tab are hidden from the search.
+- **The spelling.** The search matches part of the name or the email address, so try the email.
+
+If there is no **Add member** button, the **Members** tab shows a note that adding, changing or removing members needs a workspace Owner or Admin. Ask one of them to add the person.
+
+If a page says **Office not found or you don't have access**, the office link isn't one of your organization's offices, or you don't have access to it. Go back to **Offices** and open it from the list.
 
 ## States
 
