@@ -31,3 +31,7 @@ You'll know a reply has arrived because:
 - **You also get an email** if you haven't read the reply in DocJacket within about 5 minutes. If you read it in the app first, no email is sent.
 
 After you send a request, allow up to 24 hours for a reply.
+
+## Is there live chat or phone support?
+
+No. Sofia, the AI assistant in DocJacket, answers questions any time, day or night. For a person, use **Send to support** in the Sofia panel. A person replies within 24 hours. There is no live chat and no phone support.
