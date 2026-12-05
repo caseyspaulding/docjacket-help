@@ -9,7 +9,7 @@ description: DocJacket per-seat pricing — what's included on the free and paid
 
 # Plans & Pricing
 
-DocJacket offers simple per-seat pricing. Every user on your team gets a seat, and you can add or remove seats as your team changes.
+DocJacket is priced by seat. A paid plan includes 2 seats, and you add more one at a time as your team grows. The owner uses a seat like any other team member, and Viewers are free.
 
 ## What's included
 
@@ -29,7 +29,7 @@ All paid plans include the full DocJacket feature set:
 
 The free plan is a great way to try DocJacket before committing. It includes:
 
-- **3 active transactions**, with AI contract extraction on them
+- **3 deals in total**, with AI contract extraction on them
 - **Up to 2 team members**
 - Unlimited intake forms and unlimited client & agent portals
 - Email automation, templates, and Playbook templates
@@ -39,10 +39,11 @@ Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS
 
 ## Seats and team members
 
-DocJacket uses **per-seat** pricing — but not everyone you work with needs a paid seat. This is the most common point of confusion, so here's how it works:
+DocJacket prices by **seat** — but not everyone you work with needs a paid seat. This is the most common point of confusion, so here's how it works:
 
-- **A seat is a team member who logs in** to run transactions — you, your coordinators, an assistant. On the **free plan you get up to 2 team members at no cost**; on a paid plan, each active team member is a seat.
-- **You only pay for active seats.** Add or remove seats anytime from **Settings → Team Members**, and billing adjusts automatically.
+- **A seat is a team member who logs in** to run transactions — you, your coordinators, an assistant. The owner uses a seat too. **A paid plan includes 2 seats**, and each extra seat is added one at a time. On the **free plan you get up to 2 team members at no cost**.
+- **Viewers are free.** Viewer and ReadOnly team members never use a paid seat. Pending invitations do use one until they are accepted or cancelled.
+- **You only pay for the seats you have.** Add or remove seats anytime from **Settings → Team Members**, and billing adjusts automatically.
 - **Portal guests are always free.** The clients *and agents* you share a [portal link](../client-portal/index.mdx) with do **not** count as seats — no matter how many.
 
 So *"is adding an agent free?"* depends on how you add them:
