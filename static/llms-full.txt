@@ -725,6 +725,10 @@ You'll know a reply has arrived because:
 
 After you send a request, allow up to 24 hours for a reply.
 
+## Is there live chat or phone support?
+
+No. Sofia, the AI assistant in DocJacket, answers questions any time, day or night. For a person, use **Send to support** in the Sofia panel. A person replies within 24 hours. There is no live chat and no phone support.
+
 ---
 
 # Import past deals and TC income from a spreadsheet
@@ -19485,7 +19489,7 @@ The free plan is a great way to try DocJacket before committing. It includes:
 - Email automation, templates, and Playbook templates
 - AI Access: connect Claude, ChatGPT, Codex and other AI assistants (included with every plan; on Free, your organization gets 50 AI tool calls a month, while paid plans have no monthly limit; see [Connect your AI](../ai-access/use-from-your-assistant.mdx#free-plan-limit))
 
-Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, a custom domain, and priority support.
+Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
 
 ## Seats and team members
 
@@ -19586,7 +19590,6 @@ Upgrade when you're ready to:
 - Run **unlimited active transactions** (the free plan caps how many you can have open)
 - Get higher **AI contract extraction** limits
 - Turn on **SMS messaging** and a **custom domain**
-- Get **priority support**
 
 ## How to upgrade
 
@@ -19685,3 +19688,11 @@ Texting needs a paid plan. Paid organizations can provision a dedicated business
 ## Do I need a credit card to start?
 
 No. You sign up with Google or Microsoft and start on the free plan. Payment details are asked for only when you upgrade.
+
+## Is there a plan for a brokerage whose agents run their own deals?
+
+Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by seat, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+
+## Will my price go up?
+
+Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).

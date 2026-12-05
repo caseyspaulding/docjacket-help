@@ -78,3 +78,11 @@ Texting needs a paid plan. Paid organizations can provision a dedicated business
 ## Do I need a credit card to start?
 
 No. You sign up with Google or Microsoft and start on the free plan. Payment details are asked for only when you upgrade.
+
+## Is there a plan for a brokerage whose agents run their own deals?
+
+Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by seat, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+
+## Will my price go up?
+
+Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).
