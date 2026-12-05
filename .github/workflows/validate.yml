@@ -58,6 +58,9 @@ jobs:
       - name: Check image alt text is escaped once
         run: npm run check-image-alt
 
+      - name: Check help text states no prices
+        run: npm run check-price-literals
+
       - name: Write build metadata
         run: node scripts/write-build-info.mjs
 
