@@ -86,3 +86,7 @@ Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates 
 ## Will my price go up?
 
 Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).
+
+## Can I get a refund?
+
+Yes. DocJacket has a 30-day money-back guarantee. If you ask within 30 days of your first payment, that payment is refunded in full, whether you pay monthly or annually. To ask, email [casey@docjacket.com](mailto:casey@docjacket.com).
