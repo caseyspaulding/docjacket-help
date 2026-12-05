@@ -2997,7 +2997,7 @@ No. There is no setting that marks a Documents Needed row complete just because 
 - **Upload from the row itself** (in **Documents Needed**): the file is linked to that row immediately and counted as received.
 - **Upload from the Documents tab's general upload button**: the file is not linked to a row. When DocJacket thinks it matches open rows, a banner above the checklist offers **Review & file** and **Skip for now**. These are suggested matches. Nothing is filed until you confirm.
 
-One thing does file without a click: a document emailed in from certain transactional platforms (e-signature, title and escrow, and transaction-management senders) can be filed onto the matching deal automatically. When that happens, the document's row on the Documents tab shows an undo button (hover text: **Auto-filed from an email — not this deal? Remove & unfile**). There is no setting in the app to turn this off yet.<!-- until: docjacket-v3#6871 --> See [Documents Needed](./audit-mode.mdx#does-uploading-check-items-off-automatically) for the checklist side.
+One thing does file without a click: a document emailed in from certain transactional platforms (e-signature, title and escrow, and transaction-management senders) can be filed onto the matching deal automatically. When that happens, the document's row on the Documents tab shows an undo button (hover text: **Auto-filed from an email — not this deal? Remove & unfile**). An Owner or Admin can turn this off with the **Document auto-filing** switch on the **AI controls** card, in **Settings → API & AI access → AI** (see [AI controls](../ai-features/ai-controls.mdx)). See [Documents Needed](./audit-mode.mdx#does-uploading-check-items-off-automatically) for the checklist side.
 
 ## Other ways documents get into DocJacket
 
@@ -4917,7 +4917,7 @@ If you turned the setting on and still can't send, check the other items under [
 
 ## Good to know
 
-- **Key dates only.** Invitations are sent for key dates. Tasks can't be sent as invitations yet — they appear on your own calendar if you have task sync turned on, but they aren't sent to anyone else. <!-- until: docjacket-v3#3711 -->
+- **Key dates only.** Invitations are sent for key dates. Tasks are never sent as invitations. They appear on your own calendar if you have task sync turned on, but they aren't sent to anyone else.
 - **Multiple businesses or brands.** If you send email from more than one connected account (for example, a team brand and your own company), invites go out from the calendar that matches the account the deal sends from. Connect a Google Calendar for each account you send from.
 - **First-time recipients on Gmail.** The first time you invite someone on Gmail who hasn't corresponded with you, Google may show the invitation as an email they click to add, rather than adding it to their calendar automatically. They still receive it and can respond. This is Google's behavior, not a DocJacket setting.
 - **Invite selectively.** Because you choose per date, you can invite agents to the milestones they care about — acceptance, deposit due, contingency removals, closing — without putting your internal dates on anyone else's calendar.
@@ -10443,7 +10443,7 @@ Every proposal waits for your approval — see [What it proposes & how to approv
 
 - **It doesn't reply in the group.** DocJacket observes and alerts you privately; it never sends a message into the client-facing thread. Looking for the feature where you (and each team member) text DocJacket and it texts you back? That's [Text the Assistant](../ai-features/text-the-assistant.mdx).
 - **It doesn't change the deal on its own.** Every task and date is a proposal you approve or dismiss.
-- **It reads action items and dates only.** Answering questions in the thread and detecting status changes ("we're under contract") are on the roadmap, not live today. <!-- until: docjacket-v3#3625 -->
+- **It reads action items and dates only.** It doesn't answer questions in the thread or detect status changes ("we're under contract").
 - **It joins when you *start* the group** — it isn't added to an iMessage thread that's already going.
 
 ## Where to go next
@@ -10538,7 +10538,7 @@ When someone states or confirms a date, DocJacket proposes a **key date** on the
 → **Proposed key date:** *Inspection = (that Thursday's date)*
 
 :::note Action items and dates only, for now
-Today DocJacket detects **action items** and **dates**. Detecting status changes ("we're under contract," "the deal fell through") and answering questions directly in the thread are on the roadmap — they aren't live yet. <!-- until: docjacket-v3#3625 -->
+Today DocJacket detects **action items** and **dates**. It doesn't detect status changes ("we're under contract," "the deal fell through") or answer questions directly in the thread.
 :::
 
 ## Where proposals show up
