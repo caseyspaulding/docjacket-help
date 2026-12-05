@@ -64,6 +64,20 @@ Your organization also has one **intake address** for all your deals. Set Gmail 
 Forwarding your **whole** mailbox works, but newsletters, marketing, and other non-deal mail will pile up in the Inbox for you to dismiss. A filter that only forwards deal-related mail keeps the Inbox short. Replies to emails you sent from DocJacket are filed on their deal either way.
 :::
 
+## Email rules: file incoming email into deals automatically {#email-rules}
+
+Looking for an **email rule**, **inbox rule** or **filter** that files incoming email into the right transaction on its own? DocJacket has no rule builder where you pick a sender or subject and a deal to file it to. The same result comes from three things working together:
+
+1. **A rule or filter in your own mail app** that forwards deal mail to your DocJacket **intake address**. In Gmail, that is the filter in [Option 3](#option-3-auto-forward-your-gmail-to-your-intake-address) above. In Outlook or another mail app, use that app's own rule or forwarding feature, pointed at the same address.
+2. **DocJacket matching the email to a deal.** Replies to emails you sent from DocJacket are filed on their deal with no sorting. Other mail is matched to a deal when DocJacket can, based on whether the sender has been linked to a deal before and what the message is about. It links automatically when it is confident and suggests a deal when it isn't.
+3. **The Inbox for the rest.** Anything DocJacket can't match waits in **More → Inbox**. Open the email and click **Assign transaction** to file it, attachments included.
+
+For a deal that is already running, the most dependable "rule" is to **CC the deal's DocDrop address** on your emails, or give it to the people who send you documents (see [Option 1](#option-1-cc-the-deals-docdrop-address)). Everything sent to a deal's DocDrop address is filed on that deal.
+
+:::note Not the same as Automation Rules
+**Settings > Automation Rules** sends or prepares emails when something happens on a deal (a status change, a completed task, or a document filed under a category). It doesn't read your incoming email or file it. See [Email & Automation](../settings/email-and-automation.md#automation-rules).
+:::
+
 ## Start a new deal from a contract
 
 To **start a deal**, don't use the intake address: forward the signed contract to your **new-deal address** (on the **Inbox** page next to **Start a deal from a signed contract**, and in **Settings → Profile** under **Start a Deal from a Contract**). DocJacket reads the contract and creates the deal, or asks you to approve it. Send one contract at a time — this address is not for mailbox rules. See [Start a Deal by Email](../transactions/start-a-deal-by-email.mdx).

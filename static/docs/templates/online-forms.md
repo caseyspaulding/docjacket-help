@@ -110,6 +110,17 @@ Online Forms support:
 
 For each field you can set the label, required status, section, placeholder, help text, width, options, and conditional display rules.
 
+### Percentage field (commission rate, split, percent)
+
+There is no **Percentage** field type in the form builder. To ask for a percentage, pick one of these:
+
+- **Number** — shows a plain numeric input. Put the unit in the label and the help text, for example the label **Commission rate (%)** and the help text **Enter 3 for 3%**. The Number field has no setting for a minimum, maximum, decimal places or a % sign, so it doesn't stop someone typing 150 or show a % next to the answer.
+- **Dropdown** or **Radio** — use this when only certain rates make sense. Add each rate as an option (for example **2%**, **2.5%**, **3%**), so people choose a value and can't type an out-of-range one.
+- **Text** — use this when the answer can be a range or a phrase, such as "2.5% plus $395 admin fee".
+- **Currency** is for dollar amounts only. It shows a **$** and two decimal places, so don't use it for a percent.
+
+Whatever you choose, preview the form before you share it to see how the question looks to the person filling it in.
+
 :::tip Capturing a person's email on an intake form
 The Contact Picker is for selecting a contact you *already* have — it doesn't collect a new person's email. To gather contact details from an outside respondent, add dedicated Email and Phone fields. See [Collecting Contacts on Forms](./collecting-contacts-on-forms.md).
 :::
