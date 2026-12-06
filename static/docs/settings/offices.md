@@ -1,7 +1,7 @@
 ---
 sidebar_label: Offices
 sidebar_position: 5
-description: Manage DocJacket office locations, states, members, approved forms, branding, and compliance defaults.
+description: Manage DocJacket office locations, states, members, branding, and compliance defaults.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/settings/offices -->
@@ -9,7 +9,7 @@ description: Manage DocJacket office locations, states, members, approved forms,
 
 # Offices
 
-Offices let brokerages and teams manage location-specific configuration. Set up an office for each brokerage location, then give each office its own states, members, branding, approved forms, and signing defaults. This is where you add an office, manage office members, and set per-office defaults.
+Offices let brokerages and teams manage location-specific configuration. Set up an office for each brokerage location, then give each office its own states, members, branding, and signing defaults. This is where you add an office, manage office members, and set per-office defaults.
 
 :::note Can't find **Offices**?
 **Offices** is in the **Advanced** group of the Settings menu. Click **Advanced** to open it; the group starts collapsed. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**.
@@ -29,24 +29,15 @@ The slug is used for office-specific intake URLs, such as `/intake/{slug}`. The 
 
 Inside an office, you can manage:
 
-- **Approved forms** — Office-owned blank PDF templates used for reusable e-signature packets.
 - **Members** — Users associated with that office.
 - **Branding** — Office-specific display name, logo, accent color, and broker of record.
 - **Defaults & compliance** — Signer defaults, reminder settings, broker-approval behavior, and compliance activity.
 
-The office detail header also summarizes approved form count, member count, and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
+The office detail header also summarizes member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
 
-## Approved forms
+## Office forms
 
-The **Approved forms** tab is where an office manages its reusable signing library.
-
-Use it to:
-
-- Upload blank PDF form templates
-- Open the field editor
-- Save drafts and publish locked versions
-- Duplicate similar forms
-- Archive forms that should no longer be used for new Signature Requests
+PDF form templates are not on the office itself. They are under **Templates > PDF Forms**. Use the office picker there to see or upload one office's forms.
 
 See [Approved Form Templates](../documents/approved-form-templates.md) for the full template workflow.
 
@@ -110,7 +101,7 @@ Use **Manage States** to select the states where an office operates and choose a
 
 ## Tips
 
-- Create separate offices when branding, approved forms, or compliance defaults differ.
+- Create separate offices when branding, PDF forms, or compliance defaults differ.
 - Keep office members current so requests and forms route correctly.
 - Set the designated broker before testing form packets.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.

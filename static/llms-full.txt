@@ -3696,7 +3696,7 @@ Signing does not check anything off by itself. It does not mark a **Documents Ne
 
 Approved form templates are blank PDF forms your office can reuse for e-signature packets.
 
-They live inside an office, not the main Templates page. Open **Offices**, choose an office, then use the **Approved forms** tab. Visiting `/form-templates` directly redirects back to **Offices**; the editor itself remains deep-linkable after you open or upload a template.
+They are kept under **Templates > PDF Forms**. Use the office picker there to see one office's forms.
 
 ## What form templates are for
 
@@ -3738,12 +3738,11 @@ If you want somewhere to keep blank contracts, you want this page.
 
 ## Upload a template
 
-1. Open **Offices**
-2. Choose the office that owns the form
-3. Open **Approved forms**
-4. Click **Upload Template**
-5. Enter the template name and optional description
-6. Upload the blank PDF
+1. Open **Templates > PDF Forms**
+2. Use the office picker to choose the office that owns the form
+3. Click **Upload Template**
+4. Enter the template name and optional description
+5. Upload the blank PDF
 
 After upload, DocJacket opens the template editor for the new draft. The upload dialog accepts a blank PDF and keeps the template scoped to the selected office.
 
@@ -3782,7 +3781,7 @@ To change a published template, create a new draft, edit it, and publish the nex
 
 ## Archive and duplicate
 
-From the Approved forms tab, you can:
+From **Templates > PDF Forms**, you can:
 
 - Duplicate a template to start a similar form quickly
 - Archive a template when it should no longer be used for new Signature Requests
@@ -18435,7 +18434,7 @@ Changing your sign-in email changes **only how you log in**. In particular:
 
 # Offices
 
-Offices let brokerages and teams manage location-specific configuration. Set up an office for each brokerage location, then give each office its own states, members, branding, approved forms, and signing defaults. This is where you add an office, manage office members, and set per-office defaults.
+Offices let brokerages and teams manage location-specific configuration. Set up an office for each brokerage location, then give each office its own states, members, branding, and signing defaults. This is where you add an office, manage office members, and set per-office defaults.
 
 :::note Can't find **Offices**?
 **Offices** is in the **Advanced** group of the Settings menu. Click **Advanced** to open it; the group starts collapsed. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**.
@@ -18455,24 +18454,15 @@ The slug is used for office-specific intake URLs, such as `/intake/{slug}`. The 
 
 Inside an office, you can manage:
 
-- **Approved forms** — Office-owned blank PDF templates used for reusable e-signature packets.
 - **Members** — Users associated with that office.
 - **Branding** — Office-specific display name, logo, accent color, and broker of record.
 - **Defaults & compliance** — Signer defaults, reminder settings, broker-approval behavior, and compliance activity.
 
-The office detail header also summarizes approved form count, member count, and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
+The office detail header also summarizes member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
 
-## Approved forms
+## Office forms
 
-The **Approved forms** tab is where an office manages its reusable signing library.
-
-Use it to:
-
-- Upload blank PDF form templates
-- Open the field editor
-- Save drafts and publish locked versions
-- Duplicate similar forms
-- Archive forms that should no longer be used for new Signature Requests
+PDF form templates are not on the office itself. They are under **Templates > PDF Forms**. Use the office picker there to see or upload one office's forms.
 
 See [Approved Form Templates](../documents/approved-form-templates.md) for the full template workflow.
 
@@ -18536,7 +18526,7 @@ Use **Manage States** to select the states where an office operates and choose a
 
 ## Tips
 
-- Create separate offices when branding, approved forms, or compliance defaults differ.
+- Create separate offices when branding, PDF forms, or compliance defaults differ.
 - Keep office members current so requests and forms route correctly.
 - Set the designated broker before testing form packets.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.
