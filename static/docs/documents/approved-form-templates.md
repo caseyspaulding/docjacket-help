@@ -11,7 +11,7 @@ description: Upload blank PDF forms, map signature and autofill fields, publish 
 
 Approved form templates are blank PDF forms your office can reuse for e-signature packets.
 
-They live inside an office, not the main Templates page. Open **Offices**, choose an office, then use the **Approved forms** tab. Visiting `/form-templates` directly redirects back to **Offices**; the editor itself remains deep-linkable after you open or upload a template.
+They are kept under **Templates > PDF Forms**. Use the office picker there to see one office's forms.
 
 ## What form templates are for
 
@@ -53,12 +53,11 @@ If you want somewhere to keep blank contracts, you want this page.
 
 ## Upload a template
 
-1. Open **Offices**
-2. Choose the office that owns the form
-3. Open **Approved forms**
-4. Click **Upload Template**
-5. Enter the template name and optional description
-6. Upload the blank PDF
+1. Open **Templates > PDF Forms**
+2. Use the office picker to choose the office that owns the form
+3. Click **Upload Template**
+4. Enter the template name and optional description
+5. Upload the blank PDF
 
 After upload, DocJacket opens the template editor for the new draft. The upload dialog accepts a blank PDF and keeps the template scoped to the selected office.
 
@@ -97,7 +96,7 @@ To change a published template, create a new draft, edit it, and publish the nex
 
 ## Archive and duplicate
 
-From the Approved forms tab, you can:
+From **Templates > PDF Forms**, you can:
 
 - Duplicate a template to start a similar form quickly
 - Archive a template when it should no longer be used for new Signature Requests
