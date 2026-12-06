@@ -59,7 +59,7 @@ If you need to cancel your subscription:
 2. Click **Cancel Subscription**
 3. Your account remains active until the end of the current billing period
 
-Your data is retained for a period after cancellation in case you want to come back.
+Nothing is deleted when you cancel. Your deals, documents and contacts stay in your account, and you can resubscribe whenever you're ready.
 
 ## Questions?
 

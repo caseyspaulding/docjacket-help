@@ -146,7 +146,7 @@ Yes. Export your deals to CSV from the [Reports page](../reports/reports-page.md
 
 ### What happens to my data if I cancel?
 
-DocJacket keeps it for 30 days so you can reactivate, then deletes it permanently. See [Security & Privacy](./security-and-privacy.md#data-retention).
+Nothing is deleted. Your deals, documents and contacts stay in your account, and you can resubscribe whenever you're ready. Data is deleted only if the workspace owner deletes the workspace, and that waits 7 days before anything is removed. See [Security & Privacy](./security-and-privacy.md#data-retention).
 
 ### Is DocJacket SOC 2 certified?
 

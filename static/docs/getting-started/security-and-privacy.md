@@ -37,7 +37,8 @@ DocJacket does **not** sell your data, share it with third parties for their own
 
 - **Active transactions** are retained while the deal is in process.
 - **Closed transactions** are retained for **7 years**, per real estate record-keeping regulations.
-- **If you cancel**, your data is kept for **30 days** so you can reactivate, then permanently deleted.
+- **If you cancel your subscription**, nothing is deleted. Your deals, documents and contacts stay in your account, and you can resubscribe whenever you're ready.
+- **If the workspace owner deletes the workspace**, it is paused for **7 days** so they can change their mind, then your account and its data are permanently deleted. See the [Privacy Policy](https://www.docjacket.com/privacy) for details.
 
 ## Your privacy rights
 
