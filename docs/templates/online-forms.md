@@ -84,6 +84,7 @@ Choose the purpose before sharing the form:
 - **Create Transaction** — Creates a new transaction or intake item from the submitted information. These forms can have standalone public links.
 - **Update Transaction** — Collects information for an existing transaction. Links must be attached to a transaction.
 - **Additive** — Adds new supporting information to an existing transaction. Links must be attached to a transaction.
+- **Contact onboarding** — Saves the answers to a contact card of the contact type you choose, for example to onboard a new agent. No deal is created. See [Contact Onboarding Forms](./contact-onboarding-forms.md).
 
 Use **Create Transaction** for Front Door **Submit a File** routing and public intake.
 
