@@ -43,6 +43,8 @@ You can request to **access, correct, delete, or export** your data at any time,
 
 For privacy requests or questions, contact **privacy@docjacket.com** or **(407) 201-9147**, and review the full [Privacy Policy](https://www.docjacket.com/privacy).
 
+To delete your account and the data in it, see [Delete your account and data](../settings/delete-your-account-and-data.md).
+
 :::note Sharing this with a client
 If a client or agent asks whether DocJacket is secure, you can point them to the public [Security](https://www.docjacket.com/security) and [Privacy](https://www.docjacket.com/privacy) pages — they don't need an account to read them.
 :::
