@@ -65,7 +65,7 @@ Owners and admins. They are the roles with access to billing, so other roles can
 
 ## What happens to my deals and documents if I cancel?
 
-Your account stays active until the end of the billing period you have already paid for. After you cancel, DocJacket keeps your data for 30 days so you can come back and reactivate, and then deletes it permanently. If you want a copy, export it before you cancel. See [Security & Privacy](../getting-started/security-and-privacy.md#data-retention) and [Managing Your Subscription](./managing-your-subscription.md#canceling).
+Your account stays active until the end of the billing period you have already paid for. After that, nothing is deleted: your deals, documents and contacts stay in your account, and you can resubscribe whenever you're ready. Data is deleted only if the workspace owner deletes the workspace, and that waits 7 days before anything is removed. If you want a copy, export it before you cancel. See [Security & Privacy](../getting-started/security-and-privacy.md#data-retention) and [Managing Your Subscription](./managing-your-subscription.md#canceling).
 
 ## Is onboarding help free?
 
