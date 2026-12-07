@@ -46,6 +46,8 @@ You can update:
 
 Your sign-in email — the address you use to log in — is shown here as well. You can change it yourself: click **Change** next to **Sign-in Email**. This works whether you signed up with Google, Microsoft, or a magic link. See [Changing Your Sign-In Email](./changing-your-sign-in-email.md) for the full walkthrough, including what to do if the address is already in use.
 
+The bottom of the page has **Delete my account and data**. Deleting your account deletes the whole workspace, so only the owner can do it; see [Delete your account and data](./delete-your-account-and-data.md).
+
 ## Sign-in method
 
 The profile page also shows how you sign in. If you use an emailed magic link, you can click **Connect Google** or **Connect Microsoft** to link that account — you'll go through the provider's normal sign-in once, and from then on the **Sign in with Google** (or Microsoft) button works for you at the login page.
