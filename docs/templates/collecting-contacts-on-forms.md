@@ -31,6 +31,8 @@ When you need details from someone who **isn't already in your contacts** — a 
 
 These give you real, mapped values you can push onto the transaction.
 
+To save the person who fills in the form as a contact, instead of attaching them to a deal, use a [contact onboarding form](./contact-onboarding-forms.md).
+
 :::tip Every public form already captures the submitter's email
 Public forms include a built-in **Your Name** and **Your Email** at the top of the form, separate from any field you add. For a simple intake, that submitter email may already be all you need.
 :::
