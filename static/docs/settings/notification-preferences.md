@@ -17,6 +17,8 @@ Go to **Settings > Notifications** to manage your personal preferences. Changes 
 
 Notification preferences affect only your user account. They do not change what other team members receive and do not turn organization automation rules on or off.
 
+The organization-wide **Deadline alerts** switch is in **Settings > Organization > Advanced**, and only an owner or admin can change it. It is separate from your own **Deadline reminders** option.
+
 ## Email notifications
 
 Use **Email Notifications** to decide whether DocJacket sends notification emails to you. When email notifications are on, you can choose which categories should email you:
