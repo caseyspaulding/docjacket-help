@@ -104,14 +104,19 @@ Merging is available when exactly two contacts are selected. Choose the contact 
 
 ## Importing contacts
 
-Click **Import** from the Contacts page to import from:
-
-- **CSV Upload** — Upload a CSV, map columns to contact fields, preview the import, choose duplicate handling, and run the import
-- **Google Contacts** — Connect Google Contacts, fetch contacts, select the rows you want, and import them
+Click **Import** from the Contacts page to upload a CSV, map columns to contact fields, preview the import, choose duplicate handling, and run the import.
 
 The CSV importer includes a downloadable template, drag-and-drop upload, a 5 MB file limit, column mapping, recent import history, duplicate preview, import tags, and cancellation while an import is running.
 
-The Google Contacts importer checks whether your Google account is connected, fetches contacts for preview, lets you select or deselect rows, and reports imported, skipped, and errored contacts when the import finishes.
+### Importing from Google Contacts
+
+DocJacket does not connect to Google Contacts. To bring in your Google contacts, export them and import the file:
+
+1. In Google Contacts, select your contacts.
+2. Choose **More actions › Export**, pick **Google CSV**, and export.
+3. In DocJacket, go to **Contacts › Import** and upload that file.
+
+Email, phone, company, job title, address and website columns are mapped for you. Your Google labels become tags on each contact; Google's own labels (such as My Contacts and Starred) are left out.
 
 ## Exporting contacts
 
