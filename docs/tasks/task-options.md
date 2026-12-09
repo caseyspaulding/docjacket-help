@@ -30,6 +30,23 @@ Tasks that came from a Playbook are usually **linked to a key date** - "Option F
 - **Unlink a task's due date from a key date** by **clearing** the date: a cleared date stays cleared, and DocJacket will not re-date the task when key dates shift. Set a date again whenever you're ready.
 - A task with no due date is fine - it simply isn't planned yet.
 
+## The Sent circles: C, A, L, T {#sent-circles}
+
+On a deal's **Tasks** tab, the **Sent** column at the right of the task table shows four small circles: **C**, **A**, **L** and **T**. They record whether the information in that task went to the:
+
+- **C** — Client
+- **A** — Agent
+- **L** — Lender
+- **T** — Title
+
+A gray circle means not sent. A green circle means sent. Hover over a circle to see, for example, "Client: sent Dec 8" or "Client: not sent".
+
+Click a circle to mark that person as sent; it turns green and records today's date. Click it again to clear it. You keep this record by hand: clicking a circle does not send anyone an email or message. The circles are disabled when your seat can only view the deal.
+
+On the main **Tasks** page the same record is a **Sent 0/4** button on each task. Click it to open a **Sent to** list and tick or untick **Client**, **Agent**, **Lender** and **Title**.
+
+These circles are not the Documents panel's icons. They live on tasks.
+
 ## Portal Visibility
 
 Use **Portal Visibility** when a task should be visible to transaction parties in the portal.

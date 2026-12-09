@@ -94,6 +94,23 @@ Use **Update Transaction** or **Additive** when the form belongs to a specific d
 The purpose isn't just a label — it controls sharing. Only **Create Transaction** forms can have a standalone public link (and power a Front Door **Submit a File** CTA). **Update Transaction** and **Additive** forms must be sent from a specific transaction's **Forms** tab. Pick the purpose before you build the share link.
 :::
 
+## The "Your Name / Your Email" block {#your-name-your-email}
+
+Every public form starts with a **Your Name** and **Your Email** block above the questions. It records who filled in the form. There is no switch to remove it. It is hidden on one kind of form only: a **Create Transaction** intake form that already asks the person for their own name and email in its questions.
+
+The block is hidden when all of these are true:
+
+- The form's purpose is **Create Transaction** and the person opens it through a link that creates a deal.
+- On the form's **Setup** step, **Submitter is the** is set to **Buyer**, **Seller**, **Buyer's Agent** or **Listing Agent**. (The setting shows only for **Create Transaction** forms; it is on **Not set** until you change it.)
+- The form has exactly one **Required Field** text question whose **Maps to transaction field** is that person's name, and exactly one required Email (or text) question mapped to that person's email.
+- Those two questions are always shown. A question that is optional, only appears under a show-when rule, is a picker, or is routed to a different field by a mapping rule keeps the block on the form.
+
+A form used by agents on either side can ask once for "Your name" and "Your email" and send the answers to the Buyer's Agent or Listing Agent depending on the side. If those two questions are required, always shown and routed that way, the block is hidden too.
+
+When the block is hidden, DocJacket takes the submitter's name and email from those two answers.
+
+The block always shows on every other form, including **Update Transaction**, **Additive** and **Contact onboarding** forms, and on any **Create Transaction** form that doesn't meet the list above. To remove it from a deal-intake form, set **Submitter is the**, then add the required name and email questions and map them as described.
+
 ## Field types
 
 Online Forms support:

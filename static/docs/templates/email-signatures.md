@@ -1,7 +1,7 @@
 ---
 sidebar_label: Email Signatures
 sidebar_position: 6
-description: Create branded DocJacket email signatures and apply them automatically when you send transaction and task emails to clients and agents.
+description: Create branded DocJacket email signatures, use a different signature for each agent you work for, and leave the signature off a message.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/templates/email-signatures -->
@@ -104,6 +104,19 @@ For example:
 - Email template: inspection reminder body
 - Email signature: your name, brokerage, phone, website, and disclaimer
 
+## Use a different signature for each agent you work for {#signature-for-each-agent}
+
+If you coordinate deals for several agents and each one should see their own name and details at the bottom of your emails, make one signature per agent and link each signature to its agent. Emails on that agent's deals then pick up the right signature without you choosing it each time.
+
+1. Go to **Templates > Email Signatures**
+2. Open the signature for that agent (or click **New Signature** and build it)
+3. In **Use automatically on deals for this agent**, search for the agent's contact and select it. The agent appears as a chip; use the remove button on its chip to unlink it
+4. Click **Save**
+
+On a deal where one of those contacts is the agent, new emails use this signature, unless the deal has its own signature selected or a Playbook sets a default. See the order below.
+
+Each signature is fixed text. It does not change by itself to match the deal's agent, so there is no way to write one signature that fills in whichever agent a deal has. Make one signature per agent.
+
 ## Which signature a deal uses
 
 Signatures can be set per deal. DocJacket picks the signature for a new email in this order:
@@ -114,6 +127,12 @@ Signatures can be set per deal. DocJacket picks the signature for a new email in
 4. **Your normal default signature.** Choose **Use normal default** in the same menu to go back to this.
 
 You can always change or clear the signature on a single message in the composer.
+
+## Leaving the signature off {#no-signature}
+
+- **One message:** in the deal's **Messages** tab, open the composer **Signature** menu and, under **This email**, choose **No signature**.
+- **Every new email on one deal:** that same menu has **New emails on this transaction**, but it only chooses *which* signature the deal uses or returns to **Use normal default**. It cannot turn signatures off for the deal.
+- **One email template:** not available today. An email template cannot hold its own signature setting or turn the signature off. The signature comes from the sender, the deal, or the Playbook, as listed above. To send a template's email without one, choose **No signature** in the composer before you send.
 
 ## Tips
 
