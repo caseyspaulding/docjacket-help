@@ -73,6 +73,8 @@ Click **Send to Client** to send a Transaction Summary with the selected report 
 
 If Gmail or Outlook is connected, the report email sends from your connected mailbox. Otherwise, DocJacket sends it and BCCs you.
 
+To send a client their deal status by email instead of a portal link, use **Send to Client**. The email has a **Download** button for the Transaction Summary PDF, and that link expires after 7 days. The PDF is not attached to the email. To send the file itself, click **Generate PDF**, then attach it in the deal's email composer with **Attach > Upload from computer**. For portal links, see [Sharing Portal Links](/docs/client-portal/sharing-portal-links#send-the-portal-as-an-email-instead-of-a-link).
+
 ## Schedule delivery
 
 Use **Schedule Delivery** to send recurring Transaction Summaries. A schedule includes:
