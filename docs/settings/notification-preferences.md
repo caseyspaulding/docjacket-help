@@ -27,7 +27,7 @@ Use **Email Notifications** to decide whether DocJacket sends notification email
 - **Inbox activity** — The "New email received" notice DocJacket sends when an email arrives in your DocJacket inbox, and requests to join your team. Untick this to stop the email-received notices without turning off anything else; the bell in the app still shows them
 - **System alerts** — Account, billing, and AI action alerts
 
-Turn off **Email Notifications** if you do not want notification emails. In-app notifications can still appear if that separate setting is enabled.
+Turn off **Email Notifications** if you do not want notification emails. Pop-up notifications are a separate setting, and the bell keeps every notification either way.
 
 ## Can I turn off text alerts when a document is approved?
 
@@ -48,12 +48,12 @@ When **Morning Briefing** is on, choose:
 
 Use **Send Test Briefing** to send a real briefing email to your inbox immediately. If there is no briefing data available, DocJacket may show that there was nothing to send.
 
-## In-App Notifications
+## Pop-up notifications
 
-Use **In-App Notifications** to control whether alerts appear in the bell icon panel.
+Use **Pop-up notifications** to control whether each new notification appears as a pop-up in the corner, and as a desktop notification when the DocJacket tab is in the background. Turning it off stops the pop-ups and desktop notifications only: the bell keeps every notification, and its count still goes up.
 
 ## Tips
 
-- Start with email and in-app notifications on, then turn off the categories that are noisy for your role
+- Start with email and pop-up notifications on, then turn off the categories that are noisy for your role
 - Keep the morning briefing on if you like a daily overview of overdue work and upcoming deadlines
 - Use the test briefing after changing time or timezone settings so you know what the email looks like
