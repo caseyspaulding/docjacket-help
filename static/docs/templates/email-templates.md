@@ -34,7 +34,7 @@ The list groups templates by stage and shows each template's active/draft status
 2. Click **New Template**
 3. Enter the template name and category. Pick from the default categories (Welcome, Reminder, Request, Confirmation, Update, Notification), listed in [Email and Automation Settings](../settings/email-and-automation.md#email-settings), or add your own category in **Settings > Email**
 4. Choose the side, audience, stage, and tone if helpful
-5. Choose whether the template is internal only
+5. Choose whether the template is internal only, and whether to check **Don't add my signature** (see below)
 6. Set default recipient roles or recipient rules
 7. Write the subject line
 8. Write the email body with formatting and smart fields
@@ -46,9 +46,13 @@ Templates can be **Active** or **Draft**. A new template is saved as **Active**.
 
 The builder is split into three working areas:
 
-- **Template Settings and recipients** - Name, category, side, audience, stage, tone, internal-only status, recipients by role, and conditional recipient rules.
+- **Template Settings and recipients** - Name, category, side, audience, stage, tone, internal-only status, **Don't add my signature**, recipients by role, and conditional recipient rules.
 - **Content editor** - AI Email Generator, subject, rich body editor, HTML mode, conditional snippets, and the Edit/Preview tabs.
 - **Smart fields and attachments** - Quick smart-field buttons, the full smart-field picker, and auto-attach document categories.
+
+## Leaving your signature off a template {#dont-add-signature}
+
+In **Template Settings**, check **Don't add my signature** when the template already ends with its own signature. Emails sent from that template, including task emails and scheduled emails, go out without your saved signature. In the composer, choosing the template sets the **Signature** menu to **No signature**, and you can still pick a signature there for a single email. For the other ways to leave a signature off, see [Email Signatures](email-signatures.md#no-signature).
 
 ## Images and links
 

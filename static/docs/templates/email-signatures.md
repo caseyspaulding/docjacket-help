@@ -115,7 +115,19 @@ If you coordinate deals for several agents and each one should see their own nam
 
 On a deal where one of those contacts is the agent, new emails use this signature, unless the deal has its own signature selected or a Playbook sets a default. See the order below.
 
-Each signature is fixed text. It does not change by itself to match the deal's agent, so there is no way to write one signature that fills in whichever agent a deal has. Make one signature per agent.
+## Name the deal's agent in one signature {#deal-agent-fields}
+
+If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal.
+
+1. Go to **Templates > Email Signatures**
+2. Open the signature, or click **New Signature**
+3. In **Signature Content**, type the words around the agent, such as `Transaction Coordinator for`, and leave the cursor after them
+4. Click **Insert smart field**. The menu has two headings, **You** and **The deal's agent**. Under **The deal's agent**, choose **Name**, **First name**, **Email**, **Phone**, or **Brokerage**
+5. Click **Save**
+
+When an email goes out on a deal, the field is replaced with that deal's agent. On an email with no deal agent, the whole line that holds an agent field is left out, so the signature never ends with "Transaction Coordinator for" and nothing after it.
+
+The fields under **You** (name, title, company, phone, email, website) still fill in your own details. Use the per-agent signatures above when an agent needs a different layout, logo, or disclaimer, not just a different name.
 
 ## Which signature a deal uses
 
@@ -132,7 +144,7 @@ You can always change or clear the signature on a single message in the composer
 
 - **One message:** in the deal's **Messages** tab, open the composer **Signature** menu and, under **This email**, choose **No signature**.
 - **Every new email on one deal:** that same menu has **New emails on this transaction**, but it only chooses *which* signature the deal uses or returns to **Use normal default**. It cannot turn signatures off for the deal.
-- **One email template:** not available today. An email template cannot hold its own signature setting or turn the signature off. The signature comes from the sender, the deal, or the Playbook, as listed above. To send a template's email without one, choose **No signature** in the composer before you send.
+- **One email template:** open the template in **Templates > Email Templates**, and in **Template Settings** check **Don't add my signature**, then save. Use it when the template already ends with its own signature. When you choose that template in the composer, the **Signature** menu starts on **No signature**; you can still pick a signature from that menu for that one email. Task emails and scheduled emails that use the template are sent without a signature too.
 
 ## Tips
 
