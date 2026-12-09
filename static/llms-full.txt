@@ -3093,6 +3093,18 @@ From a transaction's **Documents** tab, you can:
 
 The transaction tab has two subtabs: **Files** for uploaded documents and **Forms & signatures** for e-sign packet workflows.
 
+## Downloading documents, and why there is no "merge into one PDF" {#downloading-and-merging}
+
+DocJacket can't merge a deal's documents into one PDF today. There is no button or setting that combines several files into a single file.
+
+What you can do instead:
+
+- **One document:** download it from its row on the **Documents** tab.
+- **Several documents:** tick them in the **Files** list. A bar shows how many are selected, with **Download All**. It opens each file in its own browser tab; it does not make one combined file. Your browser may block some of the tabs; if it does, allow pop-ups for DocJacket.
+- **A labeled bundle:** **Send to compliance**, then **Download or email a bundle**, then **Download ZIP**, gives you one ZIP with the deal's documents as separate files, labeled for that system's checklist. See [Send to Compliance](./send-to-compliance.mdx#bundle).
+
+If you need a single combined PDF, for example to send one file to a lender, combine the downloaded files with a PDF tool on your computer first, then upload the result back to the deal if you want to keep it there.
+
 ## In this section
 
 - [Uploading Documents](./uploading-documents.mdx) — How to get files into DocJacket
@@ -4911,23 +4923,35 @@ The Calendar page in the sidebar shows upcoming dates across your transactions �
 
 On desktop, the agenda appears beside the calendar. On mobile, it appears below the calendar.
 
-## Color-coded events
+## Color by Agent or Type {#color-by}
 
-Events are color-coded by type so you can tell them apart at a glance:
+Above the calendar, **Color by** has two buttons: **Agent** and **Type**. **Agent** is the default, and DocJacket remembers the one you choose.
 
-- **Closing** — Transaction closing dates
-- **Key Date** — Important transaction deadlines
-- **Tasks** — Due dates for open tasks
-- **Event** — Custom calendar events you added manually
+- **Agent** colors each entry by the agent on that deal, so you can tell whose deal a date belongs to. A row of agent names appears under the legend. Click an agent's name, then pick a swatch to set their color, or the crossed-out swatch for **No colour**. The colors are yours; other team members choose their own. Entries for deals with no agent, or an agent you haven't given a color, show in their type color.
+- **Type** colors entries by what they are:
+  - **Closing** — Transaction closing dates
+  - **Key Date** — Important transaction deadlines
+  - **Tasks** — Due dates for open tasks
+  - **Event** — Custom calendar events you added manually
 
-The legend at the top of the calendar shows what each color means.
+The legend at the top shows the type colors. A custom event you gave its own color keeps that color in either mode.
+
+## What an entry says {#entry-titles}
+
+A closing, key date, or task entry is titled with the name, the client's last name, and the street, joined with hyphens:
+
+`Closing Date-Smith-123 Main St`
+
+The client is the deal's main buyer or tenant on your side, or the seller or landlord when you list. If a deal has no client yet, the title is the name and street only. Hover over an entry to see the whole title and the agent when the calendar clips it.
+
+The client's last name appears in DocJacket's own calendar only. Google Calendar, the subscribed calendar feed, external invites and the client portal keep the titles without it.
 
 ## Day agenda
 
 Click any day to see the full agenda panel. From here you can:
 
 - Click an event to see its details
-- Add a new event to that day
+- Add a new event to that day with the **+** button
 - Review event time, all-day status, and location when available
 
 ## Google Calendar
@@ -5911,6 +5935,23 @@ Tasks that came from a Playbook are usually **linked to a key date** - "Option F
 - **Type your own date** and it replaces the calculated one. If the anchor key date later moves, the date rule recalculates from the new anchor.
 - **Unlink a task's due date from a key date** by **clearing** the date: a cleared date stays cleared, and DocJacket will not re-date the task when key dates shift. Set a date again whenever you're ready.
 - A task with no due date is fine - it simply isn't planned yet.
+
+## The Sent circles: C, A, L, T {#sent-circles}
+
+On a deal's **Tasks** tab, the **Sent** column at the right of the task table shows four small circles: **C**, **A**, **L** and **T**. They record whether the information in that task went to the:
+
+- **C** — Client
+- **A** — Agent
+- **L** — Lender
+- **T** — Title
+
+A gray circle means not sent. A green circle means sent. Hover over a circle to see, for example, "Client: sent Dec 8" or "Client: not sent".
+
+Click a circle to mark that person as sent; it turns green and records today's date. Click it again to clear it. You keep this record by hand: clicking a circle does not send anyone an email or message. The circles are disabled when your seat can only view the deal.
+
+On the main **Tasks** page the same record is a **Sent 0/4** button on each task. Click it to open a **Sent to** list and tick or untick **Client**, **Agent**, **Lender** and **Title**.
+
+These circles are not the Documents panel's icons. They live on tasks.
 
 ## Portal Visibility
 
@@ -8200,15 +8241,29 @@ A template's To roles also count when you save a scheduled email: if the templat
 
 ## Auto-attach documents
 
-Use **Auto-Attach Documents** when a template should always include files from specific document categories.
+The **Auto-Attach Documents** card in the template editor has three ways to add attachments. A template can use any mix of them:
 
-For example:
+- **By category** - Documents on the deal in the document categories you tick. A disclosure email can auto-attach disclosure documents, an inspection email the inspection documents, a closing package email the closing documents.
+- **By document type** - A specific kind of document the reader detected on the deal, such as the Purchase Agreement, instead of a manual category.
+- **From your file library** - Files you stored once for the whole organization, such as a recommended vendor list or a welcome packet.
 
-- A disclosure email can auto-attach disclosure documents
-- An inspection email can auto-attach inspection documents
-- A closing package email can auto-attach closing documents
+DocJacket attaches matching documents from the transaction when you apply the template in a deal's email composer (you can remove any before sending) and when a task automation sends it.
 
-DocJacket attaches matching documents from the transaction when the email is sent.
+### Attach a File Library file
+
+A File Library file is not tied to a deal. The same file goes out every time the template is used.
+
+1. An owner or admin adds the file in **Settings > Emails & Alerts > File Library**: choose the file, optionally give it a display name and description, and click **Upload**. Files can be PDF, Word, Excel, CSV, text or images, up to 10 MB.
+2. Open the template in **Templates > Email Templates**.
+3. In the **Auto-Attach Documents** card, under **From your file library**, tick the file.
+4. Save the template.
+
+If the card says **No files yet**, nothing has been uploaded to the File Library. You can also attach a library file to a single email from the composer's Attach menu.
+
+Two limits to know:
+
+- **Task reminder emails don't include File Library files.**
+- **Who sees File Library in Settings.** The **File Library** page (under **Emails & Alerts**) shows in the Settings menu for owners and admins. Other team members see it only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**. Only an owner or admin can upload, edit or remove files. Anyone editing a template can tick the library's files in the template editor.
 
 ## Preview and testing
 
@@ -8362,6 +8417,19 @@ For example:
 - Email template: inspection reminder body
 - Email signature: your name, brokerage, phone, website, and disclaimer
 
+## Use a different signature for each agent you work for {#signature-for-each-agent}
+
+If you coordinate deals for several agents and each one should see their own name and details at the bottom of your emails, make one signature per agent and link each signature to its agent. Emails on that agent's deals then pick up the right signature without you choosing it each time.
+
+1. Go to **Templates > Email Signatures**
+2. Open the signature for that agent (or click **New Signature** and build it)
+3. In **Use automatically on deals for this agent**, search for the agent's contact and select it. The agent appears as a chip; use the remove button on its chip to unlink it
+4. Click **Save**
+
+On a deal where one of those contacts is the agent, new emails use this signature, unless the deal has its own signature selected or a Playbook sets a default. See the order below.
+
+Each signature is fixed text. It does not change by itself to match the deal's agent, so there is no way to write one signature that fills in whichever agent a deal has. Make one signature per agent.
+
 ## Which signature a deal uses
 
 Signatures can be set per deal. DocJacket picks the signature for a new email in this order:
@@ -8372,6 +8440,12 @@ Signatures can be set per deal. DocJacket picks the signature for a new email in
 4. **Your normal default signature.** Choose **Use normal default** in the same menu to go back to this.
 
 You can always change or clear the signature on a single message in the composer.
+
+## Leaving the signature off {#no-signature}
+
+- **One message:** in the deal's **Messages** tab, open the composer **Signature** menu and, under **This email**, choose **No signature**.
+- **Every new email on one deal:** that same menu has **New emails on this transaction**, but it only chooses *which* signature the deal uses or returns to **Use normal default**. It cannot turn signatures off for the deal.
+- **One email template:** not available today. An email template cannot hold its own signature setting or turn the signature off. The signature comes from the sender, the deal, or the Playbook, as listed above. To send a template's email without one, choose **No signature** in the composer before you send.
 
 ## Tips
 
@@ -8472,6 +8546,23 @@ Use **Update Transaction** or **Additive** when the form belongs to a specific d
 :::note Purpose decides how it can be shared
 The purpose isn't just a label — it controls sharing. Only **Create Transaction** forms can have a standalone public link (and power a Front Door **Submit a File** CTA). **Update Transaction** and **Additive** forms must be sent from a specific transaction's **Forms** tab. Pick the purpose before you build the share link.
 :::
+
+## The "Your Name / Your Email" block {#your-name-your-email}
+
+Every public form starts with a **Your Name** and **Your Email** block above the questions. It records who filled in the form. There is no switch to remove it. It is hidden on one kind of form only: a **Create Transaction** intake form that already asks the person for their own name and email in its questions.
+
+The block is hidden when all of these are true:
+
+- The form's purpose is **Create Transaction** and the person opens it through a link that creates a deal.
+- On the form's **Setup** step, **Submitter is the** is set to **Buyer**, **Seller**, **Buyer's Agent** or **Listing Agent**. (The setting shows only for **Create Transaction** forms; it is on **Not set** until you change it.)
+- The form has exactly one **Required Field** text question whose **Maps to transaction field** is that person's name, and exactly one required Email (or text) question mapped to that person's email.
+- Those two questions are always shown. A question that is optional, only appears under a show-when rule, is a picker, or is routed to a different field by a mapping rule keeps the block on the form.
+
+A form used by agents on either side can ask once for "Your name" and "Your email" and send the answers to the Buyer's Agent or Listing Agent depending on the side. If those two questions are required, always shown and routed that way, the block is hidden too.
+
+When the block is hidden, DocJacket takes the submitter's name and email from those two answers.
+
+The block always shows on every other form, including **Update Transaction**, **Additive** and **Contact onboarding** forms, and on any **Create Transaction** form that doesn't meet the list above. To remove it from a deal-intake form, set **Submitter is the**, then add the required name and email questions and map them as described.
 
 ## Field types
 
@@ -18329,6 +18420,14 @@ When this is on, drafts created by status-change or task-completion automation r
 
 Reminders and scheduled emails that your team manually configured still send on their configured schedule. They appear in the Review queue's **Scheduled** tab when they are upcoming, held, or need attention.
 
+## Deadline alerts
+
+**Deadline alerts** is a switch under **Settings > Organization > Advanced**. It is off by default. An owner or admin turns it on or off for the whole organization.
+
+When it is on, each deal's assigned coordinator gets a notification-bell alert (and a mobile alert) a few days before a key-date deadline and again once it is past due. These alerts are never sent by email.
+
+This is separate from your own **Deadline reminders** emails. Each person chooses those under **Settings > Notifications**, and the organization switch does not change them.
+
 ## Email subject address prefix
 
 Use **Prefix property address to email subjects** when your team wants transaction emails to start with the property address automatically.
@@ -18508,33 +18607,39 @@ Changing your sign-in email changes **only how you log in**. In particular:
 
 ---
 
-# Offices
+# Brokerages & teams
 
-Offices let brokerages and teams manage location-specific configuration. Set up an office for each brokerage location, then give each office its own states, members, branding, and signing defaults. This is where you add an office, manage office members, and set per-office defaults.
+**Brokerages & teams** (the page used to be called Offices) is where you set up the brokerages and teams you work for. Each one has its own members, agents, branding, states, and signing defaults. A team sits under its brokerage, so you can run several brokerages, or a brokerage with teams, in one workspace.
 
-:::note Can't find **Offices**?
-**Offices** is in the **Advanced** group of the Settings menu. Click **Advanced** to open it; the group starts collapsed. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**.
+:::note Can't find **Brokerages & teams**?
+**Brokerages & teams** is in the **Advanced** group of the Settings menu. Click **Advanced** to open it; the group starts collapsed. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**.
 :::
 
-## Creating an office
+## Adding a brokerage or team
 
-1. Open **Offices** from the sidebar or from **Settings > Offices**
-2. Click **Add Office**
-3. Enter the office name and slug
-4. Add branding details if needed
-5. Save the office
+1. Open **Brokerages & teams** from **Settings > Advanced**
+2. Click **Add brokerage or team**
+3. Enter the **Name** and **Slug**
+4. If this is a team, pick its brokerage in **Part of brokerage**. Leave it on **None (this is a brokerage)** for a brokerage
+5. Set a **Brand Color** and **Logo URL** if you want them
+6. Click **Create**
 
-The slug is used for office-specific intake URLs, such as `/intake/{slug}`. The Offices page shows each office as a card with active/inactive status, branding status, state count, member count, and quick actions for opening, editing, managing states, activating/deactivating, or deleting the office.
+The slug is used for intake URLs, such as `/intake/{slug}`.
 
-## Office detail tabs
+**Part of brokerage** appears only for an Owner or Admin, and only once you already have another brokerage to put the team under. A brokerage that already has teams under it cannot itself be part of another brokerage.
 
-Inside an office, you can manage:
+Each brokerage or team shows as a card with its Active or Inactive status, a **Team in** line naming its brokerage when it is a team, its intake path, and its state and member counts. The icon buttons on a card open it, edit it, manage its states, deactivate or activate it, or delete it. Editing needs an Owner or Admin, or an owner can switch on **Allow team members to edit Playbooks and settings** under **Settings > Organization**.
 
-- **Members** — Users associated with that office.
-- **Branding** — Office-specific display name, logo, accent color, and broker of record.
+## Tabs inside a brokerage or team
+
+Click a card to open it. Its tabs are:
+
+- **Members** — Workspace users who have access to this brokerage or team.
+- **Branding** — Display name, logo, accent color, and broker of record.
 - **Defaults & compliance** — Signer defaults, reminder settings, broker-approval behavior, and compliance activity.
+- **Agents** — The agent contacts that belong to it. See [Adding an agent](#adding-an-agent).
 
-The office detail header also summarizes member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
+The header summarizes the member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
 
 ## Office forms
 
@@ -18544,15 +18649,15 @@ See [Approved Form Templates](../documents/approved-form-templates.md) for the f
 
 ## Branding and broker of record
 
-Use **Branding** to control the office identity shown in signer emails and signing flows:
+Use **Branding** to control the identity shown in signer emails and signing flows:
 
 - Display name
-- Logo URL
+- Logo
 - Accent color
 - Designated broker name
 - Designated broker license number
 
-The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the office is missing its designated broker, fix it on this tab.
+The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the brokerage or team is missing its designated broker, fix it on this tab.
 
 ## Defaults and compliance
 
@@ -18563,47 +18668,64 @@ Use **Defaults & compliance** to set:
 - Default Signature Request expiration
 - Default reminder cadence
 
-When broker approval is required, DocJacket adds the designated broker as the final signer on every Signature Request for that office. Broker name and license still live on the **Branding** tab.
+When broker approval is required, DocJacket adds the designated broker as the final signer on every Signature Request for that brokerage or team. Broker name and license still live on the **Branding** tab.
 
 ## Members
 
-Use **Members** to add existing team members to the office, assign their office role, activate or deactivate their access, or remove them from the office.
+Use **Members** to give an existing workspace user access to this brokerage or team, set their role, activate or deactivate their access, or remove them.
 
-Available office roles are:
+Available roles are:
 
 - **OfficeAdmin**
 - **Coordinator**
 - **Viewer**
+- **Leader** — Can view this brokerage's or team's deals, read-only. A brokerage leader also sees its teams' deals.
 
 ### Adding a member: "No matching team members" or "not found"
 
-Only people who are already on your team can be added to an office. **Add member** does not create a person and does not send an invitation. If the person you want isn't on your team yet, invite them first (see [User Management](./user-management.mdx)), then come back to the office.
+Only people who are already on your team can be added. **Add member** does not create a person and does not send an invitation. If the person you want isn't on your team yet, invite them first (see [User Management](./user-management.mdx)), then come back.
 
-To add someone to an office:
+To add someone:
 
-1. Open the office and go to the **Members** tab.
+1. Open the brokerage or team and go to the **Members** tab.
 2. Click **Add member**. A drawer opens.
 3. In **Team member**, start typing a name or email. The search starts after two characters.
-4. Click the person, choose their office role, and click **Add to office**.
+4. Click the person, choose their **Role**, and click **Add to brokerage** (or **Add to team**).
 
 If the search says **No matching team members**, check these:
 
 - **They haven't accepted their invitation.** The search lists only active team members. Someone whose invitation is still pending does not appear until they accept it.
-- **They are already in this office.** People already on the office's **Members** tab are hidden from the search.
+- **They are already in this brokerage or team.** People already on the **Members** tab are hidden from the search.
 - **The spelling.** The search matches part of the name or the email address, so try the email.
 
 If there is no **Add member** button, the **Members** tab shows a note that adding, changing or removing members needs a workspace Owner or Admin. Ask one of them to add the person.
 
-If a page says **Office not found or you don't have access**, the office link isn't one of your organization's offices, or you don't have access to it. Go back to **Offices** and open it from the list.
+If a page says **Brokerage or team not found, or you don't have access**, the link isn't one of your organization's brokerages or teams, or you don't have access to it. Click **Back to Brokerages & teams** and open it from the list.
+
+## Adding an agent {#adding-an-agent}
+
+**Add member** and **Add agent** are different. A member is a person who logs in to your workspace. An agent is an agent contact (someone you do deals with) that you place in a brokerage or team, so their new deals match it.
+
+To add an agent:
+
+1. Open the brokerage or team and go to the **Agents** tab.
+2. Click **Add agent**. A drawer opens.
+3. Start typing in **Agent contact**. It searches your contacts by name or email.
+4. Click the contact. If the agent is already in another brokerage or team, a **Moves from** note naming it appears, because an agent belongs to one brokerage or team.
+5. Click **Add**.
+
+To take an agent out, open the menu at the end of their row and choose **Remove**.
+
+The **Agents** tab is for Owners and Admins. It appears only when your workspace has two or more active brokerages or teams, or when this one already has agents. A workspace with a single brokerage doesn't show it.
 
 ## States
 
-Use **Manage States** to select the states where an office operates and choose a primary state when applicable.
+Use the **Manage States** button on a brokerage's or team's card to select the states where it operates and choose a **Primary State**, then click **Save States**.
 
 ## Tips
 
-- Create separate offices when branding, PDF forms, or compliance defaults differ.
-- Keep office members current so requests and forms route correctly.
+- Create separate brokerages or teams when branding, PDF forms, or compliance defaults differ.
+- Keep members current so requests and forms route correctly.
 - Set the designated broker before testing form packets.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.
 
@@ -19438,6 +19560,8 @@ Control what notifications you receive and how you receive them.
 Go to **Settings > Notifications** to manage your personal preferences. Changes autosave shortly after you toggle a setting or change a field.
 
 Notification preferences affect only your user account. They do not change what other team members receive and do not turn organization automation rules on or off.
+
+The organization-wide **Deadline alerts** switch is in **Settings > Organization > Advanced**, and only an owner or admin can change it. It is separate from your own **Deadline reminders** option.
 
 ## Email notifications
 
