@@ -199,6 +199,8 @@ What each list offers:
 - **Lives under** lists only this Playbook's own key dates.
 - **Due date is based on** lists this Playbook's key dates, the deal's own dates (the ones with a calendar icon, such as **Closing Date** and **Effective Date**), your date custom fields, and, under **When another task is done**, the Playbook's other tasks.
 
+A task can be based on any key date in the Playbook, including one you added yourself that a key-date rule can't count from. See [Follow a date that isn't an anchor](../calendar/anchor-dates.md#follow-a-date-that-isnt-an-anchor).
+
 Tasks added with **Paste Task List** come in with both settings on the same key date. Change **Lives under** on any of them that shouldn't complete it.
 
 On a deal, the same rule decides when a key date completes. See [Why a Key Date Won't Mark Complete](../calendar/key-date-wont-complete.md).

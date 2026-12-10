@@ -16,7 +16,7 @@ When you generate a closing timeline from a Playbook template, each key date rul
 - "Appraisal deadline: 21 days after anchor"
 - "Closing: 30 days after anchor"
 
-The **anchor date** is usually the date the contract became binding. Which name that date goes by depends on your state — see [Which date your deadlines count from](#which-date-your-deadlines-count-from) below. It can also be any other date your rules reference, such as a listing date or a lease commencement date.
+The **anchor date** is usually the date the contract became binding. Which name that date goes by depends on your state — see [Which date your deadlines count from](#which-date-your-deadlines-count-from) below. It can also be another of the dates in the **Anchor Date** dropdown, such as Listing Date, Closing Date or Possession Date. That dropdown is a fixed list: a date that isn't in it, such as a lease commencement date, can't be an anchor. To make a task follow a date like that, see [Follow a date that isn't an anchor](#follow-a-date-that-isnt-an-anchor).
 
 ## Setting the anchor date
 
@@ -89,6 +89,21 @@ Two things to know about renaming:
 - It applies to **new** deals. A deal that's already open keeps the name it had when it was created — rename the key date on that deal directly if you need to change a live one.
 - The **Anchor Date** dropdown inside a date rule is a fixed list and can't be renamed. If none of its wording matches your contract, pick whichever of the three binding-date anchors above your state uses — Effective, Acceptance or Binding Agreement. They point at the same moment; Contract Date does not.
 
+## Follow a date that isn't an anchor
+
+A key date's rule can only count from the dates in the **Anchor Date** dropdown. A task is more flexible: it can be due a set number of days before or after any key date in your Playbook, including one you added yourself, such as a lease commencement date.
+
+To make one date follow another with a task:
+
+1. Go to **Templates → Playbooks** and open the Playbook.
+2. Click **Add Task** and name the task.
+3. Under **When it's due**, set **Due date is based on** to the key date the task should follow.
+4. Set **Days**, and choose **Before / after**.
+5. Leave **Lives under**, under **Task Details**, on **No key date**, unless you want checking off this task to count toward completing a key date. See ["Lives under" and "Due date is based on" are separate settings](../templates/timeline-templates.md#lives-under-and-due-date-is-based-on-are-separate-settings).
+6. Click **Add task**.
+
+A key date on a deal also has an optional **Time** and **Location**. Open the key date on the deal to set them. The time shows on the deadline list and in reminders. The location defaults to the property address.
+
 ## Why this matters
 
 The anchor date system means you don't have to manually calculate dozens of deadlines. Set the important transaction dates once, and dependent key dates can flow from there. When a closing date gets pushed back or a contract date changes, review the closing timeline and related tasks so the workflow stays aligned.
@@ -100,9 +115,10 @@ If the date change affects dependent work, DocJacket may show a cascade preview 
 | Scenario | Typical anchor date |
 |----------|-------------------|
 | Standard residential purchase | Whichever of the three binding-date anchors your state's contract uses — Effective, Acceptance or Binding Agreement |
-| New construction | Permit approval date or contract date |
-| Commercial lease | Lease commencement date |
-| Short sale | Bank approval date |
+| Listing | Listing Date |
+| Possession after closing | Possession Date |
+
+New construction, commercial leases and short sales often run from a date DocJacket has no anchor for, such as a permit approval, a lease commencement or a bank approval. Count those deadlines from the binding-date anchor your contract uses, or set the date by hand on the deal. A task can still follow such a date; see [Follow a date that isn't an anchor](#follow-a-date-that-isnt-an-anchor).
 
 ## Common questions
 
