@@ -87,9 +87,9 @@ Deleting cancels the deal's unsent emails, reminders and messages for good, and 
 
 ## When DocJacket refuses to delete a deal
 
-If your office has compliance archival enabled, **closing** a transaction writes an immutable, retention-protected copy of it. A deal under that protection **cannot be deleted** — the delete will not go through, by design, because the record is being held for a retention period your brokerage set.
+If your office has compliance archival enabled, **closing** a transaction writes a hash-verified copy of it, kept for your organization's retention period. A deal under that protection **cannot be deleted** — DocJacket will not delete it, by design, because the record is being held for a retention period your brokerage set.
 
-That's the system working as intended rather than an error. See [Security & Privacy](../getting-started/security-and-privacy.md) for how retention and immutable storage work, and talk to whoever administers your office if a record genuinely needs to go.
+That's the system working as intended rather than an error. See [Security & Privacy](../getting-started/security-and-privacy.md) for how retention works, and talk to whoever administers your office if a record genuinely needs to go.
 
 ## Related
 

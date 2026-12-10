@@ -442,7 +442,7 @@ This page summarizes how DocJacket keeps your documents and data secure and priv
 - **Isolated per organization.** Each organization's data is separated at the database level — your data is never mixed with another org's.
 - **Role-based access.** A team member's role controls what they can change, such as settings, billing, and the team; Viewers are read-only. By default everyone on your team can see every deal in your organization, and Owners and Admins can limit chosen roles (Transaction Coordinator, Agent, Assistant, Viewer, Broker) to only the deals those members are on. See [Understanding Roles](./understanding-roles.mdx).
 - **Automatic backups** run daily with **35-day retention** and geo-redundant storage, so data can be restored to a point in time within the past month.
-- **Immutable archive storage.** **Archived deals** are stored on immutable, non-erasable **WORM-compliant storage** (per California Code of Regulations § 2729), so records can't be altered or deleted after archiving. See [Audit Mode](../documents/audit-mode.mdx).
+- **Archive copies.** When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Audit Mode](../documents/audit-mode.mdx).
 - **Secure billing.** Payments are handled by a **PCI DSS Level 1** certified payment provider — DocJacket never stores full card numbers.
 - **Ongoing testing.** DocJacket performs annual penetration testing and commits to breach notification within 24 hours to affected users.
 
@@ -458,7 +458,7 @@ DocJacket does **not** sell your data, share it with third parties for their own
 ## Data retention
 
 - **Active transactions** are retained while the deal is in process.
-- **Closed transactions** are retained for **7 years**, per real estate record-keeping regulations.
+- **Archived transactions**, including copies of their documents, are kept for **3 years by default**, or the period set in your organization's settings. DocJacket does not delete them automatically when that period ends.
 - **If you cancel your subscription**, nothing is deleted. Your deals, documents and contacts stay in your account, and you can resubscribe whenever you're ready.
 - **If the workspace owner deletes the workspace**, it is paused for **7 days** so they can change their mind, then your account and its data are permanently deleted. See the [Privacy Policy](https://www.docjacket.com/privacy) for details.
 
@@ -596,9 +596,9 @@ In the United States, on enterprise-grade cloud infrastructure. Data is encrypte
 
 Yes. Backups run daily with 35-day retention and geo-redundant storage, so data can be restored to a point in time within the past month.
 
-### What is WORM storage?
+### Are archived deals protected?
 
-Write Once, Read Many. Archived deals are kept on immutable storage that can't be altered or deleted after archiving, which meets rules such as California Code of Regulations section 2729. See [Security & Privacy](./security-and-privacy.md) and [Archiving a Transaction](../transactions/archiving-a-transaction.mdx).
+When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Security & Privacy](./security-and-privacy.md) and [Archiving a Transaction](../transactions/archiving-a-transaction.mdx).
 
 ### Who can see my data?
 
@@ -636,7 +636,7 @@ Within the scope that their supervising broker and state real estate law allow. 
 
 ### How long are records kept?
 
-Closed transactions are kept for 7 years, per real estate record-keeping regulations. See [Security & Privacy](./security-and-privacy.md#data-retention).
+Archived transactions are kept for 3 years by default, or the period set in your organization's settings. DocJacket does not delete them automatically when that period ends. See [Security & Privacy](./security-and-privacy.md#data-retention).
 
 ### Does DocJacket help with broker review and compliance?
 
@@ -2773,7 +2773,7 @@ Cancelling and archiving are not alternatives; most coordinators use both. Cance
 See [Cancelling or Closing a Transaction](./canceling-a-transaction.mdx) for how terminal statuses work, and [Restoring or Deleting an Archived Transaction](./restoring-an-archived-transaction.mdx) for the way back.
 
 :::tip Archiving is not the same as your compliance archive
-If your office has archival turned on, **closing** a deal also writes an immutable, retention-protected copy for compliance — see [Security & Privacy](../getting-started/security-and-privacy.md). That's a separate mechanism from the **Archive** button here, which is about tidying your working list.
+If your office has archival turned on, **closing** a deal also writes a hash-verified copy kept for your organization's retention period — see [Security & Privacy](../getting-started/security-and-privacy.md). That's a separate mechanism from the **Archive** button here, which is about tidying your working list.
 :::
 
 ## Finding archived deals later
@@ -2866,9 +2866,9 @@ Deleting cancels the deal's unsent emails, reminders and messages for good, and 
 
 ## When DocJacket refuses to delete a deal
 
-If your office has compliance archival enabled, **closing** a transaction writes an immutable, retention-protected copy of it. A deal under that protection **cannot be deleted** — the delete will not go through, by design, because the record is being held for a retention period your brokerage set.
+If your office has compliance archival enabled, **closing** a transaction writes a hash-verified copy of it, kept for your organization's retention period. A deal under that protection **cannot be deleted** — DocJacket will not delete it, by design, because the record is being held for a retention period your brokerage set.
 
-That's the system working as intended rather than an error. See [Security & Privacy](../getting-started/security-and-privacy.md) for how retention and immutable storage work, and talk to whoever administers your office if a record genuinely needs to go.
+That's the system working as intended rather than an error. See [Security & Privacy](../getting-started/security-and-privacy.md) for how retention works, and talk to whoever administers your office if a record genuinely needs to go.
 
 ## Related
 

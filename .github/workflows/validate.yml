@@ -61,6 +61,9 @@ jobs:
       - name: Check help text states no prices
         run: npm run check-price-literals
 
+      - name: Check archive claims match the product
+        run: npm run check-archive-claims
+
       - name: Write build metadata
         run: node scripts/write-build-info.mjs
 
