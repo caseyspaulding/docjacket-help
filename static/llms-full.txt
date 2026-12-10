@@ -19751,7 +19751,7 @@ Manage your DocJacket subscription, view your plan details, and handle payment i
 ## In this section
 
 - [Plans & Pricing](./plans-and-pricing.md) — What's included in each plan
-- [Upgrading to Professional](./upgrading-to-professional.md) — Move from the free plan to the paid plan
+- [Upgrading to Pro](./upgrading-to-professional.md) — Move from the free plan to the paid plan
 - [Managing Your Subscription](./managing-your-subscription.md) — Upgrade, downgrade, or update payment info
 - [Referrals](../settings/referrals.md) — Share your referral link and track earned credits
 
@@ -19779,7 +19779,7 @@ All paid plans include the full DocJacket feature set:
 
 The free plan is a great way to try DocJacket before committing. It includes:
 
-- **3 deals in total**, with AI contract extraction on them
+- **3 deals in total**, with AI contract extraction on them. Marking one deal Cancelled returns one slot; see [the free plan answer in the FAQ](./pricing-and-plans-faq.md#is-there-a-free-plan-and-what-does-it-include)
 - **Up to 2 team members**
 - Unlimited intake forms and unlimited client & agent portals
 - Email automation, templates, and Playbook templates
@@ -19873,24 +19873,24 @@ For billing questions or issues, reach out to [hello@docjacket.com](mailto:hello
 
 ---
 
-# Upgrading to the Professional Plan
+# Upgrading to the Pro Plan
 
-When you're ready for unlimited transactions and the full AI toolset, upgrade from the free plan to **Professional** — DocJacket's paid plan, billed monthly or annually. See [docjacket.com/pricing](https://www.docjacket.com/pricing) for the current price.
+When you're ready for unlimited transactions and the full AI toolset, upgrade from the free plan to **Pro** — DocJacket's paid plan, billed monthly or annually. See [docjacket.com/pricing](https://www.docjacket.com/pricing) for the current price.
 
-> **Want to sign up to pay, subscribe, or start paying for DocJacket?** That's this page — upgrading to Professional *is* how you pay for DocJacket. Go to **Settings → Billing** and click **Upgrade to Professional** (steps [below](#how-to-upgrade)).
+> **Want to sign up to pay, subscribe, or start paying for DocJacket?** That's this page — upgrading to Pro *is* how you pay for DocJacket. Go to **Settings → Billing** and click **Upgrade to Pro** (steps [below](#how-to-upgrade)).
 
 ## When to upgrade
 
 Upgrade when you're ready to:
 
-- Run **unlimited active transactions** (the free plan caps how many you can have open)
+- Run **unlimited active transactions** (the free plan allows 3 deals in total, counted over the life of your account)
 - Get higher **AI contract extraction** limits
 - Turn on **SMS messaging** and a **custom domain**
 
 ## How to upgrade
 
 1. Go to **Settings > Billing** (or click **Billing** in the sidebar).
-2. Click **Upgrade to Professional**.
+2. Click **Upgrade to Pro**.
 3. You'll be taken to our secure Stripe checkout. Choose **monthly or annual** billing, enter your payment details, and (if you have one) apply a promo code.
 4. After payment you're returned to your dashboard — your plan activates within a few seconds.
 
@@ -19900,7 +19900,7 @@ Upgrading never touches your transactions, documents, or settings — you keep e
 
 ## After you upgrade
 
-Your billing page will show the Professional plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
+Your billing page will show the Pro plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
 
 ## Billing details
 
@@ -19925,7 +19925,7 @@ The price depends on your plan, and it can change, so this help center does not 
 
 Yes. The free plan lets you try DocJacket before you pay. It includes:
 
-- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now.
+- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now. Closing, archiving or deleting a deal does not free a slot. Marking one deal Cancelled returns one slot, once, for as long as that deal is not deleted or archived. Cancelling a second deal returns nothing. Upgrading to Pro removes the limit.
 - **2 team members**, you included.
 - **30 AI contract extractions in total.**
 - Unlimited intake forms, and unlimited client and agent portals.
@@ -19963,7 +19963,7 @@ Both are offered. You choose monthly or annual billing at checkout when you [upg
 
 ## Is there a limit on how many deals I can have?
 
-On the free plan, 3 deals in total. On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
+On the free plan, 3 deals in total, plus one more while a deal is marked Cancelled (see [the free plan answer above](#is-there-a-free-plan-and-what-does-it-include)). On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
 
 ## Who can subscribe, change seats or cancel?
 
