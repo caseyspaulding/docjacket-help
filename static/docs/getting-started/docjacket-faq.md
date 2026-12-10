@@ -127,9 +127,9 @@ In the United States, on enterprise-grade cloud infrastructure. Data is encrypte
 
 Yes. Backups run daily with 35-day retention and geo-redundant storage, so data can be restored to a point in time within the past month.
 
-### What is WORM storage?
+### Are archived deals protected?
 
-Write Once, Read Many. Archived deals are kept on immutable storage that can't be altered or deleted after archiving, which meets rules such as California Code of Regulations section 2729. See [Security & Privacy](./security-and-privacy.md) and [Archiving a Transaction](../transactions/archiving-a-transaction.mdx).
+When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Security & Privacy](./security-and-privacy.md) and [Archiving a Transaction](../transactions/archiving-a-transaction.mdx).
 
 ### Who can see my data?
 
@@ -167,7 +167,7 @@ Within the scope that their supervising broker and state real estate law allow. 
 
 ### How long are records kept?
 
-Closed transactions are kept for 7 years, per real estate record-keeping regulations. See [Security & Privacy](./security-and-privacy.md#data-retention).
+Archived transactions are kept for 3 years by default, or the period set in your organization's settings. DocJacket does not delete them automatically when that period ends. See [Security & Privacy](./security-and-privacy.md#data-retention).
 
 ### Does DocJacket help with broker review and compliance?
 
