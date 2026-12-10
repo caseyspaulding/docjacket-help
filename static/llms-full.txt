@@ -3635,6 +3635,19 @@ Signature Requests let you send transaction documents for e-signature directly f
 
 This page covers sending an existing uploaded document. To send reusable office-approved forms, use the transaction **Forms & signatures** subtab and see [Form Packets](./esignature-form-packets.md).
 
+Watch it first, then follow the steps below:
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxhq395p05m9m5212ajnrgpb?embed_v=2"
+    title="Send a document for e-signature, step by step"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Sending a document for signature
 
 1. Open a transaction
@@ -3909,6 +3922,19 @@ No. E-signature is built into DocJacket — there is no separate service to buy,
 sign into, and no per-envelope fee from a third party. You send a document for signature
 from a transaction or as a form packet built from your office's approved templates, and
 signers complete it in their browser without creating an account.
+
+See it end to end:
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxhq395p05m9m5212ajnrgpb?embed_v=2"
+    title="Send a document for e-signature, step by step"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 If your brokerage still sends some paperwork through another service, a mixed setup keeps
 working. Completed documents emailed in from **DocuSign**, **Dotloop**, **SkySlope**,
