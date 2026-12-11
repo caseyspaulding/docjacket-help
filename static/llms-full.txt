@@ -9048,7 +9048,7 @@ Available filters include:
 
 Examples:
 
-- A Florida buyer purchase list
+- A Florida Buyer list
 - A VA-financed buyer list
 - A listing-side residential sale list
 - A cash transaction list that does not require lender documents
