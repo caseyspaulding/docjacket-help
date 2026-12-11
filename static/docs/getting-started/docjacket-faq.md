@@ -125,7 +125,7 @@ In the United States, on enterprise-grade cloud infrastructure. Data is encrypte
 
 ### Is my data backed up?
 
-Yes. Backups run daily with 35-day retention and geo-redundant storage, so data can be restored to a point in time within the past month.
+Yes. The database is backed up every night. Daily backups are kept for 30 days, weekly backups for 90 days, and monthly backups for 12 months. Backups are full nightly copies, not minute-by-minute (point-in-time) recovery. See [Security & Privacy](./security-and-privacy.md).
 
 ### Are archived deals protected?
 
