@@ -23,7 +23,7 @@ Your **Transactions** page is home base. It shows every deal you're managing in 
 - **Customize columns** to show exactly the info you care about
 - **Export to CSV** for reporting or backup
 
-Click any transaction to open it and see the full picture: overview, tasks, documents, contacts, messages, portal, forms, activity, reports, and calculators.
+Click any transaction to open it and see the full picture: overview, tasks, documents, contacts, messages, portal, forms, activity, reports, and [calculators](./deal-calculators.mdx) (including the Seller Net Sheet).
 
 ## Customizing columns
 
