@@ -1,7 +1,7 @@
 ---
 sidebar_label: Google Workspace
 sidebar_position: 2
-description: Connect Gmail, Google Drive, Google Calendar, and Google Contacts to DocJacket to sync email, files, dates, and contacts automatically.
+description: Connect Gmail, Google Drive, and Google Calendar to DocJacket to sync email, files, and dates automatically.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/integrations/google-workspace -->
@@ -48,7 +48,7 @@ DocJacket treats DocJacket as the source of truth for transaction dates. Update 
 
 ### Google Contacts
 
-Connect Google Contacts when you want to preview and import contacts into DocJacket from the Contacts import workflow.
+DocJacket does not connect to Google Contacts. To bring your Google contacts in, export them from Google Contacts as a Google CSV and import that file from **Contacts › Import**. See [Managing Contacts](../contacts/managing-contacts.mdx#importing-contacts).
 
 ## Connecting
 

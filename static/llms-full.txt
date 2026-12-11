@@ -4159,7 +4159,7 @@ DocJacket keeps a centralized contact database across all your transactions. Age
 
 ![Contacts directory with People and Organizations views, filters, columns, import, groups, and export controls](/img/contacts/contacts-directory.png)
 
-The **Contacts** page in the sidebar shows your full directory. The Contacts area has separate **People** and **Organizations** views, plus import and group tools. You can search, filter, inline-edit common fields, import from CSV or Google Contacts, export, merge duplicates, tag contacts, and organize contacts into groups.
+The **Contacts** page in the sidebar shows your full directory. The Contacts area has separate **People** and **Organizations** views, plus import and group tools. You can search, filter, inline-edit common fields, import from a CSV file (including a Google Contacts export), export, merge duplicates, tag contacts, and organize contacts into groups.
 
 Contacts also connect to transaction workflows. When you add a contact to a transaction, DocJacket stores that relationship with a transaction role, primary flag, merge display name, portal link status, and communication details.
 
@@ -4282,14 +4282,19 @@ Merging is available when exactly two contacts are selected. Choose the contact 
 
 ## Importing contacts
 
-Click **Import** from the Contacts page to import from:
-
-- **CSV Upload** — Upload a CSV, map columns to contact fields, preview the import, choose duplicate handling, and run the import
-- **Google Contacts** — Connect Google Contacts, fetch contacts, select the rows you want, and import them
+Click **Import** from the Contacts page to upload a CSV, map columns to contact fields, preview the import, choose duplicate handling, and run the import.
 
 The CSV importer includes a downloadable template, drag-and-drop upload, a 5 MB file limit, column mapping, recent import history, duplicate preview, import tags, and cancellation while an import is running.
 
-The Google Contacts importer checks whether your Google account is connected, fetches contacts for preview, lets you select or deselect rows, and reports imported, skipped, and errored contacts when the import finishes.
+### Importing from Google Contacts
+
+DocJacket does not connect to Google Contacts. To bring in your Google contacts, export them and import the file:
+
+1. In Google Contacts, select your contacts.
+2. Choose **More actions › Export**, pick **Google CSV**, and export.
+3. In DocJacket, go to **Contacts › Import** and upload that file.
+
+Email, phone, company, job title, address and website columns are mapped for you. Your Google labels become tags on each contact; Google's own labels (such as My Contacts and Starred) are left out.
 
 ## Exporting contacts
 
@@ -4340,7 +4345,7 @@ This page covers adding the agents you manage transactions for, and where each a
 ## Add many agents at once
 
 1. On the **Contacts** page, click **Import**.
-2. Choose **CSV Upload** (a file up to 5 MB) or the **Google Contacts** tab.
+2. Upload a CSV file (up to 5 MB). Coming from Google Contacts? Export them as a Google CSV first (see [Managing Contacts](./managing-contacts.mdx#importing-contacts)).
 3. In the column-mapping step, map your type column to **Contact Type** and use the value `Agent` for your agents.
 
 See [Managing Contacts](./managing-contacts.mdx) for the rest of the import flow.
@@ -17696,7 +17701,6 @@ DocJacket connects with the tools you already use. Set up integrations in **Sett
 - **Gmail** — Send, reply, schedule, and manage transaction email from a connected Gmail account
 - **Google Calendar** — Push closings, key dates, and optionally task due dates to Google Calendar
 - **Google Drive** — Import files from Drive, upload transaction documents, and link a transaction folder
-- **Google Contacts** — Preview and import Google contacts into DocJacket
 
 ### Microsoft 365
 - **Outlook Mail** — Send, reply, and schedule transaction email from Outlook
@@ -17778,7 +17782,7 @@ DocJacket treats DocJacket as the source of truth for transaction dates. Update 
 
 ### Google Contacts
 
-Connect Google Contacts when you want to preview and import contacts into DocJacket from the Contacts import workflow.
+DocJacket does not connect to Google Contacts. To bring your Google contacts in, export them from Google Contacts as a Google CSV and import that file from **Contacts › Import**. See [Managing Contacts](../contacts/managing-contacts.mdx#importing-contacts).
 
 ## Connecting
 
