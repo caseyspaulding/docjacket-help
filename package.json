@@ -18,6 +18,8 @@
     "check-until-markers": "node scripts/check-until-markers.mjs",
     "check-archive-claims": "node scripts/check-archive-claims.mjs",
     "check-price-literals": "node scripts/check-price-literals.mjs",
+    "check-plan-name": "node scripts/check-plan-name.mjs",
+    "test-plan-name": "node --test scripts/check-plan-name.test.mjs",
     "build-corpus": "node scripts/build-help-corpus.mjs",
     "prebuild": "node scripts/regen-llms-full.mjs && node scripts/mirror-docs-md.mjs && node scripts/build-help-corpus.mjs",
     "build": "docusaurus build",

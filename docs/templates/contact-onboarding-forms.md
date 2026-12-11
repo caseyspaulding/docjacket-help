@@ -22,9 +22,9 @@ Each submission updates the contact card if the person already exists, or create
 
 ## Choose where each answer is saved
 
-In a question's settings, **Saves to contact field** controls where that answer goes on the contact's card. Leave it on **None** and the answer stays on the submission only.
+In a question's settings, **Saves to contact field** controls where that answer goes on the contact's card. The list has three groups: **Contact card** (the built-in fields below), **Your contact fields** (your organization's own contact fields), and **Create** (**New contact field…**).
 
-The contact fields you can choose:
+The built-in **Contact card** fields:
 
 - **Phone**
 - **Email**
@@ -41,6 +41,19 @@ A few rules:
 - A **multi-select** (checkbox list) question can only save to **Notes**.
 - Address, contact picker, participant, file upload, checkbox-style and signature questions cannot be saved to the card. Use text, text area, number, email, phone, dropdown, radio, date or currency questions for anything that should land on the card.
 - Phone answers are checked on the public form. An invalid phone number is not saved to the contact card.
+
+## Extra questions that aren't on the contact card {#extra-fields}
+
+If your intake or onboarding form asks for things the contact card has no built-in field for, such as a service area, a preferred title company or a birthday, give each of those questions a home on the card. Otherwise the answer isn't kept on the card.
+
+- **Save it to your own contact field.** In the question's **Saves to contact field**, pick the field under **Your contact fields**. To make one on the spot, choose **New contact field…**, check the **Field name** and **Type**, and click **Save**. The new field is created for your whole organization and the question is linked to it. Creating a field needs permission to change organization settings; an owner or admin can also add contact fields in **Settings > Custom Fields > Contact Fields**.
+- **Or add it to Notes.** Choose **Notes** and the answer is added to the contact's notes on its own line. It never replaces what is already there.
+
+Answers saved to your own contact fields show in the **Custom Fields** card on the contact's page. A question can fill one of your contact fields only when the types fit: a text, email or phone question fills a text, long text, email, phone or link field; a number or currency question fills a number or currency field; a date question fills a date field; a dropdown or radio question fills a dropdown field. Other question types don't list **Your contact fields**. If the contact field a question saves to is later turned off or deleted, its answers go to the contact's notes instead.
+
+### What happens to an answer left on None
+
+With **None**, DocJacket tries to match the answer to a built-in field by the question's label or type (a question labeled "Phone" still fills Phone). An answer that matches nothing is not saved to the contact card. A submission waiting for your review in the **Inbox** shows every answer, but once the answers are saved to the card, DocJacket has no screen where you can read an unmatched answer again. Map every question you want to keep.
 
 ## Send the form after an e-signature
 

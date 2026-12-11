@@ -37,6 +37,7 @@ If the address looks too personal to hand out, save it in your email as a contac
 - **Forwarding an email "as an attachment" works too.** If you use **Forward as attachment** in Gmail or Outlook, or your scanner sends the scan inside an email, DocJacket opens that forwarded email and reads the PDFs inside it.
 - You can attach more than one PDF, for example the contract and its disclosures. DocJacket reads them as one packet, takes the deal's details from the contract, and files every attachment on the new deal.
 - An amendment or disclosure **on its own** doesn't start a deal. Forward those to the deal instead.
+- **The subject line doesn't matter.** You don't need to put the property address, or anything else, in the subject line. Leave the subject as your email app fills it in. DocJacket takes the property address and the deal's details from the attached contract, not from the subject. The subject only labels the email, for example on the proposal and in notifications.
 
 ## What happens next
 

@@ -17,6 +17,19 @@ sign into, and no per-envelope fee from a third party. You send a document for s
 from a transaction or as a form packet built from your office's approved templates, and
 signers complete it in their browser without creating an account.
 
+See it end to end:
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxhq395p05m9m5212ajnrgpb?embed_v=2"
+    title="Send a document for e-signature, step by step"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 If your brokerage still sends some paperwork through another service, a mixed setup keeps
 working. Completed documents emailed in from **DocuSign**, **Dotloop**, **SkySlope**,
 **zipForms (Lone Wolf)**, or **CTM eContracts** are recognised as coming from that service

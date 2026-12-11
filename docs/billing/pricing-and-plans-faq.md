@@ -16,7 +16,7 @@ The price depends on your plan, and it can change, so this help center does not 
 
 Yes. The free plan lets you try DocJacket before you pay. It includes:
 
-- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now.
+- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now. Closing, archiving or deleting a deal does not free a slot. Marking one deal Cancelled returns one slot, once, for as long as that deal is not deleted or archived. Cancelling a second deal returns nothing. Upgrading to Pro removes the limit.
 - **2 team members**, you included.
 - **30 AI contract extractions in total.**
 - Unlimited intake forms, and unlimited client and agent portals.
@@ -54,7 +54,7 @@ Both are offered. You choose monthly or annual billing at checkout when you [upg
 
 ## Is there a limit on how many deals I can have?
 
-On the free plan, 3 deals in total. On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
+On the free plan, 3 deals in total, plus one more while a deal is marked Cancelled (see [the free plan answer above](#is-there-a-free-plan-and-what-does-it-include)). On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
 
 ## Who can subscribe, change seats or cancel?
 

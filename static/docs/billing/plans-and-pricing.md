@@ -29,7 +29,7 @@ All paid plans include the full DocJacket feature set:
 
 The free plan is a great way to try DocJacket before committing. It includes:
 
-- **3 deals in total**, with AI contract extraction on them
+- **3 deals in total**, with AI contract extraction on them. Marking one deal Cancelled returns one slot; see [the free plan answer in the FAQ](./pricing-and-plans-faq.md#is-there-a-free-plan-and-what-does-it-include)
 - **Up to 2 team members**
 - Unlimited intake forms and unlimited client & agent portals
 - Email automation, templates, and Playbook templates

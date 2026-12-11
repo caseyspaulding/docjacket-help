@@ -31,7 +31,9 @@ The transaction tab has two subtabs: **Files** for uploaded documents and **Form
 
 ## Downloading documents, and why there is no "merge into one PDF" {#downloading-and-merging}
 
-DocJacket can't merge a deal's documents into one PDF today. There is no button or setting that combines several files into a single file.
+DocJacket can't merge documents together into one PDF. There is no button or setting that combines or joins several documents, PDFs or files into a single file.
+
+The **Merge** button on the **Transactions** list is something else: when you tick exactly two deals, it combines two duplicate deals (files) into one. It does not combine PDFs.
 
 What you can do instead:
 

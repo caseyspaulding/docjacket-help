@@ -48,6 +48,12 @@ Your sign-in email — the address you use to log in — is shown here as well. 
 
 The bottom of the page has **Delete my account and data**. Deleting your account deletes the whole workspace, so only the owner can do it; see [Delete your account and data](./delete-your-account-and-data.md).
 
+## Dark mode and light mode
+
+DocJacket can show in a light or a dark color scheme. To switch, click your profile picture (or your initials) at the top right of any page. The menu that opens has three choices: **Light mode**, **Dark mode** and **Use system**. A check mark shows the one you're using. **Use system** follows your computer's or phone's own setting.
+
+The choice is saved to your own profile, so it only changes the screen for you, not for anyone else in your organization.
+
 ## Sign-in method
 
 The profile page also shows how you sign in. If you use an emailed magic link, you can click **Connect Google** or **Connect Microsoft** to link that account — you'll go through the provider's normal sign-in once, and from then on the **Sign in with Google** (or Microsoft) button works for you at the login page.
