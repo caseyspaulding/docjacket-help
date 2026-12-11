@@ -19,7 +19,7 @@ This page summarizes how DocJacket keeps your documents and data secure and priv
 - **Enterprise-grade hosting.** Servers are located in the **United States** on enterprise-grade cloud infrastructure.
 - **Isolated per organization.** Each organization's data is separated at the database level — your data is never mixed with another org's.
 - **Role-based access.** A team member's role controls what they can change, such as settings, billing, and the team; Viewers are read-only. By default everyone on your team can see every deal in your organization, and Owners and Admins can limit chosen roles (Transaction Coordinator, Agent, Assistant, Viewer, Broker) to only the deals those members are on. See [Understanding Roles](./understanding-roles.mdx).
-- **Automatic backups** run daily with **35-day retention** and geo-redundant storage, so data can be restored to a point in time within the past month.
+- **Automatic backups.** The database is backed up every night to a provider separate from the application server. Daily backups are kept for **30 days**, weekly backups for **90 days**, and monthly backups for **12 months**. Backups are full nightly copies, not minute-by-minute (point-in-time) recovery.
 - **Archive copies.** When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Audit Mode](../documents/audit-mode.mdx).
 - **Secure billing.** Payments are handled by a **PCI DSS Level 1** certified payment provider — DocJacket never stores full card numbers.
 - **Ongoing testing.** DocJacket performs annual penetration testing and commits to breach notification within 24 hours to affected users.
@@ -38,7 +38,7 @@ DocJacket does **not** sell your data, share it with third parties for their own
 - **Active transactions** are retained while the deal is in process.
 - **Archived transactions**, including copies of their documents, are kept for **3 years by default**, or the period set in your organization's settings. DocJacket does not delete them automatically when that period ends.
 - **If you cancel your subscription**, nothing is deleted. Your deals, documents and contacts stay in your account, and you can resubscribe whenever you're ready.
-- **If the workspace owner deletes the workspace**, it is paused for **7 days** so they can change their mind, then your account and its data are permanently deleted. See the [Privacy Policy](https://www.docjacket.com/privacy) for details.
+- **If the workspace owner deletes the workspace**, it is paused for **7 days** so they can change their mind, then your account and its data are permanently deleted. Encrypted backup copies are removed on a rolling schedule, so the data leaves our backups within **12 months**. See the [Privacy Policy](https://www.docjacket.com/privacy) for details.
 
 ## Your privacy rights
 

@@ -23,6 +23,7 @@ Nothing is erased right away:
 - Your plan's next renewal is stopped.
 - We email you a **restore link**.
 - The workspace and all its data are permanently erased **7 days** after you schedule it. A banner across the top of the app shows the date.
+- Encrypted backup copies are removed on a rolling schedule, so the data leaves our backups within **12 months**.
 
 ### Change your mind
 
