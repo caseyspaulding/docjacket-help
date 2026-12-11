@@ -60,6 +60,10 @@ jobs:
 
       - name: Check help text states no prices
         run: npm run check-price-literals
+      - name: Check the paid plan is called Pro
+        run: npm run check-plan-name
+      - name: Test the plan-name check
+        run: npm run test-plan-name
 
       - name: Check archive claims match the product
         run: npm run check-archive-claims

@@ -1,27 +1,27 @@
 ---
-sidebar_label: Upgrading to Professional
+sidebar_label: Upgrading to Pro
 sidebar_position: 4
-description: Upgrade from the DocJacket free plan to Professional — where to click in Settings > Billing, what unlocks, and how secure Stripe checkout and per-seat billing work.
+description: Upgrade from the DocJacket free plan to Pro — where to click in Settings > Billing, what unlocks, and how secure Stripe checkout and per-seat billing work.
 ---
 
-# Upgrading to the Professional Plan
+# Upgrading to the Pro Plan
 
-When you're ready for unlimited transactions and the full AI toolset, upgrade from the free plan to **Professional** — DocJacket's paid plan, billed monthly or annually. See [docjacket.com/pricing](https://www.docjacket.com/pricing) for the current price.
+When you're ready for unlimited transactions and the full AI toolset, upgrade from the free plan to **Pro** — DocJacket's paid plan, billed monthly or annually. See [docjacket.com/pricing](https://www.docjacket.com/pricing) for the current price.
 
-> **Want to sign up to pay, subscribe, or start paying for DocJacket?** That's this page — upgrading to Professional *is* how you pay for DocJacket. Go to **Settings → Billing** and click **Upgrade to Professional** (steps [below](#how-to-upgrade)).
+> **Want to sign up to pay, subscribe, or start paying for DocJacket?** That's this page — upgrading to Pro *is* how you pay for DocJacket. Go to **Settings → Billing** and click **Upgrade to Pro** (steps [below](#how-to-upgrade)).
 
 ## When to upgrade
 
 Upgrade when you're ready to:
 
-- Run **unlimited active transactions** (the free plan caps how many you can have open)
+- Run **unlimited active transactions** (the free plan allows 3 deals in total, counted over the life of your account)
 - Get higher **AI contract extraction** limits
 - Turn on **SMS messaging** and a **custom domain**
 
 ## How to upgrade
 
 1. Go to **Settings > Billing** (or click **Billing** in the sidebar).
-2. Click **Upgrade to Professional**.
+2. Click **Upgrade to Pro**.
 3. You'll be taken to our secure Stripe checkout. Choose **monthly or annual** billing, enter your payment details, and (if you have one) apply a promo code.
 4. After payment you're returned to your dashboard — your plan activates within a few seconds.
 
@@ -31,7 +31,7 @@ Upgrading never touches your transactions, documents, or settings — you keep e
 
 ## After you upgrade
 
-Your billing page will show the Professional plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
+Your billing page will show the Pro plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
 
 ## Billing details
 
