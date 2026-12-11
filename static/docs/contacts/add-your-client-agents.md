@@ -25,7 +25,7 @@ This page covers adding the agents you manage transactions for, and where each a
 ## Add many agents at once
 
 1. On the **Contacts** page, click **Import**.
-2. Choose **CSV Upload** (a file up to 5 MB) or the **Google Contacts** tab.
+2. Upload a CSV file (up to 5 MB). Coming from Google Contacts? Export them as a Google CSV first (see [Managing Contacts](./managing-contacts.mdx#importing-contacts)).
 3. In the column-mapping step, map your type column to **Contact Type** and use the value `Agent` for your agents.
 
 See [Managing Contacts](./managing-contacts.mdx) for the rest of the import flow.

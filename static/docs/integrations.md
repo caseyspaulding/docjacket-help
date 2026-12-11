@@ -17,7 +17,6 @@ DocJacket connects with the tools you already use. Set up integrations in **Sett
 - **Gmail** — Send, reply, schedule, and manage transaction email from a connected Gmail account
 - **Google Calendar** — Push closings, key dates, and optionally task due dates to Google Calendar
 - **Google Drive** — Import files from Drive, upload transaction documents, and link a transaction folder
-- **Google Contacts** — Preview and import Google contacts into DocJacket
 
 ### Microsoft 365
 - **Outlook Mail** — Send, reply, and schedule transaction email from Outlook
