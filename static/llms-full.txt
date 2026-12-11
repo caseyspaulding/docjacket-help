@@ -9733,6 +9733,7 @@ The buttons at the top of the page:
 
 - **Leave** goes back to Playbooks. Your draft is kept, and you can pick it up later.
 - **Start from…** replaces your draft with one based on another Playbook, either one of yours or a DocJacket starter.
+- **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. Pick the **State** and **Who is it for?**, then let it read them. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
 - **Start over** throws the current draft away and opens a blank one. DocJacket asks first: "Your current draft is thrown away and a blank one opens. Nothing has been created in your account yet."
 
 ## Working with the Playbook assistant
@@ -18534,6 +18535,12 @@ You can update:
 Your sign-in email — the address you use to log in — is shown here as well. You can change it yourself: click **Change** next to **Sign-in Email**. This works whether you signed up with Google, Microsoft, or a magic link. See [Changing Your Sign-In Email](./changing-your-sign-in-email.md) for the full walkthrough, including what to do if the address is already in use.
 
 The bottom of the page has **Delete my account and data**. Deleting your account deletes the whole workspace, so only the owner can do it; see [Delete your account and data](./delete-your-account-and-data.md).
+
+## Dark mode and light mode
+
+DocJacket can show in a light or a dark color scheme. To switch, click your profile picture (or your initials) at the top right of any page. The menu that opens has three choices: **Light mode**, **Dark mode** and **Use system**. A check mark shows the one you're using. **Use system** follows your computer's or phone's own setting.
+
+The choice is saved to your own profile, so it only changes the screen for you, not for anyone else in your organization.
 
 ## Sign-in method
 
