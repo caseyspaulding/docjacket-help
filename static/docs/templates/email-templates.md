@@ -34,7 +34,7 @@ The list groups templates by stage and shows each template's active/draft status
 2. Click **New Template**
 3. Enter the template name and category. Pick from the default categories (Welcome, Reminder, Request, Confirmation, Update, Notification), listed in [Email and Automation Settings](../settings/email-and-automation.md#email-settings), or add your own category in **Settings > Email**
 4. Choose the side, audience, stage, and tone if helpful
-5. Choose whether the template is internal only
+5. Choose whether the template is internal only, and whether to check **Don't add my signature** (see below)
 6. Set default recipient roles or recipient rules
 7. Write the subject line
 8. Write the email body with formatting and smart fields
@@ -46,9 +46,13 @@ Templates can be **Active** or **Draft**. A new template is saved as **Active**.
 
 The builder is split into three working areas:
 
-- **Template Settings and recipients** - Name, category, side, audience, stage, tone, internal-only status, recipients by role, and conditional recipient rules.
+- **Template Settings and recipients** - Name, category, side, audience, stage, tone, internal-only status, **Don't add my signature**, recipients by role, and conditional recipient rules.
 - **Content editor** - AI Email Generator, subject, rich body editor, HTML mode, conditional snippets, and the Edit/Preview tabs.
 - **Smart fields and attachments** - Quick smart-field buttons, the full smart-field picker, and auto-attach document categories.
+
+## Leaving your signature off a template {#dont-add-signature}
+
+In **Template Settings**, check **Don't add my signature** when the template already ends with its own signature. Emails sent from that template, including task emails and scheduled emails, go out without your saved signature. In the composer, choosing the template sets the **Signature** menu to **No signature**, and you can still pick a signature there for a single email. For the other ways to leave a signature off, see [Email Signatures](email-signatures.md#no-signature).
 
 ## Images and links
 
@@ -127,15 +131,29 @@ A template's To roles also count when you save a scheduled email: if the templat
 
 ## Auto-attach documents
 
-Use **Auto-Attach Documents** when a template should always include files from specific document categories.
+The **Auto-Attach Documents** card in the template editor has three ways to add attachments. A template can use any mix of them:
 
-For example:
+- **By category** - Documents on the deal in the document categories you tick. A disclosure email can auto-attach disclosure documents, an inspection email the inspection documents, a closing package email the closing documents.
+- **By document type** - A specific kind of document the reader detected on the deal, such as the Purchase Agreement, instead of a manual category.
+- **From your file library** - Files you stored once for the whole organization, such as a recommended vendor list or a welcome packet.
 
-- A disclosure email can auto-attach disclosure documents
-- An inspection email can auto-attach inspection documents
-- A closing package email can auto-attach closing documents
+DocJacket attaches matching documents from the transaction when you apply the template in a deal's email composer (you can remove any before sending) and when a task automation sends it.
 
-DocJacket attaches matching documents from the transaction when the email is sent.
+### Attach a File Library file
+
+A File Library file is not tied to a deal. The same file goes out every time the template is used.
+
+1. An owner or admin adds the file in **Settings > Emails & Alerts > File Library**: choose the file, optionally give it a display name and description, and click **Upload**. Files can be PDF, Word, Excel, CSV, text or images, up to 10 MB.
+2. Open the template in **Templates > Email Templates**.
+3. In the **Auto-Attach Documents** card, under **From your file library**, tick the file.
+4. Save the template.
+
+If the card says **No files yet**, nothing has been uploaded to the File Library. You can also attach a library file to a single email from the composer's Attach menu.
+
+Two limits to know:
+
+- **Task reminder emails don't include File Library files.**
+- **Who sees File Library in Settings.** The **File Library** page (under **Emails & Alerts**) shows in the Settings menu for owners and admins. Other team members see it only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**. Only an owner or admin can upload, edit or remove files. Anyone editing a template can tick the library's files in the template editor.
 
 ## Preview and testing
 

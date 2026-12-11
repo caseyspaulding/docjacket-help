@@ -1,7 +1,7 @@
 ---
 sidebar_label: Email Signatures
 sidebar_position: 6
-description: Create branded DocJacket email signatures and apply them automatically when you send transaction and task emails to clients and agents.
+description: Create branded DocJacket email signatures, use a different signature for each agent you work for, and leave the signature off a message.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/templates/email-signatures -->
@@ -104,6 +104,31 @@ For example:
 - Email template: inspection reminder body
 - Email signature: your name, brokerage, phone, website, and disclaimer
 
+## Use a different signature for each agent you work for {#signature-for-each-agent}
+
+If you coordinate deals for several agents and each one should see their own name and details at the bottom of your emails, make one signature per agent and link each signature to its agent. Emails on that agent's deals then pick up the right signature without you choosing it each time.
+
+1. Go to **Templates > Email Signatures**
+2. Open the signature for that agent (or click **New Signature** and build it)
+3. In **Use automatically on deals for this agent**, search for the agent's contact and select it. The agent appears as a chip; use the remove button on its chip to unlink it
+4. Click **Save**
+
+On a deal where one of those contacts is the agent, new emails use this signature, unless the deal has its own signature selected or a Playbook sets a default. See the order below.
+
+## Name the deal's agent in one signature {#deal-agent-fields}
+
+If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal.
+
+1. Go to **Templates > Email Signatures**
+2. Open the signature, or click **New Signature**
+3. In **Signature Content**, type the words around the agent, such as `Transaction Coordinator for`, and leave the cursor after them
+4. Click **Insert smart field**. The menu has two headings, **You** and **The deal's agent**. Under **The deal's agent**, choose **Name**, **First name**, **Email**, **Phone**, or **Brokerage**
+5. Click **Save**
+
+When an email goes out on a deal, the field is replaced with that deal's agent. On an email with no deal agent, the whole line that holds an agent field is left out, so the signature never ends with "Transaction Coordinator for" and nothing after it.
+
+The fields under **You** (name, title, company, phone, email, website) still fill in your own details. Use the per-agent signatures above when an agent needs a different layout, logo, or disclaimer, not just a different name.
+
 ## Which signature a deal uses
 
 Signatures can be set per deal. DocJacket picks the signature for a new email in this order:
@@ -114,6 +139,12 @@ Signatures can be set per deal. DocJacket picks the signature for a new email in
 4. **Your normal default signature.** Choose **Use normal default** in the same menu to go back to this.
 
 You can always change or clear the signature on a single message in the composer.
+
+## Leaving the signature off {#no-signature}
+
+- **One message:** in the deal's **Messages** tab, open the composer **Signature** menu and, under **This email**, choose **No signature**.
+- **Every new email on one deal:** that same menu has **New emails on this transaction**, but it only chooses *which* signature the deal uses or returns to **Use normal default**. It cannot turn signatures off for the deal.
+- **One email template:** open the template in **Templates > Email Templates**, and in **Template Settings** check **Don't add my signature**, then save. Use it when the template already ends with its own signature. When you choose that template in the composer, the **Signature** menu starts on **No signature**; you can still pick a signature from that menu for that one email. Task emails and scheduled emails that use the template are sent without a signature too.
 
 ## Tips
 

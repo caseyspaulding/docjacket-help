@@ -33,6 +33,35 @@ Tasks that came from a Playbook are usually **linked to a key date** - "Option F
 - **Unlink a task's due date from a key date** by **clearing** the date: a cleared date stays cleared, and DocJacket will not re-date the task when key dates shift. Set a date again whenever you're ready.
 - A task with no due date is fine - it simply isn't planned yet.
 
+## The Sent circles: C, A, L, T {#sent-circles}
+
+On a deal's **Tasks** tab, the **Sent** column at the right of the task table shows four small circles: **C**, **A**, **L** and **T**. They record whether the information in that task went to the:
+
+- **C** — Client
+- **A** — Agent
+- **L** — Lender
+- **T** — Title
+
+A gray circle means not sent. A green circle means sent. Hover over a circle to see, for example, "Client: sent Dec 8" or "Client: not sent".
+
+Click a circle to mark that person as sent; it turns green and records today's date. Click it again to clear it. You keep this record by hand: clicking a circle does not send anyone an email or message. The circles are disabled when your seat can only view the deal.
+
+On the main **Tasks** page the same record is a **Sent 0/4** button on each task. Click it to open a **Sent to** list and tick or untick **Client**, **Agent**, **Lender** and **Title**.
+
+These circles are not the Documents panel's icons. They live on tasks.
+
+## What the little icons on the Tasks tab mean {#task-row-icons}
+
+The little icons on a deal's **Tasks** tab, from the top of a section to the end of each task row:
+
+- **Save icon (floppy disk)** at the top right of a Playbook section: **Save as a new Playbook**. It saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
+- **Trash can** next to it: **Remove this Playbook from the transaction**. A confirmation lists what happens: the section's tasks are deleted from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later. The hand-added **Other tasks** section has no trash can.
+- **C, A, L, T circles** in the **Sent** column: your record of whether the task went to the Client, Agent, Lender or Title. See [The Sent circles](#sent-circles).
+- **Eye**: **Show on client portal**. An eye with a slash through it means the task is hidden from the portal. Click it to turn **Show on Portal** on and, if you want, choose which portal contacts see it. See [Portal Visibility](#portal-visibility).
+- **Document with a small eye**: **Show on Transaction Summaries**. Blue means the task appears on the deal's Transaction Summaries; gray means it is left out. See [Report Visibility](#report-visibility).
+
+Hover over any of these icons to see its name.
+
 ## Portal Visibility
 
 Use **Portal Visibility** when a task should be visible to transaction parties in the portal.

@@ -58,6 +58,28 @@ You can send the portal link by:
 - **Copy and paste** — Copy the link URL and share it however you prefer (email, text, etc.)
 - **Transaction Contacts tab** — Use each contact card to create, copy, regenerate, or revoke that contact's portal link
 
+### Send the portal as an email instead of a link
+
+A portal is always shared as a link. DocJacket does not put the portal's pages inside an email. If you want to email a client their deal status instead of a portal link, or send the portal as a PDF, use one of these.
+
+**Email the deal status from the Reports tab**
+
+1. Open the transaction and go to the **Reports** tab
+2. Pick the sections you want, then click **Send to Client**
+3. Choose the contacts, or type email addresses, and send
+
+The email carries a Transaction Summary with a **Download** button for the PDF. The PDF is not attached to the email, and the download link expires after 7 days. To send the same summary every day or every week, use **Schedule Delivery** on the same tab. See [Transaction Reports](/docs/reports/transaction-reports#send-to-clients).
+
+**Attach the portal PDF to an email**
+
+To send an actual PDF file that stays attached to the email:
+
+1. Download the PDF. For the portal's branded one-page PDF, open the **Portal** tab, click the link you want, click **Open Portal** next to the link's URL, then click the download icon (**Download PDF one-pager**) in the portal's header. For the full Transaction Summary, use **Reports > Generate PDF** instead
+2. Open the deal's email composer, click **Attach**, and choose **Upload from computer**
+3. Pick the downloaded PDF and send the email
+
+The attached file is also saved to the deal's Documents.
+
 ### Portal link emails come from your own mailbox
 
 A portal link email you send always goes out from **your own connected Gmail or Outlook**, never from a `@docjacket.com` address and never from a teammate's mailbox. This is true for every organization, whatever the **Only send transaction email from a connected mailbox** setting says. If the deal is pinned to your mailbox, that mailbox sends; otherwise your default mailbox does. If the deal is pinned to a teammate's mailbox, your own mailbox sends.

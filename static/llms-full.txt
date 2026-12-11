@@ -442,7 +442,7 @@ This page summarizes how DocJacket keeps your documents and data secure and priv
 - **Isolated per organization.** Each organization's data is separated at the database level — your data is never mixed with another org's.
 - **Role-based access.** A team member's role controls what they can change, such as settings, billing, and the team; Viewers are read-only. By default everyone on your team can see every deal in your organization, and Owners and Admins can limit chosen roles (Transaction Coordinator, Agent, Assistant, Viewer, Broker) to only the deals those members are on. See [Understanding Roles](./understanding-roles.mdx).
 - **Automatic backups** run daily with **35-day retention** and geo-redundant storage, so data can be restored to a point in time within the past month.
-- **Immutable archive storage.** **Archived deals** are stored on immutable, non-erasable **WORM-compliant storage** (per California Code of Regulations § 2729), so records can't be altered or deleted after archiving. See [Audit Mode](../documents/audit-mode.mdx).
+- **Archive copies.** When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Audit Mode](../documents/audit-mode.mdx).
 - **Secure billing.** Payments are handled by a **PCI DSS Level 1** certified payment provider — DocJacket never stores full card numbers.
 - **Ongoing testing.** DocJacket performs annual penetration testing and commits to breach notification within 24 hours to affected users.
 
@@ -458,7 +458,7 @@ DocJacket does **not** sell your data, share it with third parties for their own
 ## Data retention
 
 - **Active transactions** are retained while the deal is in process.
-- **Closed transactions** are retained for **7 years**, per real estate record-keeping regulations.
+- **Archived transactions**, including copies of their documents, are kept for **3 years by default**, or the period set in your organization's settings. DocJacket does not delete them automatically when that period ends.
 - **If you cancel your subscription**, nothing is deleted. Your deals, documents and contacts stay in your account, and you can resubscribe whenever you're ready.
 - **If the workspace owner deletes the workspace**, it is paused for **7 days** so they can change their mind, then your account and its data are permanently deleted. See the [Privacy Policy](https://www.docjacket.com/privacy) for details.
 
@@ -596,9 +596,9 @@ In the United States, on enterprise-grade cloud infrastructure. Data is encrypte
 
 Yes. Backups run daily with 35-day retention and geo-redundant storage, so data can be restored to a point in time within the past month.
 
-### What is WORM storage?
+### Are archived deals protected?
 
-Write Once, Read Many. Archived deals are kept on immutable storage that can't be altered or deleted after archiving, which meets rules such as California Code of Regulations section 2729. See [Security & Privacy](./security-and-privacy.md) and [Archiving a Transaction](../transactions/archiving-a-transaction.mdx).
+When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Security & Privacy](./security-and-privacy.md) and [Archiving a Transaction](../transactions/archiving-a-transaction.mdx).
 
 ### Who can see my data?
 
@@ -636,7 +636,7 @@ Within the scope that their supervising broker and state real estate law allow. 
 
 ### How long are records kept?
 
-Closed transactions are kept for 7 years, per real estate record-keeping regulations. See [Security & Privacy](./security-and-privacy.md#data-retention).
+Archived transactions are kept for 3 years by default, or the period set in your organization's settings. DocJacket does not delete them automatically when that period ends. See [Security & Privacy](./security-and-privacy.md#data-retention).
 
 ### Does DocJacket help with broker review and compliance?
 
@@ -2773,7 +2773,7 @@ Cancelling and archiving are not alternatives; most coordinators use both. Cance
 See [Cancelling or Closing a Transaction](./canceling-a-transaction.mdx) for how terminal statuses work, and [Restoring or Deleting an Archived Transaction](./restoring-an-archived-transaction.mdx) for the way back.
 
 :::tip Archiving is not the same as your compliance archive
-If your office has archival turned on, **closing** a deal also writes an immutable, retention-protected copy for compliance — see [Security & Privacy](../getting-started/security-and-privacy.md). That's a separate mechanism from the **Archive** button here, which is about tidying your working list.
+If your office has archival turned on, **closing** a deal also writes a hash-verified copy kept for your organization's retention period — see [Security & Privacy](../getting-started/security-and-privacy.md). That's a separate mechanism from the **Archive** button here, which is about tidying your working list.
 :::
 
 ## Finding archived deals later
@@ -2866,9 +2866,9 @@ Deleting cancels the deal's unsent emails, reminders and messages for good, and 
 
 ## When DocJacket refuses to delete a deal
 
-If your office has compliance archival enabled, **closing** a transaction writes an immutable, retention-protected copy of it. A deal under that protection **cannot be deleted** — the delete will not go through, by design, because the record is being held for a retention period your brokerage set.
+If your office has compliance archival enabled, **closing** a transaction writes a hash-verified copy of it, kept for your organization's retention period. A deal under that protection **cannot be deleted** — DocJacket will not delete it, by design, because the record is being held for a retention period your brokerage set.
 
-That's the system working as intended rather than an error. See [Security & Privacy](../getting-started/security-and-privacy.md) for how retention and immutable storage work, and talk to whoever administers your office if a record genuinely needs to go.
+That's the system working as intended rather than an error. See [Security & Privacy](../getting-started/security-and-privacy.md) for how retention works, and talk to whoever administers your office if a record genuinely needs to go.
 
 ## Related
 
@@ -2982,6 +2982,7 @@ If the address looks too personal to hand out, save it in your email as a contac
 - **Forwarding an email "as an attachment" works too.** If you use **Forward as attachment** in Gmail or Outlook, or your scanner sends the scan inside an email, DocJacket opens that forwarded email and reads the PDFs inside it.
 - You can attach more than one PDF, for example the contract and its disclosures. DocJacket reads them as one packet, takes the deal's details from the contract, and files every attachment on the new deal.
 - An amendment or disclosure **on its own** doesn't start a deal. Forward those to the deal instead.
+- **The subject line doesn't matter.** You don't need to put the property address, or anything else, in the subject line. Leave the subject as your email app fills it in. DocJacket takes the property address and the deal's details from the attached contract, not from the subject. The subject only labels the email, for example on the proposal and in notifications.
 
 ## What happens next
 
@@ -3092,6 +3093,20 @@ From a transaction's **Documents** tab, you can:
 - **Send for e-signature** — Use the **Forms & signatures** subtab for office-approved form packets and packet tracking, or send a single uploaded document for signature from its row actions.
 
 The transaction tab has two subtabs: **Files** for uploaded documents and **Forms & signatures** for e-sign packet workflows.
+
+## Downloading documents, and why there is no "merge into one PDF" {#downloading-and-merging}
+
+DocJacket can't merge documents together into one PDF. There is no button or setting that combines or joins several documents, PDFs or files into a single file.
+
+The **Merge** button on the **Transactions** list is something else: when you tick exactly two deals, it combines two duplicate deals (files) into one. It does not combine PDFs.
+
+What you can do instead:
+
+- **One document:** download it from its row on the **Documents** tab.
+- **Several documents:** tick them in the **Files** list. A bar shows how many are selected, with **Download All**. It opens each file in its own browser tab; it does not make one combined file. Your browser may block some of the tabs; if it does, allow pop-ups for DocJacket.
+- **A labeled bundle:** **Send to compliance**, then **Download or email a bundle**, then **Download ZIP**, gives you one ZIP with the deal's documents as separate files, labeled for that system's checklist. See [Send to Compliance](./send-to-compliance.mdx#bundle).
+
+If you need a single combined PDF, for example to send one file to a lender, combine the downloaded files with a PDF tool on your computer first, then upload the result back to the deal if you want to keep it there.
 
 ## In this section
 
@@ -3399,6 +3414,18 @@ Two more tracking tools sit on the same row and header:
 - A revision counter (shown as `#` and a number, with minus and plus buttons) for documents that get amended, such as an addendum or counter offer. Use the minus button at #1 to stop tracking revisions.
 - A copy button in the checklist header that copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
 
+## Assign a missing document to an agent {#assign-missing-document}
+
+A Documents Needed row can't be assigned to a person. It has a due date and a side, but no assignee, and agents don't see Documents Needed on their portal. To get a missing document from an agent on their file and keep track of it:
+
+1. **Ask for it.** Email the agent from the deal's **Email** tab, or click the copy button in the checklist header and paste the "still waiting on" list into your email.
+2. **Record the request.** On the missing document's row, click **+ sent** and pick the date. **Request from party** then shows **Last requested** with that date. Use the row's **Internal note** to record who you asked, for example "Asked Frances 12/8".
+3. **Put it on the agent's to-do list (optional).** On the deal's **Tasks** tab, add a task such as "Send the MLS Detail Sheet", open it, and choose the agent in **Assigned to**. The task appears on the agent's own portal link marked **For you**, and they can mark it done. See [Assign a task to a buyer, seller or agent](../tasks/assign-tasks-to-parties.md).
+4. **Let the agent send the file.** The agent portal has no upload button. The agent's portal shows **Email documents to this deal** with the deal's DocDrop address; attachments emailed there are filed on the deal. See [DocDrop](./docdrop.mdx).
+5. **Check it off.** When the file arrives, upload it into the row, link it with **Change...**, or click **Mark received**.
+
+The task and the Documents Needed row aren't linked: completing the task doesn't mark the document received, and receiving the document doesn't complete the task.
+
 ## When a received document is wrong
 
 A document can arrive with missing signatures, a wrong address, or the wrong version. To record the problem and ask for a corrected copy:
@@ -3622,6 +3649,19 @@ If a deal's DocDrop address has leaked or is getting junk mail, replace it:
 Signature Requests let you send transaction documents for e-signature directly from DocJacket. This is how you send a document for electronic signature (esignature / esign) — request a signature, and the sent request stays tied to the transaction, so your team can track who has signed and which signed PDF came back.
 
 This page covers sending an existing uploaded document. To send reusable office-approved forms, use the transaction **Forms & signatures** subtab and see [Form Packets](./esignature-form-packets.md).
+
+Watch it first, then follow the steps below:
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxhq395p05m9m5212ajnrgpb?embed_v=2"
+    title="Send a document for e-signature, step by step"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Sending a document for signature
 
@@ -3897,6 +3937,19 @@ No. E-signature is built into DocJacket — there is no separate service to buy,
 sign into, and no per-envelope fee from a third party. You send a document for signature
 from a transaction or as a form packet built from your office's approved templates, and
 signers complete it in their browser without creating an account.
+
+See it end to end:
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxhq395p05m9m5212ajnrgpb?embed_v=2"
+    title="Send a document for e-signature, step by step"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 If your brokerage still sends some paperwork through another service, a mixed setup keeps
 working. Completed documents emailed in from **DocuSign**, **Dotloop**, **SkySlope**,
@@ -4763,7 +4816,7 @@ When you generate a closing timeline from a Playbook template, each key date rul
 - "Appraisal deadline: 21 days after anchor"
 - "Closing: 30 days after anchor"
 
-The **anchor date** is usually the date the contract became binding. Which name that date goes by depends on your state — see [Which date your deadlines count from](#which-date-your-deadlines-count-from) below. It can also be any other date your rules reference, such as a listing date or a lease commencement date.
+The **anchor date** is usually the date the contract became binding. Which name that date goes by depends on your state — see [Which date your deadlines count from](#which-date-your-deadlines-count-from) below. It can also be another of the dates in the **Anchor Date** dropdown, such as Listing Date, Closing Date or Possession Date. That dropdown is a fixed list: a date that isn't in it, such as a lease commencement date, can't be an anchor. To make a task follow a date like that, see [Follow a date that isn't an anchor](#follow-a-date-that-isnt-an-anchor).
 
 ## Setting the anchor date
 
@@ -4836,6 +4889,21 @@ Two things to know about renaming:
 - It applies to **new** deals. A deal that's already open keeps the name it had when it was created — rename the key date on that deal directly if you need to change a live one.
 - The **Anchor Date** dropdown inside a date rule is a fixed list and can't be renamed. If none of its wording matches your contract, pick whichever of the three binding-date anchors above your state uses — Effective, Acceptance or Binding Agreement. They point at the same moment; Contract Date does not.
 
+## Follow a date that isn't an anchor
+
+A key date's rule can only count from the dates in the **Anchor Date** dropdown. A task is more flexible: it can be due a set number of days before or after any key date in your Playbook, including one you added yourself, such as a lease commencement date.
+
+To make one date follow another with a task:
+
+1. Go to **Templates → Playbooks** and open the Playbook.
+2. Click **Add Task** and name the task.
+3. Under **When it's due**, set **Due date is based on** to the key date the task should follow.
+4. Set **Days**, and choose **Before / after**.
+5. Leave **Lives under**, under **Task Details**, on **No key date**, unless you want checking off this task to count toward completing a key date. See ["Lives under" and "Due date is based on" are separate settings](../templates/timeline-templates.md#lives-under-and-due-date-is-based-on-are-separate-settings).
+6. Click **Add task**.
+
+A key date on a deal also has an optional **Time** and **Location**. Open the key date on the deal to set them. The time shows on the deadline list and in reminders. The location defaults to the property address.
+
 ## Why this matters
 
 The anchor date system means you don't have to manually calculate dozens of deadlines. Set the important transaction dates once, and dependent key dates can flow from there. When a closing date gets pushed back or a contract date changes, review the closing timeline and related tasks so the workflow stays aligned.
@@ -4847,9 +4915,10 @@ If the date change affects dependent work, DocJacket may show a cascade preview 
 | Scenario | Typical anchor date |
 |----------|-------------------|
 | Standard residential purchase | Whichever of the three binding-date anchors your state's contract uses — Effective, Acceptance or Binding Agreement |
-| New construction | Permit approval date or contract date |
-| Commercial lease | Lease commencement date |
-| Short sale | Bank approval date |
+| Listing | Listing Date |
+| Possession after closing | Possession Date |
+
+New construction, commercial leases and short sales often run from a date DocJacket has no anchor for, such as a permit approval, a lease commencement or a bank approval. Count those deadlines from the binding-date anchor your contract uses, or set the date by hand on the deal. A task can still follow such a date; see [Follow a date that isn't an anchor](#follow-a-date-that-isnt-an-anchor).
 
 ## Common questions
 
@@ -4911,23 +4980,35 @@ The Calendar page in the sidebar shows upcoming dates across your transactions �
 
 On desktop, the agenda appears beside the calendar. On mobile, it appears below the calendar.
 
-## Color-coded events
+## Color by Agent or Type {#color-by}
 
-Events are color-coded by type so you can tell them apart at a glance:
+Above the calendar, **Color by** has two buttons: **Agent** and **Type**. **Agent** is the default, and DocJacket remembers the one you choose.
 
-- **Closing** — Transaction closing dates
-- **Key Date** — Important transaction deadlines
-- **Tasks** — Due dates for open tasks
-- **Event** — Custom calendar events you added manually
+- **Agent** colors each entry by the agent on that deal, so you can tell whose deal a date belongs to. A row of agent names appears under the legend. Click an agent's name, then pick a swatch to set their color, or the crossed-out swatch for **No colour**. The colors are yours; other team members choose their own. Entries for deals with no agent, or an agent you haven't given a color, show in their type color.
+- **Type** colors entries by what they are:
+  - **Closing** — Transaction closing dates
+  - **Key Date** — Important transaction deadlines
+  - **Tasks** — Due dates for open tasks
+  - **Event** — Custom calendar events you added manually
 
-The legend at the top of the calendar shows what each color means.
+The legend at the top shows the type colors. A custom event you gave its own color keeps that color in either mode.
+
+## What an entry says {#entry-titles}
+
+A closing, key date, or task entry is titled with the name, the client's last name, and the street, joined with hyphens:
+
+`Closing Date-Smith-123 Main St`
+
+The client is the deal's main buyer or tenant on your side, or the seller or landlord when you list. If a deal has no client yet, the title is the name and street only. Hover over an entry to see the whole title and the agent when the calendar clips it.
+
+The client's last name appears in DocJacket's own calendar only. Google Calendar, the subscribed calendar feed, external invites and the client portal keep the titles without it.
 
 ## Day agenda
 
 Click any day to see the full agenda panel. From here you can:
 
 - Click an event to see its details
-- Add a new event to that day
+- Add a new event to that day with the **+** button
 - Review event time, all-day status, and location when available
 
 ## Google Calendar
@@ -5911,6 +5992,35 @@ Tasks that came from a Playbook are usually **linked to a key date** - "Option F
 - **Type your own date** and it replaces the calculated one. If the anchor key date later moves, the date rule recalculates from the new anchor.
 - **Unlink a task's due date from a key date** by **clearing** the date: a cleared date stays cleared, and DocJacket will not re-date the task when key dates shift. Set a date again whenever you're ready.
 - A task with no due date is fine - it simply isn't planned yet.
+
+## The Sent circles: C, A, L, T {#sent-circles}
+
+On a deal's **Tasks** tab, the **Sent** column at the right of the task table shows four small circles: **C**, **A**, **L** and **T**. They record whether the information in that task went to the:
+
+- **C** — Client
+- **A** — Agent
+- **L** — Lender
+- **T** — Title
+
+A gray circle means not sent. A green circle means sent. Hover over a circle to see, for example, "Client: sent Dec 8" or "Client: not sent".
+
+Click a circle to mark that person as sent; it turns green and records today's date. Click it again to clear it. You keep this record by hand: clicking a circle does not send anyone an email or message. The circles are disabled when your seat can only view the deal.
+
+On the main **Tasks** page the same record is a **Sent 0/4** button on each task. Click it to open a **Sent to** list and tick or untick **Client**, **Agent**, **Lender** and **Title**.
+
+These circles are not the Documents panel's icons. They live on tasks.
+
+## What the little icons on the Tasks tab mean {#task-row-icons}
+
+The little icons on a deal's **Tasks** tab, from the top of a section to the end of each task row:
+
+- **Save icon (floppy disk)** at the top right of a Playbook section: **Save as a new Playbook**. It saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
+- **Trash can** next to it: **Remove this Playbook from the transaction**. A confirmation lists what happens: the section's tasks are deleted from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later. The hand-added **Other tasks** section has no trash can.
+- **C, A, L, T circles** in the **Sent** column: your record of whether the task went to the Client, Agent, Lender or Title. See [The Sent circles](#sent-circles).
+- **Eye**: **Show on client portal**. An eye with a slash through it means the task is hidden from the portal. Click it to turn **Show on Portal** on and, if you want, choose which portal contacts see it. See [Portal Visibility](#portal-visibility).
+- **Document with a small eye**: **Show on Transaction Summaries**. Blue means the task appears on the deal's Transaction Summaries; gray means it is left out. See [Report Visibility](#report-visibility).
+
+Hover over any of these icons to see its name.
 
 ## Portal Visibility
 
@@ -7402,6 +7512,8 @@ What each list offers:
 - **Lives under** lists only this Playbook's own key dates.
 - **Due date is based on** lists this Playbook's key dates, the deal's own dates (the ones with a calendar icon, such as **Closing Date** and **Effective Date**), your date custom fields, and, under **When another task is done**, the Playbook's other tasks.
 
+A task can be based on any key date in the Playbook, including one you added yourself that a key-date rule can't count from. See [Follow a date that isn't an anchor](../calendar/anchor-dates.md#follow-a-date-that-isnt-an-anchor).
+
 Tasks added with **Paste Task List** come in with both settings on the same key date. Change **Lives under** on any of them that shouldn't complete it.
 
 On a deal, the same rule decides when a key date completes. See [Why a Key Date Won't Mark Complete](../calendar/key-date-wont-complete.md).
@@ -8107,7 +8219,7 @@ The list groups templates by stage and shows each template's active/draft status
 2. Click **New Template**
 3. Enter the template name and category. Pick from the default categories (Welcome, Reminder, Request, Confirmation, Update, Notification), listed in [Email and Automation Settings](../settings/email-and-automation.md#email-settings), or add your own category in **Settings > Email**
 4. Choose the side, audience, stage, and tone if helpful
-5. Choose whether the template is internal only
+5. Choose whether the template is internal only, and whether to check **Don't add my signature** (see below)
 6. Set default recipient roles or recipient rules
 7. Write the subject line
 8. Write the email body with formatting and smart fields
@@ -8119,9 +8231,13 @@ Templates can be **Active** or **Draft**. A new template is saved as **Active**.
 
 The builder is split into three working areas:
 
-- **Template Settings and recipients** - Name, category, side, audience, stage, tone, internal-only status, recipients by role, and conditional recipient rules.
+- **Template Settings and recipients** - Name, category, side, audience, stage, tone, internal-only status, **Don't add my signature**, recipients by role, and conditional recipient rules.
 - **Content editor** - AI Email Generator, subject, rich body editor, HTML mode, conditional snippets, and the Edit/Preview tabs.
 - **Smart fields and attachments** - Quick smart-field buttons, the full smart-field picker, and auto-attach document categories.
+
+## Leaving your signature off a template {#dont-add-signature}
+
+In **Template Settings**, check **Don't add my signature** when the template already ends with its own signature. Emails sent from that template, including task emails and scheduled emails, go out without your saved signature. In the composer, choosing the template sets the **Signature** menu to **No signature**, and you can still pick a signature there for a single email. For the other ways to leave a signature off, see [Email Signatures](email-signatures.md#no-signature).
 
 ## Images and links
 
@@ -8200,15 +8316,29 @@ A template's To roles also count when you save a scheduled email: if the templat
 
 ## Auto-attach documents
 
-Use **Auto-Attach Documents** when a template should always include files from specific document categories.
+The **Auto-Attach Documents** card in the template editor has three ways to add attachments. A template can use any mix of them:
 
-For example:
+- **By category** - Documents on the deal in the document categories you tick. A disclosure email can auto-attach disclosure documents, an inspection email the inspection documents, a closing package email the closing documents.
+- **By document type** - A specific kind of document the reader detected on the deal, such as the Purchase Agreement, instead of a manual category.
+- **From your file library** - Files you stored once for the whole organization, such as a recommended vendor list or a welcome packet.
 
-- A disclosure email can auto-attach disclosure documents
-- An inspection email can auto-attach inspection documents
-- A closing package email can auto-attach closing documents
+DocJacket attaches matching documents from the transaction when you apply the template in a deal's email composer (you can remove any before sending) and when a task automation sends it.
 
-DocJacket attaches matching documents from the transaction when the email is sent.
+### Attach a File Library file
+
+A File Library file is not tied to a deal. The same file goes out every time the template is used.
+
+1. An owner or admin adds the file in **Settings > Emails & Alerts > File Library**: choose the file, optionally give it a display name and description, and click **Upload**. Files can be PDF, Word, Excel, CSV, text or images, up to 10 MB.
+2. Open the template in **Templates > Email Templates**.
+3. In the **Auto-Attach Documents** card, under **From your file library**, tick the file.
+4. Save the template.
+
+If the card says **No files yet**, nothing has been uploaded to the File Library. You can also attach a library file to a single email from the composer's Attach menu.
+
+Two limits to know:
+
+- **Task reminder emails don't include File Library files.**
+- **Who sees File Library in Settings.** The **File Library** page (under **Emails & Alerts**) shows in the Settings menu for owners and admins. Other team members see it only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**. Only an owner or admin can upload, edit or remove files. Anyone editing a template can tick the library's files in the template editor.
 
 ## Preview and testing
 
@@ -8362,6 +8492,31 @@ For example:
 - Email template: inspection reminder body
 - Email signature: your name, brokerage, phone, website, and disclaimer
 
+## Use a different signature for each agent you work for {#signature-for-each-agent}
+
+If you coordinate deals for several agents and each one should see their own name and details at the bottom of your emails, make one signature per agent and link each signature to its agent. Emails on that agent's deals then pick up the right signature without you choosing it each time.
+
+1. Go to **Templates > Email Signatures**
+2. Open the signature for that agent (or click **New Signature** and build it)
+3. In **Use automatically on deals for this agent**, search for the agent's contact and select it. The agent appears as a chip; use the remove button on its chip to unlink it
+4. Click **Save**
+
+On a deal where one of those contacts is the agent, new emails use this signature, unless the deal has its own signature selected or a Playbook sets a default. See the order below.
+
+## Name the deal's agent in one signature {#deal-agent-fields}
+
+If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal.
+
+1. Go to **Templates > Email Signatures**
+2. Open the signature, or click **New Signature**
+3. In **Signature Content**, type the words around the agent, such as `Transaction Coordinator for`, and leave the cursor after them
+4. Click **Insert smart field**. The menu has two headings, **You** and **The deal's agent**. Under **The deal's agent**, choose **Name**, **First name**, **Email**, **Phone**, or **Brokerage**
+5. Click **Save**
+
+When an email goes out on a deal, the field is replaced with that deal's agent. On an email with no deal agent, the whole line that holds an agent field is left out, so the signature never ends with "Transaction Coordinator for" and nothing after it.
+
+The fields under **You** (name, title, company, phone, email, website) still fill in your own details. Use the per-agent signatures above when an agent needs a different layout, logo, or disclaimer, not just a different name.
+
 ## Which signature a deal uses
 
 Signatures can be set per deal. DocJacket picks the signature for a new email in this order:
@@ -8372,6 +8527,12 @@ Signatures can be set per deal. DocJacket picks the signature for a new email in
 4. **Your normal default signature.** Choose **Use normal default** in the same menu to go back to this.
 
 You can always change or clear the signature on a single message in the composer.
+
+## Leaving the signature off {#no-signature}
+
+- **One message:** in the deal's **Messages** tab, open the composer **Signature** menu and, under **This email**, choose **No signature**.
+- **Every new email on one deal:** that same menu has **New emails on this transaction**, but it only chooses *which* signature the deal uses or returns to **Use normal default**. It cannot turn signatures off for the deal.
+- **One email template:** open the template in **Templates > Email Templates**, and in **Template Settings** check **Don't add my signature**, then save. Use it when the template already ends with its own signature. When you choose that template in the composer, the **Signature** menu starts on **No signature**; you can still pick a signature from that menu for that one email. Task emails and scheduled emails that use the template are sent without a signature too.
 
 ## Tips
 
@@ -8472,6 +8633,23 @@ Use **Update Transaction** or **Additive** when the form belongs to a specific d
 :::note Purpose decides how it can be shared
 The purpose isn't just a label — it controls sharing. Only **Create Transaction** forms can have a standalone public link (and power a Front Door **Submit a File** CTA). **Update Transaction** and **Additive** forms must be sent from a specific transaction's **Forms** tab. Pick the purpose before you build the share link.
 :::
+
+## The "Your Name / Your Email" block {#your-name-your-email}
+
+Every public form starts with a **Your Name** and **Your Email** block above the questions. It records who filled in the form. There is no switch to remove it. It is hidden on one kind of form only: a **Create Transaction** intake form that already asks the person for their own name and email in its questions.
+
+The block is hidden when all of these are true:
+
+- The form's purpose is **Create Transaction** and the person opens it through a link that creates a deal.
+- On the form's **Setup** step, **Submitter is the** is set to **Buyer**, **Seller**, **Buyer's Agent** or **Listing Agent**. (The setting shows only for **Create Transaction** forms; it is on **Not set** until you change it.)
+- The form has exactly one **Required Field** text question whose **Maps to transaction field** is that person's name, and exactly one required Email (or text) question mapped to that person's email.
+- Those two questions are always shown. A question that is optional, only appears under a show-when rule, is a picker, or is routed to a different field by a mapping rule keeps the block on the form.
+
+A form used by agents on either side can ask once for "Your name" and "Your email" and send the answers to the Buyer's Agent or Listing Agent depending on the side. If those two questions are required, always shown and routed that way, the block is hidden too.
+
+When the block is hidden, DocJacket takes the submitter's name and email from those two answers.
+
+The block always shows on every other form, including **Update Transaction**, **Additive** and **Contact onboarding** forms, and on any **Create Transaction** form that doesn't meet the list above. To remove it from a deal-intake form, set **Submitter is the**, then add the required name and email questions and map them as described.
 
 ## Field types
 
@@ -8762,9 +8940,9 @@ Each submission updates the contact card if the person already exists, or create
 
 ## Choose where each answer is saved
 
-In a question's settings, **Saves to contact field** controls where that answer goes on the contact's card. Leave it on **None** and the answer stays on the submission only.
+In a question's settings, **Saves to contact field** controls where that answer goes on the contact's card. The list has three groups: **Contact card** (the built-in fields below), **Your contact fields** (your organization's own contact fields), and **Create** (**New contact field…**).
 
-The contact fields you can choose:
+The built-in **Contact card** fields:
 
 - **Phone**
 - **Email**
@@ -8781,6 +8959,19 @@ A few rules:
 - A **multi-select** (checkbox list) question can only save to **Notes**.
 - Address, contact picker, participant, file upload, checkbox-style and signature questions cannot be saved to the card. Use text, text area, number, email, phone, dropdown, radio, date or currency questions for anything that should land on the card.
 - Phone answers are checked on the public form. An invalid phone number is not saved to the contact card.
+
+## Extra questions that aren't on the contact card {#extra-fields}
+
+If your intake or onboarding form asks for things the contact card has no built-in field for, such as a service area, a preferred title company or a birthday, give each of those questions a home on the card. Otherwise the answer isn't kept on the card.
+
+- **Save it to your own contact field.** In the question's **Saves to contact field**, pick the field under **Your contact fields**. To make one on the spot, choose **New contact field…**, check the **Field name** and **Type**, and click **Save**. The new field is created for your whole organization and the question is linked to it. Creating a field needs permission to change organization settings; an owner or admin can also add contact fields in **Settings > Custom Fields > Contact Fields**.
+- **Or add it to Notes.** Choose **Notes** and the answer is added to the contact's notes on its own line. It never replaces what is already there.
+
+Answers saved to your own contact fields show in the **Custom Fields** card on the contact's page. A question can fill one of your contact fields only when the types fit: a text, email or phone question fills a text, long text, email, phone or link field; a number or currency question fills a number or currency field; a date question fills a date field; a dropdown or radio question fills a dropdown field. Other question types don't list **Your contact fields**. If the contact field a question saves to is later turned off or deleted, its answers go to the contact's notes instead.
+
+### What happens to an answer left on None
+
+With **None**, DocJacket tries to match the answer to a built-in field by the question's label or type (a question labeled "Phone" still fills Phone). An answer that matches nothing is not saved to the contact card. A submission waiting for your review in the **Inbox** shows every answer, but once the answers are saved to the card, DocJacket has no screen where you can read an unmatched answer again. Map every question you want to keep.
 
 ## Send the form after an e-signature
 
@@ -9608,6 +9799,7 @@ The buttons at the top of the page:
 
 - **Leave** goes back to Playbooks. Your draft is kept, and you can pick it up later.
 - **Start from…** replaces your draft with one based on another Playbook, either one of yours or a DocJacket starter.
+- **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. Pick the **State** and **Who is it for?**, then let it read them. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
 - **Start over** throws the current draft away and opens a blank one. DocJacket asks first: "Your current draft is thrown away and a blank one opens. Nothing has been created in your account yet."
 
 ## Working with the Playbook assistant
@@ -17335,6 +17527,28 @@ You can send the portal link by:
 - **Copy and paste** — Copy the link URL and share it however you prefer (email, text, etc.)
 - **Transaction Contacts tab** — Use each contact card to create, copy, regenerate, or revoke that contact's portal link
 
+### Send the portal as an email instead of a link
+
+A portal is always shared as a link. DocJacket does not put the portal's pages inside an email. If you want to email a client their deal status instead of a portal link, or send the portal as a PDF, use one of these.
+
+**Email the deal status from the Reports tab**
+
+1. Open the transaction and go to the **Reports** tab
+2. Pick the sections you want, then click **Send to Client**
+3. Choose the contacts, or type email addresses, and send
+
+The email carries a Transaction Summary with a **Download** button for the PDF. The PDF is not attached to the email, and the download link expires after 7 days. To send the same summary every day or every week, use **Schedule Delivery** on the same tab. See [Transaction Reports](/docs/reports/transaction-reports#send-to-clients).
+
+**Attach the portal PDF to an email**
+
+To send an actual PDF file that stays attached to the email:
+
+1. Download the PDF. For the portal's branded one-page PDF, open the **Portal** tab, click the link you want, click **Open Portal** next to the link's URL, then click the download icon (**Download PDF one-pager**) in the portal's header. For the full Transaction Summary, use **Reports > Generate PDF** instead
+2. Open the deal's email composer, click **Attach**, and choose **Upload from computer**
+3. Pick the downloaded PDF and send the email
+
+The attached file is also saved to the deal's Documents.
+
 ### Portal link emails come from your own mailbox
 
 A portal link email you send always goes out from **your own connected Gmail or Outlook**, never from a `@docjacket.com` address and never from a teammate's mailbox. This is true for every organization, whatever the **Only send transaction email from a connected mailbox** setting says. If the deal is pinned to your mailbox, that mailbox sends; otherwise your default mailbox does. If the deal is pinned to a teammate's mailbox, your own mailbox sends.
@@ -17980,6 +18194,8 @@ Click **Send to Client** to send a Transaction Summary with the selected report 
 
 If Gmail or Outlook is connected, the report email sends from your connected mailbox. Otherwise, DocJacket sends it and BCCs you.
 
+To send a client their deal status by email instead of a portal link, use **Send to Client**. The email has a **Download** button for the Transaction Summary PDF, and that link expires after 7 days. The PDF is not attached to the email. To send the file itself, click **Generate PDF**, then attach it in the deal's email composer with **Attach > Upload from computer**. For portal links, see [Sharing Portal Links](/docs/client-portal/sharing-portal-links#send-the-portal-as-an-email-instead-of-a-link).
+
 ## Schedule delivery
 
 Use **Schedule Delivery** to send recurring Transaction Summaries. A schedule includes:
@@ -18329,6 +18545,14 @@ When this is on, drafts created by status-change or task-completion automation r
 
 Reminders and scheduled emails that your team manually configured still send on their configured schedule. They appear in the Review queue's **Scheduled** tab when they are upcoming, held, or need attention.
 
+## Deadline alerts
+
+**Deadline alerts** is a switch under **Settings > Organization > Advanced**. It is off by default. An owner or admin turns it on or off for the whole organization.
+
+When it is on, each deal's assigned coordinator gets a notification-bell alert (and a mobile alert) a few days before a key-date deadline and again once it is past due. These alerts are never sent by email.
+
+This is separate from your own **Deadline reminders** emails. Each person chooses those under **Settings > Notifications**, and the organization switch does not change them.
+
 ## Email subject address prefix
 
 Use **Prefix property address to email subjects** when your team wants transaction emails to start with the property address automatically.
@@ -18377,6 +18601,12 @@ You can update:
 Your sign-in email — the address you use to log in — is shown here as well. You can change it yourself: click **Change** next to **Sign-in Email**. This works whether you signed up with Google, Microsoft, or a magic link. See [Changing Your Sign-In Email](./changing-your-sign-in-email.md) for the full walkthrough, including what to do if the address is already in use.
 
 The bottom of the page has **Delete my account and data**. Deleting your account deletes the whole workspace, so only the owner can do it; see [Delete your account and data](./delete-your-account-and-data.md).
+
+## Dark mode and light mode
+
+DocJacket can show in a light or a dark color scheme. To switch, click your profile picture (or your initials) at the top right of any page. The menu that opens has three choices: **Light mode**, **Dark mode** and **Use system**. A check mark shows the one you're using. **Use system** follows your computer's or phone's own setting.
+
+The choice is saved to your own profile, so it only changes the screen for you, not for anyone else in your organization.
 
 ## Sign-in method
 
@@ -18508,33 +18738,39 @@ Changing your sign-in email changes **only how you log in**. In particular:
 
 ---
 
-# Offices
+# Brokerages & teams
 
-Offices let brokerages and teams manage location-specific configuration. Set up an office for each brokerage location, then give each office its own states, members, branding, and signing defaults. This is where you add an office, manage office members, and set per-office defaults.
+**Brokerages & teams** (the page used to be called Offices) is where you set up the brokerages and teams you work for. Each one has its own members, agents, branding, states, and signing defaults. A team sits under its brokerage, so you can run several brokerages, or a brokerage with teams, in one workspace.
 
-:::note Can't find **Offices**?
-**Offices** is in the **Advanced** group of the Settings menu. Click **Advanced** to open it; the group starts collapsed. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**.
+:::note Can't find **Brokerages & teams**?
+**Brokerages & teams** is in the **Advanced** group of the Settings menu. Click **Advanced** to open it; the group starts collapsed. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**.
 :::
 
-## Creating an office
+## Adding a brokerage or team
 
-1. Open **Offices** from the sidebar or from **Settings > Offices**
-2. Click **Add Office**
-3. Enter the office name and slug
-4. Add branding details if needed
-5. Save the office
+1. Open **Brokerages & teams** from **Settings > Advanced**
+2. Click **Add brokerage or team**
+3. Enter the **Name** and **Slug**
+4. If this is a team, pick its brokerage in **Part of brokerage**. Leave it on **None (this is a brokerage)** for a brokerage
+5. Set a **Brand Color** and **Logo URL** if you want them
+6. Click **Create**
 
-The slug is used for office-specific intake URLs, such as `/intake/{slug}`. The Offices page shows each office as a card with active/inactive status, branding status, state count, member count, and quick actions for opening, editing, managing states, activating/deactivating, or deleting the office.
+The slug is used for intake URLs, such as `/intake/{slug}`.
 
-## Office detail tabs
+**Part of brokerage** appears only for an Owner or Admin, and only once you already have another brokerage to put the team under. A brokerage that already has teams under it cannot itself be part of another brokerage.
 
-Inside an office, you can manage:
+Each brokerage or team shows as a card with its Active or Inactive status, a **Team in** line naming its brokerage when it is a team, its intake path, and its state and member counts. The icon buttons on a card open it, edit it, manage its states, deactivate or activate it, or delete it. Editing needs an Owner or Admin, or an owner can switch on **Allow team members to edit Playbooks and settings** under **Settings > Organization**.
 
-- **Members** — Users associated with that office.
-- **Branding** — Office-specific display name, logo, accent color, and broker of record.
+## Tabs inside a brokerage or team
+
+Click a card to open it. Its tabs are:
+
+- **Members** — Workspace users who have access to this brokerage or team.
+- **Branding** — Display name, logo, accent color, and broker of record.
 - **Defaults & compliance** — Signer defaults, reminder settings, broker-approval behavior, and compliance activity.
+- **Agents** — The agent contacts that belong to it. See [Adding an agent](#adding-an-agent).
 
-The office detail header also summarizes member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
+The header summarizes the member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
 
 ## Office forms
 
@@ -18544,15 +18780,15 @@ See [Approved Form Templates](../documents/approved-form-templates.md) for the f
 
 ## Branding and broker of record
 
-Use **Branding** to control the office identity shown in signer emails and signing flows:
+Use **Branding** to control the identity shown in signer emails and signing flows:
 
 - Display name
-- Logo URL
+- Logo
 - Accent color
 - Designated broker name
 - Designated broker license number
 
-The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the office is missing its designated broker, fix it on this tab.
+The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the brokerage or team is missing its designated broker, fix it on this tab.
 
 ## Defaults and compliance
 
@@ -18563,47 +18799,64 @@ Use **Defaults & compliance** to set:
 - Default Signature Request expiration
 - Default reminder cadence
 
-When broker approval is required, DocJacket adds the designated broker as the final signer on every Signature Request for that office. Broker name and license still live on the **Branding** tab.
+When broker approval is required, DocJacket adds the designated broker as the final signer on every Signature Request for that brokerage or team. Broker name and license still live on the **Branding** tab.
 
 ## Members
 
-Use **Members** to add existing team members to the office, assign their office role, activate or deactivate their access, or remove them from the office.
+Use **Members** to give an existing workspace user access to this brokerage or team, set their role, activate or deactivate their access, or remove them.
 
-Available office roles are:
+Available roles are:
 
 - **OfficeAdmin**
 - **Coordinator**
 - **Viewer**
+- **Leader** — Can view this brokerage's or team's deals, read-only. A brokerage leader also sees its teams' deals.
 
 ### Adding a member: "No matching team members" or "not found"
 
-Only people who are already on your team can be added to an office. **Add member** does not create a person and does not send an invitation. If the person you want isn't on your team yet, invite them first (see [User Management](./user-management.mdx)), then come back to the office.
+Only people who are already on your team can be added. **Add member** does not create a person and does not send an invitation. If the person you want isn't on your team yet, invite them first (see [User Management](./user-management.mdx)), then come back.
 
-To add someone to an office:
+To add someone:
 
-1. Open the office and go to the **Members** tab.
+1. Open the brokerage or team and go to the **Members** tab.
 2. Click **Add member**. A drawer opens.
 3. In **Team member**, start typing a name or email. The search starts after two characters.
-4. Click the person, choose their office role, and click **Add to office**.
+4. Click the person, choose their **Role**, and click **Add to brokerage** (or **Add to team**).
 
 If the search says **No matching team members**, check these:
 
 - **They haven't accepted their invitation.** The search lists only active team members. Someone whose invitation is still pending does not appear until they accept it.
-- **They are already in this office.** People already on the office's **Members** tab are hidden from the search.
+- **They are already in this brokerage or team.** People already on the **Members** tab are hidden from the search.
 - **The spelling.** The search matches part of the name or the email address, so try the email.
 
 If there is no **Add member** button, the **Members** tab shows a note that adding, changing or removing members needs a workspace Owner or Admin. Ask one of them to add the person.
 
-If a page says **Office not found or you don't have access**, the office link isn't one of your organization's offices, or you don't have access to it. Go back to **Offices** and open it from the list.
+If a page says **Brokerage or team not found, or you don't have access**, the link isn't one of your organization's brokerages or teams, or you don't have access to it. Click **Back to Brokerages & teams** and open it from the list.
+
+## Adding an agent {#adding-an-agent}
+
+**Add member** and **Add agent** are different. A member is a person who logs in to your workspace. An agent is an agent contact (someone you do deals with) that you place in a brokerage or team, so their new deals match it.
+
+To add an agent:
+
+1. Open the brokerage or team and go to the **Agents** tab.
+2. Click **Add agent**. A drawer opens.
+3. Start typing in **Agent contact**. It searches your contacts by name or email.
+4. Click the contact. If the agent is already in another brokerage or team, a **Moves from** note naming it appears, because an agent belongs to one brokerage or team.
+5. Click **Add**.
+
+To take an agent out, open the menu at the end of their row and choose **Remove**.
+
+The **Agents** tab is for Owners and Admins. It appears only when your workspace has two or more active brokerages or teams, or when this one already has agents. A workspace with a single brokerage doesn't show it.
 
 ## States
 
-Use **Manage States** to select the states where an office operates and choose a primary state when applicable.
+Use the **Manage States** button on a brokerage's or team's card to select the states where it operates and choose a **Primary State**, then click **Save States**.
 
 ## Tips
 
-- Create separate offices when branding, PDF forms, or compliance defaults differ.
-- Keep office members current so requests and forms route correctly.
+- Create separate brokerages or teams when branding, PDF forms, or compliance defaults differ.
+- Keep members current so requests and forms route correctly.
 - Set the designated broker before testing form packets.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.
 
@@ -19439,6 +19692,8 @@ Go to **Settings > Notifications** to manage your personal preferences. Changes 
 
 Notification preferences affect only your user account. They do not change what other team members receive and do not turn organization automation rules on or off.
 
+The organization-wide **Deadline alerts** switch is in **Settings > Organization > Advanced**, and only an owner or admin can change it. It is separate from your own **Deadline reminders** option.
+
 ## Email notifications
 
 Use **Email Notifications** to decide whether DocJacket sends notification emails to you. When email notifications are on, you can choose which categories should email you:
@@ -19450,7 +19705,7 @@ Use **Email Notifications** to decide whether DocJacket sends notification email
 - **Inbox activity** — The "New email received" notice DocJacket sends when an email arrives in your DocJacket inbox, and requests to join your team. Untick this to stop the email-received notices without turning off anything else; the bell in the app still shows them
 - **System alerts** — Account, billing, and AI action alerts
 
-Turn off **Email Notifications** if you do not want notification emails. In-app notifications can still appear if that separate setting is enabled.
+Turn off **Email Notifications** if you do not want notification emails. Pop-up notifications are a separate setting, and the bell keeps every notification either way.
 
 ## Can I turn off text alerts when a document is approved?
 
@@ -19471,13 +19726,13 @@ When **Morning Briefing** is on, choose:
 
 Use **Send Test Briefing** to send a real briefing email to your inbox immediately. If there is no briefing data available, DocJacket may show that there was nothing to send.
 
-## In-App Notifications
+## Pop-up notifications
 
-Use **In-App Notifications** to control whether alerts appear in the bell icon panel.
+Use **Pop-up notifications** to control whether each new notification appears as a pop-up in the corner, and as a desktop notification when the DocJacket tab is in the background. Turning it off stops the pop-ups and desktop notifications only: the bell keeps every notification, and its count still goes up.
 
 ## Tips
 
-- Start with email and in-app notifications on, then turn off the categories that are noisy for your role
+- Start with email and pop-up notifications on, then turn off the categories that are noisy for your role
 - Keep the morning briefing on if you like a daily overview of overdue work and upcoming deadlines
 - Use the test briefing after changing time or timezone settings so you know what the email looks like
 
@@ -19569,7 +19824,7 @@ Manage your DocJacket subscription, view your plan details, and handle payment i
 ## In this section
 
 - [Plans & Pricing](./plans-and-pricing.md) — What's included in each plan
-- [Upgrading to Professional](./upgrading-to-professional.md) — Move from the free plan to the paid plan
+- [Upgrading to Pro](./upgrading-to-professional.md) — Move from the free plan to the paid plan
 - [Managing Your Subscription](./managing-your-subscription.md) — Upgrade, downgrade, or update payment info
 - [Referrals](../settings/referrals.md) — Share your referral link and track earned credits
 
@@ -19597,7 +19852,7 @@ All paid plans include the full DocJacket feature set:
 
 The free plan is a great way to try DocJacket before committing. It includes:
 
-- **3 deals in total**, with AI contract extraction on them
+- **3 deals in total**, with AI contract extraction on them. Marking one deal Cancelled returns one slot; see [the free plan answer in the FAQ](./pricing-and-plans-faq.md#is-there-a-free-plan-and-what-does-it-include)
 - **Up to 2 team members**
 - Unlimited intake forms and unlimited client & agent portals
 - Email automation, templates, and Playbook templates
@@ -19691,24 +19946,24 @@ For billing questions or issues, reach out to [hello@docjacket.com](mailto:hello
 
 ---
 
-# Upgrading to the Professional Plan
+# Upgrading to the Pro Plan
 
-When you're ready for unlimited transactions and the full AI toolset, upgrade from the free plan to **Professional** — DocJacket's paid plan, billed monthly or annually. See [docjacket.com/pricing](https://www.docjacket.com/pricing) for the current price.
+When you're ready for unlimited transactions and the full AI toolset, upgrade from the free plan to **Pro** — DocJacket's paid plan, billed monthly or annually. See [docjacket.com/pricing](https://www.docjacket.com/pricing) for the current price.
 
-> **Want to sign up to pay, subscribe, or start paying for DocJacket?** That's this page — upgrading to Professional *is* how you pay for DocJacket. Go to **Settings → Billing** and click **Upgrade to Professional** (steps [below](#how-to-upgrade)).
+> **Want to sign up to pay, subscribe, or start paying for DocJacket?** That's this page — upgrading to Pro *is* how you pay for DocJacket. Go to **Settings → Billing** and click **Upgrade to Pro** (steps [below](#how-to-upgrade)).
 
 ## When to upgrade
 
 Upgrade when you're ready to:
 
-- Run **unlimited active transactions** (the free plan caps how many you can have open)
+- Run **unlimited active transactions** (the free plan allows 3 deals in total, counted over the life of your account)
 - Get higher **AI contract extraction** limits
 - Turn on **SMS messaging** and a **custom domain**
 
 ## How to upgrade
 
 1. Go to **Settings > Billing** (or click **Billing** in the sidebar).
-2. Click **Upgrade to Professional**.
+2. Click **Upgrade to Pro**.
 3. You'll be taken to our secure Stripe checkout. Choose **monthly or annual** billing, enter your payment details, and (if you have one) apply a promo code.
 4. After payment you're returned to your dashboard — your plan activates within a few seconds.
 
@@ -19718,7 +19973,7 @@ Upgrading never touches your transactions, documents, or settings — you keep e
 
 ## After you upgrade
 
-Your billing page will show the Professional plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
+Your billing page will show the Pro plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
 
 ## Billing details
 
@@ -19743,7 +19998,7 @@ The price depends on your plan, and it can change, so this help center does not 
 
 Yes. The free plan lets you try DocJacket before you pay. It includes:
 
-- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now.
+- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now. Closing, archiving or deleting a deal does not free a slot. Marking one deal Cancelled returns one slot, once, for as long as that deal is not deleted or archived. Cancelling a second deal returns nothing. Upgrading to Pro removes the limit.
 - **2 team members**, you included.
 - **30 AI contract extractions in total.**
 - Unlimited intake forms, and unlimited client and agent portals.
@@ -19781,7 +20036,7 @@ Both are offered. You choose monthly or annual billing at checkout when you [upg
 
 ## Is there a limit on how many deals I can have?
 
-On the free plan, 3 deals in total. On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
+On the free plan, 3 deals in total, plus one more while a deal is marked Cancelled (see [the free plan answer above](#is-there-a-free-plan-and-what-does-it-include)). On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
 
 ## Who can subscribe, change seats or cancel?
 
