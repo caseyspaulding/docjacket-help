@@ -3012,7 +3012,6 @@ Click **Copy summary**. DocJacket copies the sheet as plain text: sale price, ea
 ### What the sheet does not do
 
 - **It is not saved.** Nothing you change on the sheet is saved to the deal. If you leave the deal or reload the page, the sheet starts again from the deal's values, so copy the summary before you leave.
-- **It can't be printed, downloaded as a PDF or saved to the deal's documents.** Copy the summary and paste it where you need it.
 - **It is an estimate.** Final figures come from the settlement statement.
 
 ---
