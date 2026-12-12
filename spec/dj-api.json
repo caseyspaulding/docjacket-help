@@ -1008,7 +1008,7 @@
           "Tasks"
         ],
         "summary": "Mark a task complete",
-        "description": "Completes the task with the same side effects as the web app: dependent tasks re-date, key dates whose tasks are all done complete, workflow rules run and `task.completed` is published. DocJacket sends or holds the emails linked to the task itself; never send them again. With only the draft scope, every email a completion triggers waits in the user's Review queue for a person (heldFor: \"person\"). With the actions scope in an organization that lets an assistant release held email, they are held for your confirmation (heldFor: \"assistant\"). The completion emails this call triggers are held, not sent, and `completionEmailsHeld` is true with the actions scope in an organization that lets a connected assistant release held email (heldFor: \"assistant\") and, whatever the organization's setting, without the actions scope when the task has linked emails (heldFor: \"person\"): `heldEmails` lists their action ids (when it is empty, they appear in `GET /api/v1/emails/held` shortly). Never send them yourself. Show each with `GET /api/v1/emails/held/{actionId}`, release it with `POST /api/v1/emails/held/{actionId}/prepare-approval` and `POST /api/v1/emails/confirm`, or discard it. An email held for a person (heldFor: \"person\") carries the hold reason `person_must_approve`: no assistant can release it, and a team member approves it in DocJacket.\n\n**Requires the `draft` scope.**",
+        "description": "Completes the task with the same side effects as the web app: dependent tasks re-date, key dates whose tasks are all done complete, workflow rules run and `task.completed` is published. DocJacket sends or holds the emails linked to the task itself; never send them again. With only the draft scope, every email a completion triggers waits in the user's Review queue for a person (heldFor: \"person\"). With the actions scope in an organization that lets an assistant release held email, they are held for your confirmation (heldFor: \"assistant\"). A task with open subtasks completes alone unless you send `completeOpenSubtasks: true`, which completes them first (deepest first) with the same email hold; the response always says how many subtasks are still open (`openSubtaskCount`) and lists the ones it completed (`completedSubtaskIds`): ask your user before sending the flag. The completion emails this call triggers are held, not sent, and `completionEmailsHeld` is true with the actions scope in an organization that lets a connected assistant release held email (heldFor: \"assistant\") and, whatever the organization's setting, without the actions scope when the task has linked emails (heldFor: \"person\"): `heldEmails` lists their action ids (when it is empty, they appear in `GET /api/v1/emails/held` shortly). Never send them yourself. Show each with `GET /api/v1/emails/held/{actionId}`, release it with `POST /api/v1/emails/held/{actionId}/prepare-approval` and `POST /api/v1/emails/confirm`, or discard it. An email held for a person (heldFor: \"person\") carries the hold reason `person_must_approve`: no assistant can release it, and a team member approves it in DocJacket.\n\n**Requires the `draft` scope.**",
         "operationId": "CompleteTask",
         "parameters": [
           {
@@ -6170,7 +6170,7 @@
           "Messaging"
         ],
         "summary": "Get one review-queue email in full, with its state",
-        "description": "One email from the organization's review queue: the same fields as the list, plus `preview` (the email exactly as it would send: `to`, `cc` and `bcc` with names, `subject`, `bodyHtml` with the signature, `bodyText`, `attachments` and any send time) and `state`: `held`, `approved`, `scheduled`, `sent`, `failed`, `discarded` or `expired`. `sent` means DocJacket handed the email to the connected mailbox or its outbox, not that it was delivered. Works on any email in the queue, held or not, so it also answers what became of an email. This call sends and changes nothing. 404 when the id is not an email in your organization.\n\n**Requires the `read` scope.**",
+        "description": "One email from the organization's review queue: the same fields as the list, plus `preview` (the email exactly as it would send: `to`, `cc` and `bcc` with names, `subject`, `bodyHtml` with the signature, `bodyText`, `attachments`, any send time, and `textMessage`: the text that goes with the email and its numbers, or null) and `state`: `held`, `approved`, `scheduled`, `sent`, `failed`, `discarded` or `expired`. `sent` means DocJacket handed the email to the connected mailbox or its outbox, not that it was delivered. Works on any email in the queue, held or not, so it also answers what became of an email. This call sends and changes nothing. 404 when the id is not an email in your organization.\n\n**Requires the `read` scope.**",
         "operationId": "GetHeldEmail",
         "parameters": [
           {
@@ -6643,6 +6643,10 @@
               "null",
               "string"
             ]
+          },
+          "completeOpenSubtasks": {
+            "type": "boolean",
+            "default": false
           }
         }
       },
@@ -6990,6 +6994,26 @@
               "null",
               "string"
             ]
+          },
+          "taskId": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "recipientUserIds": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          "isInternalOnly": {
+            "type": "boolean",
+            "default": false
           }
         }
       },
@@ -9241,7 +9265,7 @@
           "Webhooks"
         ],
         "summary": "When a held email is approved and queued to send (an undo can return it to held)",
-        "description": "Sent when: a held email is approved and queued to send. `approvedVia` is `web` (the DocJacket review queue), `mobile` (DocJacket's own app) or `confirm_code` (your agent's confirm call); the envelope's `userId`/`userName` is the approver. `email.sent` or `email.failed` follows, unless a team member undoes the approval first, which sends `email.held` again for the same `actionId`.\n\n`data` carries ids and recipient addresses only, never the subject or body. Read the email itself with `GET /api/v1/emails/held/{actionId}` (MCP `get_held_email`), which also shows its final state.\n\n**Delivery.** `POST` to your subscription URL with these headers:\n\n- `X-Webhook-Signature` — `sha256=<hex>`, an HMAC-SHA256 of the **raw request body** using your subscription's signing secret. Compute it over the bytes as received, before any JSON parsing or re-serialization, and compare in constant time.\n- `X-Webhook-Event-Type` — the event type, matching this entry.\n- `X-Webhook-Event-Id` — a per-delivery UUID. **Deduplicate on this**: retries reuse it.\n- `X-Webhook-Timestamp` — ISO-8601 UTC send time.\n\nSubscribe with `POST /api/v1/webhooks` (use `\"*\"` to receive every event). Rotate the secret with `POST /api/v1/webhooks/{id}/regenerate-secret`, and fire a sample with `POST /api/v1/webhooks/{id}/test`.\n\n`data` is the event-specific body and is **additive** — new fields may appear at any time, so ignore ones you do not recognise.",
+        "description": "Sent when: a held email is approved and queued to send. `approvedVia` is `web` (the DocJacket review queue or an approval card in its assistant), `mobile` (DocJacket's own app) or `confirm_code` (your agent's confirm call); the envelope's `userId`/`userName` is the approver. `email.sent` or `email.failed` follows, unless a team member undoes the approval first, which sends `email.held` again for the same `actionId`.\n\n`data` carries ids and recipient addresses only, never the subject or body. Read the email itself with `GET /api/v1/emails/held/{actionId}` (MCP `get_held_email`), which also shows its final state.\n\n**Delivery.** `POST` to your subscription URL with these headers:\n\n- `X-Webhook-Signature` — `sha256=<hex>`, an HMAC-SHA256 of the **raw request body** using your subscription's signing secret. Compute it over the bytes as received, before any JSON parsing or re-serialization, and compare in constant time.\n- `X-Webhook-Event-Type` — the event type, matching this entry.\n- `X-Webhook-Event-Id` — a per-delivery UUID. **Deduplicate on this**: retries reuse it.\n- `X-Webhook-Timestamp` — ISO-8601 UTC send time.\n\nSubscribe with `POST /api/v1/webhooks` (use `\"*\"` to receive every event). Rotate the secret with `POST /api/v1/webhooks/{id}/regenerate-secret`, and fire a sample with `POST /api/v1/webhooks/{id}/test`.\n\n`data` is the event-specific body and is **additive** — new fields may appear at any time, so ignore ones you do not recognise.",
         "operationId": "webhook_email_approved",
         "requestBody": {
           "description": "The `email.approved` event envelope, POSTed to your subscription URL.",
@@ -9289,7 +9313,7 @@
           "Webhooks"
         ],
         "summary": "When a held email is approved for a later send time",
-        "description": "Sent when: a held email is approved for a later send time. `sendAt` is the UTC send time and `scheduledMessageId` the scheduled send, which can still be cancelled in DocJacket before then.\n\n`data` carries ids and recipient addresses only, never the subject or body. Read the email itself with `GET /api/v1/emails/held/{actionId}` (MCP `get_held_email`), which also shows its final state.\n\n**Delivery.** `POST` to your subscription URL with these headers:\n\n- `X-Webhook-Signature` — `sha256=<hex>`, an HMAC-SHA256 of the **raw request body** using your subscription's signing secret. Compute it over the bytes as received, before any JSON parsing or re-serialization, and compare in constant time.\n- `X-Webhook-Event-Type` — the event type, matching this entry.\n- `X-Webhook-Event-Id` — a per-delivery UUID. **Deduplicate on this**: retries reuse it.\n- `X-Webhook-Timestamp` — ISO-8601 UTC send time.\n\nSubscribe with `POST /api/v1/webhooks` (use `\"*\"` to receive every event). Rotate the secret with `POST /api/v1/webhooks/{id}/regenerate-secret`, and fire a sample with `POST /api/v1/webhooks/{id}/test`.\n\n`data` is the event-specific body and is **additive** — new fields may appear at any time, so ignore ones you do not recognise.",
+        "description": "Sent when: a held email is approved for a later send time. `sendAt` is the UTC send time and `scheduledMessageId` the scheduled send, which can still be cancelled in DocJacket before then. It then ends in `email.sent`, `email.failed` or, when a team member cancels it, `email.discarded`. A team member who moves it to another time (or re-arms a failed one) sends `email.scheduled` again with the new `sendAt`. An email scheduled before 2026-11-27 is not followed by these events.\n\n`data` carries ids and recipient addresses only, never the subject or body. Read the email itself with `GET /api/v1/emails/held/{actionId}` (MCP `get_held_email`), which also shows its final state.\n\n**Delivery.** `POST` to your subscription URL with these headers:\n\n- `X-Webhook-Signature` — `sha256=<hex>`, an HMAC-SHA256 of the **raw request body** using your subscription's signing secret. Compute it over the bytes as received, before any JSON parsing or re-serialization, and compare in constant time.\n- `X-Webhook-Event-Type` — the event type, matching this entry.\n- `X-Webhook-Event-Id` — a per-delivery UUID. **Deduplicate on this**: retries reuse it.\n- `X-Webhook-Timestamp` — ISO-8601 UTC send time.\n\nSubscribe with `POST /api/v1/webhooks` (use `\"*\"` to receive every event). Rotate the secret with `POST /api/v1/webhooks/{id}/regenerate-secret`, and fire a sample with `POST /api/v1/webhooks/{id}/test`.\n\n`data` is the event-specific body and is **additive** — new fields may appear at any time, so ignore ones you do not recognise.",
         "operationId": "webhook_email_scheduled",
         "requestBody": {
           "description": "The `email.scheduled` event envelope, POSTed to your subscription URL.",
