@@ -2525,12 +2525,19 @@ If you cancelled a deal by mistake, move it back into an **open** status to reac
 
 A common surprise: you update the **Contract Date** or **Closing Date**, but the other deadlines don't move. Whether a date recalculates depends entirely on **how it was created**.
 
-## Two kinds of dates
+## Which dates follow a change, and which don't
 
-- **Computed dates** come from a [Playbook / timeline template](../templates/timeline-templates.md). Each is defined as a rule — an *anchor* (like Effective Date or Closing Date) plus an offset, e.g. *Inspection Deadline = Effective Date + 10 days*. Because a computed date knows its anchor, it can recalculate.
-- **Manual dates** were typed in by hand or filled in from contract extraction. They're just a fixed date with no anchor, so nothing ties them to your contract or closing date.
+A key date follows another date only when it has a **rule**: an anchor date plus a number of days. In a Playbook these are the date rule types:
 
-**Only computed dates recalculate.** Manual dates stay put until you change them yourself.
+- **Relative to anchor date** — counts a number of days (calendar or business) from another date, such as *Inspection Deadline = Effective Date + 10 days*. A Relative date recalculates when its anchor changes.
+- **Manual entry** — no rule. The date starts blank on the deal, and you type it in, or the contract fills it in when it states that date. A Manual date never moves on its own.
+- **Fixed day number** — uses a fixed day number. See [Key Date Library](../templates/task-templates.md).
+
+Dates you type on the deal, and exact dates read from a contract, have no rule either, so they stay put until you change them.
+
+### My contract only gives the number of days. Will DocJacket work out the date?
+
+Yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Check the date on the deal after the contract is read.
 
 ## What happens when you change an anchor date
 
@@ -2557,13 +2564,15 @@ If a key date *is* computed but shows a stale value because it was manually over
 
 **Overridden — reset** only appears on a date that has a rule (an anchor plus an offset). A date with no rule never shows it.
 
+**Your state doesn't use one of the anchor dates?** Deadlines count from whichever binding date your Playbook names (Effective Date, Acceptance Date or Binding Agreement Date). See [Which date your deadlines count from](../calendar/anchor-dates.md#which-date-your-deadlines-count-from) to pick the one your state's contract uses.
+
 ### A date shows "Not calculated"
 
 The date it depends on is set, but this date hasn't been filled in from it yet. Click **Recalculate** next to the **Not calculated** label (on the key date or in the expanded row). If you don't see the button, your seat is read-only. See [Key Dates & Financials](./key-dates-and-financials.mdx) for what **Missing anchor** and **Needs a date** mean.
 
 ## Why aren't my key dates in chronological order?
 
-The **timeline on a transaction is manually orderable** — you can drag rows into whatever sequence you want — so it sorts by that manual order first, *not* strictly by date. That's intentional (some teams like grouping by phase rather than pure date), but it means a row can look "out of order": when a key date's value changes, or a template seeds dates in a non-date order, the row keeps its existing position instead of re-sorting itself.
+The **timeline on a transaction is manually orderable** — you can drag rows into whatever sequence you want — so it sorts by that order, *not* strictly by date. The first Playbook you apply to a deal puts the dates it adds in date order (dates with no date yet go last). After that, nothing re-sorts on its own: when a date changes, or you apply another Playbook, each row keeps its position.
 
 To put them back in date order, **drag the handle on each row** to reorder the timeline the way you want it. (Date-driven views — like the upcoming-deadlines and calendar views — always list strictly by date, so if you just want to see what's next by date, use those.)
 
@@ -7504,6 +7513,8 @@ Key dates organize the Playbook. For each key date you can define:
 - Offset days
 - Calendar-day or business-day calculation
 - Whether the date is required
+
+**Manual dates start blank.** A key date with the **Manual entry** rule has no date when the Playbook is applied. When a contract read later states that date, DocJacket fills it in. A date you typed yourself is kept. If the contract doesn't state it, the date stays blank and shows as needing a date. Relative dates count from their anchor instead; see [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
 
 Use **Add Key Date** in the builder. The drawer has two modes:
 
