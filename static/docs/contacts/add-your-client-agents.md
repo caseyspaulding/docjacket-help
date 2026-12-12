@@ -18,7 +18,7 @@ This page covers adding the agents you manage transactions for, and where each a
 
 1. Click **Contacts** in the sidebar.
 2. Click **New Contact**. If you don't see it, ask your account owner for edit access.
-3. Set **Contact Type** to **Agent** (or your own agent type, if your account renamed the types).
+3. Open the **Contact Type** dropdown (it starts on **Other**) and choose **Agent** (or your own agent type, if your account renamed the types).
 4. Enter the name, email, phone, brokerage (in **Organization**), and **License #**.
 5. Click **Create Contact**.
 

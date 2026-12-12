@@ -141,9 +141,9 @@ On a Pennsylvania Agreement of Sale, "written acceptance" names a **deadline**: 
 
 Outside that context, if your contract uses "written acceptance" to describe the moment the last required party signed, then yes — that is the binding moment, and it's the same thing as Effective Date, Acceptance Date or Binding Agreement Date.
 
-### "Where does the contract executed date go?"
+### "Where does the contract executed date (execution date) go?"
 
-*Executed* means the contract is binding, so it goes to the binding anchor your Playbook uses — Effective Date, Acceptance Date or Binding Agreement Date. Not Contract Date, which is the earlier offer date.
+*Executed* means the contract is binding, so the execution date, or the day it was fully executed, goes to the binding anchor your Playbook uses — Effective Date, Acceptance Date or Binding Agreement Date. Not Contract Date, which is the earlier offer date.
 
 If you'd rather the deadline read "Executed Date" on screen, [rename it](#use-your-own-wording) and leave the Key Date Type as it is, so reminders and reports still find it.
 
