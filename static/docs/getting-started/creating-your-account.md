@@ -1,7 +1,7 @@
 ---
 sidebar_label: Creating Your Account
 sidebar_position: 2
-description: Sign up for DocJacket — authenticate with Google or Microsoft, create your workspace, and land on your dashboard.
+description: Sign up for DocJacket — authenticate with Google, Microsoft or a one-time email link, create your workspace, and land on your dashboard.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/getting-started/creating-your-account -->
@@ -15,10 +15,10 @@ Getting started with DocJacket takes just a couple of minutes. Here's how to cre
 
 1. Head to [app.docjacket.com](https://app.docjacket.com)
 2. Click **Sign Up**
-3. Choose **Sign up with Google** or **Sign up with Microsoft**
-4. Complete the provider sign-in flow
+3. Choose **Sign up with Google** or **Sign up with Microsoft**, or enter your email address and click **Email me a sign-in link**
+4. Complete the provider sign-in flow, or open the link in the email we send you (it works once and expires after 15 minutes)
 
-DocJacket uses your Google or Microsoft account for authentication. There is no separate DocJacket password to create in the app.
+There is no DocJacket password. You sign in with your Google or Microsoft account, or with a one-time link emailed to you. See [Signing in and two-step verification](./security-and-privacy.md#signing-in-and-two-step-verification).
 
 ## Set up your organization
 
