@@ -25,6 +25,8 @@ If the deal has no fees yet, the panel says "No fees logged yet." Click **+ Add 
 
 Read-only seats don't see **+ Add fee** or **Collect**.
 
+The deal's TC fee (the total of its fee lines) shows as **TC Fee** on that deal's agent portal. Clients never see it. See [Commissions and the TC fee](../client-portal/portal-for-agents.mdx#commissions-and-the-tc-fee).
+
 ## Record that the fee was paid
 
 1. On the fee's row, click **Collect**, then choose **Record a payment…**. (**Collect** shows only while the fee is not **Paid**.)
