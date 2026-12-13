@@ -23,7 +23,7 @@ From here, you can:
 
 - Change the organization logo
 - Edit the organization name
-- Review the DocJacket subdomain
+- Review the DocJacket subdomain, and change it if you are the Owner
 - Confirm whether a custom domain is verified
 
 ## Primary State and "What best describes you?"
@@ -34,9 +34,9 @@ Below it, **What best describes you?** lets you choose **Transaction coordinator
 
 ## Can I change my DocJacket subdomain?
 
-No. The subdomain (the `your-name` part of `your-name.docjacket.com`) is chosen when the account is first set up. **Settings > Organization** shows it as read-only text, with no edit field, so it can't be changed from there, and changing your organization name later does not change it.
+Yes, if you are the workspace **Owner**. The subdomain is the `your-name` part of `your-name.docjacket.com`. In **Settings > Organization**, open the **...** menu on the **Subdomain** row and choose **Change workspace address**. Type the new name (3 to 30 lowercase letters, numbers and hyphens) and click **Save**. DocJacket shows the new web, intake and new-deal addresses, and nothing changes until you click **Change address**. You can also ask Sofia to change it; she shows the same preview for you to approve.
 
-Two things are built from it, so they stay the same too: your Front Door address, and your email addresses for [starting a deal by email](../transactions/start-a-deal-by-email.mdx).
+Your old web address, intake address and new-deal address keep working and stay yours, so forwarding rules and printed QR codes don't break. You can undo the change for 7 days; click **Undo** in the message that appears right after the change. Admins and other team members see the subdomain but can't change it. Renaming your organization doesn't change the subdomain.
 
 If what you want is your own web address instead of `.docjacket.com`, connect a custom domain under **Front Door > Domain**. See [Branding and Domains](../front-door/branding-and-domains.md#custom-domain).
 
