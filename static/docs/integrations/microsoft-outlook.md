@@ -23,6 +23,8 @@ Connect Outlook Mail to send transaction email through Microsoft 365. Outlook Ma
 - Sent-message history stored with the transaction in DocJacket
 - Attachment sending from transaction documents or uploaded files
 
+You can also let Sofia read a connected Outlook inbox. It is off until you turn it on for each mailbox. See [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
+
 ### Outlook Calendar
 
 The Outlook Calendar card connects Microsoft calendar access from the integrations page.
@@ -40,6 +42,8 @@ The OneDrive card connects Microsoft file access from the integrations page. The
 3. Click **Connect**
 4. Sign in with your Microsoft account
 5. Grant the requested permissions
+
+If Microsoft says you need admin approval, send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx).
 
 If the card shows **Expired**, click **Reconnect** so DocJacket can refresh the permission.
 
