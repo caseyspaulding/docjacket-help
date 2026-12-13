@@ -45,10 +45,10 @@ Getting started with DocJacket takes just a couple of minutes. Here's how to cre
 
 1. Head to [app.docjacket.com](https://app.docjacket.com)
 2. Click **Sign Up**
-3. Choose **Sign up with Google** or **Sign up with Microsoft**
-4. Complete the provider sign-in flow
+3. Choose **Sign up with Google** or **Sign up with Microsoft**, or enter your email address and click **Email me a sign-in link**
+4. Complete the provider sign-in flow, or open the link in the email we send you (it works once and expires after 15 minutes)
 
-DocJacket uses your Google or Microsoft account for authentication. There is no separate DocJacket password to create in the app.
+There is no DocJacket password. You sign in with your Google or Microsoft account, or with a one-time link emailed to you. See [Signing in and two-step verification](./security-and-privacy.md#signing-in-and-two-step-verification).
 
 ## Set up your organization
 
@@ -445,6 +445,12 @@ This page summarizes how DocJacket keeps your documents and data secure and priv
 - **Archive copies.** When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Audit Mode](../documents/audit-mode.mdx).
 - **Secure billing.** Payments are handled by a **PCI DSS Level 1** certified payment provider — DocJacket never stores full card numbers.
 - **Ongoing testing.** DocJacket performs annual penetration testing and commits to breach notification within 24 hours to affected users.
+
+## Signing in and two-step verification
+
+DocJacket has no password of its own. You sign in one of three ways: with your Google account, with your Microsoft account, or with a one-time sign-in link sent to your email address. A sign-in link works once and expires after 15 minutes.
+
+**Does DocJacket have two-factor authentication (MFA)?** DocJacket does not add its own second sign-in step, and it does not require one. When you sign in with Google or Microsoft, the two-step verification you have turned on for that account applies. A sign-in link can be sent to your email address whichever way you usually sign in, so turn on two-step verification for your email account as well.
 
 ## What DocJacket does *not* do
 
@@ -4411,7 +4417,7 @@ This page covers adding the agents you manage transactions for, and where each a
 
 1. Click **Contacts** in the sidebar.
 2. Click **New Contact**. If you don't see it, ask your account owner for edit access.
-3. Set **Contact Type** to **Agent** (or your own agent type, if your account renamed the types).
+3. Open the **Contact Type** dropdown (it starts on **Other**) and choose **Agent** (or your own agent type, if your account renamed the types).
 4. Enter the name, email, phone, brokerage (in **Organization**), and **License #**.
 5. Click **Create Contact**.
 
@@ -5016,9 +5022,9 @@ On a Pennsylvania Agreement of Sale, "written acceptance" names a **deadline**: 
 
 Outside that context, if your contract uses "written acceptance" to describe the moment the last required party signed, then yes — that is the binding moment, and it's the same thing as Effective Date, Acceptance Date or Binding Agreement Date.
 
-### "Where does the contract executed date go?"
+### "Where does the contract executed date (execution date) go?"
 
-*Executed* means the contract is binding, so it goes to the binding anchor your Playbook uses — Effective Date, Acceptance Date or Binding Agreement Date. Not Contract Date, which is the earlier offer date.
+*Executed* means the contract is binding, so the execution date, or the day it was fully executed, goes to the binding anchor your Playbook uses — Effective Date, Acceptance Date or Binding Agreement Date. Not Contract Date, which is the earlier offer date.
 
 If you'd rather the deadline read "Executed Date" on screen, [rename it](#use-your-own-wording) and leave the Key Date Type as it is, so reminders and reports still find it.
 
@@ -8991,7 +8997,7 @@ A common question: *can I approve an intake form now and upload the contract lat
 - **A calendar date printed in the contract replaces the form's date.** If the contract prints "Inspection deadline: March 3" and you leave that date ticked, the contract's date overrides the date the form filled in. Untick it to keep the form's date.
 - **A deadline the contract gives as a number of days can replace the date you already have.** If the contract says "inspection within 10 days", the review shows the new date with **(calculated)** next to it. It is ticked like every other change, so untick it if you want to keep the date the form (or you) already set.
 - **A contract that arrives by email, attached to a deal that already exists, only fills empty dates.** When DocJacket attaches an emailed contract to an existing deal, it fills dates that are still empty and never replaces one, so the form's dates stay.
-- **A contract uploaded on the form itself is filed on the deal as a document but is not read for dates.** DocJacket does not pull dates from that file automatically, so enter them on the deal yourself. <!-- until: docjacket-v3#3669 -->
+- **A contract uploaded on the form itself is filed on the deal and read for dates, price and parties.** Once the deal exists (for a form that needs approval, when you approve it), DocJacket reads a PDF, JPEG or PNG the same way it reads a contract uploaded on the Documents tab. What it finds appears in the extraction review for you to accept; nothing is applied to the deal until you do. A file of another type, or one read after your contract-reading allowance is used up, stays on the Documents tab without being read.
 
 So for "which date wins": a printed calendar date you tick wins over the form's date, and a day-count deadline shown as **(calculated)** does too unless you untick it. An emailed contract attached to an existing deal never overrides a date that is already filled.
 
