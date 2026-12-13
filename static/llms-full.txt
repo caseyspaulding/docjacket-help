@@ -2943,6 +2943,8 @@ If the deal has no fees yet, the panel says "No fees logged yet." Click **+ Add 
 
 Read-only seats don't see **+ Add fee** or **Collect**.
 
+The deal's TC fee (the total of its fee lines) shows as **TC Fee** on that deal's agent portal. Clients never see it. See [Commissions and the TC fee](../client-portal/portal-for-agents.mdx#commissions-and-the-tc-fee).
+
 ## Record that the fee was paid
 
 1. On the fee's row, click **Collect**, then choose **Record a payment…**. (**Collect** shows only while the fee is not **Paid**.)
@@ -17642,7 +17644,7 @@ When a buyer or seller opens their portal link, they see a clean, branded overvi
 - **Key dates** — Important deadlines with progress, completion status, notes, and dates marked TBD, N/A, waived, overdue, pending, or in progress
 - **Calendar subscription** — A live calendar URL they can copy into Google Calendar, Outlook, or Apple Calendar
 - **Documents** — Documents marked visible for their portal contact, grouped by category, with preview and download controls only when downloads are allowed
-- **Summary** — Transaction type, side, contract date, estimated closing date, purchase price, financing type (for example Conventional, FHA, VA, USDA or Cash), and address details when available. Loan amount, earnest money and other dollar figures stay on agent links only.
+- **Summary** — Transaction type, side, contract date, estimated closing date, purchase price, financing type (for example Conventional, FHA, VA, USDA or Cash), and address details when available. Loan amount, earnest money and other dollar figures stay on agent links only. Clients never see commissions or your TC fee.
 - **Tasks** — Tasks marked as portal-visible (things they might need to complete)
 - **Contacts** — Buyers, sellers, agents, title, lender, and other transaction contacts you choose to expose
 - **Service providers** — Inspectors, appraisers, and other vendors
@@ -17703,7 +17705,7 @@ Each transaction card can show:
 
 ![Agent portal hub with active transaction cards, calendar shortcuts, document counts, pending task counts, and View Details actions](/img/client-portal/agent-portal-hub.png)
 
-The hub is meant for quick triage. Agents can see which deals are active, how many visible documents and pending tasks are available, then use **Calendar** for the transaction feed or **View Details** to open the full portal for one deal.
+The cards never show the TC fee or commissions; only a deal's own portal does (see [Commissions and the TC fee](#commissions-and-the-tc-fee)). The hub is meant for quick triage. Agents can see which deals are active, how many visible documents and pending tasks are available, then use **Calendar** for the transaction feed or **View Details** to open the full portal for one deal.
 
 ## The other side's agent
 
@@ -17741,7 +17743,7 @@ By default an agent's portal lists only the deals they are on. If you want agent
 4. Optionally tick **Show price & property details on team deals** (price, property type, beds, baths, sq ft, and monthly HOA/condo fee — only the ones filled in on the deal)
 5. Click **Save agent portal filters**
 
-Agents then see a **My deals** / **Whole team** switch on their portal. **Whole team** lists the team's deals in the statuses you ticked, showing the address, unit, status, side, and dates (plus price and details if you allowed them). It never shows contacts, documents, tasks, or messages, and an agent can't open a deal they aren't on — their own deals are marked **Yours** and are the only ones they can open.
+Agents then see a **My deals** / **Whole team** switch on their portal. **Whole team** lists the team's deals in the statuses you ticked, showing the address, unit, status, side, and dates (plus price and details if you allowed them). It never shows contacts, documents, tasks, messages, the TC fee, or commissions, and an agent can't open a deal they aren't on — their own deals are marked **Yours** and are the only ones they can open.
 
 The team view is off until you turn it on, and it applies to every agent portal in your organization. If no statuses are ticked, the team list is empty.
 
@@ -17818,11 +17820,21 @@ From the agent hub, an agent can open a transaction card to see the full branded
 
 Agent transaction portals can show more deal detail than client portals, including:
 
-- Agent-facing financial fields such as loan amount, earnest money, down payment and seller concession when available. Financing type shows on both agent and client portals.
+- Agent-facing financial fields on the Summary card: loan amount, earnest money, down payment, seller concession, and the deal's commissions and TC fee (see below). Financing type shows on both agent and client portals.
 - Title and lender details
 - Service-provider information that has been exposed to the portal
 - A recent activity card when activity is available
 - The same print, calendar, and branded one-page PDF tools clients can use
+
+### Commissions and the TC fee
+
+An agent's portal for a deal shows **Listing Side Commission**, **Buyer Side Commission** and **TC Fee** on the Summary card, along with the loan amount, earnest money, down payment and seller concession. This is how an agent sees the TC fee per file: there is nothing to turn on.
+
+- **TC Fee** is the total of that deal's fee lines on its **Payments** tab, so it is per deal. Your default TC fee is added to every new deal, so it usually shows without any step from you. See [Add a TC fee to a deal](../transactions/adding-a-tc-fee-to-a-deal.mdx).
+- Each of the three rows shows only when it has an amount. A deal with no fee lines, or a commission left empty or at $0, shows no row for it.
+- Clients never see the commissions or the TC fee. The other side's agent gets the client view, so they never see them either.
+- There is no setting to hide the TC fee or the commissions from an agent. To keep a fee off one deal's agent portal, the deal needs no fee line.
+- To check what an agent sees, open the deal's **Portal** tab and preview the agent's link.
 
 Visible tasks appear in the portal with progress, priority, and due-date context so agents can quickly see what still needs attention.
 
@@ -18006,7 +18018,7 @@ You can also put the **Client Portal Link** smart field, `{{portal_link}}`, in t
 
 - `{{portal_link}}` is the deal's shared Buyer/Seller link. DocJacket creates that link the first time the smart field is used, so you don't have to create it first.
 - A task email that uses it follows the normal delivery rules. With **Require review before sending** on (the default), the email waits in your Review queue until you approve it. See [Email Automation](../tasks/email-automation.mdx#review-before-sending).
-- `{{deal_agent_portal_link}}` sends your side's agent their own agent portal, where they follow all their deals with you. It is created the first time the smart field is used. It only goes to that agent: an email that also goes to a client or anyone else is stopped. It is empty on a deal with no side set or no agent with an email, and it stays empty if you revoked that agent's link. `{{portal_link}}` is never the Agent view, because the Agent view shows commissions, the TC fee, and lockbox details.
+- `{{deal_agent_portal_link}}` sends your side's agent their own agent portal, where they follow all their deals with you. It is created the first time the smart field is used. It only goes to that agent: an email that also goes to a client or anyone else is stopped. It is empty on a deal with no side set or no agent with an email, and it stays empty if you revoked that agent's link. `{{portal_link}}` is never the Agent view, because the Agent view shows commissions and the TC fee, and showing and lockbox details when your organization turns them on in Settings → Organization.
 - To see whether the recipient opened it, check the Portal tab: each link shows its visit count and last access. Creating a general link also writes "Portal link created" to the Activity Log.
 
 If you have a task such as "Send portal links", keep it as your reminder, or attach an email that uses `{{portal_link}}` to it.
