@@ -5723,19 +5723,19 @@ An email linked to a task has **two** moments where it can fire. Understanding t
 | Moment | When it happens | What it does |
 | --- | --- | --- |
 | **Its date arrives** | The email's own date — the task's due date (or auto-send date) plus any offset — is reached | Depends on the email's [delivery mode](#delivery-mode): prepare the email, or just notify you |
-| **You complete the task** | You check the task off | Prepares the email for your **Review queue** |
+| **You complete the task** | You check the task off | Prepares the email for your **Review queue**, or sends it if that email doesn't require review, unless you choose **Skip these** (see below) |
 
 The same linked email carries both. You don't choose one or the other — you configure the email once, and set its date and its delivery mode.
 
 ### Do I have to send the email to complete the task?
 
-No. When you complete a task that has an email still to go out, DocJacket asks **Pending emails on this task** and lists the emails. You choose:
+No. When you check off a task that still has an email to go out, DocJacket opens a dialog titled **Pending emails on this task**. It lists each email and says whether it goes out when the task is completed or is scheduled for a later date. You choose:
 
-- **Skip these** — completes the task and does not send the email. Use it when the email doesn't apply to this deal. The task then shows **Skipped when the task was completed — not sent**.
-- **Send now and complete** — completes the task and lets the email go. If your organization reviews automatic emails first, this button reads **Hold for review and complete**, and the email waits in your **Review queue** until you approve it.
-- **Cancel** — leaves the task open.
+- **Skip these** — completes the task and does not send those emails. Use it when the email doesn't apply to this deal. The task's **Task emails** section then shows **Skipped when the task was completed — not sent**. If you reopen the task, the skipped emails are pending again.
+- **Send now and complete** — completes the task and lets the emails go, including any that were scheduled for later. Whether an email leaves right away or waits in your **Review queue** depends on its **Require review before sending** switch (on by default) and on the organization-wide **Review auto-emails before sending** setting; if either holds it, it waits until you approve it. When the organization-wide setting is on, this button reads **Hold for review and complete**.
+- **Cancel** — leaves the task open and changes nothing.
 
-Nothing is sent without your choice, and an email that doesn't apply never stops you completing the task.
+When you complete several tasks at once and emails would go out, you get the same **Skip these** or **Send now and complete** question before anything is completed. Skipping never stops you completing a task.
 
 ### Can an email fire when a document arrives?
 
