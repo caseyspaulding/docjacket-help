@@ -133,7 +133,7 @@ To remove a file from a transaction:
 
 Deleting is **permanent** — there's no trash or undo to restore from, so double-check before you confirm. Every deletion is recorded in the transaction's activity log, so you can always see who deleted what and when.
 
-To remove several files at once, tick the checkboxes on the left of each row and click **Delete All**.
+To remove several files at once, tick the checkboxes on the left of each row and click the **⋯** menu (**More actions for selected documents**) in the bar that appears, then **Delete All**. It still asks you to confirm.
 
 :::caution Before you delete
 - **Signed documents can be deleted too.** DocJacket won't stop you from deleting a completed e-signed PDF — take extra care with signed files.
