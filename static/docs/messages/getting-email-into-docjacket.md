@@ -9,7 +9,9 @@ description: Why replies to your Gmail or Outlook don't appear on a deal by them
 
 # Getting Email Into DocJacket
 
-**Connecting Gmail (or Outlook) lets DocJacket send email as you. It does not let DocJacket read your inbox.** DocJacket only asks Google for permission to *send* mail, so it never sees what lands in your Gmail — including replies to emails you sent from a deal.
+**Connecting Gmail lets DocJacket send email as you. It does not let DocJacket read your inbox.** DocJacket only asks Google for permission to *send* mail, so it never sees what lands in your Gmail — including replies to emails you sent from a deal.
+
+Connecting Outlook also lets DocJacket send as you, and it reads that inbox only if you turn on [email reading](../integrations/outlook-mail-reading.mdx) for the mailbox.
 
 That is why the most common question here is: *"My Gmail replies aren't showing up on the deal."* The reply went to your Gmail inbox, and DocJacket has no way to see it until the email is sent or forwarded to a DocJacket address. This page covers the ways to do that, and where emails and attachments end up.
 

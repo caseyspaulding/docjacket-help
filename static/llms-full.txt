@@ -568,7 +568,7 @@ Purchase contracts and the documents that come with them, such as addenda and di
 
 ### Does DocJacket work with Gmail and Outlook?
 
-Yes. Connect Gmail or Outlook and send deal email from your own address. DocJacket sends as you but does not read your inbox. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your organization's DocJacket intake address. See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx) and [Integrations](../integrations/index.md).
+Yes. Connect Gmail or Outlook and send deal email from your own address. DocJacket sends as you. It does not read Gmail, and reads an Outlook inbox only if you turn on [email reading](../integrations/outlook-mail-reading.mdx) for that mailbox. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your organization's DocJacket intake address. See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx) and [Integrations](../integrations/index.md).
 
 ### Does DocJacket work with Google Drive?
 
@@ -6880,7 +6880,7 @@ Because the email is sent from your real mailbox, replies go straight back to
 like any other email. (Sent and received messages from a deal are also listed on
 the transaction's **Email** tab for reference.)
 
-Because DocJacket never reads your inbox, a reply that only went to Gmail or Outlook does **not** appear on the deal by itself. To file replies and their attachments on the deal, CC the deal's DocDrop address or auto-forward deal mail to your intake address — see [Getting Email Into DocJacket](./getting-email-into-docjacket.mdx).
+DocJacket does not read Gmail, and reads an Outlook inbox only if you [turn on email reading](../integrations/outlook-mail-reading.mdx) for that mailbox. So a reply that only went to Gmail, or to an Outlook mailbox with reading off, does **not** appear on the deal by itself. To file replies and their attachments on the deal, CC the deal's DocDrop address or auto-forward deal mail to your intake address — see [Getting Email Into DocJacket](./getting-email-into-docjacket.mdx).
 
 ## Requiring a connected mailbox
 
@@ -7249,7 +7249,9 @@ Older drafts may store the signature inside the message instead of separately. R
 
 # Getting Email Into DocJacket
 
-**Connecting Gmail (or Outlook) lets DocJacket send email as you. It does not let DocJacket read your inbox.** DocJacket only asks Google for permission to *send* mail, so it never sees what lands in your Gmail — including replies to emails you sent from a deal.
+**Connecting Gmail lets DocJacket send email as you. It does not let DocJacket read your inbox.** DocJacket only asks Google for permission to *send* mail, so it never sees what lands in your Gmail — including replies to emails you sent from a deal.
+
+Connecting Outlook also lets DocJacket send as you, and it reads that inbox only if you turn on [email reading](../integrations/outlook-mail-reading.mdx) for the mailbox.
 
 That is why the most common question here is: *"My Gmail replies aren't showing up on the deal."* The reply went to your Gmail inbox, and DocJacket has no way to see it until the email is sent or forwarded to a DocJacket address. This page covers the ways to do that, and where emails and attachments end up.
 
@@ -18220,6 +18222,8 @@ Connect Outlook Mail to send transaction email through Microsoft 365. Outlook Ma
 - Sent-message history stored with the transaction in DocJacket
 - Attachment sending from transaction documents or uploaded files
 
+You can also let Sofia read a connected Outlook inbox. It is off until you turn it on for each mailbox. See [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
+
 ### Outlook Calendar
 
 The Outlook Calendar card connects Microsoft calendar access from the integrations page.
@@ -18237,6 +18241,8 @@ The OneDrive card connects Microsoft file access from the integrations page. The
 3. Click **Connect**
 4. Sign in with your Microsoft account
 5. Grant the requested permissions
+
+If Microsoft says you need admin approval, send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx).
 
 If the card shows **Expired**, click **Reconnect** so DocJacket can refresh the permission.
 
@@ -18557,6 +18563,123 @@ You can't choose, remove or reorder the columns. The layout above is fixed. The 
 - **Sorting and moving rows is fine.** DocJacket finds each deal's row by the ID in column Z, so you can sort, filter, and insert or delete rows. If you delete a deal's row, or clear its ID, the next export adds a new row for that deal at the bottom.
 - **You switched to a different sheet or tab.** Each deal gets a new row in the new sheet or tab the next time it reaches a trigger status. Rows in the old sheet are left as they are.
 - **Columns I and J are empty.** That is expected unless commission splits have been set up for your account.
+
+---
+
+# Approve DocJacket for your Microsoft 365 organization
+
+This page is for the person who administers a work or school Microsoft 365 tenant. Personal Microsoft accounts such as outlook.com have no admin and do not need this page.
+
+## Why your user was asked to contact you
+
+DocJacket shows "Need admin consent. Please ask your admin." when Microsoft tells a user their organization does not let them approve the app themselves. In Microsoft Entra that is a user consent setting: either user consent is not allowed, or it is allowed only for apps from verified publishers and for permissions you classified as low impact. See Microsoft's [Configure how users consent to applications](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-user-consent).
+
+## What DocJacket asks for
+
+The app is called **DocJacket** and is publisher-verified by Microsoft. Its client ID is `401fc9d0-7b0c-48d8-8691-992b8340fff2`. These are delegated permissions, so DocJacket acts only as the signed-in user. DocJacket asks Microsoft for each permission at the moment a person connects that feature (incremental consent), so what a person sees depends on what they connect. The list below is what DocJacket's code requests; the permissions listed on the app's registration in your admin center may differ. Microsoft's [permissions reference](https://learn.microsoft.com/graph/permissions-reference) lists each as not requiring admin consent, but your organization's own consent settings can still require an administrator, which is why this page exists.
+
+| When | Permission | Microsoft's description | Admin consent required (Microsoft's reference) |
+|---|---|---|---|
+| Sign in with Microsoft | `User.Read` | Sign in and read user profile | No |
+| Connect Outlook Mail | `Mail.Send` | Send mail as a user | No |
+| Connect Outlook Mail | `User.Read` | Sign in and read user profile | No |
+| Let Sofia read this inbox (one mailbox, the owner opts in) | `Mail.Read`, plus the Outlook Mail permissions above | Read user mail | No |
+| Connect Outlook Calendar | `Calendars.ReadWrite` | Have full access to user calendars | No |
+| Connect OneDrive | `Files.ReadWrite` | Have full access to user files | No |
+| Any connection except sign-in | `offline_access` | Maintain access to data you have given it access to | No |
+
+DocJacket never asks for permission to change or delete mail (`Mail.ReadWrite`).
+
+**Approving the app does not make DocJacket read anyone's mail.** DocJacket reads a mailbox only after the owner of that mailbox turns on **Let Sofia read this inbox**. Mail reading is also off until each person chooses it. For what is read and kept, see [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
+
+## Option 1: approve for your organization
+
+Roles that can do this for delegated Microsoft Graph permissions: Cloud Application Administrator, Application Administrator or AI Administrator (a Privileged Role Administrator can too).
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
+2. Go to **Entra ID > Enterprise apps > All applications** and open **DocJacket**.
+3. Go to **Security > Permissions** and click **Grant admin consent**.
+
+DocJacket appears in Enterprise apps only after someone in your tenant has connected it. If it is not listed, an admin can open this address in a browser, replacing `your-domain.com` with your tenant's domain:
+
+```
+https://login.microsoftonline.com/your-domain.com/adminconsent?client_id=401fc9d0-7b0c-48d8-8691-992b8340fff2
+```
+
+Granting consent for the organization lets all users in it use the app, unless you require user assignment. See Microsoft's [Grant tenant-wide admin consent](https://learn.microsoft.com/entra/identity/enterprise-apps/grant-admin-consent).
+
+## Option 2: approve requests in the admin consent workflow
+
+If you would rather review each request, turn on the workflow once:
+
+1. A Global Administrator opens **Entra ID > Enterprise apps > Consent and permissions > Admin consent settings**.
+2. Turn on **Users can request admin consent to apps they are unable to consent to** and choose the reviewers.
+
+After that, a blocked user can send a request. Reviewers open **Enterprise apps > Activity > Admin consent requests > My Pending**, choose **DocJacket**, and select **Review permissions and consent**. See Microsoft's [Configure the admin consent workflow](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-admin-consent-workflow) and [Review admin consent requests](https://learn.microsoft.com/entra/identity/enterprise-apps/review-admin-consent-requests).
+
+## Remove the approval
+
+Open **Enterprise apps > DocJacket** in the Entra admin center and review or remove its permissions. Users can also remove their own access at [myapps.microsoft.com](https://myapps.microsoft.com). Removing it stops DocJacket sending from, and reading, Outlook mailboxes in your tenant.
+
+---
+
+# Let Sofia read your Outlook inbox
+
+Once an Outlook mailbox is connected, you can let Sofia read it. Mail about your deals is then filed to the deal, so replies and attachments reach the transaction without CC'ing or forwarding.
+
+Reading is **optional and off until you turn it on**, one mailbox at a time. Connecting Outlook to send email does not turn it on. It works with work, school and personal Microsoft accounts. Gmail is different: DocJacket sends from Gmail and does not read it.
+
+## Turn it on
+
+1. Go to **Settings > Integrations** and find the **Outlook Mail** card.
+2. On your mailbox's row, click **Let Sofia read this inbox**.
+3. DocJacket explains what it will read. Click **Continue to Microsoft**.
+4. Choose the same Microsoft account you connected, and approve the screen Microsoft shows.
+
+When it is on, the row says **Sofia reads this inbox.**
+
+## What Microsoft shows you
+
+Microsoft's approval screen names the app, **DocJacket**, and who publishes it. DocJacket is publisher-verified by Microsoft, so the publisher line carries Microsoft's verified mark rather than "Unverified". The screen lists the permissions in plain words:
+
+- Send mail as you. You already approved this when you connected Outlook.
+- Sign in and read your profile.
+- Keep access to the data you have given it access to, so you do not sign in again each time.
+- Read your mail. This is the one reading adds.
+
+DocJacket never asks for permission to change your mail. Microsoft's own wording on the screen can differ slightly from the words above.
+
+## What Sofia reads, and what DocJacket never does
+
+- DocJacket reads your **Inbox**, starting with mail received in the last 30 days before you turned reading on, then new mail as it arrives. It does not read your other folders.
+- Your **Sent Items** are read only to match mail DocJacket sent for you to its thread. Their bodies are not kept.
+- DocJacket never sends mail with this permission, and never moves, flags, changes or deletes anything in your mailbox.
+- Your mail is not used to train AI models.
+
+For the full wording, see the Connected Outlook mailbox reading section of the [Privacy Policy](https://www.docjacket.com/privacy).
+
+## What is kept and who sees it
+
+- Mail that replies to a deal thread DocJacket started, or is addressed to the deal's DocJacket address, is filed on that deal as deal email. Your team can see it. Its attachments are fetched and held for a person to file; nothing files itself.
+- Mail that matches no deal is seen only by Sofia and is never shown to your team.
+- Mail that has not been filed is deleted 30 days after it arrived. It is deleted at once when you turn reading off or disconnect the mailbox.
+- Mail a person files on a deal becomes part of that deal's email and is kept like other deal email.
+
+## Turn it off
+
+- **Just your mailbox:** on your row under **Settings > Integrations > Outlook Mail**, click **Turn off**.
+- **Everyone in the organization:** an Owner or admin can clear **Let members turn on email reading by Sofia** under **Settings > Organization**. Reading pauses for everyone, and members see "Your organization has turned email reading off." Turning the setting back on resumes reading for the people who had turned it on, without asking Microsoft again.
+- **From Microsoft:** you can remove DocJacket's access to your account at [myapps.microsoft.com](https://myapps.microsoft.com). That stops reading and also stops sending until you connect again.
+
+## If something goes wrong
+
+In every case below, sending from Outlook keeps working.
+
+- **Approve email reading again.** Microsoft's latest approval did not include permission to read mail. Click the button and approve Microsoft's screen again.
+- **Reconnect.** The row says the connection expired. Click **Reconnect** first, then turn reading on.
+- **A different Microsoft account.** You signed in to Microsoft with an account other than the one connected. Try again and choose the same account.
+- **Microsoft did not grant reading.** The screen was closed or the permission was declined. Try again.
+- **"Need admin consent. Please ask your admin."** Your organization's Microsoft 365 settings ask an administrator to approve apps. Send your admin the page [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx). Personal Microsoft accounts such as outlook.com have no admin, so this applies to work and school accounts.
 
 ---
 

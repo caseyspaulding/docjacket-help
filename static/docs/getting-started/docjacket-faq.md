@@ -91,7 +91,7 @@ Purchase contracts and the documents that come with them, such as addenda and di
 
 ### Does DocJacket work with Gmail and Outlook?
 
-Yes. Connect Gmail or Outlook and send deal email from your own address. DocJacket sends as you but does not read your inbox. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your organization's DocJacket intake address. See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx) and [Integrations](../integrations/index.md).
+Yes. Connect Gmail or Outlook and send deal email from your own address. DocJacket sends as you. It does not read Gmail, and reads an Outlook inbox only if you turn on [email reading](../integrations/outlook-mail-reading.mdx) for that mailbox. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your organization's DocJacket intake address. See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx) and [Integrations](../integrations/index.md).
 
 ### Does DocJacket work with Google Drive?
 
