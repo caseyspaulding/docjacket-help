@@ -66,7 +66,7 @@ Hidden documents, internal files, and documents restricted to other contacts do 
 Portal visibility is not the same as these other document actions:
 
 - **Share** — Creates an individual document share flow from the document row.
-- **Share Disclosure Package** — Creates a grouped packet of documents with recipient links and package-level activity.
+- **Share disclosure package** (in the **⋯** menu on the Documents tab) — Creates a grouped packet of documents with recipient links and package-level activity.
 - **Send for Signature** — Sends an uploaded document or form packet for e-signature.
 - **Email/SMS attachment** — Sends a copy or link through a message workflow.
 - **Google Drive export** — Copies documents into a linked Drive folder.

@@ -18,7 +18,7 @@ Disclosure Packages are separate from Client Portal links and document portal vi
 1. Open a transaction
 2. Go to the **Documents** tab
 3. Select or review the documents that belong in the package
-4. Click **Share Disclosure Package**
+4. Click the **⋯** menu (**More document actions**), then **Share disclosure package**
 5. Enter the package name and optional cover message
 6. Choose the documents to include
 7. Set whether recipients can download documents

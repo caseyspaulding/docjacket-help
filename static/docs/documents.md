@@ -23,8 +23,8 @@ From a transaction's **Documents** tab, you can:
 - **Review received documents** — Search, filter, reorder, rename, batch-rename, change document type/status, download, share, delete, and mark documents as sent.
 - **Extract data** — Use **Extract Data** to upload documents, run extraction, review changed fields, and update an existing transaction.
 - **Control portal visibility** — Use the eye icon to show or hide documents on the Agent and Client Portals, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
-- **Connect to Google Drive** — Import from Drive, export selected/all documents, and link or change the transaction's Drive folder.
-- **Share disclosure packages** — Curate received documents and share them with recipients.
+- **Connect to Google Drive** — From the **⋯** menu, import from Drive, export selected/all documents, and link or change the transaction's Drive folder.
+- **Share disclosure packages** — From the **⋯** menu, curate received documents and share them with recipients.
 - **Send for e-signature** — Use the **Forms & signatures** subtab for office-approved form packets and packet tracking, or send a single uploaded document for signature from its row actions.
 
 The transaction tab has two subtabs: **Files** for uploaded documents and **Forms & signatures** for e-sign packet workflows.

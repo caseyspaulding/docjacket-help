@@ -3167,8 +3167,8 @@ From a transaction's **Documents** tab, you can:
 - **Review received documents** — Search, filter, reorder, rename, batch-rename, change document type/status, download, share, delete, and mark documents as sent.
 - **Extract data** — Use **Extract Data** to upload documents, run extraction, review changed fields, and update an existing transaction.
 - **Control portal visibility** — Use the eye icon to show or hide documents on the Agent and Client Portals, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
-- **Connect to Google Drive** — Import from Drive, export selected/all documents, and link or change the transaction's Drive folder.
-- **Share disclosure packages** — Curate received documents and share them with recipients.
+- **Connect to Google Drive** — From the **⋯** menu, import from Drive, export selected/all documents, and link or change the transaction's Drive folder.
+- **Share disclosure packages** — From the **⋯** menu, curate received documents and share them with recipients.
 - **Send for e-signature** — Use the **Forms & signatures** subtab for office-approved form packets and packet tracking, or send a single uploaded document for signature from its row actions.
 
 The transaction tab has two subtabs: **Files** for uploaded documents and **Forms & signatures** for e-sign packet workflows.
@@ -3330,7 +3330,7 @@ To remove a file from a transaction:
 
 Deleting is **permanent** — there's no trash or undo to restore from, so double-check before you confirm. Every deletion is recorded in the transaction's activity log, so you can always see who deleted what and when.
 
-To remove several files at once, tick the checkboxes on the left of each row and click **Delete All**.
+To remove several files at once, tick the checkboxes on the left of each row and click the **⋯** menu (**More actions for selected documents**) in the bar that appears, then **Delete All**. It still asks you to confirm.
 
 :::caution Before you delete
 - **Signed documents can be deleted too.** DocJacket won't stop you from deleting a completed e-signed PDF — take extra care with signed files.
@@ -3544,12 +3544,12 @@ If you use Google Drive to store transaction documents, DocJacket can connect di
 1. Go to **Settings > Integrations**
 2. Find **Google Drive** and click **Connect**
 3. Sign in with your Google account and grant DocJacket access
-4. You're connected — the Drive button will now appear on your Documents tab
+4. You're connected — the Drive actions will now appear in the **⋯** menu (**More document actions**) on your Documents tab
 
 ## Importing from Drive
 
 1. Open a transaction's **Documents** tab
-2. On the **Files** subtab, click **Drive**
+2. On the **Files** subtab, click the **⋯** menu (**More document actions**), then **Import from Drive**
 3. Browse your Drive folders and select the files you want to import
 4. Click **Import** — the files are copied into DocJacket
 
@@ -3559,20 +3559,20 @@ You can also send documents from DocJacket back to Google Drive. This is useful 
 
 From the Documents tab you can:
 
-- Export all transaction documents
+- Export all transaction documents (the **⋯** menu, then **Export All to Drive**)
 - Select documents and export only those files
 - Export a single document from its row actions
 
 ## Linking a transaction folder
 
-The **Drive** menu also shows whether a transaction Drive folder is linked.
+The **⋯** menu (**More document actions**) also shows whether a transaction Drive folder is linked.
 
 Use it to:
 
-- Link a Drive folder
-- Change the linked folder
-- Open the folder in Google Drive
-- Unlink the folder
+- Link a Drive folder (**Link Drive folder**)
+- Change the linked folder (**Change folder…**)
+- Open the folder in Google Drive (**Open in Google Drive**)
+- Unlink the folder (**Unlink folder**)
 
 When a folder is linked, required-document uploads can land in the transaction's persistent Drive folder.
 
@@ -3643,7 +3643,7 @@ Hidden documents, internal files, and documents restricted to other contacts do 
 Portal visibility is not the same as these other document actions:
 
 - **Share** — Creates an individual document share flow from the document row.
-- **Share Disclosure Package** — Creates a grouped packet of documents with recipient links and package-level activity.
+- **Share disclosure package** (in the **⋯** menu on the Documents tab) — Creates a grouped packet of documents with recipient links and package-level activity.
 - **Send for Signature** — Sends an uploaded document or form packet for e-signature.
 - **Email/SMS attachment** — Sends a copy or link through a message workflow.
 - **Google Drive export** — Copies documents into a linked Drive folder.
@@ -4087,7 +4087,7 @@ Disclosure Packages are separate from Client Portal links and document portal vi
 1. Open a transaction
 2. Go to the **Documents** tab
 3. Select or review the documents that belong in the package
-4. Click **Share Disclosure Package**
+4. Click the **⋯** menu (**More document actions**), then **Share disclosure package**
 5. Enter the package name and optional cover message
 6. Choose the documents to include
 7. Set whether recipients can download documents
