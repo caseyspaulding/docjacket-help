@@ -27,9 +27,9 @@ Your **intake address**, without `-newdeal`, is a catch-all: anything sent there
 
 ## Can I change my forward-to address so it doesn't have my name in it?
 
-No. The new-deal address isn't something you type in. It is your organization's subdomain plus `-newdeal` (for example `your-company-newdeal@intake.docjacket.com`), and DocJacket uses that same pattern to route the email back to your organization. The subdomain was chosen when the account was set up, and often comes from the account owner's name, which is why a name can appear in it. **Settings > Organization** shows it but has no way to edit it, and renaming your organization doesn't change it. See [Can I change my DocJacket subdomain?](../settings/organization-settings.mdx#can-i-change-my-docjacket-subdomain).
+Yes, by changing your workspace address. The new-deal address isn't something you type in: it is your organization's subdomain plus `-newdeal` (for example `your-company-newdeal@intake.docjacket.com`). The workspace **Owner** can change the subdomain in **Settings > Organization**, and the new-deal address follows it. The old address keeps working, so emails forwarded to it still arrive. See [Can I change my DocJacket subdomain?](../settings/organization-settings.mdx#can-i-change-my-docjacket-subdomain).
 
-If the address looks too personal to hand out, save it in your email as a contact with a name of your choice, such as "Start a deal", and forward to that. Only the contact's display name changes. The address behind it stays the same.
+If you'd rather keep the address, save it in your email as a contact with a name of your choice, such as "Start a deal", and forward to that. Only the contact's display name changes. The address behind it stays the same.
 
 ## What to send
 
