@@ -45,10 +45,10 @@ Getting started with DocJacket takes just a couple of minutes. Here's how to cre
 
 1. Head to [app.docjacket.com](https://app.docjacket.com)
 2. Click **Sign Up**
-3. Choose **Sign up with Google** or **Sign up with Microsoft**
-4. Complete the provider sign-in flow
+3. Choose **Sign up with Google** or **Sign up with Microsoft**, or enter your email address and click **Email me a sign-in link**
+4. Complete the provider sign-in flow, or open the link in the email we send you (it works once and expires after 15 minutes)
 
-DocJacket uses your Google or Microsoft account for authentication. There is no separate DocJacket password to create in the app.
+There is no DocJacket password. You sign in with your Google or Microsoft account, or with a one-time link emailed to you. See [Signing in and two-step verification](./security-and-privacy.md#signing-in-and-two-step-verification).
 
 ## Set up your organization
 
@@ -445,6 +445,12 @@ This page summarizes how DocJacket keeps your documents and data secure and priv
 - **Archive copies.** When your office has compliance archival on, closing a deal writes a copy of it and its documents with a content hash, so DocJacket can show the copy has not changed. DocJacket will not delete a sealed deal or its documents. See [Audit Mode](../documents/audit-mode.mdx).
 - **Secure billing.** Payments are handled by a **PCI DSS Level 1** certified payment provider — DocJacket never stores full card numbers.
 - **Ongoing testing.** DocJacket performs annual penetration testing and commits to breach notification within 24 hours to affected users.
+
+## Signing in and two-step verification
+
+DocJacket has no password of its own. You sign in one of three ways: with your Google account, with your Microsoft account, or with a one-time sign-in link sent to your email address. A sign-in link works once and expires after 15 minutes.
+
+**Does DocJacket have two-factor authentication (MFA)?** DocJacket does not add its own second sign-in step, and it does not require one. When you sign in with Google or Microsoft, the two-step verification you have turned on for that account applies. A sign-in link can be sent to your email address whichever way you usually sign in, so turn on two-step verification for your email account as well.
 
 ## What DocJacket does *not* do
 

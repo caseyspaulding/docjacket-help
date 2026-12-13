@@ -24,6 +24,12 @@ This page summarizes how DocJacket keeps your documents and data secure and priv
 - **Secure billing.** Payments are handled by a **PCI DSS Level 1** certified payment provider — DocJacket never stores full card numbers.
 - **Ongoing testing.** DocJacket performs annual penetration testing and commits to breach notification within 24 hours to affected users.
 
+## Signing in and two-step verification
+
+DocJacket has no password of its own. You sign in one of three ways: with your Google account, with your Microsoft account, or with a one-time sign-in link sent to your email address. A sign-in link works once and expires after 15 minutes.
+
+**Does DocJacket have two-factor authentication (MFA)?** DocJacket does not add its own second sign-in step, and it does not require one. When you sign in with Google or Microsoft, the two-step verification you have turned on for that account applies. A sign-in link can be sent to your email address whichever way you usually sign in, so turn on two-step verification for your email account as well.
+
 ## What DocJacket does *not* do
 
 DocJacket does **not** sell your data, share it with third parties for their own marketing, use it to train AI models, or access your account without authorization.
