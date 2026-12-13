@@ -123,6 +123,8 @@ Key dates organize the Playbook. For each key date you can define:
 - Calendar-day or business-day calculation
 - Whether the date is required
 
+**Manual dates start blank.** A key date with the **Manual entry** rule has no date when the Playbook is applied. When a contract read later states that date, DocJacket fills it in. A date you typed yourself is kept. If the contract doesn't state it, the date stays blank and shows as needing a date. Relative dates count from their anchor instead; see [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
+
 Use **Add Key Date** in the builder. The drawer has two modes:
 
 - **Create New** — define a new key date rule directly inside the Playbook
