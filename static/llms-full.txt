@@ -456,6 +456,8 @@ DocJacket has no password of its own. You sign in one of three ways: with your G
 
 DocJacket does **not** sell your data, share it with third parties for their own marketing, use it to train AI models, or access your account without authorization.
 
+DocJacket's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
 ## Your data and your clients' data
 
 - **Document sharing is controlled by you.** Client and agent access happens through [portal links](../client-portal/index.mdx) you send — recipients see only what you share, without needing a DocJacket account.
