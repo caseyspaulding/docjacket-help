@@ -23,7 +23,7 @@ Dates you type on the deal, and exact dates read from a contract, have no rule e
 
 ### My contract only gives the number of days. Will DocJacket work out the date?
 
-Yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Check the date on the deal after the contract is read.
+Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Two limits: a period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one, and the main contingency dates are filled in as plain dates, so if you later change the binding date, check them. Check the dates on the deal after the contract is read.
 
 ## What happens when you change an anchor date
 
