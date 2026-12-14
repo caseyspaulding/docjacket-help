@@ -11,9 +11,9 @@ description: Track required transaction documents, link received uploads, apply 
 
 The **Documents Needed** checklist shows which files are required for a transaction and whether each one has been received.
 
-You will find it on the transaction's **Documents** tab, above **Documents Received**. The header can be collapsed or expanded, and it shows summary chips when required documents exist.
+You will find it on the transaction's **Documents** tab, above the document file list (**All Documents**). The header can be collapsed or expanded, and it shows summary chips when required documents exist.
 
-![Documents Needed checklist above Documents Received](/img/documents/transaction-documents-tab.png)
+![Documents Needed checklist above the document file list](/img/documents/transaction-documents-tab.png)
 
 ## What the checklist shows
 
@@ -28,13 +28,13 @@ The checklist can show:
 - Blocking-missing count
 - Linked uploaded file, when one exists
 
-Use the **A-Z** and drag-handle controls to switch between alphabetical sorting and custom order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
+Open the checklist's options menu (the button in the header titled "Documents Needed options") and choose **Sort A-Z** or **Custom order** to switch between alphabetical sorting and your own order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
 
 ## Add or apply requirements
 
 You can build the list in two ways:
 
-- **Apply template** - choose a reusable document template from **Templates > Documents**
+- **Apply a document list** - in the same options menu, choose a reusable required-documents list. See [Required Documents Lists](../templates/required-documents-lists.md)
 - **Add required document** - add one required document directly on the transaction
 
 Required documents also appear in Transaction Summaries, so keeping this checklist current improves status reporting.
@@ -77,7 +77,7 @@ Who sees what: everything in this list is visible only to your team, except **Ne
 - **Internal note** (in the details) - what you want to remember about the row. Never shown to clients or agents.
 - **N/A** - the row doesn't apply to this deal. It keeps the row but takes it out of the progress count; you can undo it from the **Doesn't apply** list at the bottom of the checklist.
 - **#** counter with minus and plus buttons - revision number for a document that gets amended. Use the minus button at #1 to stop tracking revisions.
-- **For: ...** (on the **Documents** tab, next to a file in **Documents Received**) - the Documents Needed row that file is filed against. A file not filed against any row shows no label.
+- **For: ...** (on the **Documents** tab, next to a file in the file list) - the Documents Needed row that file is filed against. A file not filed against any row shows no label.
 
 ## Say who a document is needed from {#needed-from}
 
@@ -106,14 +106,14 @@ An email you send yourself does not fill the date in. When Sofia or a connected 
 Two more tracking tools sit on the row and header:
 
 - A revision counter (shown as `#` and a number, with minus and plus buttons) for documents that get amended, such as an addendum or counter offer. Use the minus button at #1 to stop tracking revisions.
-- A copy button in the checklist header that copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
+- **Copy waiting-on list** in the checklist's options menu, which copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
 
 ## Assign a missing document to an agent {#assign-missing-document}
 
 To get a missing document from an agent on their file and keep track of it:
 
 1. **Say who it is needed from.** On the missing document's row, open the details and choose the agent in **Needed from**. The row now reads "from" and the agent's name, and the agent's portal shows it under **Documents needed from you** with the deal's email address.
-2. **Ask for it.** Email the agent from the deal's **Email** tab, or click the copy button in the checklist header and paste the "still waiting on" list into your email. Then click **+ sent** on the row and pick the date.
+2. **Ask for it.** Email the agent from the deal's **Email** tab, or choose **Copy waiting-on list** in the checklist's options menu and paste the "still waiting on" list into your email. Then click **+ sent** on the row and pick the date.
 3. **Put it on the agent's to-do list (optional).** The task route is for anything that is not a document, or when you want a to-do on the agent's list as well. On the deal's **Tasks** tab, add a task such as "Send the MLS Detail Sheet", open it, and choose the agent in **Assigned to**. The task appears on the agent's own portal link marked **For you**, and they can mark it done. See [Assign a task to a buyer, seller or agent](../tasks/assign-tasks-to-parties.md).
 4. **Let the agent send the file.** The agent portal has no upload button. The agent emails the file to the deal's address shown on the card (or under **Email documents to this deal** when nothing is needed from them); attachments emailed there are filed on the deal. See [DocDrop](./docdrop.mdx).
 5. **Check it off.** When the file arrives, upload it into the row, link it with **Change...** or **Link existing upload**, or tick the received checkbox.
@@ -124,8 +124,8 @@ The task and the Documents Needed row aren't linked: completing the task doesn't
 
 A document can arrive with missing signatures, a wrong address, or the wrong version. To record the problem and ask for a corrected copy:
 
-1. On **Documents Received**, set the file's status to **Rejected** or **Revision Requested**. See [Document Settings](../settings/document-settings.md#set-a-status-on-a-document).
-2. On the requirement's row in Documents Needed, untick **Received**. This unlinks the file and moves the requirement back to Not Started. The file itself stays in Documents Received.
+1. In the document file list on the **Documents** tab, set the file's status to **Rejected** or **Revision Requested**. See [Document Settings](../settings/document-settings.md#set-a-status-on-a-document).
+2. On the requirement's row in Documents Needed, untick **Received**. This unlinks the file and moves the requirement back to Not Started. The file itself stays in the file list.
 3. Write what is wrong in the requirement's **Internal note**, for example "Lead-based paint disclosure missing buyer signatures".
 4. Email the other side to request a corrected copy, then click **+ sent** and record the date.
 5. When the corrected copy arrives, upload it into the same row. Linked upload history keeps the earlier versions.

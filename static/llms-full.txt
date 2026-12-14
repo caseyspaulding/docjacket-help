@@ -128,7 +128,7 @@ If you drop in something that isn't a purchase contract, such as an addendum, th
 If you don't have a contract handy or prefer to enter details yourself:
 
 1. Open the manual transaction form: on the dashboard, click **Create Transaction** in the quick actions. If you uploaded a document that isn't a purchase contract and no property address was found, the review screen offers **Enter the deal by hand**.
-2. Fill in the basics under **Basic Information**: property address, status, type, and side. pick **Type** and **Side** from the dropdowns, whichever kind of deal it is
+2. Fill in the basics under **Basic Information**: property address, status, type, and side. Pick **Type** and **Side** from the dropdowns, whichever kind of deal it is
 3. Add any known key dates, financials, agents, and parties
 4. Click **Create Transaction**
 
@@ -2940,13 +2940,13 @@ With no contract yet, click **Create Transaction** in the dashboard's quick acti
 
 ## 2. See what needs attention on the Overview
 
-Open the deal. The **Overview** tab holds the **Key Dates** timeline, **Waiting On**, **Tasks** and **Documents Needed**. Check the dates first, then set **Waiting On** to what the deal is stuck on. See [Transaction Overview](./transaction-overview.mdx).
+Open the deal. The **Overview** tab holds the key dates timeline, **Waiting On**, **Tasks** and **Documents**. The **What needs attention** panel at the top counts the required documents received (for example "0 of 9 documents received"); the checklist itself is on the **Documents** tab. Check the dates first, then set **Waiting On** to what the deal is stuck on. See [Transaction Overview](./transaction-overview.mdx).
 
 ## 3. Work the Documents tab
 
-Open the **Documents** tab. **Documents Needed** is the checklist above **Documents Received**.
+Open the **Documents** tab. **Documents Needed** is the checklist above the document file list.
 
-- **File an upload under its requirement.** Click the upload icon on the requirement's row, or point at the row and click **Link** to pick a file already on the deal. The file then shows **For:** and the requirement's name in **Documents Received**.
+- **File an upload under its requirement.** Click the upload icon on the requirement's row, or point at the row and click **Link** to pick a file already on the deal. The file then shows **For:** and the requirement's name in the file list.
 - **Say who you are waiting on.** Click the chevron at the end of the row to open its details and choose the person in **Needed from**. The row shows "from" and their name, and Sofia names them when she tells you what is missing.
 - **Record a request.** After you email the person, click **+ sent** on the row and pick the date.
 - **Confirm signatures.** When the received copy has every signature and initial, click **+ fully executed** on the row.
@@ -2955,15 +2955,15 @@ Every control on the row is explained in [What each control on a row does](../do
 
 ## 4. Know what the agent sees
 
-An agent with their own portal link sees a **Documents needed from you** card for any row you set **Needed from** to them: the document's name and due date, and the deal's email address to send files to. The card does not show your internal note or the date you asked. Open the deal's **Portal** tab and preview the agent's link to see it. See [Agent portal](../client-portal/portal-for-agents.mdx#documents-needed-from-you).
+An agent with their own portal link sees a **Documents needed from you** card for any row you set **Needed from** to them: the document's name and due date, and the deal's email address to send files to. The card does not show your internal note or the date you asked. To see it, open the agent's contact page, go to the **Agent Portal** tab and click **Open Portal**. See [Agent portal](../client-portal/portal-for-agents.mdx#documents-needed-from-you).
 
 ## 5. Watch the key dates
 
-As dates move, the **Key Dates** timeline on the Overview shows what is coming up and what is overdue. See [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
+As dates move, the key dates timeline on the Overview shows what is coming up and what is overdue. See [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
 ## 6. At closing, make the commission statement
 
-On the deal's **Reports** tab, click **More**, then **Commission Statement**. Under **Fees and referrals**, add each line that comes out of a brokerage's commission. A warranty, a survey or another invoice paid at closing is a Fee line with the vendor as **Payee** and **Paid at closing** ticked. The dialog also suggests the deal's own fees under **Suggested from this deal**. Click **Generate PDF** to download the statement. See [Commission statement](../reports/transaction-reports.mdx#commission-statement).
+On the deal's **Reports** tab (under **More** in the row of tabs if you don't see it), click **More**, then **Commission Statement**. Under **Fees and referrals**, add each line that comes out of a brokerage's commission. A warranty, a survey or another invoice paid at closing is a Fee line with the vendor as **Payee** and **Paid at closing** ticked. The dialog also suggests the deal's own fees under **Suggested from this deal**. Click **Generate PDF** to download the statement. See [Commission statement](../reports/transaction-reports.mdx#commission-statement).
 
 ---
 
@@ -3471,9 +3471,9 @@ Use [Extraction Review](../operations/extraction-review.md) if an extraction fin
 
 The **Documents Needed** checklist shows which files are required for a transaction and whether each one has been received.
 
-You will find it on the transaction's **Documents** tab, above **Documents Received**. The header can be collapsed or expanded, and it shows summary chips when required documents exist.
+You will find it on the transaction's **Documents** tab, above the document file list (**All Documents**). The header can be collapsed or expanded, and it shows summary chips when required documents exist.
 
-![Documents Needed checklist above Documents Received](/img/documents/transaction-documents-tab.png)
+![Documents Needed checklist above the document file list](/img/documents/transaction-documents-tab.png)
 
 ## What the checklist shows
 
@@ -3488,13 +3488,13 @@ The checklist can show:
 - Blocking-missing count
 - Linked uploaded file, when one exists
 
-Use the **A-Z** and drag-handle controls to switch between alphabetical sorting and custom order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
+Open the checklist's options menu (the button in the header titled "Documents Needed options") and choose **Sort A-Z** or **Custom order** to switch between alphabetical sorting and your own order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
 
 ## Add or apply requirements
 
 You can build the list in two ways:
 
-- **Apply template** - choose a reusable document template from **Templates > Documents**
+- **Apply a document list** - in the same options menu, choose a reusable required-documents list. See [Required Documents Lists](../templates/required-documents-lists.md)
 - **Add required document** - add one required document directly on the transaction
 
 Required documents also appear in Transaction Summaries, so keeping this checklist current improves status reporting.
@@ -3537,7 +3537,7 @@ Who sees what: everything in this list is visible only to your team, except **Ne
 - **Internal note** (in the details) - what you want to remember about the row. Never shown to clients or agents.
 - **N/A** - the row doesn't apply to this deal. It keeps the row but takes it out of the progress count; you can undo it from the **Doesn't apply** list at the bottom of the checklist.
 - **#** counter with minus and plus buttons - revision number for a document that gets amended. Use the minus button at #1 to stop tracking revisions.
-- **For: ...** (on the **Documents** tab, next to a file in **Documents Received**) - the Documents Needed row that file is filed against. A file not filed against any row shows no label.
+- **For: ...** (on the **Documents** tab, next to a file in the file list) - the Documents Needed row that file is filed against. A file not filed against any row shows no label.
 
 ## Say who a document is needed from {#needed-from}
 
@@ -3566,14 +3566,14 @@ An email you send yourself does not fill the date in. When Sofia or a connected 
 Two more tracking tools sit on the row and header:
 
 - A revision counter (shown as `#` and a number, with minus and plus buttons) for documents that get amended, such as an addendum or counter offer. Use the minus button at #1 to stop tracking revisions.
-- A copy button in the checklist header that copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
+- **Copy waiting-on list** in the checklist's options menu, which copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
 
 ## Assign a missing document to an agent {#assign-missing-document}
 
 To get a missing document from an agent on their file and keep track of it:
 
 1. **Say who it is needed from.** On the missing document's row, open the details and choose the agent in **Needed from**. The row now reads "from" and the agent's name, and the agent's portal shows it under **Documents needed from you** with the deal's email address.
-2. **Ask for it.** Email the agent from the deal's **Email** tab, or click the copy button in the checklist header and paste the "still waiting on" list into your email. Then click **+ sent** on the row and pick the date.
+2. **Ask for it.** Email the agent from the deal's **Email** tab, or choose **Copy waiting-on list** in the checklist's options menu and paste the "still waiting on" list into your email. Then click **+ sent** on the row and pick the date.
 3. **Put it on the agent's to-do list (optional).** The task route is for anything that is not a document, or when you want a to-do on the agent's list as well. On the deal's **Tasks** tab, add a task such as "Send the MLS Detail Sheet", open it, and choose the agent in **Assigned to**. The task appears on the agent's own portal link marked **For you**, and they can mark it done. See [Assign a task to a buyer, seller or agent](../tasks/assign-tasks-to-parties.md).
 4. **Let the agent send the file.** The agent portal has no upload button. The agent emails the file to the deal's address shown on the card (or under **Email documents to this deal** when nothing is needed from them); attachments emailed there are filed on the deal. See [DocDrop](./docdrop.mdx).
 5. **Check it off.** When the file arrives, upload it into the row, link it with **Change...** or **Link existing upload**, or tick the received checkbox.
@@ -3584,8 +3584,8 @@ The task and the Documents Needed row aren't linked: completing the task doesn't
 
 A document can arrive with missing signatures, a wrong address, or the wrong version. To record the problem and ask for a corrected copy:
 
-1. On **Documents Received**, set the file's status to **Rejected** or **Revision Requested**. See [Document Settings](../settings/document-settings.md#set-a-status-on-a-document).
-2. On the requirement's row in Documents Needed, untick **Received**. This unlinks the file and moves the requirement back to Not Started. The file itself stays in Documents Received.
+1. In the document file list on the **Documents** tab, set the file's status to **Rejected** or **Revision Requested**. See [Document Settings](../settings/document-settings.md#set-a-status-on-a-document).
+2. On the requirement's row in Documents Needed, untick **Received**. This unlinks the file and moves the requirement back to Not Started. The file itself stays in the file list.
 3. Write what is wrong in the requirement's **Internal note**, for example "Lead-based paint disclosure missing buyer signatures".
 4. Email the other side to request a corrected copy, then click **+ sent** and record the date.
 5. When the corrected copy arrives, upload it into the same row. Linked upload history keeps the earlier versions.
@@ -3878,7 +3878,7 @@ When the last signer finishes:
 - A **Download Signed PDF** button (a green check icon) appears on that row.
 - The signed PDF replaces the file on the same row, saved as a new version labelled **Signed copy**. The unsigned original stays in the document's version history.
 
-Signing does not check anything off by itself. It does not mark a **Documents Needed** row as received and it does not set **Fully executed**. If the document is already linked to a Documents Needed row, it stays linked and that row now holds the signed copy. If it was not linked, link it yourself from the row, or click **Mark received**.
+Signing does not check anything off by itself. It does not mark a **Documents Needed** row as received and it does not set **Fully executed**. If the document is already linked to a Documents Needed row, it stays linked and that row now holds the signed copy. If it was not linked, link it yourself from the row, or tick the row's received checkbox.
 
 ## Tips
 
@@ -9292,7 +9292,7 @@ document by hand — rather than expecting an already-applied list to change on 
 
 ## Does a required document list mark items complete when a file is uploaded?
 
-No. A list only decides which rows appear in **Documents Needed**; it never marks a row complete on its own, and there is no setting that does. A row counts as received when a file is uploaded into that row, when a file is linked to it, or when you click **Mark received**. A file added with the general upload button is only suggested for a matching row, and nothing is filed until you confirm. See [Does uploading a document check off Documents Needed?](../documents/uploading-documents.mdx#does-uploading-a-document-check-off-documents-needed).
+No. A list only decides which rows appear in **Documents Needed**; it never marks a row complete on its own, and there is no setting that does. A row counts as received when a file is uploaded into that row, when a file is linked to it, or when you tick the row's received checkbox. A file added with the general upload button is only suggested for a matching row, and nothing is filed until you confirm. See [Does uploading a document check off Documents Needed?](../documents/uploading-documents.mdx#does-uploading-a-document-check-off-documents-needed).
 
 ## Default, active, and inactive lists
 
@@ -17922,7 +17922,7 @@ An agent's portal for a deal shows **Listing Side Commission**, **Buyer Side Com
 - Each of the three rows shows only when it has an amount. A deal with no fee lines, or a commission left empty or at $0, shows no row for it.
 - Clients never see the commissions or the TC fee. The other side's agent gets the client view, so they never see them either.
 - There is no setting to hide the TC fee or the commissions from an agent. To keep a fee off one deal's agent portal, the deal needs no fee line.
-- To check what an agent sees, open the deal's **Portal** tab and preview the agent's link.
+- To check what an agent sees, open the agent's contact page (on the deal's **Portal** tab, click **Manage** next to the agent), go to the **Agent Portal** tab and click **Open Portal**.
 
 Visible tasks appear in the portal with progress, priority, and due-date context so agents can quickly see what still needs attention.
 
@@ -18859,7 +18859,7 @@ Click **Add fee or referral** and fill in the line:
 - **Payee** - who is paid. It is required.
 - **Deduct from** - the listing side or the buyer's side, each shown with its brokerage's name.
 - **Paid at closing** - tick it to take the line out of that brokerage's commission and list the payee in the payment breakdown. When it is not ticked, the line prints for information only ("paid by the brokerage after closing") and does not change the net.
-- **Separate check** - appears once **Paid at closing** is ticked. It marks the payee as paid by a separate check.
+- **Separate check** - marks the payee as paid by a separate check. It takes effect only when **Paid at closing** is also ticked.
 
 A warranty, a survey, or any other invoice that is paid at closing is entered as a Fee line: click **Add fee or referral**, leave **Type** on **Fee**, put the vendor in **Payee**, and tick **Paid at closing**. A line has no attached invoice; put the invoice itself in the deal's **Documents**.
 

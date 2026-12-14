@@ -170,7 +170,7 @@ An agent's portal for a deal shows **Listing Side Commission**, **Buyer Side Com
 - Each of the three rows shows only when it has an amount. A deal with no fee lines, or a commission left empty or at $0, shows no row for it.
 - Clients never see the commissions or the TC fee. The other side's agent gets the client view, so they never see them either.
 - There is no setting to hide the TC fee or the commissions from an agent. To keep a fee off one deal's agent portal, the deal needs no fee line.
-- To check what an agent sees, open the deal's **Portal** tab and preview the agent's link.
+- To check what an agent sees, open the agent's contact page (on the deal's **Portal** tab, click **Manage** next to the agent), go to the **Agent Portal** tab and click **Open Portal**.
 
 Visible tasks appear in the portal with progress, priority, and due-date context so agents can quickly see what still needs attention.
 
