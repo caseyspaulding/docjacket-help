@@ -11,9 +11,9 @@ description: Track required transaction documents, link received uploads, apply 
 
 The **Documents Needed** checklist shows which files are required for a transaction and whether each one has been received.
 
-You will find it on the transaction's **Documents** tab, above **Documents Received**. The header can be collapsed or expanded, and it shows summary chips when required documents exist.
+You will find it on the transaction's **Documents** tab, above the document file list (**All Documents**). The header can be collapsed or expanded, and it shows summary chips when required documents exist.
 
-![Documents Needed checklist above Documents Received](/img/documents/transaction-documents-tab.png)
+![Documents Needed checklist above the document file list](/img/documents/transaction-documents-tab.png)
 
 ## What the checklist shows
 
@@ -28,13 +28,13 @@ The checklist can show:
 - Blocking-missing count
 - Linked uploaded file, when one exists
 
-Use the **A-Z** and drag-handle controls to switch between alphabetical sorting and custom order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
+Open the checklist's options menu (the button in the header titled "Documents Needed options") and choose **Sort A-Z** or **Custom order** to switch between alphabetical sorting and your own order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
 
 ## Add or apply requirements
 
 You can build the list in two ways:
 
-- **Apply template** - choose a reusable document template from **Templates > Documents**
+- **Apply a document list** - in the same options menu, choose a reusable required-documents list. See [Required Documents Lists](../templates/required-documents-lists.md)
 - **Add required document** - add one required document directly on the transaction
 
 Required documents also appear in Transaction Summaries, so keeping this checklist current improves status reporting.
@@ -53,48 +53,79 @@ Uploading from the checklist is best when a file satisfies a specific placeholde
 
 ## Row details
 
-Click the chevron at the end of a required-document row (its tooltip reads "Details - received file, request, due date, note") to open the row's details panel. It has these parts:
+Click the chevron at the end of a required-document row (its tooltip reads "Details - received file, request, due date, note") to open the row's details panel. Only one row's details are open at a time. It has these parts:
 
-- **Received file** - the linked file, with **Change...** to link a different one. When no file is linked it shows **Upload** and **Mark received**.
-- **Request from party** - shows **Not yet requested**, or **Last requested** with a date once you have recorded one (see below).
+- **Received file** - the linked file, with **Change...** to link a different one. When no file is linked it shows **No file linked** and **Link existing upload**.
+- **Needed from** - the person the row is needed from, with a **Date requested** field under it (see below).
 - **Due date & side** - when the document is due and which side it belongs to.
 - **Fully executed** - whether the received copy has been confirmed as fully signed.
 - **Internal note** - a note for your team that is never shown to clients. For example: "Sent to escrow 6/28 - waiting on buyer signature".
 
+At the bottom of the panel, **Track revisions** starts a revision counter and **Remove requirement** deletes the row after asking you to confirm.
+
+## What each control on a row does {#row-controls}
+
+Who sees what: everything in this list is visible only to your team, except **Needed from**, which also puts the row (its name and due date, nothing else) on that one person's portal. The sent date, the note, the side and the category are never shown on a portal.
+
+- **Received tick** (the checkbox at the left of the row) - marks the row received without a file, or unticks it. A received row leaves the **Documents needed from you** card on the agent's portal.
+- **Upload** (the icon at the right of the row, titled "Upload file for" and the document's name) - sends a file straight into this row and counts it received.
+- **Link** (shown when you point at the row) and **Link existing upload** (in the details) - attach a file that is already on the deal, chosen from **Select document...**.
+- **+ sent** and **Sent** with a date - the date you asked the other side for it. Click the date to change it. The same date is the **Date requested** field in the details.
+- **+ due date** and **Due** with a date - when you need it by. An overdue date shows in red. If the row is needed from someone, the due date also shows on their portal.
+- **Needed from** (in the details) - who you are waiting on. The name then shows on the row as "from" and the name. See [Say who a document is needed from](#needed-from).
+- **+ fully executed** and the **Fully executed** chip - your confirmation, on a received row, that every required signature, initial and date is in place. Click the chip to undo it. When a file arrives as a completed DocuSign envelope, the row offers **Mark fully executed** for you to confirm; it does not set it by itself.
+- **Internal note** (in the details) - what you want to remember about the row. Never shown to clients or agents.
+- **N/A** - the row doesn't apply to this deal. It keeps the row but takes it out of the progress count; you can undo it from the **Doesn't apply** list at the bottom of the checklist.
+- **#** counter with minus and plus buttons - revision number for a document that gets amended. Use the minus button at #1 to stop tracking revisions.
+- **For: ...** (on the **Documents** tab, next to a file in the file list) - the Documents Needed row that file is filed against. A file not filed against any row shows no label.
+
+## Say who a document is needed from {#needed-from}
+
+Open the row's details and choose a person in **Needed from**. The choices are the people on the deal, each as a name and role, and **Not assigned** clears it. When the deal has no named people, the panel says "Add people to the deal to pick who it's needed from".
+
+What it does:
+
+- The row shows "from" and the person's name for your team.
+- Sofia names that person when she tells you what is missing.
+- If the person has a portal link that identifies them, their portal shows a **Documents needed from you** card listing the row's name and due date (marked **Overdue** when it is past). A general link that does not identify one person shows no card. The card drops the row once it is received or marked **N/A**.
+- On an agent's portal the card also shows the deal's email address with a copy button and the line "Email them to this address and they are filed on the deal." Anyone else sees "Send them to your coordinator."
+
+Setting **Needed from** does not send an email. To ask for the document, see below.
+
 ## Request a document so it tracks
 
-DocJacket tracks a request by the date you record, not by the email itself. To request a document from the other side and have it show on the checklist:
+DocJacket tracks a request by the date you record. To request a document from the other side and have it show on the checklist:
 
 1. Send the request. Email it from the deal's **Email** tab or use an email template.
 2. On the requirement's row, click **+ sent** and pick the date you sent it.
 3. The row now reads **Sent** with that date. Click it any time to change the date.
-4. Open the row's details panel. **Request from party** now shows **Last requested** with the same date.
+4. Open the row's details panel. **Needed from** shows the same date in **Date requested**.
 
-Sending an email does not fill this in on its own. **Request from party** stays at **Not yet requested** until you record the date with **+ sent**.
+An email you send yourself does not fill the date in. When Sofia or a connected assistant requests documents for rows on the list, each row shows **Last requested** with the date once the email has been sent.
 
-Two more tracking tools sit on the same row and header:
+Two more tracking tools sit on the row and header:
 
 - A revision counter (shown as `#` and a number, with minus and plus buttons) for documents that get amended, such as an addendum or counter offer. Use the minus button at #1 to stop tracking revisions.
-- A copy button in the checklist header that copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
+- **Copy waiting-on list** in the checklist's options menu, which copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
 
 ## Assign a missing document to an agent {#assign-missing-document}
 
-A Documents Needed row can't be assigned to a person. It has a due date and a side, but no assignee, and agents don't see Documents Needed on their portal. To get a missing document from an agent on their file and keep track of it:
+To get a missing document from an agent on their file and keep track of it:
 
-1. **Ask for it.** Email the agent from the deal's **Email** tab, or click the copy button in the checklist header and paste the "still waiting on" list into your email.
-2. **Record the request.** On the missing document's row, click **+ sent** and pick the date. **Request from party** then shows **Last requested** with that date. Use the row's **Internal note** to record who you asked, for example "Asked Frances 12/8".
-3. **Put it on the agent's to-do list (optional).** On the deal's **Tasks** tab, add a task such as "Send the MLS Detail Sheet", open it, and choose the agent in **Assigned to**. The task appears on the agent's own portal link marked **For you**, and they can mark it done. See [Assign a task to a buyer, seller or agent](../tasks/assign-tasks-to-parties.md).
-4. **Let the agent send the file.** The agent portal has no upload button. The agent's portal shows **Email documents to this deal** with the deal's DocDrop address; attachments emailed there are filed on the deal. See [DocDrop](./docdrop.mdx).
-5. **Check it off.** When the file arrives, upload it into the row, link it with **Change...**, or click **Mark received**.
+1. **Say who it is needed from.** On the missing document's row, open the details and choose the agent in **Needed from**. The row now reads "from" and the agent's name, and the agent's portal shows it under **Documents needed from you** with the deal's email address.
+2. **Ask for it.** Email the agent from the deal's **Email** tab, or choose **Copy waiting-on list** in the checklist's options menu and paste the "still waiting on" list into your email. Then click **+ sent** on the row and pick the date.
+3. **Put it on the agent's to-do list (optional).** The task route is for anything that is not a document, or when you want a to-do on the agent's list as well. On the deal's **Tasks** tab, add a task such as "Send the MLS Detail Sheet", open it, and choose the agent in **Assigned to**. The task appears on the agent's own portal link marked **For you**, and they can mark it done. See [Assign a task to a buyer, seller or agent](../tasks/assign-tasks-to-parties.md).
+4. **Let the agent send the file.** The agent portal has no upload button. The agent emails the file to the deal's address shown on the card (or under **Email documents to this deal** when nothing is needed from them); attachments emailed there are filed on the deal. See [DocDrop](./docdrop.mdx).
+5. **Check it off.** When the file arrives, upload it into the row, link it with **Change...** or **Link existing upload**, or tick the received checkbox.
 
-The task and the Documents Needed row aren't linked: completing the task doesn't mark the document received, and receiving the document doesn't complete the task.
+The task and the Documents Needed row aren't linked: completing the task doesn't mark the document received, and receiving the document doesn't complete the task. A task assigned to the agent shows on that agent's own portal link; **Internal note** is never shown to them.
 
 ## When a received document is wrong
 
 A document can arrive with missing signatures, a wrong address, or the wrong version. To record the problem and ask for a corrected copy:
 
-1. On **Documents Received**, set the file's status to **Rejected** or **Revision Requested**. See [Document Settings](../settings/document-settings.md#set-a-status-on-a-document).
-2. On the requirement's row in Documents Needed, untick **Received**. This unlinks the file and moves the requirement back to Not Started. The file itself stays in Documents Received.
+1. In the document file list on the **Documents** tab, set the file's status to **Rejected** or **Revision Requested**. See [Document Settings](../settings/document-settings.md#set-a-status-on-a-document).
+2. On the requirement's row in Documents Needed, untick **Received**. This unlinks the file and moves the requirement back to Not Started. The file itself stays in the file list.
 3. Write what is wrong in the requirement's **Internal note**, for example "Lead-based paint disclosure missing buyer signatures".
 4. Email the other side to request a corrected copy, then click **+ sent** and record the date.
 5. When the corrected copy arrives, upload it into the same row. Linked upload history keeps the earlier versions.
@@ -103,7 +134,7 @@ DocJacket does not have a "flag" button that writes a note to the deal. Setting 
 
 ## Does uploading check items off automatically?
 
-A required document counts as received when a file is uploaded into its row, when a file is linked to it, or when you click **Mark received**.
+A required document counts as received when a file is uploaded into its row, when a file is linked to it, or when you tick its received checkbox.
 
 A file you add with the general upload button is not linked to a row automatically. When DocJacket classifies the uploads and some look like they belong to open checklist rows, a banner appears above the checklist: it says how many uploaded documents look like they belong to this checklist, with **Review & file** and **Skip for now** buttons. Nothing is filed until you confirm in the dialog.
 
