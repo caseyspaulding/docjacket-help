@@ -127,8 +127,8 @@ If you drop in something that isn't a purchase contract, such as an addendum, th
 
 If you don't have a contract handy or prefer to enter details yourself:
 
-1. Open the manual transaction form
-2. Fill in the basics: property address, status, type, and side
+1. Open the manual transaction form: on the dashboard, click **Create Transaction** in the quick actions. If you uploaded a document that isn't a purchase contract and no property address was found, the review screen offers **Enter the deal by hand**.
+2. Fill in the basics under **Basic Information**: property address, status, type, and side. pick **Type** and **Side** from the dropdowns, whichever kind of deal it is
 3. Add any known key dates, financials, agents, and parties
 4. Click **Create Transaction**
 
@@ -1767,6 +1767,7 @@ The CSV includes core transaction details such as address, project, status, side
 - [Creating a Transaction](./creating-a-transaction.mdx) — Start a new deal manually or with AI extraction
 - [Start a Deal by Email](./start-a-deal-by-email.mdx) — Forward a signed contract to your new-deal address
 - [Transaction Overview](./transaction-overview.mdx) — Everything about a deal at a glance
+- [A Day with One Deal](./a-day-with-one-deal.mdx) — Follow one deal from contract to closing
 - [Key Dates & Financials](./key-dates-and-financials.mdx) — Managing dates, prices, and loan details
 - [Contingencies & Repairs](./contingencies-and-repairs.mdx) — Track contingency status and repair requests
 - [Listings](./listings.md) — Manage listing workflows inside Transactions
@@ -2927,6 +2928,45 @@ DocJacket assigns each selected deal to that person and confirms with a message 
 
 ---
 
+# A Day with One Deal
+
+This page follows one purchase deal from a signed contract to closing, the way a transaction coordinator works it. Each step names the screen and the control, and links to the page that explains it in full.
+
+## 1. Start the deal
+
+Start from the signed contract if you have it. Click **New Transaction** on the **Transactions** page, choose **Create New Transaction**, pick the side, and drop in the contract. Or forward it to your new-deal address. See [Creating a Transaction](./creating-a-transaction.mdx) and [Start a Deal by Email](./start-a-deal-by-email.mdx).
+
+With no contract yet, click **Create Transaction** in the dashboard's quick actions and fill in the form by hand. See [Your First Transaction](../getting-started/your-first-transaction.mdx).
+
+## 2. See what needs attention on the Overview
+
+Open the deal. The **Overview** tab holds the **Key Dates** timeline, **Waiting On**, **Tasks** and **Documents Needed**. Check the dates first, then set **Waiting On** to what the deal is stuck on. See [Transaction Overview](./transaction-overview.mdx).
+
+## 3. Work the Documents tab
+
+Open the **Documents** tab. **Documents Needed** is the checklist above **Documents Received**.
+
+- **File an upload under its requirement.** Click the upload icon on the requirement's row, or point at the row and click **Link** to pick a file already on the deal. The file then shows **For:** and the requirement's name in **Documents Received**.
+- **Say who you are waiting on.** Click the chevron at the end of the row to open its details and choose the person in **Needed from**. The row shows "from" and their name, and Sofia names them when she tells you what is missing.
+- **Record a request.** After you email the person, click **+ sent** on the row and pick the date.
+- **Confirm signatures.** When the received copy has every signature and initial, click **+ fully executed** on the row.
+
+Every control on the row is explained in [What each control on a row does](../documents/audit-mode.mdx#row-controls).
+
+## 4. Know what the agent sees
+
+An agent with their own portal link sees a **Documents needed from you** card for any row you set **Needed from** to them: the document's name and due date, and the deal's email address to send files to. The card does not show your internal note or the date you asked. Open the deal's **Portal** tab and preview the agent's link to see it. See [Agent portal](../client-portal/portal-for-agents.mdx#documents-needed-from-you).
+
+## 5. Watch the key dates
+
+As dates move, the **Key Dates** timeline on the Overview shows what is coming up and what is overdue. See [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
+
+## 6. At closing, make the commission statement
+
+On the deal's **Reports** tab, click **More**, then **Commission Statement**. Under **Fees and referrals**, add each line that comes out of a brokerage's commission. A warranty, a survey or another invoice paid at closing is a Fee line with the vendor as **Payee** and **Paid at closing** ticked. The dialog also suggests the deal's own fees under **Suggested from this deal**. Click **Generate PDF** to download the statement. See [Commission statement](../reports/transaction-reports.mdx#commission-statement).
+
+---
+
 # Add a TC fee to a deal and record that it was paid
 
 Use a deal's **Payments** tab to add a **TC fee** line and record when it was **paid**. This is how you fix past or closed deals that came in without a fee, for example deals from an [import of past deals](../getting-started/importing-past-deals.mdx) or older transactions that never had the fees paid to the TC logged. It works on any deal, open or closed. If many imported deals are missing their fee, you can add them all at once by re-uploading your file with a TC fee column; see [Add TC fees to past deals you already imported](../getting-started/importing-past-deals.mdx#add-tc-fees-to-past-deals-you-already-imported).
@@ -3473,41 +3513,72 @@ Uploading from the checklist is best when a file satisfies a specific placeholde
 
 ## Row details
 
-Click the chevron at the end of a required-document row (its tooltip reads "Details - received file, request, due date, note") to open the row's details panel. It has these parts:
+Click the chevron at the end of a required-document row (its tooltip reads "Details - received file, request, due date, note") to open the row's details panel. Only one row's details are open at a time. It has these parts:
 
-- **Received file** - the linked file, with **Change...** to link a different one. When no file is linked it shows **Upload** and **Mark received**.
-- **Request from party** - shows **Not yet requested**, or **Last requested** with a date once you have recorded one (see below).
+- **Received file** - the linked file, with **Change...** to link a different one. When no file is linked it shows **No file linked** and **Link existing upload**.
+- **Needed from** - the person the row is needed from, with a **Date requested** field under it (see below).
 - **Due date & side** - when the document is due and which side it belongs to.
 - **Fully executed** - whether the received copy has been confirmed as fully signed.
 - **Internal note** - a note for your team that is never shown to clients. For example: "Sent to escrow 6/28 - waiting on buyer signature".
 
+At the bottom of the panel, **Track revisions** starts a revision counter and **Remove requirement** deletes the row after asking you to confirm.
+
+## What each control on a row does {#row-controls}
+
+Who sees what: everything in this list is visible only to your team, except **Needed from**, which also puts the row (its name and due date, nothing else) on that one person's portal. The sent date, the note, the side and the category are never shown on a portal.
+
+- **Received tick** (the checkbox at the left of the row) - marks the row received without a file, or unticks it. A received row leaves the **Documents needed from you** card on the agent's portal.
+- **Upload** (the icon at the right of the row, titled "Upload file for" and the document's name) - sends a file straight into this row and counts it received.
+- **Link** (shown when you point at the row) and **Link existing upload** (in the details) - attach a file that is already on the deal, chosen from **Select document...**.
+- **+ sent** and **Sent** with a date - the date you asked the other side for it. Click the date to change it. The same date is the **Date requested** field in the details.
+- **+ due date** and **Due** with a date - when you need it by. An overdue date shows in red. If the row is needed from someone, the due date also shows on their portal.
+- **Needed from** (in the details) - who you are waiting on. The name then shows on the row as "from" and the name. See [Say who a document is needed from](#needed-from).
+- **+ fully executed** and the **Fully executed** chip - your confirmation, on a received row, that every required signature, initial and date is in place. Click the chip to undo it. When a file arrives as a completed DocuSign envelope, the row offers **Mark fully executed** for you to confirm; it does not set it by itself.
+- **Internal note** (in the details) - what you want to remember about the row. Never shown to clients or agents.
+- **N/A** - the row doesn't apply to this deal. It keeps the row but takes it out of the progress count; you can undo it from the **Doesn't apply** list at the bottom of the checklist.
+- **#** counter with minus and plus buttons - revision number for a document that gets amended. Use the minus button at #1 to stop tracking revisions.
+- **For: ...** (on the **Documents** tab, next to a file in **Documents Received**) - the Documents Needed row that file is filed against. A file not filed against any row shows no label.
+
+## Say who a document is needed from {#needed-from}
+
+Open the row's details and choose a person in **Needed from**. The choices are the people on the deal, each as a name and role, and **Not assigned** clears it. When the deal has no named people, the panel says "Add people to the deal to pick who it's needed from".
+
+What it does:
+
+- The row shows "from" and the person's name for your team.
+- Sofia names that person when she tells you what is missing.
+- If the person has a portal link that identifies them, their portal shows a **Documents needed from you** card listing the row's name and due date (marked **Overdue** when it is past). A general link that does not identify one person shows no card. The card drops the row once it is received or marked **N/A**.
+- On an agent's portal the card also shows the deal's email address with a copy button and the line "Email them to this address and they are filed on the deal." Anyone else sees "Send them to your coordinator."
+
+Setting **Needed from** does not send an email. To ask for the document, see below.
+
 ## Request a document so it tracks
 
-DocJacket tracks a request by the date you record, not by the email itself. To request a document from the other side and have it show on the checklist:
+DocJacket tracks a request by the date you record. To request a document from the other side and have it show on the checklist:
 
 1. Send the request. Email it from the deal's **Email** tab or use an email template.
 2. On the requirement's row, click **+ sent** and pick the date you sent it.
 3. The row now reads **Sent** with that date. Click it any time to change the date.
-4. Open the row's details panel. **Request from party** now shows **Last requested** with the same date.
+4. Open the row's details panel. **Needed from** shows the same date in **Date requested**.
 
-Sending an email does not fill this in on its own. **Request from party** stays at **Not yet requested** until you record the date with **+ sent**.
+An email you send yourself does not fill the date in. When Sofia or a connected assistant requests documents for rows on the list, each row shows **Last requested** with the date once the email has been sent.
 
-Two more tracking tools sit on the same row and header:
+Two more tracking tools sit on the row and header:
 
 - A revision counter (shown as `#` and a number, with minus and plus buttons) for documents that get amended, such as an addendum or counter offer. Use the minus button at #1 to stop tracking revisions.
 - A copy button in the checklist header that copies a "still waiting on" list, with the dates sent, so you can paste it into a message to the other side.
 
 ## Assign a missing document to an agent {#assign-missing-document}
 
-A Documents Needed row can't be assigned to a person. It has a due date and a side, but no assignee, and agents don't see Documents Needed on their portal. To get a missing document from an agent on their file and keep track of it:
+To get a missing document from an agent on their file and keep track of it:
 
-1. **Ask for it.** Email the agent from the deal's **Email** tab, or click the copy button in the checklist header and paste the "still waiting on" list into your email.
-2. **Record the request.** On the missing document's row, click **+ sent** and pick the date. **Request from party** then shows **Last requested** with that date. Use the row's **Internal note** to record who you asked, for example "Asked Frances 12/8".
-3. **Put it on the agent's to-do list (optional).** On the deal's **Tasks** tab, add a task such as "Send the MLS Detail Sheet", open it, and choose the agent in **Assigned to**. The task appears on the agent's own portal link marked **For you**, and they can mark it done. See [Assign a task to a buyer, seller or agent](../tasks/assign-tasks-to-parties.md).
-4. **Let the agent send the file.** The agent portal has no upload button. The agent's portal shows **Email documents to this deal** with the deal's DocDrop address; attachments emailed there are filed on the deal. See [DocDrop](./docdrop.mdx).
-5. **Check it off.** When the file arrives, upload it into the row, link it with **Change...**, or click **Mark received**.
+1. **Say who it is needed from.** On the missing document's row, open the details and choose the agent in **Needed from**. The row now reads "from" and the agent's name, and the agent's portal shows it under **Documents needed from you** with the deal's email address.
+2. **Ask for it.** Email the agent from the deal's **Email** tab, or click the copy button in the checklist header and paste the "still waiting on" list into your email. Then click **+ sent** on the row and pick the date.
+3. **Put it on the agent's to-do list (optional).** The task route is for anything that is not a document, or when you want a to-do on the agent's list as well. On the deal's **Tasks** tab, add a task such as "Send the MLS Detail Sheet", open it, and choose the agent in **Assigned to**. The task appears on the agent's own portal link marked **For you**, and they can mark it done. See [Assign a task to a buyer, seller or agent](../tasks/assign-tasks-to-parties.md).
+4. **Let the agent send the file.** The agent portal has no upload button. The agent emails the file to the deal's address shown on the card (or under **Email documents to this deal** when nothing is needed from them); attachments emailed there are filed on the deal. See [DocDrop](./docdrop.mdx).
+5. **Check it off.** When the file arrives, upload it into the row, link it with **Change...** or **Link existing upload**, or tick the received checkbox.
 
-The task and the Documents Needed row aren't linked: completing the task doesn't mark the document received, and receiving the document doesn't complete the task.
+The task and the Documents Needed row aren't linked: completing the task doesn't mark the document received, and receiving the document doesn't complete the task. A task assigned to the agent shows on that agent's own portal link; **Internal note** is never shown to them.
 
 ## When a received document is wrong
 
@@ -3523,7 +3594,7 @@ DocJacket does not have a "flag" button that writes a note to the deal. Setting 
 
 ## Does uploading check items off automatically?
 
-A required document counts as received when a file is uploaded into its row, when a file is linked to it, or when you click **Mark received**.
+A required document counts as received when a file is uploaded into its row, when a file is linked to it, or when you tick its received checkbox.
 
 A file you add with the general upload button is not linked to a row automatically. When DocJacket classifies the uploads and some look like they belong to open checklist rows, a banner appears above the checklist: it says how many uploaded documents look like they belong to this checklist, with **Review & file** and **Skip for now** buttons. Nothing is filed until you confirm in the dialog.
 
@@ -17830,6 +17901,19 @@ Agent transaction portals can show more deal detail than client portals, includi
 - A recent activity card when activity is available
 - The same print, calendar, and branded one-page PDF tools clients can use
 
+### Documents needed from you
+
+When you set a Documents Needed row's **Needed from** to an agent, the agent's portal shows a **Documents needed from you** card at the top of the overview. It lists each open row's name and due date, and marks a past-due date **Overdue**. A row leaves the card once you receive it or mark it **N/A**. The agent sees nothing else about the row: not your internal note, the side, the category or the date you asked.
+
+The card also shows the deal's email address with a copy button and the line "Email them to this address and they are filed on the deal." The agent portal has no upload button, so the agent sends files as email attachments to that address. See [DocDrop](../documents/docdrop.mdx). The card appears only on a link that identifies that one agent; a general link shows none. To set it up, see [Say who a document is needed from](../documents/audit-mode.mdx#needed-from).
+
+### The agent's photo and brokerage logo
+
+When **Portal branding** is **The deal's agent** (**Settings > Advanced > Client Portal**), the portal header shows the agent's photo, name, phone, email, and the brokerage name and logo. See [Setting Up the Portal](./setting-up-the-portal.mdx).
+
+- **Photo** - the image uploaded for that deal's portal comes first (the **Logo** in the branding panel of the deal's **Portal** tab); if there is none, the photo on the agent's contact page. With neither, the header shows the agent's initials. On the contact page, **Add photo** or **Change photo** sets it, and the page says "A square photo, at least 400 px, shows best."
+- **Brokerage logo** - **Upload logo** or **Change logo** under **Agent brokerage logo** on the agent's contact page. The page says "Wide logos work best, at least 400 px across. JPG, PNG, GIF or WebP, under 5 MB."
+
 ### Commissions and the TC fee
 
 An agent's portal for a deal shows **Listing Side Commission**, **Buyer Side Commission** and **TC Fee** on the Summary card, along with the loan amount, earnest money, down payment and seller concession. This is how an agent sees the TC fee per file: there is nothing to turn on.
@@ -18755,14 +18839,33 @@ The Reports tab holds two different things. The **status report** is what you se
 
 DocJacket can generate a realtor commission statement as a PDF for a deal. On the deal's **Reports** tab, click **More**, then **Commission Statement**. The file downloads as `CommissionStatement-` followed by the date, for example `CommissionStatement-2026-01-15.pdf`.
 
+Before the PDF is made, a **Commission statement** dialog opens. It lists the **Brokerages** on the deal, and under **Fees and referrals** you add the lines that come out of a brokerage's commission. Fees and referrals you add are saved on the deal; **Generate PDF** then downloads the statement. Cancel closes the dialog without a PDF, and asks first if you have unsaved changes.
+
 The PDF has these sections:
 
 - **Transaction Summary** - Purchase Price, Earnest Money, Closing date, and the buyers and sellers.
-- **Commission Details** - the Listing side and Buyer side, each with rate and amount; any Seller credit; Total commission; and the Referral fee (shown for information only).
-- **Agents and brokerage** - the Listing Agent and Buyer's Agent, each with license, brokerage, phone, and email, plus the Brokerage of Record.
+- **A section for each brokerage** (Listing brokerage, Buyer's brokerage, or one section when both sides are the same brokerage) - the brokerage's name and mailing address, the agent and license, the commission for its side (rate and amount), any Seller credit, each fee or referral line that comes out of that commission, and **Net to** the brokerage. A brokerage with no mailing address on file shows a warning in the dialog: add the address to the brokerage under **Contacts > Organizations**.
+- **Payment breakdown** - what each payee receives, with "(separate check)" after a payee who is paid by a separate check.
+- **Brokerage of Record**, when your office has one set.
 - **Closing Parties** - Title Company / Attorney, Escrow, and Lender.
 
-The statement has no admin or TC fee line. It downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
+#### Fees and referrals
+
+Click **Add fee or referral** and fill in the line:
+
+- **Type** - **Fee** or **Referral**.
+- **Description** - what it is, for example "Administrative fee".
+- A **$** or **%** switch and the **Amount ($)** or **Percent**. A percent is taken of the commission on the side you deduct it from.
+- **Payee** - who is paid. It is required.
+- **Deduct from** - the listing side or the buyer's side, each shown with its brokerage's name.
+- **Paid at closing** - tick it to take the line out of that brokerage's commission and list the payee in the payment breakdown. When it is not ticked, the line prints for information only ("paid by the brokerage after closing") and does not change the net.
+- **Separate check** - appears once **Paid at closing** is ticked. It marks the payee as paid by a separate check.
+
+A warranty, a survey, or any other invoice that is paid at closing is entered as a Fee line: click **Add fee or referral**, leave **Type** on **Fee**, put the vendor in **Payee**, and tick **Paid at closing**. A line has no attached invoice; put the invoice itself in the deal's **Documents**.
+
+When the deal already has its own fees, the dialog also shows **Suggested from this deal**, each one ticked so it is added when you click **Generate PDF**. The suggestions come from the deal's unpaid TC fees that are paid at closing or deducted from commission, a dollar Broker Fee, and the Referral Fee. Use **Edit** on a suggestion to change its fields. Changing a suggestion here does not change the deal's own fee. A referral suggestion has no payee until you type one. If a referral line is on the statement, the deal's Referral Fee text is not printed a second time.
+
+The statement downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
 
 ## Send to clients
 
