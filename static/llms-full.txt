@@ -568,7 +568,7 @@ Purchase contracts and the documents that come with them, such as addenda and di
 
 ### Does DocJacket work with Gmail and Outlook?
 
-Yes. Connect Gmail or Outlook and send deal email from your own address. DocJacket sends as you. It does not read Gmail, and reads an Outlook inbox only if you turn on [email reading](../integrations/outlook-mail-reading.mdx) for that mailbox. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your organization's DocJacket intake address. See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx) and [Integrations](../integrations/index.md).
+Yes. Connect Gmail or Outlook and send deal email from your own address. DocJacket sends as you. It does not read Gmail. It reads an Outlook inbox by default once you approve Microsoft's permission screen, and you can turn [email reading](../integrations/outlook-mail-reading.mdx) off for that mailbox. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your organization's DocJacket intake address. See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx) and [Integrations](../integrations/index.md).
 
 ### Does DocJacket work with Google Drive?
 
@@ -18306,7 +18306,7 @@ Connect Outlook Mail to send transaction email through Microsoft 365. Outlook Ma
 - Sent-message history stored with the transaction in DocJacket
 - Attachment sending from transaction documents or uploaded files
 
-You can also let Sofia read a connected Outlook inbox. It is off until you turn it on for each mailbox. See [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
+Sofia reads a connected Outlook inbox by default once you approve Microsoft's permission screen, and you can turn it off for each mailbox. See [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
 
 ### Outlook Calendar
 
@@ -18667,14 +18667,14 @@ The app is called **DocJacket** and is publisher-verified by Microsoft. Its clie
 | Sign in with Microsoft | `User.Read` | Sign in and read user profile | No |
 | Connect Outlook Mail | `Mail.Send` | Send mail as a user | No |
 | Connect Outlook Mail | `User.Read` | Sign in and read user profile | No |
-| Let Sofia read this inbox (one mailbox, the owner opts in) | `Mail.Read`, plus the Outlook Mail permissions above | Read user mail | No |
+| Let Sofia read this inbox (one mailbox, the owner approves) | `Mail.Read`, plus the Outlook Mail permissions above | Read user mail | No |
 | Connect Outlook Calendar | `Calendars.ReadWrite` | Have full access to user calendars | No |
 | Connect OneDrive | `Files.ReadWrite` | Have full access to user files | No |
 | Any connection except sign-in | `offline_access` | Maintain access to data you have given it access to | No |
 
 DocJacket never asks for permission to change or delete mail (`Mail.ReadWrite`).
 
-**Approving the app does not make DocJacket read anyone's mail.** DocJacket reads a mailbox only after the owner of that mailbox turns on **Let Sofia read this inbox**. Mail reading is also off until each person chooses it. For what is read and kept, see [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
+**DocJacket reads a mailbox only after its owner approves Microsoft's permission screen.** If your organization needs an administrator to approve the app first, the mailbox still connects for sending, and reading waits until the owner clicks **Let Sofia read this inbox** and approves that screen. Each person can turn reading off for their own mailbox. For what is read and kept, see [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
 
 ## Option 1: approve for your organization
 
@@ -18709,18 +18709,20 @@ Open **Enterprise apps > DocJacket** in the Entra admin center and review or rem
 
 # Let Sofia read your Outlook inbox
 
-Once an Outlook mailbox is connected, you can let Sofia read it. Mail about your deals is then filed to the deal, so replies and attachments reach the transaction without CC'ing or forwarding.
+When you connect an Outlook mailbox, Sofia reads it by default. Mail about your deals is then filed to the deal, so replies and attachments reach the transaction without CC'ing or forwarding.
 
-Reading is **optional and off until you turn it on**, one mailbox at a time. Connecting Outlook to send email does not turn it on. It works with work, school and personal Microsoft accounts. Gmail is different: DocJacket sends from Gmail and does not read it.
+DocJacket tells you this before you connect, and Microsoft asks you on its own screen to approve reading your mail. Reading starts once you approve that screen, and you can turn it off at any time, one mailbox at a time. It works with work, school and personal Microsoft accounts. Gmail is different: DocJacket sends from Gmail and does not read it.
 
-## Turn it on
+## If the row does not say Sofia reads this inbox
+
+If you have not approved Microsoft's mail-read screen yet, for example because your organization needs an administrator to approve the app first, sending still works and reading waits. To start it:
 
 1. Go to **Settings > Integrations** and find the **Outlook Mail** card.
 2. On your mailbox's row, click **Let Sofia read this inbox**.
 3. DocJacket explains what it will read. Click **Continue to Microsoft**.
 4. Choose the same Microsoft account you connected, and approve the screen Microsoft shows.
 
-When it is on, the row says **Sofia reads this inbox.**
+When reading is on, the row says **Sofia reads this inbox.**
 
 ## What Microsoft shows you
 

@@ -24,14 +24,14 @@ The app is called **DocJacket** and is publisher-verified by Microsoft. Its clie
 | Sign in with Microsoft | `User.Read` | Sign in and read user profile | No |
 | Connect Outlook Mail | `Mail.Send` | Send mail as a user | No |
 | Connect Outlook Mail | `User.Read` | Sign in and read user profile | No |
-| Let Sofia read this inbox (one mailbox, the owner opts in) | `Mail.Read`, plus the Outlook Mail permissions above | Read user mail | No |
+| Let Sofia read this inbox (one mailbox, the owner approves) | `Mail.Read`, plus the Outlook Mail permissions above | Read user mail | No |
 | Connect Outlook Calendar | `Calendars.ReadWrite` | Have full access to user calendars | No |
 | Connect OneDrive | `Files.ReadWrite` | Have full access to user files | No |
 | Any connection except sign-in | `offline_access` | Maintain access to data you have given it access to | No |
 
 DocJacket never asks for permission to change or delete mail (`Mail.ReadWrite`).
 
-**Approving the app does not make DocJacket read anyone's mail.** DocJacket reads a mailbox only after the owner of that mailbox turns on **Let Sofia read this inbox**. Mail reading is also off until each person chooses it. For what is read and kept, see [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
+**DocJacket reads a mailbox only after its owner approves Microsoft's permission screen.** If your organization needs an administrator to approve the app first, the mailbox still connects for sending, and reading waits until the owner clicks **Let Sofia read this inbox** and approves that screen. Each person can turn reading off for their own mailbox. For what is read and kept, see [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
 
 ## Option 1: approve for your organization
 
