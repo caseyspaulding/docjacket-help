@@ -38,6 +38,27 @@ describe('OutlookMailReadCopyTests', () => {
     assert.match(t, /microsoft-365-admin-approval/);
   });
 
+  it('Outlook reading is described as on by default, not as optional or off until turned on', async () => {
+    const files = [
+      READING,
+      ADMIN,
+      'docs/integrations/microsoft-outlook.mdx',
+      'docs/getting-started/docjacket-faq.md',
+    ];
+    const stale = /optional and off|off until you turn|off until each person|only if you turn on email reading/i;
+    const bad = [];
+    for (const f of files) {
+      if (stale.test(await readFile(f, 'utf8'))) bad.push(f);
+    }
+    assert.deepEqual(bad, []);
+    const t = await readFile(READING, 'utf8');
+    assert.match(t, /reads it by default/);
+    assert.match(t, /Microsoft asks you on its own screen to approve reading your mail/);
+    assert.match(t, /turn it off at any time/);
+    const faq = await readFile('docs/getting-started/docjacket-faq.md', 'utf8');
+    assert.match(faq, /reads an Outlook inbox by default once you approve Microsoft's permission screen/);
+  });
+
   it('the admin page has both routes and exactly one GUID, the client ID', async () => {
     const t = await readFile(ADMIN, 'utf8');
     assert.match(t, /adminconsent\?client_id=/);
