@@ -86,7 +86,7 @@ repo (`caseyspaulding/docjacket-v3`): `docs/strategy/sofia-strategy.md` and the 
   Do not write that she sends, files or changes something on her own unless the app really does that for that
   action, and then name the setting that controls it.
 - **Only what ships today.** A help article describes current behaviour step by step. Planned capabilities and
-  strategy language ("digital human emulator", "AI coworker with responsibilities") stay out.
+  strategy language ("digital human emulator", "AI teammate with responsibilities") stay out.
 
 ## Conventions
 
