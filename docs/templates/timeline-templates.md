@@ -68,9 +68,9 @@ Use the filters to narrow the list by:
 - **Complexity** — Lite or Standard
 - **Search** — Playbook name or description
 
-On **My Playbooks**, you can mark an active Playbook as the default. Default Playbooks can auto-apply when creating transactions for the matching state and type.
+On **My Playbooks**, you can mark an active Playbook as the default. Whether DocJacket applies a Playbook for you depends on where the deal starts: on the **contract review** screen and for a deal started by **email**, DocJacket suggests a matching Playbook and you choose; a deal created through the **assistant**, the **API** or a **connected assistant** gets an unambiguous Playbook applied, and anything less is only suggested. See [Applying a Playbook to a deal](./transaction-playbooks.md#applying-a-playbook-to-a-deal).
 
-An **Inactive** Playbook can't auto-apply and can't be set as the default. To bring one back, click **Activate** on its row in the list — the Inactive badge clears immediately, and the Playbook is usable and default-eligible again. (DocJacket system Playbooks can't be activated or deactivated; copy one to My Playbooks instead.)
+An **Inactive** Playbook can't be set as the default. To bring one back, click **Activate** on its row in the list — the Inactive badge clears immediately, and the Playbook is usable and default-eligible again. (DocJacket system Playbooks can't be activated or deactivated; copy one to My Playbooks instead.)
 
 ## Creating a Playbook template
 
