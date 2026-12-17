@@ -2558,6 +2558,8 @@ What follows the change:
 - **Task due dates** that were anchored to it (from a Playbook) move too
 - DocJacket may show a **cascade preview** first, so you can review the affected dates and tasks before saving
 
+A changed key date's own **reminders** and **scheduled emails** move with it only when the change is made on the deal edit form, on the Listing tab, by approving a counter-offer or an [Amendment changes](./amendments-and-counter-offers.mdx) card, or by Undo. The other ways a date can change above move computed key dates and Playbook task due dates, not that date's reminders and scheduled emails.
+
 Dates can chain: Final Walkthrough counts from Closing, and Closing counts from the Effective Date. One recalculation updates a chain in order, starting with the date it counts from, so you don't need to recalculate again. It doesn't matter where each row sits in the timeline.
 
 Dates and tasks with a plain fixed date are left alone. So are dates that are **Completed** or **N/A**, and any date you've manually overridden.
@@ -3011,6 +3013,52 @@ On the **Reports** page, the **Payouts** tab's **Collected TC Income** counts th
 
 ---
 
+# Amendments and Counter-Offers
+
+When an amendment or counter-offer you upload changes a live deal, DocJacket compares what the document says with what the deal already holds. Each difference among the fields below goes up on one **Amendment changes** card in the [Review queue](../operations/pending-review.md). Nothing on the deal changes until you approve the card.
+
+## What DocJacket reads from an amendment
+
+DocJacket compares these fields:
+
+| Part of the deal | Fields compared |
+|---|---|
+| Dates | Contract Date, Effective Date, Closing Date, Inspection Deadline, Financing Deadline, Appraisal Deadline, Possession Date, Earnest Money Due Date |
+| Price | Purchase Price |
+| Buyer | Buyer name, Buyer email, Buyer phone, and the second buyer's name, second buyer's email and second buyer's phone |
+| Seller | Seller name, Seller email, Seller phone, and the second seller's name, second seller's email and second seller's phone |
+
+**Repairs, concessions, financing terms and contingency waivers are not read** into the card, so handle those on the deal by hand.
+
+## The "Amendment changes" card
+
+The card is in your **Review queue** with one line per changed field, showing the deal's current value and the value the amendment gives. For each changed key date it also previews what follows: the dependent dates, task due dates, reminders and scheduled emails that will move, and the ones that will stay.
+
+- Each line starts ticked. A key date that is already done or set by hand, or a value a person entered or that an earlier document set, starts unticked; open the card and tick it if the amendment should change it anyway.
+- Approving applies only the lines you leave ticked. They are applied together as one change, and if one cannot be applied, nothing on the deal changes.
+- **Nothing changes on the deal until you approve the card.**
+
+## What follows when you approve
+
+If an amendment moves the Closing Date, or any other key date in the table above, approving the card changes:
+
+- **The key date itself** to the new date.
+- **Key dates that count from it** move by their rule — for example, a Final Walkthrough that counts from the Closing Date.
+- **Task due dates** from a Playbook that are anchored to it move with it.
+- **That date's own reminders and scheduled emails** move with it.
+
+Some things stay where they are: a date or task that is already done, set by hand or held by a contract rule is listed on the card as staying; a date or task with a plain fixed date does not move on its own. See [Recalculating Deadlines](./recalculating-deadlines.mdx) for how date rules work.
+
+## Amendments you email in
+
+DocJacket can also read an amendment emailed to a deal. This is available **only for organizations DocJacket has turned it on for**; it is not on for every organization.
+
+When it is on for your organization, DocJacket looks for a recent email it has linked to a live deal (received in the last 14 days) that carries the amendment as a PDF on the deal, reads it, and puts the changes up on an **Amendment changes** card in your Review queue. As with an uploaded amendment, nothing changes until you approve the card.
+
+When it is not on for your organization, upload the amendment to the deal yourself and DocJacket reads it there — see [AI Data Extraction](../documents/ai-data-extraction.mdx).
+
+---
+
 # Deal calculators: seller net sheet, agent net, proration, earnest money and TRID dates
 
 Every deal has a **Calculators** tab. It holds five calculators. The one most people ask about is the **Seller Net Sheet**. It estimates what the seller walks away with at closing: the sale price minus the commissions, concessions, credits and closing costs the seller pays.
@@ -3116,7 +3164,7 @@ DocJacket reads the contract, which usually takes a minute or two. While it read
 When the email comes from an **active member of your organization**, and DocJacket can set the deal up on its own, it creates the deal. It fills in the address, parties, price and dates from the contract, and files the email and its attachments on the deal.
 
 - DocJacket doesn't guess **which side you represent**. It asks you (see below).
-- **Playbooks are never applied automatically.** DocJacket suggests one, and you decide.
+- **Playbooks are never applied automatically for a deal started by email.** DocJacket suggests one, and you decide. Other entry points differ — see [Applying a Playbook to a deal](../templates/transaction-playbooks.md#applying-a-playbook-to-a-deal).
 - A contract whose closing date is more than 30 days in the past is filed as a **Closed** deal instead of a live one, so you don't get a deal full of overdue deadlines.
 
 ### Anything else: a proposal for you to approve
@@ -3461,7 +3509,7 @@ Extracted dates can update transaction fields, but timeline key dates are opt-in
 
 - **You added documents after creating the transaction** — New documents might contain details that weren't in the original contract
 - **You created the transaction manually** — Run extraction to auto-fill fields instead of typing them in
-- **An amendment changed key terms** — Upload the amendment and re-run extraction to catch updated dates or prices
+- **An amendment changed key terms** — Upload the amendment and re-run extraction to catch updated dates or prices. Changed dates, price and party details go up on an **Amendment changes** card; see [Amendments and Counter-Offers](../transactions/amendments-and-counter-offers.mdx) for what DocJacket reads and what follows
 
 Use [Extraction Review](../operations/extraction-review.md) if an extraction finished scanning but still shows as awaiting save.
 
@@ -7552,9 +7600,9 @@ Use the filters to narrow the list by:
 - **Complexity** — Lite or Standard
 - **Search** — Playbook name or description
 
-On **My Playbooks**, you can mark an active Playbook as the default. Default Playbooks can auto-apply when creating transactions for the matching state and type.
+On **My Playbooks**, you can mark an active Playbook as the default. Whether DocJacket applies a Playbook for you depends on where the deal starts: on the **contract review** screen and for a deal started by **email**, DocJacket suggests a matching Playbook and you choose; a deal created through the **assistant**, the **API** or a **connected assistant** gets an unambiguous Playbook applied, and anything less is only suggested. See [Applying a Playbook to a deal](./transaction-playbooks.md#applying-a-playbook-to-a-deal).
 
-An **Inactive** Playbook can't auto-apply and can't be set as the default. To bring one back, click **Activate** on its row in the list — the Inactive badge clears immediately, and the Playbook is usable and default-eligible again. (DocJacket system Playbooks can't be activated or deactivated; copy one to My Playbooks instead.)
+An **Inactive** Playbook can't be set as the default. To bring one back, click **Activate** on its row in the list — the Inactive badge clears immediately, and the Playbook is usable and default-eligible again. (DocJacket system Playbooks can't be activated or deactivated; copy one to My Playbooks instead.)
 
 ## Creating a Playbook template
 
@@ -8172,9 +8220,15 @@ To have the Playbook assistant draft one for you from a description or your exis
 
 ## Applying a Playbook to a deal
 
-Apply a Playbook to a transaction and DocJacket sets up the whole deal at once — its tasks, key dates, and required documents — in a **single click**. Two conveniences:
+Apply a Playbook to a transaction and DocJacket sets up the whole deal at once — its tasks, key dates, and required documents — in a **single click**.
 
-- **Auto-setup:** a new deal can be set up automatically from a matching Playbook.
+When a deal is created, whether DocJacket applies a Playbook for you depends on where it came from:
+
+- **On the contract review screen, and for a deal started by email:** DocJacket suggests a matching Playbook and you choose whether to apply it.
+- **Through the assistant, the public API or a connected assistant:** a deal created this way gets an unambiguous Playbook applied; anything less is only suggested.
+
+Two conveniences:
+
 - **Save what you built:** when you set a deal up by hand, DocJacket offers to save that work as a Playbook for next time — so the manual setup becomes one-click from then on. The reminders you configured on key dates and tasks are captured too, text messages included, and re-created on every deal you apply the Playbook to.
 
 **Automated texts are set up in the builder, the same way as emails.** On a task, open its automation and use **Deliver by** to choose **Email**, **SMS**, or **Email + SMS** — an automated SMS on a task works just like an automated email. On a key date, open the **Reminders** panel and click **Add reminder**: choose when it goes out (**Days before the key date** — add one or several, e.g. 7 and 3 — **On the key date**, or **When it's marked complete**), who gets it (**Recipients by role**, plus any direct addresses under **Also email**), the **Email template**, **Deliver by**, and whether it should **Require review before sending**. Each reminder shows **Waits for review** or **Sends automatically**, and you can edit or remove it in place; removing one doesn't touch deals you've already created. If SMS isn't on your plan yet, or you haven't set up a business number, the picker says so (**SMS isn't on your plan** / **No SMS number yet**) and the save tells you why — email reminders are never affected. The text itself uses the reminder wording under **Settings › SMS › Message wording**; it is not a template you write per task the way an email is.

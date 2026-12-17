@@ -84,6 +84,6 @@ Extracted dates can update transaction fields, but timeline key dates are opt-in
 
 - **You added documents after creating the transaction** — New documents might contain details that weren't in the original contract
 - **You created the transaction manually** — Run extraction to auto-fill fields instead of typing them in
-- **An amendment changed key terms** — Upload the amendment and re-run extraction to catch updated dates or prices
+- **An amendment changed key terms** — Upload the amendment and re-run extraction to catch updated dates or prices. Changed dates, price and party details go up on an **Amendment changes** card; see [Amendments and Counter-Offers](../transactions/amendments-and-counter-offers.mdx) for what DocJacket reads and what follows
 
 Use [Extraction Review](../operations/extraction-review.md) if an extraction finished scanning but still shows as awaiting save.
