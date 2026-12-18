@@ -55,3 +55,4 @@ The CSV includes core transaction details such as address, project, status, side
 - [Contingencies & Repairs](./contingencies-and-repairs.mdx) — Track contingency status and repair requests
 - [Listings](./listings.md) — Manage listing workflows inside Transactions
 - [Transaction Statuses](./transaction-statuses.mdx) — Open, Closed, Cancelled, and custom workflow statuses
+- [Track an outbound referral](./track-an-outbound-referral.md) — Follow a client you refer out and the referral fee with statuses, fields and a repeating task

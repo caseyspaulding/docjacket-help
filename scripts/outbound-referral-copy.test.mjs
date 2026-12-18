@@ -36,7 +36,7 @@ describe('OutboundReferralCopyTests', () => {
     const t = await readFile(PAGE, 'utf8');
     assert.match(t, /Commission Amount/);
     assert.match(t, /built-in/i);
-    assert.match(t, /refused|cannot create|can't create/i);
+    assert.match(t, /refuses|refused|cannot create|can't create/i);
   });
 
   it('the page says a Closed status ends the repeating follow-up', async () => {
