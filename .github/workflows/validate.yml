@@ -66,6 +66,8 @@ jobs:
         run: npm run test-plan-name
       - name: Test the Outlook reading copy
         run: npm run test-outlook-copy
+      - name: Test the outbound referral copy
+        run: npm run test-outbound-referral-copy
 
       - name: Check archive claims match the product
         run: npm run check-archive-claims
