@@ -23,7 +23,7 @@ Connect Gmail to send transaction email from your Gmail account. Gmail powers:
 - Drafts and sent-message history stored with the transaction in DocJacket
 - Attachment sending from transaction documents or uploaded files
 
-Gmail is **send-only**: DocJacket asks Google only for permission to send, and never reads your inbox. Replies to email you send from a deal come back to your Gmail inbox, not to the deal. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your intake address — see [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx).
+Gmail connects for sending: DocJacket asks Google only for permission to send, and does not read your inbox unless your workspace is in the Gmail reading beta and you turn reading on for a mailbox. See [Let Sofia read your Gmail (beta)](./gmail-reading-beta.mdx). Replies to email you send from a deal come back to your Gmail inbox, not to the deal. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your intake address — see [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx).
 
 Gmail also supports multiple connected accounts. After Gmail is connected, click **Manage accounts** to add another Gmail account (**+ Add another Gmail account**), choose which mailbox is your default for sending, or remove an account.
 

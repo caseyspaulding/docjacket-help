@@ -18299,7 +18299,7 @@ Connect Gmail to send transaction email from your Gmail account. Gmail powers:
 - Drafts and sent-message history stored with the transaction in DocJacket
 - Attachment sending from transaction documents or uploaded files
 
-Gmail is **send-only**: DocJacket asks Google only for permission to send, and never reads your inbox. Replies to email you send from a deal come back to your Gmail inbox, not to the deal. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your intake address — see [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx).
+Gmail connects for sending: DocJacket asks Google only for permission to send, and does not read your inbox unless your workspace is in the Gmail reading beta and you turn reading on for a mailbox. See [Let Sofia read your Gmail (beta)](./gmail-reading-beta.mdx). Replies to email you send from a deal come back to your Gmail inbox, not to the deal. To get replies and attachments onto a deal, CC the deal's DocDrop address or forward mail to your intake address — see [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx).
 
 Gmail also supports multiple connected accounts. After Gmail is connected, click **Manage accounts** to add another Gmail account (**+ Add another Gmail account**), choose which mailbox is your default for sending, or remove an account.
 
@@ -18622,6 +18622,78 @@ Failed deliveries are retried automatically. The details on retries, the circuit
 
 ---
 
+# Let Sofia read your Gmail (beta)
+
+Once a Gmail account is connected, you can let Sofia read its inbox. Mail about your deals is then filed to the deal, so replies and attachments reach the transaction without CC'ing or forwarding.
+
+Reading is **optional and off until you turn it on**, one mailbox at a time. Connecting Gmail to send email does not turn it on. This is a beta for a limited number of invited workspaces, so the button below appears only if your workspace is one of them. If you do not see it, Gmail still sends mail as before; see [Google Workspace](./google-workspace.mdx).
+
+## Turn it on
+
+1. Go to **Settings > Integrations** and find the **Gmail** card.
+2. On your mailbox's row, click **Let Sofia read this inbox**.
+3. DocJacket explains what it will read. Click **Continue to Google**.
+4. Choose the same Google account you connected. Google first shows a warning that the app is not verified. Follow the steps in the next section to continue.
+5. On Google's permission screen, allow DocJacket to read your email.
+
+When it is on, the row says **Sofia reads this inbox.**
+
+## Google says "Google hasn't verified this app"
+
+Google has not finished reviewing DocJacket's request for permission to read Gmail. Until it does, Google shows a warning that the app is not verified before it shows the permission screen. The warning is about Google's review, not about your account.
+
+To continue:
+
+1. On the warning screen, click **Advanced**.
+2. Click **Go to DocJacket (unsafe)**.
+3. Google's normal permission screen appears. Allow reading.
+
+Google may word these links slightly differently on your screen. Choose the link that continues to DocJacket.
+
+If you use Google Workspace with your company's address, your admin can approve DocJacket for your whole team. Send them [Ask your Google Workspace admin to trust DocJacket](./google-workspace-trust-docjacket.mdx). Personal @gmail.com accounts have no admin, so continue past the warning as above.
+
+### Why the beta is limited
+
+Google limits how many people can use an app before its review is finished, so the beta is open to a limited number of invited workspaces.
+
+## What Sofia reads, and what DocJacket never does
+
+- DocJacket reads your **Inbox**, starting with mail received in the last 30 days, then new mail as it arrives. Your **Sent** mail is not read.
+- DocJacket never changes, labels, moves or deletes anything in your Gmail, and never sends mail with this permission. Sending uses the separate send permission you already gave when you connected Gmail.
+- Your Gmail data is not used for advertising, is not sold, and is not used to train AI models.
+
+For the full wording, see the Connected Gmail mailbox reading section of the [Privacy Policy](https://www.docjacket.com/privacy).
+
+DocJacket's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+## What is kept and who sees it
+
+- Mail that replies to a deal thread DocJacket started, or is addressed to the deal's DocJacket address, is filed on that deal as deal email. Your team can see it. Its attachments are fetched and held for a person to file; nothing files itself.
+- Other mail is processed by DocJacket's AI service provider so Sofia can match it to your deals and suggest what to prepare. Those suggestions are shown only to you and wait for you to approve them.
+- Mail that matches no deal is seen only by Sofia and is never shown to your team.
+- Mail that has not been filed is deleted 30 days after it was received. It is deleted at once when you turn reading off or disconnect the mailbox.
+- Mail a person files on a deal becomes part of that deal's email and is kept like other deal email.
+
+## Turn it off
+
+- **Just your mailbox:** on your row under **Settings > Integrations > Gmail**, click **Turn off**.
+- **Everyone in the organization:** an Owner or admin can clear **Let members turn on email reading by Sofia** under **Settings > Organization**. Reading pauses for everyone, and members see "Your organization has turned email reading off."
+- **From Google:** you can remove DocJacket's access in your Google Account in the **Security** section, under third-party access. That stops reading and also stops sending until you connect again.
+
+## Reconnecting
+
+If Google ended the connection, you changed your Google password, or you removed DocJacket's access in your Google Account, the row shows **Reconnect needed**. Nothing is read until you reconnect, and Sofia does not retry on her own.
+
+1. Click **Reconnect** on the row and choose the same Google account. Leave **Send email on your behalf** ticked. This restores sending.
+2. Reconnecting does not bring reading back. If the row then shows **Approve email reading again**, click it and go through Google's screens above once more.
+
+## If something goes wrong
+
+- **You do not see Let Sofia read this inbox.** Your workspace is not in the beta, or an Owner or admin turned email reading off for the organization.
+- **Google says your organization's admin controls this app.** Your company's Google Workspace settings may restrict apps it has not trusted. Send your admin [Ask your Google Workspace admin to trust DocJacket](./google-workspace-trust-docjacket.mdx).
+
+---
+
 # Google Sheets: export deals to a spreadsheet
 
 The Google Sheets export sends one row per deal to a Google Sheet you own, for example a commission tracker. You pick the sheet, the tab, and the deal statuses that trigger the export. DocJacket fills in the row.
@@ -18701,6 +18773,56 @@ You can't choose, remove or reorder the columns. The layout above is fixed. The 
 - **Sorting and moving rows is fine.** DocJacket finds each deal's row by the ID in column Z, so you can sort, filter, and insert or delete rows. If you delete a deal's row, or clear its ID, the next export adds a new row for that deal at the bottom.
 - **You switched to a different sheet or tab.** Each deal gets a new row in the new sheet or tab the next time it reaches a trigger status. Rows in the old sheet are left as they are.
 - **Columns I and J are empty.** That is expected unless commission splits have been set up for your account.
+
+---
+
+# Ask your Google Workspace admin to trust DocJacket
+
+This page is for the person who administers a Google Workspace organization. It is also the page to send them if you were asked to contact your admin.
+
+## Who this is for
+
+People whose email is on a company domain managed by Google Workspace. Personal @gmail.com and @googlemail.com accounts have no admin, so this page does not apply to them. They continue past Google's warning; see [Let Sofia read your Gmail (beta)](./gmail-reading-beta.mdx).
+
+## What trusting changes
+
+Trusting an app is an Admin console setting that decides what the app may access for your organization's users. See Google's [Control which apps access Google Workspace data](https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data).
+
+- DocJacket can use the Gmail permission even if your organization restricts which apps may reach Gmail and other restricted Google services. Google's page says a Trusted app can access all Google services, both restricted and unrestricted.
+- Google also treats a Trusted app as an internal application for your organization. See Google's [OAuth app state overview](https://developers.google.com/identity/protocols/oauth2/production-readiness/overview). That page also says trusting an unverified external app is generally discouraged, so decide whether it fits your organization's policy.
+
+Trusting DocJacket does not make anyone's mail readable. DocJacket reads a mailbox only after its owner turns on **Let Sofia read this inbox**.
+
+## Steps for the admin
+
+You need the **Service Settings** administrator privilege.
+
+1. Sign in to the [Google Admin console](https://admin.google.com).
+2. Go to **Menu > Security > Access and data control > API controls**.
+3. Click **Manage App Access**.
+4. Next to **Configured apps**, click **Configure new app**.
+5. Enter DocJacket's OAuth client ID, then click **Search**:
+
+   ```
+   DOCJACKET_GOOGLE_CLIENT_ID_PLACEHOLDER
+   ```
+
+6. Click DocJacket in the search results.
+7. For **Scope**, leave the top organizational unit selected to cover everyone, or choose the organizational units that should have access. Click **Continue**.
+8. For **Access to Google data**, choose **Trusted**. Click **Continue**.
+9. Review the settings and click **Finish**.
+
+Google says changes can take up to 24 hours but typically happen more quickly. Google may change the wording on its pages; its [Admin console instructions](https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data) are the current version.
+
+## A note to send your admin
+
+> DocJacket is the transaction-coordination app our team uses. We would like you to mark it as a trusted app in the Google Admin console. Its OAuth client ID is `DOCJACKET_GOOGLE_CLIENT_ID_PLACEHOLDER`. The steps are at https://help.docjacket.com/docs/integrations/google-workspace-trust-docjacket
+
+## Sources
+
+- [Control which apps access Google Workspace data](https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data) (Google Workspace Admin Help)
+- [OAuth app state overview](https://developers.google.com/identity/protocols/oauth2/production-readiness/overview) (Google for Developers)
+- [Unverified apps](https://support.google.com/cloud/answer/7454865) (Google Cloud Help)
 
 ---
 
