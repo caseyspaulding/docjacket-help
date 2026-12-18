@@ -20,6 +20,9 @@ DocJacket connects with the tools you already use. Set up integrations in **Sett
 - **Outlook Calendar** — Connect Microsoft calendar access from the integrations page
 - **OneDrive** — Connect Microsoft file access from the integrations page
 
+### Zoho
+- **Zoho Mail** — Send, reply, and schedule transaction email from Zoho Mail, and let Sofia read the inbox
+
 ### Follow Up Boss
 - Connect Follow Up Boss to sync contacts and deals
 - Map stages and fields
