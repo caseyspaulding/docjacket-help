@@ -1,7 +1,7 @@
 ---
 sidebar_label: Upgrading to Pro
 sidebar_position: 4
-description: Upgrade from the DocJacket free plan to Pro — where to click in Settings > Billing, what unlocks, and how secure Stripe checkout and per-seat billing work.
+description: Upgrade from the DocJacket free plan to Pro — where to click in Settings > Billing, what unlocks, and how secure Stripe checkout and team-member limits work.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/billing/upgrading-to-professional -->
@@ -34,12 +34,12 @@ Upgrading never touches your transactions, documents, or settings — you keep e
 
 ## After you upgrade
 
-Your billing page will show the Pro plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
+Your billing page will show the Pro plan, your team-member count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
 
 ## Billing details
 
-- **Per-seat pricing** — you only pay for team members who log in. Portal guests (clients and agents) are always free. See [Plans & Pricing](./plans-and-pricing.md).
-- **Add or remove seats, or cancel, anytime** from **Settings > Billing**. See [Managing Your Subscription](./managing-your-subscription.md).
+- **Up to 5 team members** — Pro includes up to 5 people who log in, you included, with no extra charge per person. Viewers and portal guests (clients and agents) are always free and never count. See [Plans & Pricing](./plans-and-pricing.md).
+- **Cancel anytime** from **Settings > Billing**. See [Managing Your Subscription](./managing-your-subscription.md).
 
 ## Questions?
 

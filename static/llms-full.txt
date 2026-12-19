@@ -10713,7 +10713,7 @@ If the form already has something typed in it, or is still saving, the assistant
 
 ### A few limits
 
-- **Inviting a teammate** is for owners and admins. The assistant never fills in the Owner role. If your organization has no free seat, it does not open the form; it takes you to **Settings > Team Members**, where you can see and manage seats.
+- **Inviting a teammate** is for owners and admins. The assistant never fills in the Owner role. If your organization is at its team-member limit, it does not open the form; it takes you to **Settings > Team Members**, where you can see and manage your team.
 - **A view-only seat** can't open a filled-in form. The assistant tells you so.
 - **A form that can't open at all.** If the form never appears, the line under the answer reads "The form did not open, so nothing was filled in." Nothing was changed, so ask again.
 
@@ -11049,7 +11049,7 @@ Undo never unsends an email or a calendar update that already went out.
 
 Some things stay with you, even if you ask and would approve:
 
-- **Billing and seats.** It never buys a seat or changes your plan. If an invite needs a seat you don't have, it takes you to **Settings > Team Members**.
+- **Billing and seats.** It never buys a seat or changes your plan. If an invite is blocked because you're at your team-member limit, it takes you to **Settings > Team Members**.
 - **Passwords and connections.** It doesn't connect your email account or handle sign-in details. It takes you to the page where you do it.
 - **Deleting your account without the owner's approval.** Sofia can start your workspace's deletion after you type the workspace name, and only the workspace owner can approve it. See [Delete your account and data](../settings/delete-your-account-and-data.md).
 - **Changing what clients see on the portal.** It doesn't change which tasks or notes show on the client portal.
@@ -19238,7 +19238,7 @@ Access Settings from the sidebar — it's at the bottom of the navigation.
 - [Referrals](./referrals.md) — Share your referral link and track earned credits
 - [Contact Settings](./contact-settings.md) — Contact types, service providers, and tags
 - [Calendar and Holidays](./calendar-and-holidays.md) — Google Calendar task syncing and organization holidays
-- [Billing](../billing/index.md) — Subscription, plan, payment, and seat billing
+- [Billing](../billing/index.md) — Subscription, plan, and payment
 - [AI Access](../ai-access/index.mdx) — Manage connected AI clients and activity
 - [Connections](/docs/api/webhooks) — Webhook connections for external tools
 - [Integrations](../integrations/index.md) — Gmail, Google Calendar, Google Drive, Microsoft, and other connected services
@@ -19527,7 +19527,7 @@ Changing your sign-in email changes **only how you log in**. In particular:
 ## Related
 
 - [Brand and Profile](./brand-and-profile.md) — the rest of your personal profile settings
-- [User Management](./user-management.mdx) — inviting teammates and managing seats
+- [User Management](./user-management.mdx) — inviting teammates and managing team members
 - [Email and Automation](./email-and-automation.md) — connecting the mailbox that deal email sends from
 
 ---
@@ -19670,9 +19670,9 @@ Add team members to your DocJacket organization and control what they can access
 
 They'll receive an email with a link to join your organization.
 
-You can also ask Sofia to invite someone, such as *"Invite jane@example.com as a Transaction Coordinator."* It opens the **Invite Team Member** drawer with the email and role filled in. Check both, then click **Send Invite** yourself; nothing is sent until you do. If no seat is free, the assistant takes you to this page instead of opening the form. See [Sofia Assistant](../ai-features/ask-ai-assistant.mdx#forms-filled-in).
+You can also ask Sofia to invite someone, such as *"Invite jane@example.com as a Transaction Coordinator."* It opens the **Invite Team Member** drawer with the email and role filled in. Check both, then click **Send Invite** yourself; nothing is sent until you do. If your organization is at its team-member limit, the assistant takes you to this page instead of opening the form. See [Sofia Assistant](../ai-features/ask-ai-assistant.mdx#forms-filled-in).
 
-The Team Members page also shows seat usage. If your plan is at capacity, DocJacket may prompt you to upgrade or add another seat before sending the invite.
+A Pro plan includes up to 5 team members, you included, at no extra cost per person; the free plan includes 2. Viewers and ReadOnly members don't count. If you're asked to pay for a seat when you invite your 3rd, 4th or 5th team member, contact support and it will be set up for you.
 
 ### If they already have a DocJacket account
 
@@ -19730,18 +19730,14 @@ From **Settings > Team Members**, you can:
 
 - **Change a member's role** - See [Changing a member's role](#changing-a-members-role)
 - **Deactivate a member** - Remove their access without deleting their account
-- **Reactivate a member** - Restore access when your seat limit allows it
+- **Reactivate a member** - Restore access when your team-member limit allows it
 - **Remove a member** - Permanently remove them from your organization
 - **Resend an invitation** - Send a fresh invite email for a pending invitation
-- **Cancel an invitation** - Stop a pending invitation that should no longer be used. Click the **X** on the invitation row. See [Cancelling an invitation](#cancelling-an-invitation) for what happens to the seat
+- **Cancel an invitation** - Stop a pending invitation that should no longer be used. Click the **X** on the invitation row. See [Cancelling an invitation](#cancelling-an-invitation) for what happens to your team-member count
 
 ### Cancelling an invitation
 
-If sending the invitation added a paid seat to your plan, cancelling it removes that seat again, and the charge is prorated. DocJacket confirms with a message such as "Invitation cancelled. The extra seat was removed; your plan is now $X/mo" (or **/yr** on an annual plan).
-
-If the seat can't be removed, you see "Invitation cancelled, but we couldn't remove the extra seat. Reduce seats in Settings → Billing." Open **Settings > Billing** and reduce the seats yourself; see [Managing Your Subscription](../billing/managing-your-subscription.md).
-
-The seat is kept when removing it would leave you with fewer seats than members and pending invitations in use. Organizations that aren't billed per seat, including those with unlimited seats, see no seat change.
+Cancelling a pending invitation stops it counting toward your team-member limit, so the spot is free again. If you were charged for an extra seat when you sent the invitation, contact support and it will be sorted out; see [Managing Your Subscription](../billing/managing-your-subscription.md).
 
 ---
 
@@ -20627,7 +20623,7 @@ Manage your DocJacket subscription, view your plan details, and handle payment i
 
 # Plans & Pricing
 
-DocJacket is priced by seat. A paid plan includes 2 seats, and you add more one at a time as your team grows. The owner uses a seat like any other team member, and Viewers are free.
+A Pro plan includes up to 5 team members who log in, with no extra charge per person. You count as one of the 5. Viewers, clients and agents on a portal are free and never count.
 
 ## What's included
 
@@ -20655,25 +20651,25 @@ The free plan is a great way to try DocJacket before committing. It includes:
 
 Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
 
-## Seats and team members
+## Team members
 
-DocJacket prices by **seat** — but not everyone you work with needs a paid seat. This is the most common point of confusion, so here's how it works:
+Not everyone you work with counts as a team member. This is the most common point of confusion, so here's how it works:
 
-- **A seat is a team member who logs in** to run transactions — you, your coordinators, an assistant. The owner uses a seat too. **A paid plan includes 2 seats**, and each extra seat is added one at a time. On the **free plan you get up to 2 team members at no cost**.
-- **Viewers are free.** Viewer and ReadOnly team members never use a paid seat. Pending invitations do use one until they are accepted or cancelled.
-- **You only pay for the seats you have.** Add or remove seats anytime from **Settings → Team Members**, and billing adjusts automatically.
-- **Portal guests are always free.** The clients *and agents* you share a [portal link](../client-portal/index.mdx) with do **not** count as seats — no matter how many.
+- **A team member is someone who logs in** to run transactions — you, your coordinators, an assistant. You, the owner, count as one. **Pro includes up to 5 team members** at no extra cost per person. On the **free plan you get up to 2 team members at no cost**.
+- **Viewers are free.** Viewer and ReadOnly team members never count toward the 5. Pending invitations do count until they are accepted or cancelled.
+- **Inviting a team member uses one of the 5.** Invite people from **Settings → Team Members**. Inviting up to 5 team members costs nothing extra. If you are asked to pay when you invite your 3rd, 4th or 5th team member, contact support and it will be set up for you.
+- **Portal guests are always free.** The clients *and agents* you share a [portal link](../client-portal/index.mdx) with do **not** count as team members — no matter how many.
 
 So *"is adding an agent free?"* depends on how you add them:
 
 - **As a portal recipient** (you just want to give the agent visibility into their deals) → **always free**. Invite them to the [Client Portal](../client-portal/index.mdx).
-- **As a logged-in team member** (they'll work inside DocJacket) → they use one of your free team-member slots on the free plan, or a paid seat on a paid plan.
+- **As a logged-in team member** (they'll work inside DocJacket) → they use one of your team-member slots: 2 on the free plan, up to 5 on Pro.
 
 See [Understanding Roles](../getting-started/understanding-roles.mdx) for what each team member can do.
 
 ## Current pricing
 
-Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current per-seat rates and plan options — including early-bird pricing while it's available.
+Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options — including early-bird pricing while it's available.
 
 ## Early-bird pricing
 
@@ -20690,18 +20686,18 @@ Handle all billing and subscription tasks from **Settings > Billing** (or the **
 The billing page shows:
 
 - Your current plan and pricing
-- Number of seats (active users)
+- Number of team members (active users)
 - Usage for active transactions, AI extractions, and team members
 - Next billing date
 - Payment method on file
 
-## Adding or removing seats
+## Adding team members
 
-As your team grows or shrinks:
+A Pro plan includes up to 5 team members, you included, with no extra charge per person. Viewers and ReadOnly members, and clients and agents on a portal, never count.
 
-- **Add a seat** — Invite a new team member and a seat is added automatically. You'll be billed for the additional seat on your next billing cycle.
-- **Remove a seat** — Deactivate a user in Settings > Team Members. The seat is freed up and your bill adjusts on the next cycle.
-- **Cancel an invitation** — If an invitation added a paid seat, cancelling it from **Settings > Team Members** (the **X** on the invitation row) removes that seat again, with proration. The seat stays if removing it would leave fewer seats than the members and pending invitations you have. See [Cancelling an invitation](../settings/user-management.mdx#cancelling-an-invitation).
+- **Add a team member** — Invite them from **Settings > Team Members**. Inviting team members up to 5 costs nothing extra. If you're asked to pay for a seat when you invite your 3rd, 4th or 5th team member, contact support and it will be set up for you.
+- **Free up a spot** — Deactivate a user in **Settings > Team Members**. They stop counting toward your 5.
+- **Cancel an invitation** — A pending invitation counts until it is accepted or cancelled. Click the **X** on the invitation row. See [Cancelling an invitation](../settings/user-management.mdx#cancelling-an-invitation).
 
 ## Updating payment info
 
@@ -20718,12 +20714,6 @@ The banner says one of these:
 - **Account limited.** "Your payment didn't go through, so your account is limited to Free features. Update your payment method to restore Pro access."
 
 DocJacket also emails you. The email explains what kind of decline it was and, when a retry is coming, the date of the next automatic try. It gives the date by which the payment needs to go through, and says your account still has full access for now and your deals and documents stay. Its **Update payment method** button takes an owner or admin straight to Stripe's page for updating the card; anyone else lands on the billing page.
-
-## Managing seats
-
-Paid plans can manage seat count from **Settings > Billing**.
-
-Open **Manage Seats**, choose the total seats you want, and confirm the change. The minimum seat count is based on your current active members and pending invitations.
 
 ## Canceling
 
@@ -20768,12 +20758,12 @@ Upgrading never touches your transactions, documents, or settings — you keep e
 
 ## After you upgrade
 
-Your billing page will show the Pro plan, your seat count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
+Your billing page will show the Pro plan, your team-member count, next billing date, and payment method. Active-transaction and AI limits are lifted right away.
 
 ## Billing details
 
-- **Per-seat pricing** — you only pay for team members who log in. Portal guests (clients and agents) are always free. See [Plans & Pricing](./plans-and-pricing.md).
-- **Add or remove seats, or cancel, anytime** from **Settings > Billing**. See [Managing Your Subscription](./managing-your-subscription.md).
+- **Up to 5 team members** — Pro includes up to 5 people who log in, you included, with no extra charge per person. Viewers and portal guests (clients and agents) are always free and never count. See [Plans & Pricing](./plans-and-pricing.md).
+- **Cancel anytime** from **Settings > Billing**. See [Managing Your Subscription](./managing-your-subscription.md).
 
 ## Questions?
 
@@ -20801,29 +20791,29 @@ Yes. The free plan lets you try DocJacket before you pay. It includes:
 
 Creating an account asks for no payment details. You enter them at secure Stripe checkout when you [upgrade](./upgrading-to-professional.md). When you reach a limit, upgrade to a paid plan to lift it.
 
-## What is a seat, and who uses one?
+## How many team members does Pro include?
 
-A seat is a team member who logs in to DocJacket to run transactions. These people use a seat:
+A Pro plan includes up to 5 team members who log in to DocJacket to run transactions, with no extra charge per person. The free plan includes 2. These people count toward the limit:
 
 - Every active team member, **the owner included**.
 - Every pending invitation, until it is accepted or cancelled.
 
-These people never use a seat:
+These people never count:
 
 - **Viewers and ReadOnly members.** They can look but not change anything, and they are free.
 - **Clients and agents on a portal.** Anyone you share a [portal link](../client-portal/index.mdx) with is free, however many there are.
 
-## Does my own login count as a seat?
+## Does my own login count as a team member?
 
-Yes. The owner is a team member like any other, so the owner uses one seat. A paid plan includes 2 seats, so the owner and one more person fit without buying anything extra. On the free plan, you and one other team member fit within the 2 team members.
+Yes. The owner is a team member like any other, so you count as one of the 5 on Pro. That leaves room for 4 more people at no extra cost. On the free plan, you and one other team member fit within the 2 team members.
 
 ## Do my clients and agents pay?
 
-No. Clients and agents who use a portal are not seats and never pay. An agent only uses a seat if you invite them as a team member who logs in to work inside DocJacket. See [Plans & Pricing](./plans-and-pricing.md#seats-and-team-members).
+No. Clients and agents who use a portal are not team members and never pay. An agent only counts toward your team-member limit if you invite them as a team member who logs in to work inside DocJacket. See [Plans & Pricing](./plans-and-pricing.md#team-members).
 
-## How do I add more seats?
+## How do I add team members?
 
-Invite a new team member in **Settings > Team Members** and a seat is added for them. Each extra seat is added one at a time. You can also set the total from **Manage Seats** on the billing page. The number can't go below your active members plus pending invitations. See [Managing Your Subscription](./managing-your-subscription.md#managing-seats). For what an extra seat costs, ask Sofia or see [docjacket.com/pricing](https://www.docjacket.com/pricing).
+Invite a new team member in **Settings > Team Members**. Inviting team members up to 5 on Pro costs nothing extra. If you're asked to pay for a seat when you invite your 3rd, 4th or 5th team member, contact support and it will be set up for you. See [Managing Your Subscription](./managing-your-subscription.md#adding-team-members).
 
 ## Can I pay monthly or yearly?
 
@@ -20833,7 +20823,7 @@ Both are offered. You choose monthly or annual billing at checkout when you [upg
 
 On the free plan, 3 deals in total, plus one more while a deal is marked Cancelled (see [the free plan answer above](#is-there-a-free-plan-and-what-does-it-include)). On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
 
-## Who can subscribe, change seats or cancel?
+## Who can subscribe, manage billing or cancel?
 
 Owners and admins. They are the roles with access to billing, so other roles can't change it. See [Understanding Roles](../getting-started/understanding-roles.mdx).
 
@@ -20855,7 +20845,7 @@ No. You sign up with Google or Microsoft and start on the free plan. Payment det
 
 ## Is there a plan for a brokerage whose agents run their own deals?
 
-Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by seat, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by team member, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
 
 ## Will my price go up?
 

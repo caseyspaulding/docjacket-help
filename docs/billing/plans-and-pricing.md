@@ -1,12 +1,12 @@
 ---
 sidebar_label: Plans & Pricing
 sidebar_position: 2
-description: DocJacket per-seat pricing — what's included on the free and paid plans, how seats and team members work (and why sharing a portal with an agent is free), and grandfathered early-bird pricing.
+description: DocJacket plans — what's included on the free and Pro plans, how many team members each includes (Pro includes up to 5 at no extra cost per person), why sharing a portal with an agent is free, and grandfathered early-bird pricing.
 ---
 
 # Plans & Pricing
 
-DocJacket is priced by seat. A paid plan includes 2 seats, and you add more one at a time as your team grows. The owner uses a seat like any other team member, and Viewers are free.
+A Pro plan includes up to 5 team members who log in, with no extra charge per person. You count as one of the 5. Viewers, clients and agents on a portal are free and never count.
 
 ## What's included
 
@@ -34,25 +34,25 @@ The free plan is a great way to try DocJacket before committing. It includes:
 
 Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
 
-## Seats and team members
+## Team members
 
-DocJacket prices by **seat** — but not everyone you work with needs a paid seat. This is the most common point of confusion, so here's how it works:
+Not everyone you work with counts as a team member. This is the most common point of confusion, so here's how it works:
 
-- **A seat is a team member who logs in** to run transactions — you, your coordinators, an assistant. The owner uses a seat too. **A paid plan includes 2 seats**, and each extra seat is added one at a time. On the **free plan you get up to 2 team members at no cost**.
-- **Viewers are free.** Viewer and ReadOnly team members never use a paid seat. Pending invitations do use one until they are accepted or cancelled.
-- **You only pay for the seats you have.** Add or remove seats anytime from **Settings → Team Members**, and billing adjusts automatically.
-- **Portal guests are always free.** The clients *and agents* you share a [portal link](../client-portal/index.mdx) with do **not** count as seats — no matter how many.
+- **A team member is someone who logs in** to run transactions — you, your coordinators, an assistant. You, the owner, count as one. **Pro includes up to 5 team members** at no extra cost per person. On the **free plan you get up to 2 team members at no cost**.
+- **Viewers are free.** Viewer and ReadOnly team members never count toward the 5. Pending invitations do count until they are accepted or cancelled.
+- **Inviting a team member uses one of the 5.** Invite people from **Settings → Team Members**. Inviting up to 5 team members costs nothing extra. If you are asked to pay when you invite your 3rd, 4th or 5th team member, contact support and it will be set up for you.
+- **Portal guests are always free.** The clients *and agents* you share a [portal link](../client-portal/index.mdx) with do **not** count as team members — no matter how many.
 
 So *"is adding an agent free?"* depends on how you add them:
 
 - **As a portal recipient** (you just want to give the agent visibility into their deals) → **always free**. Invite them to the [Client Portal](../client-portal/index.mdx).
-- **As a logged-in team member** (they'll work inside DocJacket) → they use one of your free team-member slots on the free plan, or a paid seat on a paid plan.
+- **As a logged-in team member** (they'll work inside DocJacket) → they use one of your team-member slots: 2 on the free plan, up to 5 on Pro.
 
 See [Understanding Roles](../getting-started/understanding-roles.mdx) for what each team member can do.
 
 ## Current pricing
 
-Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current per-seat rates and plan options — including early-bird pricing while it's available.
+Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options — including early-bird pricing while it's available.
 
 ## Early-bird pricing
 

@@ -110,5 +110,5 @@ Changing your sign-in email changes **only how you log in**. In particular:
 ## Related
 
 - [Brand and Profile](./brand-and-profile.md) — the rest of your personal profile settings
-- [User Management](./user-management.mdx) — inviting teammates and managing seats
+- [User Management](./user-management.mdx) — inviting teammates and managing team members
 - [Email and Automation](./email-and-automation.md) — connecting the mailbox that deal email sends from
