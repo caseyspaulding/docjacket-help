@@ -15,6 +15,7 @@ Open a transaction and go to **Portal**. The page is split into a management are
 - **Stats** — Active links, total visits, unique visitors, and document downloads for that transaction.
 - **Portal links** — Each person's link shows its status, when it was sent, and visits. **Send portal links** at the top sends the portal to selected contacts or email addresses you type in.
 - **Branding** — Override the portal logo, colors, and banner text for this transaction.
+- **Portal sections** — Choose which cards show on this deal's portal. Below them is the **Show earnest money amount to clients** switch (see [Showing the earnest money amount](#showing-the-earnest-money-amount)).
 - **Recent activity** — Review recent visitor activity when tracking data is available.
 - **Preview** — Select a link and view the portal in mobile or desktop mode before sending it.
 
@@ -68,6 +69,20 @@ The public portal is primarily a branded overview page. Depending on the portal 
 - A property switcher when the same contact has access to multiple active transactions
 
 You control visibility at the document and task level, so sensitive items stay private unless you specifically share them. Document visibility can also be restricted to selected portal contacts and can allow or withhold portal download controls. Agent portals may also show agent-facing financial details and recent activity that client portals do not show.
+
+## Showing the earnest money amount {#showing-the-earnest-money-amount}
+
+By default the earnest money amount stays off client links. To show it on one deal, open the transaction, go to **Portal**, and turn on **Show earnest money amount to clients** in the **Portal sections** card. The card explains it: "Anyone with a client link, and the other side's agent, will see the amount on the portal. Loan, down payment, concessions and commissions stay hidden."
+
+- The switch is per deal and is **off** until you turn it on. It saves when you flip it.
+- When it is on, anyone with a client link to that deal sees the amount, and so does the other side's agent. Your own agents' portals show it either way.
+- Loan amount, down payment, seller concessions and commissions stay hidden. Your TC fee stays hidden too.
+- A deal with no earnest money amount entered shows no earnest money row, even with the switch on.
+- **Reset** on the **Portal sections** card puts the four section toggles back to your defaults. It doesn't change this switch.
+
+### Ask Sofia to change it
+
+You can ask Sofia to show or hide the earnest money amount on a deal. She prepares the change and shows you a card that says who will see the amount. Nothing changes until you approve the card, and you can undo the change from the card afterward. The same change is available through the ChatGPT or Claude connector: the `change_portal` tool takes the kind `earnest_money` (see the [tool catalog](../ai-access/tool-catalog.mdx#change_portal)).
 
 ## Contact visibility and private details
 
