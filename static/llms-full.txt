@@ -1058,6 +1058,8 @@ When you send email from a deal, replies file themselves automatically. When a c
 
 Select multiple intake items to assign or dismiss them together. Bulk assignment is useful when several forwarded emails belong to the same transaction.
 
+Click a row to open the message. The checkbox on the row only selects it for **Assign** or **Dismiss**; it does not open the message.
+
 ## Dismissing items
 
 Dismiss items that do not need to be routed. Dismissed items are removed from the routing workflow; use this for spam, duplicates, or messages that do not belong in a transaction record.
@@ -3935,6 +3937,19 @@ Watch it first, then follow the steps below:
 
 When a document has transaction contacts available, DocJacket can suggest signers so you do not have to retype every recipient.
 
+## Place signing fields on the document
+
+Before you send, you can place the signature, initials, date, and text boxes where each signer should sign.
+
+1. In the **Send for Signature** drawer, find the document name at the top. Under it, click the **Place fields** link.
+2. The **Place signing fields** screen opens with the document's pages.
+3. Under **Signer**, pick who the next box is for. On a document in a deal, each signer in the drawer has a button (the signer's number and name). On a contact's file or a File Library file, **Signer 1** is the contact and **Signer 2** countersigns, for example you.
+4. Under **Add a field**, pick a tool: **Signature**, **Initials**, **Date signed**, or **Text**.
+5. Click the page where the box should go. Drag a box to move it, or drag its corner to resize it. A **Text** box has a **Label** you can fill in, for example "License number". When a box is selected, a **Required** tick box and a **Delete field** button appear.
+6. Click **Save**.
+
+Each box belongs to the signer chosen when you placed it, and each signer gets only the boxes placed for their number. **Suggest fields** (when it shows) adds signature, initials, and date boxes where the PDF has blanks. Nothing is saved until you click **Save**.
+
 For a document-level request, signer roles are simple labels. They do not need to match approved-form template roles.
 
 ## Can I send a signature request for a contact instead of a deal?
@@ -6063,7 +6078,9 @@ There are three places to edit, and each reaches a different set of emails:
 | **Edit wording** on the task: open the deal, go to the **Tasks** tab, click the task, and find the email under **Task emails** | The remaining emails of that template on this deal only, including later reminders in a chase |
 | The subject and body inside the **Review & send** window | That one email only |
 
-**Edit wording** opens a window titled **Edit this deal's wording**. It says it changes this deal only and leaves your saved template and every other deal untouched.
+**Edit wording** opens a window titled **Edit this deal's wording**. It says it changes this deal only and leaves your saved template and every other deal untouched. After you change the wording, click **Save for this deal** at the bottom of the window; **Cancel** closes it without saving.
+
+To change a one-off email you scheduled yourself from the deal's **Email** tab, use **Edit** on its row in **Email > Scheduled**, change the wording, and click **Save changes**. See [Scheduling an email](../messages/sending-emails.mdx#scheduling-an-email).
 
 The Review & send window builds the email when you open it, from the deal's copy of the template and the deal's current data. If the deal changed or you used **Edit wording** while the window was open, click **Refresh** (above the Subject line; hover text: "Refresh the transaction data in this email draft"), or close the window and open **Review & send** again. **Refresh** rebuilds the subject and body, so anything you typed into the window is replaced. The Review & send window opened from the main **Tasks** list does not have a **Refresh** button; close it and click **Review & send** again.
 
@@ -7280,7 +7297,7 @@ You can schedule by:
 - **Relative to a milestone** - choose the milestone, offset, send time, and weekend handling
 - **Absolute date** - choose a specific date, time, and timezone
 
-Scheduled one-off emails appear in **Email > Scheduled** with a **One-off** badge. You can cancel them there. Editing one opens the composer with the message prefilled; saving cancels the original scheduled send and creates a new one.
+Scheduled one-off emails appear in **Email > Scheduled** with a **One-off** badge. You can cancel them there. Click **Edit** on its row to open the composer with the message prefilled, change the wording, then click **Save changes** (the button where **Send** normally is). Saving cancels the original scheduled send and creates a new one. If the original send time has already passed, pick a new time under **When to send** before you click **Save changes**.
 
 ### Scheduling for a time that has already passed
 
@@ -7656,7 +7673,7 @@ Use the filters to narrow the list by:
 - **Complexity** — Lite or Standard
 - **Search** — Playbook name or description
 
-On **My Playbooks**, you can mark an active Playbook as the default. Whether DocJacket applies a Playbook for you depends on where the deal starts: on the **contract review** screen and for a deal started by **email**, DocJacket suggests a matching Playbook and you choose; a deal created through the **assistant**, the **API** or a **connected assistant** gets an unambiguous Playbook applied, and anything less is only suggested. See [Applying a Playbook to a deal](./transaction-playbooks.md#applying-a-playbook-to-a-deal).
+On **My Playbooks**, you can mark an active Playbook as the default: click the star at the end of the Playbook's row (hover text **Set as the default for** that state, category, and side). A filled star means it is the default; click it again (**Remove as the default**) to clear it. The star shows only on your own active Playbooks, and only if you can edit templates. Whether DocJacket applies a Playbook for you depends on where the deal starts: on the **contract review** screen and for a deal started by **email**, DocJacket suggests a matching Playbook and you choose; a deal created through the **assistant**, the **API** or a **connected assistant** gets an unambiguous Playbook applied, and anything less is only suggested. See [Applying a Playbook to a deal](./transaction-playbooks.md#applying-a-playbook-to-a-deal).
 
 An **Inactive** Playbook can't be set as the default. To bring one back, click **Activate** on its row in the list — the Inactive badge clears immediately, and the Playbook is usable and default-eligible again. (DocJacket system Playbooks can't be activated or deactivated; copy one to My Playbooks instead.)
 
@@ -8493,6 +8510,15 @@ The Email Templates page has two tabs:
 DocJacket templates are read-only. Use **Copy to My Email Templates** before changing the subject, body, attachments, recipients, or smart fields. Your copy shows a **Copied from** line naming the template it started from.
 
 The list groups templates by stage and shows each template's active/draft status, category, version, and smart-field count. Use the filters for side, category, status, audience, stage, tone, and search when your library grows.
+
+## Delete or turn off a template
+
+On **My Email Templates**, each template you can change has two icon buttons at the end of its row. Hover to see their names:
+
+- **Deactivate** turns the template off. An **Activate** button on the inactive template brings it back. Use this when you only want it out of the way.
+- **Delete** removes the template. A confirmation asks you to confirm; deleting cannot be undone. Only an Owner or Admin sees **Delete**.
+
+This works the same for every template under **My Email Templates**, including the starter templates that were already in your workspace when you signed up: they are your organization's own copies, so you can deactivate or delete them like any template you wrote. The **DocJacket Email Templates** tab is read-only and has neither button; to change one, use **Copy to My Email Templates** first.
 
 ## Creating an email template
 
@@ -9650,6 +9676,9 @@ A map link builds from the **address on file** (street, city, state, ZIP) for th
 | Role | `{{role}}` |
 | Earnest Money Location | `{{em_location}}` |
 | Alt EM Holder | `{{em_alt_title_company}}` |
+| Utility Providers | `{{utility_providers}}` |
+
+**Utility Providers** (`{{utility_providers}}`) prints the deal's Utility Providers card: one line per provider, with the provider's name, phone, and account number, for example `Electric: APS, (602) 371-7171`. If the card is empty, the field prints nothing. To fill the card, see [Tracking utility providers](../transactions/transaction-overview.mdx#tracking-utility-providers).
 
 ### Contacts
 
@@ -18017,9 +18046,11 @@ Open the transaction's **Contacts** tab and expand the contact. Use the eye butt
 
 To keep the name and role visible while restricting the email and phone, use **Portal contact details**:
 
-- **Everyone with a portal link** shares the details with all viewers.
+- **Everyone with a portal link** shares the details with all viewers. This is what applies by default.
 - **Selected portal viewers** shares them only with the deal contacts you select.
 - **No portal viewers** keeps the email and phone out of every portal view.
+
+**What applies by default:** a contact you add to a deal is shown on the portal (its eye button is on), and adding a contact does not save a **Portal contact details** choice. Until you choose one, the contact's email and phone go to **Everyone with a portal link**. That includes the other side's agent, who gets this deal's client view. To keep a contact's email and phone from them, open the contact on the **Contacts** tab and pick **Selected portal viewers** or **No portal viewers**, or hide the whole contact with its eye button.
 
 If you choose **Selected portal viewers** and leave everyone unchecked, no portal viewer can see that contact's email or phone—including the listing agent. The contact's name and role remain visible unless you hide the entire contact with its eye button. An empty selection here does **not** mean everyone; task portal visibility uses a different rule.
 
@@ -18115,6 +18146,8 @@ The cards never show the TC fee or commissions; only a deal's own portal does (s
 ## The other side's agent
 
 Each of your own agents has one agent portal that covers all their deals with you. The other side's agent isn't on your side, so they don't get that. They get this deal's client view instead, without commissions or fees. That includes the earnest money amount only when the deal's **Show earnest money amount to clients** switch is on (see [Showing the earnest money amount](./setting-up-the-portal.mdx#showing-the-earnest-money-amount)).
+
+Their view shows each contact's email and phone unless you have restricted that contact; see [what applies by default](./setting-up-the-portal.mdx#contact-visibility-and-private-details).
 
 On the deal's **Portal** tab, the **Agent portal** card lists the agents on the deal. For the other side's agent, click **Send this deal's link**. It opens the send window with only that agent ticked. It is the same link **Send portal links** gives them, so you don't need to create anything for them first.
 
@@ -19858,7 +19891,7 @@ Changing your sign-in email changes **only how you log in**. In particular:
 2. Click **Add brokerage or team**
 3. Enter the **Name** and **Slug**
 4. If this is a team, pick its brokerage in **Part of brokerage**. Leave it on **None (this is a brokerage)** for a brokerage
-5. Set a **Brand Color** and **Logo URL** if you want them
+5. Set a **Brand Color** and **Logo URL** if you want them. **Logo URL** takes a link to an image that is already on the web (starting with `https://`), not a file. The form has no file upload. To get a link, copy the image address of your logo from your website (right-click the logo and choose the copy-image-address option in your browser), or use the address of the image from wherever you host it, and paste it into **Logo URL**.
 6. Click **Create**
 
 The slug is used for intake URLs, such as `/intake/{slug}`.

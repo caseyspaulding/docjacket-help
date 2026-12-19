@@ -23,6 +23,15 @@ DocJacket templates are read-only. Use **Copy to My Email Templates** before cha
 
 The list groups templates by stage and shows each template's active/draft status, category, version, and smart-field count. Use the filters for side, category, status, audience, stage, tone, and search when your library grows.
 
+## Delete or turn off a template
+
+On **My Email Templates**, each template you can change has two icon buttons at the end of its row. Hover to see their names:
+
+- **Deactivate** turns the template off. An **Activate** button on the inactive template brings it back. Use this when you only want it out of the way.
+- **Delete** removes the template. A confirmation asks you to confirm; deleting cannot be undone. Only an Owner or Admin sees **Delete**.
+
+This works the same for every template under **My Email Templates**, including the starter templates that were already in your workspace when you signed up: they are your organization's own copies, so you can deactivate or delete them like any template you wrote. The **DocJacket Email Templates** tab is read-only and has neither button; to change one, use **Copy to My Email Templates** first.
+
 ## Creating an email template
 
 ![New Email Template builder with template settings, recipients, AI generator, rich editor, smart fields, and auto-attach documents](/img/email-templates/email-template-editor.png)

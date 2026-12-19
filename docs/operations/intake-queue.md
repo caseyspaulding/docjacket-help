@@ -87,6 +87,8 @@ When you send email from a deal, replies file themselves automatically. When a c
 
 Select multiple intake items to assign or dismiss them together. Bulk assignment is useful when several forwarded emails belong to the same transaction.
 
+Click a row to open the message. The checkbox on the row only selects it for **Assign** or **Dismiss**; it does not open the message.
+
 ## Dismissing items
 
 Dismiss items that do not need to be routed. Dismissed items are removed from the routing workflow; use this for spam, duplicates, or messages that do not belong in a transaction record.

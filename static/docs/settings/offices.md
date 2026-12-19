@@ -21,7 +21,7 @@ description: Add brokerages and teams in DocJacket, give each its own members, a
 2. Click **Add brokerage or team**
 3. Enter the **Name** and **Slug**
 4. If this is a team, pick its brokerage in **Part of brokerage**. Leave it on **None (this is a brokerage)** for a brokerage
-5. Set a **Brand Color** and **Logo URL** if you want them
+5. Set a **Brand Color** and **Logo URL** if you want them. **Logo URL** takes a link to an image that is already on the web (starting with `https://`), not a file. The form has no file upload. To get a link, copy the image address of your logo from your website (right-click the logo and choose the copy-image-address option in your browser), or use the address of the image from wherever you host it, and paste it into **Logo URL**.
 6. Click **Create**
 
 The slug is used for intake URLs, such as `/intake/{slug}`.
