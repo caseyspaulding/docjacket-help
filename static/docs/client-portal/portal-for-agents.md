@@ -34,6 +34,8 @@ The cards never show the TC fee or commissions; only a deal's own portal does (s
 
 Each of your own agents has one agent portal that covers all their deals with you. The other side's agent isn't on your side, so they don't get that. They get this deal's client view instead, without commissions or fees. That includes the earnest money amount only when the deal's **Show earnest money amount to clients** switch is on (see [Showing the earnest money amount](./setting-up-the-portal.mdx#showing-the-earnest-money-amount)).
 
+Their view shows each contact's email and phone unless you have restricted that contact; see [what applies by default](./setting-up-the-portal.mdx#contact-visibility-and-private-details).
+
 On the deal's **Portal** tab, the **Agent portal** card lists the agents on the deal. For the other side's agent, click **Send this deal's link**. It opens the send window with only that agent ticked. It is the same link **Send portal links** gives them, so you don't need to create anything for them first.
 
 ## Cards or a table

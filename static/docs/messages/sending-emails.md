@@ -89,7 +89,7 @@ You can schedule by:
 - **Relative to a milestone** - choose the milestone, offset, send time, and weekend handling
 - **Absolute date** - choose a specific date, time, and timezone
 
-Scheduled one-off emails appear in **Email > Scheduled** with a **One-off** badge. You can cancel them there. Editing one opens the composer with the message prefilled; saving cancels the original scheduled send and creates a new one.
+Scheduled one-off emails appear in **Email > Scheduled** with a **One-off** badge. You can cancel them there. Click **Edit** on its row to open the composer with the message prefilled, change the wording, then click **Save changes** (the button where **Send** normally is). Saving cancels the original scheduled send and creates a new one. If the original send time has already passed, pick a new time under **When to send** before you click **Save changes**.
 
 ### Scheduling for a time that has already passed
 
