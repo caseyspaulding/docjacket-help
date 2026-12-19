@@ -1,7 +1,7 @@
 ---
 sidebar_label: How to Use It
 sidebar_position: 2
-description: Turn on monitoring for a deal, then include DocJacket's number in the transaction group text when you start it. From then on every message is captured onto the deal.
+description: Turn on monitoring for a deal, then start a new group text with Sofia's number in it. From then on every message is captured onto the deal.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/group-text/how-to-use -->
@@ -9,31 +9,34 @@ description: Turn on monitoring for a deal, then include DocJacket's number in t
 
 # How to use the Group Text Assistant
 
-Using it is two things: **turn on monitoring for the deal**, and **include DocJacket in the group text when you start it**. After that you text exactly the way you already do — DocJacket rides along and captures the conversation.
+Using it is two things: **turn on monitoring for the deal**, and **start a new group text with Sofia's number in it**. After that you text exactly the way you already do — Sofia reads the group and captures the conversation.
 
-:::info You'll need a DocJacket number first
-The **Monitor this group text** control appears once your organization has a DocJacket text number (that's the number you include in the group). If you don't see it yet, set up your number in **Settings → SMS** — then it shows on every deal's **Texts** tab.
+:::info You'll need Sofia's number first
+The **Monitor this group text** control appears once your organization has a text number (that's Sofia's number, the one you put in the group). If you don't see it yet, set up your number in **Settings → SMS** — then it shows on every deal's **Texts** tab.
 :::
 
 ## Step 1 — Turn on monitoring for the deal
 
 Open the transaction and go to the **Texts** tab. Turn on **Monitor this group text** for that deal.
 
-This tells DocJacket to watch the group text tied to this transaction. It's **per deal** — you decide which transactions have an assistant in the group and which don't. Monitoring is **off** until you turn it on, so no conversation is captured by surprise.
+This tells Sofia to watch the group text tied to this transaction. It's **per deal** — you decide which transactions have an assistant in the group and which don't. Monitoring is **off** until you turn it on, so no conversation is captured by surprise.
 
-## Step 2 — Start the group text with DocJacket included
+## Step 2 — Start a new group text with Sofia's number in it
 
-Save your organization's DocJacket number in your phone as **"DocJacket Assistant"** so it's easy to find, then start the transaction group text the normal way and **add the DocJacket number as one of the participants.**
+Save Sofia's number in your phone as **"Sofia"** so it's easy to find, then start a **new** transaction group text the normal way and **add Sofia's number as one of the participants.**
 
 1. Open **Messages** on your phone and start a **new group text**.
 2. Add the people you'd normally include — your client, the other agent, the lender, title, and so on.
-3. Add the **DocJacket Assistant** number as another participant.
+3. Add **Sofia's** number as another participant.
 4. Send your first message and continue texting normally.
 
 That's it. Every message anyone sends in that group is captured onto the deal and appears on the **Texts** tab.
 
-:::caution Include DocJacket when you *start* the group
-Add DocJacket as a participant **when you create the group text**, not to a thread that's already going. On many phones, adding a new number to an existing text starts a *different* thread — so begin the group with DocJacket in it from the first message.
+:::caution Limits to know
+- **Sofia's number can't be added to a group that's already going.** Start a new group with her number in it from the first message.
+- **People can't be added or removed later.** If the group changes, start a new one.
+- **Up to 10 numbers in the group, counting Sofia's.**
+- **iPhone users will see the group in green bubbles.**
 :::
 
 ## Step 3 — Watch it land on the deal
@@ -44,7 +47,7 @@ Back in DocJacket, open the transaction's **Texts** tab. The group text shows up
 - Everyone's group messages are woven into that one thread, not one conversation per person.
 - Each participant has their **own name and color**, and people alternate sides, so it reads like a group chat you can scan at a glance.
 - You **don't have to read the whole thread** — that's what the proposals are for (next page).
-- The group conversation is **read-only in DocJacket**. DocJacket reads the group but can't post into it, so reply from your phone, or use **New Message** to text one person directly.
+- The group conversation is **read-only in DocJacket**. Sofia reads the group but can't post into it, so reply from your phone, or use **New Message** to text one person directly.
 
 ## Direct texts stay in their own conversation
 
@@ -54,7 +57,7 @@ One edge case: if you texted someone directly in the **last 72 hours** and their
 
 ## Good to know
 
-- **DocJacket doesn't reply in the group.** It watches and captures; it never sends a message into the client-facing thread. Anything it wants your attention on shows up *inside DocJacket*, not in the text.
+- **Sofia never posts in the group.** She reads and captures; she never sends a message into the client-facing thread. Anything she wants your attention on shows up *inside DocJacket*, not in the text.
 - **Ordinary chatter is ignored.** "Thanks," "sounds good," and small talk produce nothing — see [Privacy & how it stays quiet](./privacy-and-quiet.mdx).
 - **It captures; it doesn't change the deal.** When it spots a task or a date, it *proposes* it for you to approve — see [What it proposes & how to approve](./what-it-proposes.mdx).
 - **A quick in-app tour** is available on the **Texts** tab: click the **help (?)** button there to walk through the conversation view and where proposals land.

@@ -29,7 +29,7 @@ The cards never show the TC fee or commissions; only a deal's own portal does (s
 
 ## The other side's agent
 
-Each of your own agents has one agent portal that covers all their deals with you. The other side's agent isn't on your side, so they don't get that. They get this deal's client view instead, without commissions or fees.
+Each of your own agents has one agent portal that covers all their deals with you. The other side's agent isn't on your side, so they don't get that. They get this deal's client view instead, without commissions or fees. That includes the earnest money amount only when the deal's **Show earnest money amount to clients** switch is on (see [Showing the earnest money amount](./setting-up-the-portal.mdx#showing-the-earnest-money-amount)).
 
 On the deal's **Portal** tab, the **Agent portal** card lists the agents on the deal. For the other side's agent, click **Send this deal's link**. It opens the send window with only that agent ticked. It is the same link **Send portal links** gives them, so you don't need to create anything for them first.
 
@@ -140,7 +140,7 @@ From the agent hub, an agent can open a transaction card to see the full branded
 
 Agent transaction portals can show more deal detail than client portals, including:
 
-- Agent-facing financial fields on the Summary card: loan amount, earnest money, down payment, seller concession, and the deal's commissions and TC fee (see below). Financing type shows on both agent and client portals.
+- Agent-facing financial fields on the Summary card: loan amount, earnest money, down payment, seller concession, and the deal's commissions and TC fee (see below). Financing type shows on both agent and client portals. The earnest money amount also shows on client links, and to the other side's agent, when the deal's **Show earnest money amount to clients** switch is on; the other fields never do.
 - Title and lender details
 - Service-provider information that has been exposed to the portal
 - A recent activity card when activity is available
@@ -165,7 +165,7 @@ An agent's portal for a deal shows **Listing Side Commission**, **Buyer Side Com
 
 - **TC Fee** is the total of that deal's fee lines on its **Payments** tab, so it is per deal. Your default TC fee is added to every new deal, so it usually shows without any step from you. See [Add a TC fee to a deal](../transactions/adding-a-tc-fee-to-a-deal.mdx).
 - Each of the three rows shows only when it has an amount. A deal with no fee lines, or a commission left empty or at $0, shows no row for it.
-- Clients never see the commissions or the TC fee. The other side's agent gets the client view, so they never see them either.
+- Clients never see the commissions or the TC fee. The other side's agent gets the client view, so they never see them either. Turning on **Show earnest money amount to clients** doesn't change this: loan, down payment, concessions and commissions stay hidden.
 - There is no setting to hide the TC fee or the commissions from an agent. To keep a fee off one deal's agent portal, the deal needs no fee line.
 - To check what an agent sees, open the agent's contact page (on the deal's **Portal** tab, click **Manage** next to the agent), go to the **Agent Portal** tab and click **Open Portal**.
 

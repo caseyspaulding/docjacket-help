@@ -23,7 +23,7 @@ Access Settings from the sidebar — it's at the bottom of the navigation.
 - [Referrals](./referrals.md) — Share your referral link and track earned credits
 - [Contact Settings](./contact-settings.md) — Contact types, service providers, and tags
 - [Calendar and Holidays](./calendar-and-holidays.md) — Google Calendar task syncing and organization holidays
-- [Billing](../billing/index.md) — Subscription, plan, payment, and seat billing
+- [Billing](../billing/index.md) — Subscription, plan, and payment
 - [AI Access](../ai-access/index.mdx) — Manage connected AI clients and activity
 - [Connections](/docs/api/webhooks) — Webhook connections for external tools
 - [Integrations](../integrations/index.md) — Gmail, Google Calendar, Google Drive, Microsoft, and other connected services

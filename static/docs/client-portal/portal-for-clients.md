@@ -18,7 +18,7 @@ When a buyer or seller opens their portal link, they see a clean, branded overvi
 - **Key dates** — Important deadlines with progress, completion status, notes, and dates marked TBD, N/A, waived, overdue, pending, or in progress
 - **Calendar subscription** — A live calendar URL they can copy into Google Calendar, Outlook, or Apple Calendar
 - **Documents** — Documents marked visible for their portal contact, grouped by category, with preview and download controls only when downloads are allowed
-- **Summary** — Transaction type, side, contract date, estimated closing date, purchase price, financing type (for example Conventional, FHA, VA, USDA or Cash), and address details when available. Loan amount, earnest money and other dollar figures stay on agent links only. Clients never see commissions or your TC fee.
+- **Summary** — Transaction type, side, contract date, estimated closing date, purchase price, financing type (for example Conventional, FHA, VA, USDA or Cash), and address details when available. The earnest money amount shows only when you turn on **Show earnest money amount to clients** for that deal (see [Showing the earnest money amount](./setting-up-the-portal.mdx#showing-the-earnest-money-amount)); it is off by default. Loan amount, down payment, seller concessions and other dollar figures stay on agent links only. Clients never see commissions or your TC fee.
 - **Tasks** — Tasks marked as portal-visible (things they might need to complete)
 - **Contacts** — Buyers, sellers, agents, title, lender, and other transaction contacts you choose to expose
 - **Service providers** — Inspectors, appraisers, and other vendors
@@ -44,10 +44,11 @@ Clients can use the portal actions to:
 - Internal notes
 - Your task list (unless you mark specific tasks as portal-visible)
 - Documents that are hidden from the portal or restricted to a different portal contact
-- Financial details you haven't shared
+- The earnest money amount, unless you turned on **Show earnest money amount to clients** for that deal
+- Loan amount, down payment, seller concessions, commissions and your TC fee
 - Other transactions
 - Other contacts' portal views
-- Agent-facing financial/provider detail that is reserved for agent portals
+- Other agent-facing financial and provider detail that is reserved for agent portals
 - Agent-facing recent activity
 
 The portal is read-only for transaction data. Clients can view status, dates, contacts, tasks, and documents, but they can't edit the transaction itself.

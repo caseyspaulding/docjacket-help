@@ -56,7 +56,7 @@ If the form already has something typed in it, or is still saving, the assistant
 
 ### A few limits
 
-- **Inviting a teammate** is for owners and admins. The assistant never fills in the Owner role. If your organization has no free seat, it does not open the form; it takes you to **Settings > Team Members**, where you can see and manage seats.
+- **Inviting a teammate** is for owners and admins. The assistant never fills in the Owner role. If your organization is at its team-member limit, it does not open the form; it takes you to **Settings > Team Members**, where you can see and manage your team.
 - **A view-only seat** can't open a filled-in form. The assistant tells you so.
 - **A form that can't open at all.** If the form never appears, the line under the answer reads "The form did not open, so nothing was filled in." Nothing was changed, so ask again.
 
@@ -392,10 +392,10 @@ Undo never unsends an email or a calendar update that already went out.
 
 Some things stay with you, even if you ask and would approve:
 
-- **Billing and seats.** It never buys a seat or changes your plan. If an invite needs a seat you don't have, it takes you to **Settings > Team Members**.
+- **Billing and seats.** It never buys a seat or changes your plan. If an invite is blocked because you're at your team-member limit, it takes you to **Settings > Team Members**.
 - **Passwords and connections.** It doesn't connect your email account or handle sign-in details. It takes you to the page where you do it.
 - **Deleting your account without the owner's approval.** Sofia can start your workspace's deletion after you type the workspace name, and only the workspace owner can approve it. See [Delete your account and data](../settings/delete-your-account-and-data.md).
-- **Changing what clients see on the portal.** It doesn't change which tasks or notes show on the client portal.
+- **Changing what clients see on the portal without your approval.** Sofia can prepare a change to what shows on a deal's client portal, including the earnest money amount, and shows you a card first that says who will see it. Nothing changes until you approve the card. See [Showing the earnest money amount](../client-portal/setting-up-the-portal.mdx#showing-the-earnest-money-amount).
 - **Permanently deleting deals, contacts, key dates, notes or email templates.** Taking someone off a deal can be undone for 7 days, and their contact record is kept. Removing a note archives it. To take a key date off a deal, it marks it not applicable. Undoing a new template turns it off instead of deleting it.
 
 ## Related
