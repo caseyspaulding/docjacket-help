@@ -2612,7 +2612,7 @@ Change one organization-wide setting. The settings you can change, and the form 
 
 ### `change_portal`
 
-Show or hide tasks, documents and key-date notes on a deal's client portal, 1 to 25 items in one call. Each change names a task, document or key date of the deal: a task or document can be shown or hidden and limited to named contacts on the deal, a shown document can be view only or downloadable, and a key date's note can be shown or hidden or the date marked agent-only. A call that only hides is applied at once and returns each item's before and after. A call that shows or widens anything changes nothing: it returns a preview naming who will see each item and a one-time confirmCode valid for 30 minutes, and the change is applied only when the call is repeated with that code. A newly shown document is view only unless allowDownload is true, and in the app the change can be undone from its card for 7 days.
+Show or hide tasks, documents and key-date notes on a deal's client portal, 1 to 25 items in one call. Each change names a task, document or key date of the deal: a task or document can be shown or hidden and limited to named contacts on the deal, a shown document can be view only or downloadable, and a key date's note can be shown or hidden or the date marked agent-only. A call that only hides is applied at once and returns each item's before and after. A call that shows or widens anything changes nothing: it returns a preview naming who will see each item and a one-time confirmCode valid for 30 minutes, and the change is applied only when the call is repeated with that code. A newly shown document is view only unless allowDownload is true, and in the app the change can be undone from its card for 7 days. Kind earnest_money (id is the deal's own transactionId) shows or hides the earnest money amount on clients' links, the only money a client can be shown; showing it is exposing.
 
 *Requires `actions`.*
 
@@ -2622,6 +2622,7 @@ Show or hide tasks, documents and key-date notes on a deal's client portal, 1 to
 - Hiding a task's eye does not hide it from the person it is assigned to; the result says who still sees it.
 - onlyForContactIds are contact ids of people on this deal; anyone else is refused.
 - A key date with no note cannot have its note shown.
+- earnest_money shows or hides the earnest money amount on clients' links; its id is the deal's id. Showing is exposing.
 
 **Example call**
 
