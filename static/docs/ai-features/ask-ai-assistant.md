@@ -346,6 +346,21 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
 
+### Coming from another system {#coming-from-another-system}
+
+If you're moving to DocJacket from another system, tell the setup assistant where you're coming from. It asks one thing at a time. Your old checklist goes to the Playbook builder's **Start from my checklist and emails**, where it becomes a draft that keeps your own task names, and nothing is created until you press **Create Playbook**. Your old emails and summary sheet columns go on one card in the Sofia panel for you to approve.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzc4xq0798q70jegexfp0d?embed_v=2"
+    title="Coming from another system - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Who can use it
 
 Setup is for an owner or admin, or a teammate the owner has allowed to edit Playbooks and settings. A member whose account is limited to their own deals can't use it.
