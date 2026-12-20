@@ -27,12 +27,36 @@ All paid plans include the full DocJacket feature set:
 The free plan is a great way to try DocJacket before committing. It includes:
 
 - **3 deals in total**, with AI contract extraction on them. Marking one deal Cancelled returns one slot; see [the free plan answer in the FAQ](./pricing-and-plans-faq.md#is-there-a-free-plan-and-what-does-it-include)
+- **30 AI contract extractions in total**, counted separately from deals
 - **Up to 2 team members**
 - Unlimited intake forms and unlimited client & agent portals
 - Email automation, templates, and Playbook templates
 - AI Access: connect Claude, ChatGPT, Codex and other AI assistants (included with every plan; on Free, your organization gets 50 AI tool calls a month, while paid plans have no monthly limit; see [Connect your AI](../ai-access/use-from-your-assistant.mdx#free-plan-limit))
 
 Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
+
+### What happens at your third deal
+
+The free plan counts every deal you've ever created, not just the open ones, and the count doesn't reset each month.
+
+- **Where to see your count:** the badge at the top of every page, and **Settings › Billing**. At 3 of 3, a banner appears.
+- **Your 3 deals keep working.** Keep running their tasks, emails and documents right through closing.
+- **Archiving or deleting a deal doesn't free a slot.** If a deal fell through, mark it **Cancelled** instead; that returns one slot.
+- **An addendum or counter for a deal you already have** needs no new slot. When you upload it, choose **Add to Existing Transaction**.
+- **Starting a fourth deal is paused** until you upgrade. Nothing you've already built is touched. **Upgrade to Pro** removes the limit, and your deals, documents and settings stay as they are.
+
+Not sure where you stand? Ask Sofia, your AI assistant. She checks your own account and explains the limit.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxgkwxr0005eu023pnap4lqf?embed_v=2"
+    title="Free plan: what your 3 deals mean - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Team members
 
