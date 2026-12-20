@@ -53,12 +53,34 @@ DocJacket does not connect to Google Contacts. To bring your Google contacts in,
 ## Connecting
 
 1. Go to **Settings > Integrations**
-2. Find the Google service you want to connect
-3. Click **Connect**
-4. Sign in with your Google account
-5. Grant the requested permissions
+2. Find the Google service you want to connect. For Gmail, click **Connect** on the Gmail card (if Gmail is already connected, click **Manage accounts**)
+3. Google asks which account to use. Pick the one you send deal email from
+4. Google shows what DocJacket asks for. For Gmail, that is permission to send email for you. Click **Continue**
+5. You land back on **Integrations** with the address listed
 
-If the card shows **Expired**, click **Reconnect** so DocJacket can refresh the permission.
+![The Google Workspace cards on Settings > Integrations: Gmail, Google Calendar and Google Drive, each marked Connected](/img/integrations/google-workspace-cards.jpg)
+
+Then check it on a deal: open the deal's **Email** tab, click **Compose**, and look at **From**. Click it to pick another mailbox, and tick **Use this mailbox for all email on this file** to keep that address for the whole deal.
+
+This walkthrough connects Gmail and then sends from it on a deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxrt56ux000dmn1p9q1gvb4p?embed_v=2"
+    title="Connect your Gmail - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## If Gmail won't connect
+
+- **The card shows Expired, or a mailbox shows Reconnect needed.** Click **Reconnect** (on the card, or on the mailbox's row under **Manage accounts**) and sign in again. Reconnect before you rely on scheduled sends from that mailbox.
+- **The wrong Google account got connected.** Open **Manage accounts**, click **+ Add another Gmail account** and pick the right one, then select it as **Default for sending**. Remove the wrong one if you don't need it.
+- **Google says your organization doesn't allow the app.** On a work Google account, your Google Workspace admin decides which apps can connect. Ask them to allow DocJacket, then click **Connect** again.
+- **Emails still go out from the wrong address.** The deal may have its own mailbox set. Open **Compose** on the deal's **Email** tab and check **From**. See [Which mailbox an email sends from](../messages/how-email-sending-works.mdx#which-mailbox-an-email-sends-from).
 
 ## Tips
 
