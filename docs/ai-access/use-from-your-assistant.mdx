@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Use the AI you already have with DocJacket. Which AI to pick, how to connect it in three steps, what it can do, the Free plan limit, and how to disconnect.
 ---
 
+import ConnectWalkthrough from '@site/src/components/ConnectWalkthrough';
+
 <head>
 <script type="application/ld+json">
 {JSON.stringify({
@@ -108,6 +110,9 @@ Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/
 
 ### Connect Claude
 
+<ConnectWalkthrough flow="claude" />
+
+
 1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab.
 2. Click **Add** at the top right, then **Add custom connector**.
 3. Type a name, such as DocJacket, paste the address above, and add the connector.
@@ -117,6 +122,9 @@ Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/
 On a Claude Team or Enterprise plan, an owner of your Claude organization may need to add the connector before you can connect to it. The connector also works in Claude Desktop and Cowork.
 
 ### Connect ChatGPT
+
+<ConnectWalkthrough flow="chatgpt" />
+
 
 1. In ChatGPT on the web, open **Plugins**. Click **Add**, then **Add custom MCP server**.
 2. Name it **DocJacket**, paste the address above as the **Server URL**, and leave **Authentication** set to **OAuth**.
