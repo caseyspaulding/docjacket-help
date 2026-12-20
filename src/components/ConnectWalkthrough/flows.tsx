@@ -833,9 +833,11 @@ const GeminiConnectedApps = ({t, addAt}: {t: number; addAt: number}) => (
     <div className="cw-page__head cw-page__head--sub">
       <span className="cw-h">Custom apps</span>
     </div>
-    <span className={`cw-btn${on(t >= addAt && t < addAt + 350, 'is-pressed')}`} data-cw="add-custom">
-      + Add a custom app
-    </span>
+    <div>
+      <span className={`cw-btn${on(t >= addAt && t < addAt + 350, 'is-pressed')}`} data-cw="add-custom">
+        + Add a custom app
+      </span>
+    </div>
   </div>
 );
 
