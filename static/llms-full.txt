@@ -320,6 +320,19 @@ Only Owners and Admins can permanently delete a deal, and only they can restore 
 
 **By default, every team member sees every deal.** A role decides what a person can change — settings, the team, billing, saved passwords — and Viewer is read-only. To focus on your own work, use the **Mine** view on Transactions or **Assigned to me** on Tasks; these filter your own view and don't hide anything from anyone else. To actually keep a role to its own deals, use the **Deal visibility** setting below.
 
+Not sure whether someone needs a login at all? This 49-second video compares a team login, read-only Viewer access and a plain portal link.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/M1FBUWIFrkw?rel=0"
+    title="Team member, Viewer or portal link: who gets what access - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Limit a role to the deals its members are on
 
 Owners and Admins can limit chosen roles to **own deals only**. Open **Settings > Team Members** and find the **Deal visibility** card. It has one switch each for **Transaction Coordinator**, **Agent**, **Assistant**, **Viewer**, and **Broker**. All of them are off until you turn them on. Turning one on asks you to confirm and tells you how many members hold that role. Owners and Admins can't be limited and always see every deal.
@@ -5616,6 +5629,19 @@ If you're asked to connect Google Calendar even though you already have, disconn
 
 **Your own deadlines:** connecting Outlook Calendar does **not** put your closing dates or key dates on your Outlook calendar. For that, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
 
+This 68-second video connects Outlook Calendar, sends key-date invites from it, and checks who replied.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/I9cKSgAfrk4?rel=0"
+    title="Send calendar invites from Outlook - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## See who accepted
 
 After you send, each invited person shows a response status:
@@ -5818,6 +5844,19 @@ The organization-wide **Tasks** page is for daily work across all transactions. 
 - Link email templates or schedule emails from task dates
 - Show selected tasks on the client portal
 - Track subtasks and team comments in the drawer
+
+This 42-second video shows the daily routine on the **Tasks** page: clear what's overdue and keep key dates moving.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/6Dzx2zobCTU?rel=0"
+    title="Run your day: check off key dates and tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Print a task list
 
@@ -6187,6 +6226,19 @@ No. When you check off a task that still has an email to go out, DocJacket opens
 
 When you complete several tasks at once and emails would go out, you get the same **Skip these** or **Send now and complete** question before anything is completed. Skipping never stops you completing a task.
 
+This 60-second video marks a task done and skips its email, then shows where the task says the email was skipped.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/BwKqr2BUjI4?rel=0"
+    title="Complete a task without sending its email - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Can an email fire when a document arrives?
 
 Yes, with an Automation Rule, but only when a document is filed under a document category, and the email is only ever prepared and held for your review. It never sends on its own.
@@ -6371,6 +6423,19 @@ You control whether an automated email waits for your approval or sends on its o
 - **Organization-wide (the safety net).** In **Settings > Organization**, turn on **Review auto-emails before sending** to force *every* automated email across your account to wait in the Review queue for one-click approve, edit, or skip — regardless of the per-email setting. This is the recommended setting if you're new to automation or simply never want an email leaving without a final human look. Drafts auto-expire after your retention window if you don't act on them.
 
 Either way, the promise is the same: **nothing reaches a client or agent until you approve it.** Automation does the tedious part — picking the template, resolving recipients by role, filling smart fields, attaching documents — and leaves the send button to you.
+
+This 46-second video reviews and sends the emails a deal's tasks have ready, and approves the ones waiting in **Review**.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/YzYJ0VQ_qys?rel=0"
+    title="Send the deal's emails - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### A merge field isn't recognized
 
@@ -7543,6 +7608,19 @@ After adding a recipient, use the chip controls to switch that person between **
 
 If your organization turned on **Always BCC on deal emails** or **BCC the TC assigned to the deal** in **Settings > Organization > Deal emails**, those addresses are already on the **Bcc** line when you start a new message, **Reply**, **Reply all**, or **Forward**. They appear as normal Bcc chips — remove one with its **×** to leave it off this email. See [Deal emails: always BCC](../settings/organization-settings.mdx#deal-emails-always-bcc-an-address-or-the-assigned-tc).
 
+This 63-second video shows every place DocJacket adds Cc and Bcc addresses, on reminders, deal emails and signature requests, and how to change them on one email.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/FWvm-yvEjHA?rel=0"
+    title="Who gets copied on deal emails - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### A contact won't populate in the To field
 
 If someone has a contact record, their email has been added, and they are attached to the transaction, but they still do not appear when you search:
@@ -7734,6 +7812,19 @@ Then:
 - **Give the address to people who send you documents.** If they are contacts on the deal, their files go straight to Documents. If they aren't (a lender or inspector you haven't added, for example), their files are held until you click **Save to Documents**. Adding them as a contact on the deal lets their future attachments file on their own.
 
 See [DocDrop](../documents/docdrop.mdx) for more.
+
+This 46-second video forwards files to a deal's own address and shows them land in its **Documents**, ready to review.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/z5aUvVx12YY?rel=0"
+    title="Email documents into a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Option 2: Forward a single email to the deal
 
@@ -8133,6 +8224,19 @@ situational ones conditional. A conditional task whose condition isn't met is **
 back** when you apply the Playbook, so the deal only gets the work that applies. If the
 deal changes later, DocJacket offers the held-back task back to you
 (see [Held-back tasks and key dates](#held-back-tasks-and-key-dates)).
+
+This 43-second video makes a task conditional on **Cash deal**, so only cash deals get it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F11vkAlfoQI?rel=0"
+    title="Playbooks: add a task only when it applies - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 To make a task conditional, open the task in the Playbook builder and, under
 **Options**, tick **Conditional Task**. You then pick the condition one of two ways:
@@ -8810,6 +8914,19 @@ On **My Email Templates**, each template you can change has two icon buttons at 
 - **Delete** removes the template. A confirmation asks you to confirm; deleting cannot be undone. Only an Owner or Admin sees **Delete**.
 
 This works the same for every template under **My Email Templates**, including the starter templates that were already in your workspace when you signed up: they are your organization's own copies, so you can deactivate or delete them like any template you wrote. The **DocJacket Email Templates** tab is read-only and has neither button; to change one, use **Copy to My Email Templates** first.
+
+Starting from a starter pack? This 52-second video rewords a template in your own voice and adds the steps you always do to your Playbook.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/yTJpwrqqJYg?rel=0"
+    title="Make it yours: edit an email template and your Playbook's tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Creating an email template
 
@@ -20578,6 +20695,19 @@ Plenty of people you invite will have used DocJacket before — at a previous br
 **If more than one organization has invited them**, DocJacket won't choose on their behalf — they'll be asked to use the invitation link for the one they mean to join.
 
 If you invited someone and they aren't showing up on your Team Members page, check whether the invitation is still listed as pending. If it is, resend it and have them click the link in the email.
+
+This video shows how many seats you use, picks a role when you invite, and sets which roles see only the deals they're on (105 seconds).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Or_LLgVEUFo?rel=0"
+    title="Team seats, roles and who sees which deals - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Roles and permissions
 
