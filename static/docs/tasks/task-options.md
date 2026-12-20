@@ -54,8 +54,12 @@ These circles are not the Documents panel's icons. They live on tasks.
 
 The little icons on a deal's **Tasks** tab, from the top of a section to the end of each task row:
 
-- **Save icon (floppy disk)** at the top right of a Playbook section: **Save as a new Playbook**. It saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
-- **Trash can** next to it: **Remove this Playbook from the transaction**. A confirmation lists what happens: the section's tasks are deleted from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later. The hand-added **Other tasks** section has no trash can.
+- **... (more) button** at the top right of a Playbook section: opens the Playbook's menu. Screen readers read it as *Playbook actions for [Playbook name]*. It shows when the list is set to **Group by Playbook**. It has up to three choices:
+  - **Change Playbook…** swaps this Playbook for another one in one step. You pick the new Playbook, read what will be removed and added, and confirm. It is not offered on an archived deal.
+  - **Save as a new Playbook** saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
+  - **Remove Playbook** takes the Playbook off this deal. A confirmation lists what happens: the section's tasks are removed from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later.
+
+  The hand-added **Other tasks** section has no **Change Playbook…** or **Remove Playbook**.
 - **C, A, L, T circles** in the **Sent** column: your record of whether the task went to the Client, Agent, Lender or Title. See [The Sent circles](#sent-circles).
 - **Eye**: **Show on client portal**. An eye with a slash through it means the task is hidden from the portal. Click it to turn **Show on Portal** on and, if you want, choose which portal contacts see it. See [Portal Visibility](#portal-visibility).
 - **Document with a small eye**: **Show on Transaction Summaries**. Blue means the task appears on the deal's Transaction Summaries; gray means it is left out. See [Report Visibility](#report-visibility).

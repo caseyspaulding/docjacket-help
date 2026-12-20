@@ -2517,11 +2517,13 @@ Skip this step if the deal came from a Playbook; no closing checklist was added.
 
 1. Open the deal's **Tasks** tab.
 2. Make sure the list is set to **Group by Playbook** (not **Group by stage**). Each checklist shows as a group with its name and a count such as `3 / 24`.
-3. On the closing checklist's group header, click the trash-can icon (hover text: *Remove this Playbook from the transaction*).
-4. A confirmation titled **Remove "[checklist name]"?** appears. It reads: *"This deletes its N tasks from this transaction. Key dates stay — clear those from the Overview tab if you need to. You can re-apply the Playbook afterwards. If any of those tasks had an email draft parked for review, it stays in your Review queue until you act on it or it expires."*
+3. On the closing checklist's group header, click the **...** menu and choose **Remove Playbook**.
+4. A confirmation titled **Remove "[checklist name]"?** appears. It starts: *"This removes its N tasks from this transaction, except tasks with finished work (completed, or with comments, attachments or a sent email): those stay on the deal under Other tasks."* It also says that key dates stay with their dates, and that email drafts waiting in your Review queue for the removed tasks are removed.
 5. Click **Remove Playbook**.
 
-Before you click, write down any work you want to keep. **Remove Playbook** deletes every task in that checklist, including tasks you already completed. You can re-apply the checklist afterwards, but the deleted tasks and their completion history don't come back. Tasks in the **Other tasks** group (ones you added yourself) have no remove button and are not affected.
+Tasks with finished work stay under **Other tasks**. Every other task in that checklist is deleted, and you can re-apply the checklist afterwards. Tasks you added yourself under **Other tasks** are not affected. That group has no **Remove Playbook**.
+
+To swap the closing checklist for a different Playbook instead, choose **Change Playbook…** from the same menu.
 
 ## Step 4: Delete the key dates the closing checklist added
 
@@ -6543,8 +6545,12 @@ These circles are not the Documents panel's icons. They live on tasks.
 
 The little icons on a deal's **Tasks** tab, from the top of a section to the end of each task row:
 
-- **Save icon (floppy disk)** at the top right of a Playbook section: **Save as a new Playbook**. It saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
-- **Trash can** next to it: **Remove this Playbook from the transaction**. A confirmation lists what happens: the section's tasks are deleted from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later. The hand-added **Other tasks** section has no trash can.
+- **... (more) button** at the top right of a Playbook section: opens the Playbook's menu. Screen readers read it as *Playbook actions for [Playbook name]*. It shows when the list is set to **Group by Playbook**. It has up to three choices:
+  - **Change Playbook…** swaps this Playbook for another one in one step. You pick the new Playbook, read what will be removed and added, and confirm. It is not offered on an archived deal.
+  - **Save as a new Playbook** saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
+  - **Remove Playbook** takes the Playbook off this deal. A confirmation lists what happens: the section's tasks are removed from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later.
+
+  The hand-added **Other tasks** section has no **Change Playbook…** or **Remove Playbook**.
 - **C, A, L, T circles** in the **Sent** column: your record of whether the task went to the Client, Agent, Lender or Title. See [The Sent circles](#sent-circles).
 - **Eye**: **Show on client portal**. An eye with a slash through it means the task is hidden from the portal. Click it to turn **Show on Portal** on and, if you want, choose which portal contacts see it. See [Portal Visibility](#portal-visibility).
 - **Document with a small eye**: **Show on Transaction Summaries**. Blue means the task appears on the deal's Transaction Summaries; gray means it is left out. See [Report Visibility](#report-visibility).
@@ -8451,13 +8457,11 @@ from the contract, are preserved either way.
 :::tip
 Leave **Replace** unticked when you're layering a second workflow onto a deal.
 
-If you're correcting a Playbook you applied by mistake and it's the **only** one
-on the deal, ticking Replace is fine. But if the deal already has **more than one**
-applied checklist and you only want to drop one of them, don't tick Replace — it
-clears every applied checklist's tasks (and every template-generated key date on
-the deal) at once, not just the one you meant to fix. Instead, go to the **Tasks**
-tab, click the trash icon on the specific checklist's header to remove just its
-tasks, then apply the right Playbook — it adds cleanly to what's left.
+If you applied the wrong Playbook, don't apply the right one beside it. Open the deal's **Tasks** tab, click the **...** menu on the wrong Playbook's header, and choose **Change Playbook…**. Pick the Playbook to use instead and click **Continue**. DocJacket lists what it will remove and add, and nothing changes until you click **Change Playbook**. Tasks with finished work stay under **Other tasks**. Key dates stay with their dates.
+
+To take a Playbook off with nothing in its place, choose **Remove Playbook** from the same menu.
+
+Ticking **Replace previously-applied template items** clears every applied checklist's tasks and every template-generated key date on the deal at once. Don't use it to drop one Playbook out of several.
 :::
 
 #### When both Playbooks have the same key date
