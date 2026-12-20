@@ -1,5 +1,5 @@
 ---
-sidebar_label: Playbooks
+sidebar_label: Add a Playbook to a deal
 sidebar_position: 3
 description: Reusable DocJacket Playbooks — apply key dates, tasks, due-date offsets, and email automation to a transaction in one step.
 ---
@@ -7,9 +7,13 @@ description: Reusable DocJacket Playbooks — apply key dates, tasks, due-date o
 <!-- Canonical: https://help.docjacket.com/docs/tasks/task-templates -->
 <!-- Source: docs/tasks/task-templates.mdx -->
 
-# Playbooks
+# Add a Playbook to a deal
 
 Playbooks are reusable transaction workflows. A Playbook can add the key dates, task list, due-date offsets, assignee roles, and email automation you use for a transaction type.
+
+:::tip Setting up your Playbooks?
+This page covers adding a Playbook to a deal. To build or tune the Playbooks themselves, start with [Set up your Playbooks](../templates/set-up-your-playbooks.md).
+:::
 
 A Playbook is different from the **Key Date Library**. The Key Date Library defines reusable date rules. The Playbook consumes those dates and creates the tasks, due-date offsets, phases, assignments, and automation that depend on them.
 
