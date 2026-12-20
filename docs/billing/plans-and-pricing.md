@@ -1,7 +1,7 @@
 ---
 sidebar_label: Plans & Pricing
 sidebar_position: 2
-description: DocJacket plans — what's included on the free and Pro plans, how many team members each includes (Pro includes up to 5 at no extra cost per person), why sharing a portal with an agent is free, and grandfathered early-bird pricing.
+description: DocJacket plans — what's included on the free and Pro plans, how many team members each includes (Pro includes up to 5 at no extra cost per person), why sharing a portal with an agent is free, and how long your rate is held.
 ---
 
 # Plans & Pricing
@@ -76,8 +76,8 @@ See [Understanding Roles](../getting-started/understanding-roles.mdx) for what e
 
 ## Current pricing
 
-Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options — including early-bird pricing while it's available.
+Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options.
 
-## Early-bird pricing
+## Your rate
 
-If you signed up during the early-bird period, your locked-in rate stays the same for as long as you maintain your subscription. This rate is grandfathered and won't increase.
+Your rate stays the same for as long as your subscription stays active.
