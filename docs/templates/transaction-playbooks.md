@@ -24,6 +24,19 @@ A Playbook covers everything a deal of that type needs:
 
 So instead of hand-adding tasks, key dates, and a document list to every new deal, the Playbook stamps all of it on at once.
 
+This 80-second video shows the three parts together, how to copy a Playbook safely, and how to add a key date only when it applies.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Where to find them
 
 Open **Templates** → **Playbooks** — the card at the top of the page. The reusable
