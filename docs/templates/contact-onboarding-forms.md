@@ -69,6 +69,19 @@ They get the form link by email after the last signature. Until then, the file o
 
 If **When everyone has signed, send** says "Build a contact onboarding form in Online Forms to send one here", you have no onboarding form to offer yet. Only your organization's own onboarding forms that are published and active appear in the list.
 
+This narrated video shows it end to end on demo data: send the agreement from the contact, the agent signs on a phone, you countersign, and the onboarding form fills in the contact card (8 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/ji0oV3Hwgao?rel=0"
+    title="Onboard a New Agent in 2 Minutes - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### What the agent sees
 
 A link sent this way already knows who the agent is. The form does not ask for their name and email again, and their answers are saved to their contact card as soon as they submit, without a review step.
