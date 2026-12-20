@@ -49,6 +49,19 @@ Notes, task history and comments that live only in your old system don't come ov
 
 Step by step, with screenshots: [Your First Transaction](./your-first-transaction.mdx). The same steps for a SkySlope or dotloop export: [Importing Deals from SkySlope](./importing-deals-from-skyslope.mdx).
 
+This narrated video shows one contract going in and the file opening with its parties, price and dates filled in (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## 3. Import past deals if you want them in your reports
 
 You don't need closed history to start working. If you want past deals, and the TC fee you were paid for each, in your reports, an Owner or Admin can import closed and cancelled deals from a CSV file in **Settings**. Re-uploading the same file doesn't create duplicates. See [Import past deals](./importing-past-deals.mdx).
@@ -56,6 +69,19 @@ You don't need closed history to start working. If you want past deals, and the 
 ## If your broker still needs dotloop, SkySlope or KW Command
 
 You can keep using both. The **Send to compliance** button on a deal's **Documents** tab can give you a bundle of the deal's documents, relabeled to match your compliance system's checklist, to download or email. Some organizations can also have Sofia file the deal in the compliance system while they watch, or bring a dotloop loop's documents into the deal. See [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx).
+
+This 36-second video shows the bundle: check each file's label, then download a ZIP or email it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oUNSuaI9qdY?rel=0"
+    title="Compliance: download or email a bundle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Other ways to bring data in
 
