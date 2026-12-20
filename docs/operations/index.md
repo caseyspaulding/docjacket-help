@@ -14,19 +14,6 @@ Operations pages are the surfaces your team checks during the day to decide what
 - **A contract you uploaded but never saved** waits under [Extraction Review](./extraction-review.md).
 :::
 
-This walkthrough opens the Review queue, shows what each tab holds, and explains how it differs from the bell.
-
-<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
-  <iframe
-    src="https://app.supademo.com/embed/cmxgkrcqu004ju023gl8nd7ls?embed_v=2"
-    title="Work the review queue (and why it isn't the bell) - walkthrough"
-    allow="fullscreen"
-    allowFullScreen
-    loading="lazy"
-    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
-  />
-</div>
-
 ## In this section
 
 - [Dashboard](./dashboard.md) - Your daily overview, quick actions, pending uploads, closings, tasks, blocked deals, payments, and briefing
