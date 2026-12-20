@@ -1,12 +1,16 @@
 ---
-sidebar_label: Playbooks
+sidebar_label: Playbook builder reference
 sidebar_position: 2
 description: Create Playbook templates with key dates, tasks, and automations — organized by transaction type, state, category, and side of the deal.
 ---
 
-# Playbooks
+# Playbook builder reference
 
 Playbooks define the reusable workflow for a transaction type. A Playbook can include **Key Dates**, **Tasks**, and **Automations** so a new transaction starts with the right deadlines, task list, and prepared emails.
+
+:::tip New to Playbooks?
+Start with [Set up your Playbooks](./set-up-your-playbooks.md) for the short path. This page is the full reference for every builder setting.
+:::
 
 :::info Playbooks were previously called Checklists
 If you set your workflow up before August 2026, or you're following older notes, this
