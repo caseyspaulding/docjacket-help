@@ -36,6 +36,8 @@ Customers who stay with DocJacket get through the same short path in their first
 4. **Connect Gmail or Outlook** so emails go out from your own address. See [Google Workspace](/docs/integrations/google-workspace) or [Microsoft Outlook](/docs/integrations/microsoft-outlook).
 5. **Invite your team** and give each person a role. See [User Management](/docs/settings/user-management).
 
+Coming from dotloop, SkySlope or another system? Sofia can bring your checklist, emails and summary sheet over for you. See [Switching to DocJacket](./switching-to-docjacket.mdx).
+
 ### The full setup, start to finish
 
 This walkthrough covers steps 2 to 5 in about four minutes.
@@ -198,7 +200,7 @@ If your Playbook includes an intro email, its task shows **Review & send** on th
 
 1. Click **Review & send**.
 2. Check the recipients and the wording. Smart fields are already filled in from the deal.
-3. Click **Send and Complete Task** when you're ready.
+3. Click **Send & complete task** when you're ready.
 
 Nothing goes out until you send it. See [Sending Emails](/docs/messages/sending-emails) for more.
 
@@ -714,6 +716,10 @@ Ask Sofia, or send a request from the **Contact Support** page inside the app. S
 
 Switching to DocJacket from **SkySlope** — or Dotloop, dotloop, Brokermint, or another transaction platform? You can bring your active deals over yourself in a few minutes each. There's no live SkySlope sync, but you don't have to re-type anything: **export the documents you already have and let DocJacket rebuild the deal from them.**
 
+:::tip Moving your whole setup, not just deals?
+[Switching to DocJacket](./switching-to-docjacket.mdx) covers the full move: bringing your checklist, emails and summary sheet over with Sofia, then your active deals, then past deals.
+:::
+
 ## Is there a SkySlope integration or automatic import?
 
 **Not a live, one-click sync.** DocJacket doesn't connect to SkySlope's system to pull loops in automatically. Instead, you use DocJacket's **Upload & Extract** to recreate each deal from its documents — the AI reads the contract and fills in the property, parties, key dates, and contract terms for you. For most files this takes a couple of minutes and you're not entering data by hand.
@@ -878,6 +884,64 @@ There is no undo button for an import, so check the preview before you click **I
 - [Add a TC fee to a deal and record that it was paid](../transactions/adding-a-tc-fee-to-a-deal.mdx) — fix past or closed files that came in without a fee, so your reports are accurate.
 - [Default Fees](../settings/transaction-configuration.md#default-fees-your-default-tc-fee) — the fee DocJacket adds automatically to new deals.
 - [Importing Deals from SkySlope](./importing-deals-from-skyslope.mdx) — rebuilding active deals from their documents.
+
+---
+
+# Switching to DocJacket from dotloop, SkySlope or another system
+
+You don't have to rebuild your business by hand. Most coordinators move over in this order: bring the way you work (checklist, emails, summary sheet), move the deals that are live today, then bring past deals only if you want them in your reports.
+
+There's no live sync with dotloop, SkySlope or other systems. Everything below works from what you already have: your checklist, your email wording and each deal's documents.
+
+## 1. Bring your checklist, emails and summary sheet
+
+Sofia, your AI assistant, can carry your old setup over one piece at a time. Nothing changes until you approve it.
+
+1. Go to **Settings › Organization** and click **Set up with Sofia**.
+2. Tell her you're coming from another system. She asks what to bring first. Most coordinators start with the checklist, because the emails hang off its tasks.
+3. For the checklist, Sofia opens the Playbook builder and points to **Start from my checklist and emails**. Paste your checklist one task per line (or upload a PDF, .txt or .csv), add your emails, pick the state and side, and click **Prepare my draft**. The draft keeps your own task names. Nothing is created until you click **Create Playbook**.
+4. Back in Sofia's chat, paste your old emails and the column names from your summary sheet. She puts your email templates and your summary on one card. Read each line, then click **Approve all**. You can undo it for seven days.
+
+Each new email waits in your **Review queue** the first time it sends, so you can check it before it reaches a client.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzc4xq0798q70jegexfp0d?embed_v=2"
+    title="Coming from another system - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+More detail: [Coming from another system](../ai-features/ask-ai-assistant.mdx#coming-from-another-system) and [Build a Playbook with AI](../templates/build-a-playbook-with-ai.md).
+
+## 2. Move your active deals
+
+Start with the deals that are live today, so nothing in flight slips.
+
+1. In your old system, download the deal's documents as PDFs: the purchase contract at minimum, plus addenda and disclosures. One combined PDF is fine.
+2. In DocJacket, go to **Transactions**, click **New Transaction**, choose **Create New Transaction** and drop the PDFs in.
+3. DocJacket reads the contract and fills in the property, the people, the key dates and the price. Check the fields, then create the deal. Its Playbook, key dates and documents are ready, the same as any new deal.
+
+Notes, task history and comments that live only in your old system don't come over. Add anything you still need as a note or task on the deal.
+
+Step by step, with screenshots: [Your First Transaction](./your-first-transaction.mdx). The same steps for a SkySlope or dotloop export: [Importing Deals from SkySlope](./importing-deals-from-skyslope.mdx).
+
+## 3. Import past deals if you want them in your reports
+
+You don't need closed history to start working. If you want past deals, and the TC fee you were paid for each, in your reports, an Owner or Admin can import closed and cancelled deals from a CSV file in **Settings**. Re-uploading the same file doesn't create duplicates. See [Import past deals](./importing-past-deals.mdx).
+
+## If your broker still needs dotloop, SkySlope or KW Command
+
+You can keep using both. The **Send to compliance** button on a deal's **Documents** tab can give you a bundle of the deal's documents, relabeled to match your compliance system's checklist, to download or email. Some organizations can also have Sofia file the deal in the compliance system while they watch, or bring a dotloop loop's documents into the deal. See [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx).
+
+## Other ways to bring data in
+
+- **Follow Up Boss:** sync contacts and deals. See [Follow Up Boss](../integrations/follow-up-boss.md).
+- **Your email:** connect Gmail or Outlook so deal emails come in and go out from your own address. See [Google Workspace](../integrations/google-workspace.mdx) and [Microsoft Outlook](../integrations/microsoft-outlook.mdx).
+- **A large batch:** if you have many deals to move, [contact support](./contacting-support.md) and we'll help you plan it.
 
 ---
 
@@ -1851,6 +1915,19 @@ There are two main ways to create a transaction in DocJacket: upload documents a
 You can also forward a signed contract to your organization's new-deal address and DocJacket creates the deal for you. See [Start a Deal by Email](./start-a-deal-by-email.mdx).
 :::
 
+This walkthrough shows all three ways a new deal comes in (uploading the contract, emailing it to your new-deal address, and an online form) and what runs once a Playbook is on.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx4yhrj700bpo621oj8xnxz7?embed_v=2"
+    title="How a new deal comes in - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Upload Documents (recommended)
 
 The fastest way to get a deal set up is the **Upload Documents** flow.
@@ -1873,7 +1950,41 @@ DocJacket can extract:
    - Contract date, closing date, and key deadlines
    - Contingency periods
 
-Always review the extracted data before saving. Nothing is final until you click **Create Transaction**, **Create Listing**, or **Update Transaction** on the review screen.
+Always review the extracted data before saving. Nothing is final until you click **Create deal**, **Create Listing**, or **Update Transaction** on the review screen.
+
+## Check before you save
+
+The review screen puts what DocJacket read on the left and the contract on the right. A field with a page tag, such as **p.1**, shows the page it came from, so you can check it against the contract without scrolling.
+
+![The review screen: seller names, email and phone read from the contract, each with a p.1 page tag, and the source contract open beside them](/img/transactions/review-fields-with-source.jpg)
+
+A two-minute check here saves fixing emails and dates later. Look at these first:
+
+- **Property address.** Every email, the portal and your reports use it. Check the street number and the city.
+- **Your side.** It picks the Playbook, the key dates and the tasks. If DocJacket asked who you represent, make sure the answer was right.
+- **Names and emails of the parties.** Emails go to these addresses. A misread letter sends mail to the wrong person.
+- **Price, earnest money and loan amount.** After a counter-offer, the loan amount can still use the old price. Work it out from the final price.
+- **Contract date, effective date and closing date.** Most deadlines count from these, so one wrong date moves every task after it.
+- **Blank dates.** Only dates found on the contract are filled in. A blank date is normal when the contract doesn't have it; add the ones you know.
+
+When it looks right, click **Create deal**. DocJacket then suggests the Playbook for your state and side. Click **Apply this checklist**, or choose another. You can change anything on the deal later.
+
+## Fix a field after the deal is created
+
+If you spot a wrong field after you save, open the deal, click **Edit**, change the field, and click **Save Changes**. Anything built from that field, like the **Financial Summary**, uses the new value.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx6p53jd001qn621ob6izuca?embed_v=2"
+    title="Fix a field the contract got wrong - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+If you change a date that other deadlines count from, see [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
 :::tip
 Got a contract with multiple documents bundled into one PDF? DocJacket's AI can detect and split them automatically. See [Smart Document Splitting](/docs/ai-features/smart-document-splitting) for details.
@@ -3057,6 +3168,29 @@ DocJacket assigns each selected deal to that person and confirms with a message 
 
 This page follows one purchase deal from a signed contract to closing, the way a transaction coordinator works it. Each step names the screen and the control, and links to the page that explains it in full.
 
+## Each morning: start on the Tasks page
+
+Before you open any one deal, open **Tasks** in the left sidebar. It lists every task across your deals. The cards at the top count what is **Overdue**, **Due Today** and due **This Week**, and overdue rows sit at the top of the list with a red edge and how many days late they are.
+
+![The Tasks page with Overdue, Due Today, This Week and Completed counts at the top and two overdue tasks first in the list](/img/transactions/tasks-across-deals.jpg)
+
+Work down the list. When a task is done, tick the circle at the start of its row: it leaves your list and the deal moves forward. Type an address in the search box to see one deal's tasks. See [Tasks](../tasks/index.mdx).
+
+Then check the **Review queue** icon in the top bar. A number on it means emails or other actions are waiting for your OK. See [Review Queue](../operations/pending-review.md).
+
+This walkthrough runs the morning on a demo deal: the Tasks page, an overdue task checked off, then the deal's key dates.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2j6b9004bjry22zcu1a57x?embed_v=2"
+    title="Run your day: check off key dates and tasks - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## 1. Start the deal
 
 Start from the signed contract if you have it. Click **New Transaction** on the **Transactions** page, choose **Create New Transaction**, pick the side, and drop in the contract. Or forward it to your new-deal address. See [Creating a Transaction](./creating-a-transaction.mdx) and [Start a Deal by Email](./start-a-deal-by-email.mdx).
@@ -3066,6 +3200,8 @@ With no contract yet, click **Create Transaction** in the dashboard's quick acti
 ## 2. See what needs attention on the Overview
 
 Open the deal. The **Overview** tab holds the key dates timeline, **Waiting On**, **Tasks** and **Documents**. The **What needs attention** panel at the top counts the required documents received (for example "0 of 9 documents received"); the checklist itself is on the **Documents** tab. Check the dates first, then set **Waiting On** to what the deal is stuck on. See [Transaction Overview](./transaction-overview.mdx).
+
+![A demo deal's Overview tab: What needs attention at the top and the key dates timeline below it](/img/transactions/deal-overview-key-dates.jpg)
 
 ## 3. Work the Documents tab
 
@@ -3078,15 +3214,32 @@ Open the **Documents** tab. **Documents Needed** is the checklist above the docu
 
 Every control on the row is explained in [What each control on a row does](../documents/audit-mode.mdx#row-controls).
 
-## 4. Know what the agent sees
+## 4. Send the deal's emails
+
+Tasks that send an email carry a **Review & send** button. The email is already written from your template and addressed from the deal's contacts. Check who it goes to and that the wording is right. Leave **Complete task after sending** ticked and click **Send & complete task**: the email goes and the task closes. See [Review before sending](../tasks/email-automation.mdx#review-before-sending).
+
+Emails that go out on their own, such as the ones completing a task starts, can wait for your OK first, depending on how your workspace is set up. They collect in the **Review queue** under **Ready for Review**. Each one shows the deal, who it is going to and the draft. Change anything you need, then approve it. Nothing leaves until you do. See [Ready for Review](../operations/pending-review.md#ready-for-review).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2j6che04c9ry223ot24u1w?embed_v=2"
+    title="Send the deal's emails - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## 5. Know what the agent sees
 
 An agent with their own portal link sees a **Documents needed from you** card for any row you set **Needed from** to them: the document's name and due date, and the deal's email address to send files to. The card does not show your internal note or the date you asked. To see it, open the agent's contact page, go to the **Agent Portal** tab and click **Open Portal**. See [Agent portal](../client-portal/portal-for-agents.mdx#documents-needed-from-you).
 
-## 5. Watch the key dates
+## 6. Watch the key dates
 
-As dates move, the key dates timeline on the Overview shows what is coming up and what is overdue. See [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
+As dates move, the key dates timeline on the Overview shows what is coming up and what is overdue. Each key date shows how many of its tasks are done. When a deadline is met, open the key date and mark it **Completed**, so nobody chases it again and its reminders stop. See [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
-## 6. At closing, make the commission statement
+## 7. At closing, make the commission statement
 
 On the deal's **Reports** tab (under **More** in the row of tabs if you don't see it), click **More**, then **Commission Statement**. Under **Fees and referrals**, add each line that comes out of a brokerage's commission. A warranty, a survey or another invoice paid at closing is a Fee line with the vendor as **Payee** and **Paid at closing** ticked. The dialog also suggests the deal's own fees under **Suggested from this deal**. Click **Generate PDF** to download the statement. See [Commission statement](../reports/transaction-reports.mdx#commission-statement).
 
@@ -5457,22 +5610,22 @@ For the **Send invite** button to work, all of these need to be true:
 1. **The organization setting is on.** **Settings → Organization → Send calendar invites for key dates** (on by default). When it's off, the Calendar invite section still appears but says *"Calendar invites are turned off for this organization in Settings → Organization."*
 2. **The key date has a date.** Otherwise the section says *"Set a due date to send a calendar invite."*
 3. **At least one person is ticked.** Your deal contacts with an email address are listed, plus **Also add me**.
-4. **A Google Calendar is connected for the deal's organizer.** Each deal sends its invites from one Google Calendar: normally the calendar of the team member assigned to the deal, or the account owner's if no one is assigned. It has to be the same Google account the deal's email sends from. If that calendar isn't connected, the section shows *"Invites send from a connected Google Calendar"* with a link to **Settings → Integrations**.
+4. **A Google or Outlook calendar is connected for the deal's organizer.** Each deal sends its invites from one calendar: normally that of the team member assigned to the deal, or the account owner's if no one is assigned. DocJacket uses the calendar that matches the address the deal's email sends from. If that address has no connected calendar, it uses the organizer's main calendar instead, and the invite section names the address the invite comes from. If the organizer has no calendar connected at all, the section shows *"Invites send from a connected Google or Outlook calendar"* with a link to **Settings → Integrations**.
 
 ## Do the people you invite need a Google account?
 
-Only the **organizer** needs Google Calendar connected — the people you invite do not.
+No. Only the **organizer** needs a calendar connected — the people you invite do not.
 
-- **The organizer:** the invite is created on the organizer's connected Google Calendar and sent from there, so that person needs **Google Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) for how to connect.
+- **The organizer:** the invite is created on the organizer's connected calendar and sent from there, so that person needs **Google Calendar** or **Outlook Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) or [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 - **The people you invite:** nothing to connect, and they don't need a Google account. They receive a normal calendar-invitation email with Accept and Decline, and it works with whatever calendar they use — Google, Outlook, or Apple.
 
 If you're asked to connect Google Calendar even though you already have, disconnect it under **Settings → Integrations** and connect it again. That refreshes the connection and clears the prompt.
 
-## If you use Outlook: adding the closing date to your Outlook calendar
+## If you use Outlook
 
-Calendar Invites organizes from a connected **Google Calendar** only — there's no Outlook equivalent. Connecting Outlook Calendar under **Settings → Integrations** does not enable this feature, and it does **not** sync your closing dates or key dates into Outlook either.
+**Invites:** connect **Outlook Calendar** under **Settings → Integrations** (on a work account, your IT admin may need to approve DocJacket first). Once it says **Connected**, key-date invites on deals that send from your Outlook address come from your Outlook calendar. Check the line in the invite section that shows where the invite comes from before you click **Send invite**. See [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 
-To get your closing dates and other deadlines onto your Outlook calendar, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
+**Your own deadlines:** connecting Outlook Calendar does **not** put your closing dates or key dates on your Outlook calendar. For that, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
 
 ## See who accepted
 
@@ -18237,11 +18390,27 @@ flowchart LR
 
 # Client Portal
 
-See what your clients experience when they open their portal link
+This walkthrough opens a demo deal's client portal, then the agent portal, so you can see what each person gets.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxgni6dm00iepz22sptqdvsk?embed_v=2"
+    title="Client portal vs. agent portal - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 The Client Portal gives your buyers, sellers, and agents a branded transaction overview — without requiring a DocJacket account. They can see key dates, shared documents, portal-visible tasks, transaction details, service providers, and status updates through a secure link you send them.
 
-Portal links are recipient-specific. A transaction can have separate buyer/seller, agent, and vendor links, and agents can also receive an agent hub link that shows all of their active transactions in one place.
+Portal links are recipient-specific. A transaction can have separate buyer/seller, agent, and vendor links.
+
+- **Client portal:** your buyer or seller sees one deal: its key dates, a short summary and the people on it.
+- **Agent portal:** each of your own agents gets one link that covers all of their deals with you, with **Active** and **All Deals** views and **My Tasks** across every deal. The other side's agent gets this deal's link instead.
+
+See [Agent portal](./portal-for-agents.mdx).
 
 It's a professional touch that keeps everyone informed and cuts down on "where are we?" calls and emails.
 
@@ -18649,6 +18818,28 @@ There are two transaction-level places to work with portal links:
 - **Portal tab** — Send portal links, preview the portal, manage branding, review analytics, and manage link details.
 - **Contacts tab** — Manage each transaction contact's link from their contact card, including create, copy, regenerate, revoke, and send portal-link delivery options.
 
+## Send it on day one
+
+The best time to send the portal is the day the deal starts, while your client is most eager for news. From then on they can check dates, people and progress without emailing you for an update.
+
+1. Open the deal and go to the **Portal** tab. The **Preview** on the right shows exactly what your client sees; switch between **Mobile** and **Desktop** at the top.
+2. Click **Send portal links**. Each person gets their own link, by email, text or both.
+3. To include someone who isn't on the deal yet, like a lender, type their email address.
+4. Send. Visits and downloads then show in the counts at the top of the **Portal** tab, so you know they're looking.
+
+![A demo deal's Portal tab: link and visit counts at the top, This deal's portal links with the Send portal links button, the Agent portal list, and a mobile preview of the client portal](/img/client-portal/portal-tab-preview.jpg)
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2j6a6c04awry229fb0d2xa?embed_v=2"
+    title="Share the client portal on day one - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Creating a portal link
 
 Most of the time you don't need to create a link. **Send portal links** gives each person their own link and sends it. Create one yourself only when you want a link without sending it, an agent or vendor view, or a link that expires.
@@ -18955,12 +19146,34 @@ DocJacket does not connect to Google Contacts. To bring your Google contacts in,
 ## Connecting
 
 1. Go to **Settings > Integrations**
-2. Find the Google service you want to connect
-3. Click **Connect**
-4. Sign in with your Google account
-5. Grant the requested permissions
+2. Find the Google service you want to connect. For Gmail, click **Connect** on the Gmail card (if Gmail is already connected, click **Manage accounts**)
+3. Google asks which account to use. Pick the one you send deal email from
+4. Google shows what DocJacket asks for. For Gmail, that is permission to send email for you. Click **Continue**
+5. You land back on **Integrations** with the address listed
 
-If the card shows **Expired**, click **Reconnect** so DocJacket can refresh the permission.
+![The Google Workspace cards on Settings > Integrations: Gmail, Google Calendar and Google Drive, each marked Connected](/img/integrations/google-workspace-cards.jpg)
+
+Then check it on a deal: open the deal's **Email** tab, click **Compose**, and look at **From**. Click it to pick another mailbox, and tick **Use this mailbox for all email on this file** to keep that address for the whole deal.
+
+This walkthrough connects Gmail and then sends from it on a deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxrt56ux000dmn1p9q1gvb4p?embed_v=2"
+    title="Connect your Gmail - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## If Gmail won't connect
+
+- **The card shows Expired, or a mailbox shows Reconnect needed.** Click **Reconnect** (on the card, or on the mailbox's row under **Manage accounts**) and sign in again. Reconnect before you rely on scheduled sends from that mailbox.
+- **The wrong Google account got connected.** Open **Manage accounts**, click **+ Add another Gmail account** and pick the right one, then select it as **Default for sending**. Remove the wrong one if you don't need it.
+- **Google says your organization doesn't allow the app.** On a work Google account, your Google Workspace admin decides which apps can connect. Ask them to allow DocJacket, then click **Connect** again.
+- **Emails still go out from the wrong address.** The deal may have its own mailbox set. Open **Compose** on the deal's **Email** tab and check **From**. See [Which mailbox an email sends from](../messages/how-email-sending-works.mdx#which-mailbox-an-email-sends-from).
 
 ## Tips
 
@@ -18990,9 +19203,20 @@ Sofia reads a connected Outlook inbox by default once you approve Microsoft's pe
 
 ### Outlook Calendar
 
-The Outlook Calendar card connects Microsoft calendar access from the integrations page.
+Connect **Outlook Calendar** to send [calendar invites](../calendar/calendar-invites.md) for key dates from your Outlook calendar. On a work account, your IT admin may need to approve DocJacket first. Once the card says **Connected**, open a deal, click a key date, open **Calendar invite**, check the address the invite comes from, tick who should get it and click **Send invite**. Each person gets an invitation they can accept or decline, and their answers show on the key date.
 
-Connecting Outlook Calendar does **not** put your closing dates, key dates, or tasks on your Outlook calendar, and it can't send [calendar invites](../calendar/calendar-invites.md) (those are organized from Google Calendar). To get your deadlines into Outlook, use the subscription link at **Settings > Calendar > Subscribe from any calendar** and add it to Outlook as a subscribed calendar. See [Calendar and Holidays](../settings/calendar-and-holidays.md#outlook-apple-calendar-or-any-other-calendar-subscribe).
+Connecting Outlook Calendar does **not** put your closing dates, key dates, or tasks on your own Outlook calendar. To get your deadlines into Outlook, use the subscription link at **Settings > Calendar > Subscribe from any calendar** and add it to Outlook as a subscribed calendar. See [Calendar and Holidays](../settings/calendar-and-holidays.md#outlook-apple-calendar-or-any-other-calendar-subscribe).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxrnpre80912nq1jnp7t2ow9?embed_v=2"
+    title="Send calendar invites from Outlook - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### OneDrive
 
@@ -19000,15 +19224,34 @@ The OneDrive card connects Microsoft file access from the integrations page. The
 
 ## Connecting
 
-1. Go to **Settings > Integrations**
-2. Find the Microsoft service you want to connect
-3. Click **Connect**
-4. Sign in with your Microsoft account
-5. Grant the requested permissions
+1. Go to **Settings > Integrations** and find **Outlook Mail** under **Microsoft 365**
+2. Click **Connect**
+3. Sign in with your Microsoft account and approve Microsoft's permission screen
+4. Your address appears under **Connected Outlook accounts**. Select the circle next to it to make it your default mailbox for sending
 
-If Microsoft says you need admin approval, send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx).
+![The Outlook Mail card on Settings > Integrations, with one connected Outlook account, its default-mailbox circle, and the Turn off link for Sofia reading the inbox](/img/integrations/outlook-mail-card.jpg)
 
-If the card shows **Expired**, click **Reconnect** so DocJacket can refresh the permission.
+Sofia reads a connected Outlook inbox to file mail about your deals. Click **Turn off** on the mailbox's row if you'd rather she didn't. Sending isn't affected.
+
+To send from Outlook on a deal, open the deal's **Email** tab, click **Compose**, click **From** and pick your Outlook mailbox. Tick **Use this mailbox for all email on this file** and the deal always sends from Outlook.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxryrdtt0004qe1jlvm8sinf?embed_v=2"
+    title="Connect your Outlook email - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## If Outlook won't connect
+
+- **Microsoft says you need admin approval, or you see "Need admin consent. Please ask your admin."** Your organization's Microsoft 365 settings ask an administrator to approve apps. Send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx). If only reading needs approval, DocJacket asks Microsoft again for sending alone, so you can still send while reading waits. Personal accounts such as outlook.com have no admin, so this applies to work and school accounts.
+- **The card shows Expired.** Click **Reconnect** so DocJacket can refresh the permission. Reconnect before you rely on scheduled sends.
+- **Emails still go out from the wrong address.** The deal may have its own mailbox set. Open **Compose** on the deal's **Email** tab and check **From**. See [Which mailbox an email sends from](../messages/how-email-sending-works.mdx#which-mailbox-an-email-sends-from).
+- **Sofia isn't reading the inbox.** See [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
 
 ## Tips
 
