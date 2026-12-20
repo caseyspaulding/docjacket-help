@@ -749,10 +749,11 @@ const geminiCli: Flow = {
                   {before}
                   {after !== undefined && (
                     <>
-                      <span className="cw-swap">
-                        <span className={`cw-token cw-fade${on(t < 3900)}${on(t >= 2800, 'is-sel')}`}>YOUR_TOKEN_HERE</span>
-                        <span className={`cw-token cw-fade${on(t >= 3900)}`}>{MASKED}</span>
-                      </span>
+                      {t < 3900 ? (
+                        <span className={`cw-token${on(t >= 2800, 'is-sel')}`}>YOUR_TOKEN_HERE</span>
+                      ) : (
+                        <span className="cw-token">{MASKED}</span>
+                      )}
                       {after}
                     </>
                   )}
