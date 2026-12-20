@@ -57,9 +57,14 @@ export default function ConnectWalkthrough({flow}: Props): React.JSX.Element {
     };
   }, [measure]);
 
+  // Before a step's first cue the pointer stays where the last step left it, so it travels
+  // to each target on screen instead of jumping there.
   const keys = step.cursor ?? [];
-  const current = [...keys].reverse().find((k) => k.at <= activeT) ?? keys[0];
-  const point = current ? targets[current.to] : undefined;
+  const current = [...keys].reverse().find((k) => k.at <= activeT);
+  const lastPoint = useRef<Point | undefined>(undefined);
+  const target = current ? targets[current.to] : undefined;
+  if (target) lastPoint.current = target;
+  const point = target ?? lastPoint.current ?? (keys[0] ? targets[keys[0].to] : undefined);
   const pressing = !!current?.click && activeT - current.at < 260;
   const showCursor = !reducedMotion && keys.length > 0 && !!point;
 
