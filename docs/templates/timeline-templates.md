@@ -263,6 +263,19 @@ back** when you apply the Playbook, so the deal only gets the work that applies.
 deal changes later, DocJacket offers the held-back task back to you
 (see [Held-back tasks and key dates](#held-back-tasks-and-key-dates)).
 
+This 43-second video makes a task conditional on **Cash deal**, so only cash deals get it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F11vkAlfoQI?rel=0"
+    title="Playbooks: add a task only when it applies - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 To make a task conditional, open the task in the Playbook builder and, under
 **Options**, tick **Conditional Task**. You then pick the condition one of two ways:
 

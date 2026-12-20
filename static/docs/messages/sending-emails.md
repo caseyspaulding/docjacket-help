@@ -69,6 +69,19 @@ After adding a recipient, use the chip controls to switch that person between **
 
 If your organization turned on **Always BCC on deal emails** or **BCC the TC assigned to the deal** in **Settings > Organization > Deal emails**, those addresses are already on the **Bcc** line when you start a new message, **Reply**, **Reply all**, or **Forward**. They appear as normal Bcc chips — remove one with its **×** to leave it off this email. See [Deal emails: always BCC](../settings/organization-settings.mdx#deal-emails-always-bcc-an-address-or-the-assigned-tc).
 
+This 63-second video shows every place DocJacket adds Cc and Bcc addresses, on reminders, deal emails and signature requests, and how to change them on one email.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/FWvm-yvEjHA?rel=0"
+    title="Who gets copied on deal emails - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### A contact won't populate in the To field
 
 If someone has a contact record, their email has been added, and they are attached to the transaction, but they still do not appear when you search:

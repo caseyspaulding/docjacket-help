@@ -31,6 +31,19 @@ Only Owners and Admins can permanently delete a deal, and only they can restore 
 
 **By default, every team member sees every deal.** A role decides what a person can change — settings, the team, billing, saved passwords — and Viewer is read-only. To focus on your own work, use the **Mine** view on Transactions or **Assigned to me** on Tasks; these filter your own view and don't hide anything from anyone else. To actually keep a role to its own deals, use the **Deal visibility** setting below.
 
+Not sure whether someone needs a login at all? This 49-second video compares a team login, read-only Viewer access and a plain portal link.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/M1FBUWIFrkw?rel=0"
+    title="Team member, Viewer or portal link: who gets what access - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Limit a role to the deals its members are on
 
 Owners and Admins can limit chosen roles to **own deals only**. Open **Settings > Team Members** and find the **Deal visibility** card. It has one switch each for **Transaction Coordinator**, **Agent**, **Assistant**, **Viewer**, and **Broker**. All of them are off until you turn them on. Turning one on asks you to confirm and tells you how many members hold that role. Owners and Admins can't be limited and always see every deal.
