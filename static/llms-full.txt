@@ -10139,6 +10139,21 @@ If a task has a group of small checks under it, ask for them as subtasks. For ex
 
 After the Playbook is created, the subtasks work like any others. See [Subtasks](../tasks/subtasks.mdx#adding-subtasks-to-a-task-in-a-playbook).
 
+## Tell Sofia how you work {#tell-sofia-how-you-work}
+
+You can also set up Playbooks without opening the builder first. On any deal, open **Ask Sofia** and ask her to set up your Playbooks from how you work. Sofia asks one question at a time: the states you work in, the sides you work (buyer, seller or both), the kinds of deals you handle, and any brokerage that needs its own Playbook. She then shows which of your deals would get a Playbook today, offers DocJacket's starters for each kind of deal with none, and puts one Playbook on each card. Nothing is created until you approve the card.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
+    title="Tell Sofia how you work - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Review and create
 
 The **Review** step lists everything the draft will add. Untick any line you don't want. **Test it** shows the key dates worked out against a sample date so you can check the timing.
@@ -11031,6 +11046,21 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
+
+### Coming from another system {#coming-from-another-system}
+
+If you're moving to DocJacket from another system, tell the setup assistant where you're coming from. It asks one thing at a time. Your old checklist goes to the Playbook builder's **Start from my checklist and emails**, where it becomes a draft that keeps your own task names, and nothing is created until you press **Create Playbook**. Your old emails and summary sheet columns go on one card in the Sofia panel for you to approve.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzc4xq0798q70jegexfp0d?embed_v=2"
+    title="Coming from another system - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### Who can use it
 
