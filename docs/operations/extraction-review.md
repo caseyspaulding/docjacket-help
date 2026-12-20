@@ -125,7 +125,20 @@ Depending on the extraction, merged review can:
 - Show source document chips and citations
 - Let you choose which eligible extracted dates should be added to the transaction timeline
 
-The final button still does the real save: **Create Transaction**, **Create Listing**, or **Update Transaction**.
+The final button still does the real save: **Create deal**, **Create listing**, or **Update Transaction**.
+
+This 73-second video shows a merged review of a contract and its addendum: settle the date they disagree on, then create the deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/mhbe1St58TM?rel=0"
+    title="Review and approve a new deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Is there a flag button on the review screen?
 

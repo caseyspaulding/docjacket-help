@@ -28,6 +28,19 @@ Some dates are governed transaction dates, also called canonical key dates. A go
 
 Custom key dates are one-off dates for a specific deal. They can still appear on the timeline, link to tasks, and use reminders, but they do not replace governed transaction date fields.
 
+This video explains Contract Date and Effective Date, why some dates show red, where each date comes from, and how to clear past dates on a deal that's already under way (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/JE4yKQK6CGE?rel=0"
+    title="How contract dates work: Effective Date and overdue dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Why the timeline isn't in date order — and how to fix it
 
 The closing timeline is in **manual order**, not date order. It keeps whatever order you
