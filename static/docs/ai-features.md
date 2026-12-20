@@ -14,7 +14,7 @@ DocJacket uses in-app AI workflows to handle the tedious parts of transaction co
 
 Here's the important thing: **DocJacket separates AI suggestions from the final action.** Extraction results, review-queue drafts, and automation output are surfaced for review so you can approve, edit, reject, or save the work intentionally.
 
-These are the AI features inside DocJacket. They are separate from **[AI Access](/docs/ai-access)**, which connects external assistants like Claude, ChatGPT, Codex, Cowork, and Gemini to your DocJacket data.
+These are the AI features inside DocJacket. They are separate from **[AI Access](/docs/ai-access)**, which connects external assistants like Claude, ChatGPT, Codex, Cowork, Gemini and Grok to your DocJacket data.
 
 :::tip Start here
 - **Most people start with** [Contract Extraction](./contract-extraction.mdx): upload a signed contract and DocJacket fills in the deal for you to check.

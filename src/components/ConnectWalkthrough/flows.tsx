@@ -788,7 +788,300 @@ const geminiCli: Flow = {
   ],
 };
 
-export const FLOWS = {claude, chatgpt, codex, 'claude-code': claudeCode, 'gemini-cli': geminiCli} satisfies Record<
+// ─── Gemini app (docs/ai-access/gemini.mdx, Quick start (Gemini app)) ──────────────────────
+// Labels from Google's help page "Connect custom apps to Gemini" (support.google.com/gemini/answer/17209137).
+
+const GEMINI_TONE = '#1A73E8';
+
+const GeminiShell = ({settingsOn, children}: {settingsOn: boolean; children: React.ReactNode}) => (
+  <div className="cw-app">
+    <ChatSide items={[{w: 3.5}, {w: 4.5}, {w: 4}, {label: 'Settings', cw: 'settings', on: settingsOn}]} />
+    <div className="cw-main">{children}</div>
+  </div>
+);
+
+const GeminiSettingsMenu = ({t, at}: {t: number; at: number}) => (
+  <div className={`cw-menu cw-menu--side cw-pop${on(t >= at)}`}>
+    <span className="cw-menu__item">
+      <Sk w={4} />
+    </span>
+    <span className={`cw-menu__item${on(t >= at + 900, 'is-hover')}`} data-cw="connected-apps">
+      Connected Apps
+    </span>
+    <span className="cw-menu__item">
+      <Sk w={5} />
+    </span>
+  </div>
+);
+
+const GeminiConnectedApps = ({t, addAt}: {t: number; addAt: number}) => (
+  <div className="cw-page">
+    <div className="cw-page__head">
+      <span className="cw-h">Connected Apps</span>
+    </div>
+    <div className="cw-rows">
+      {[5, 4].map((w, i) => (
+        <div key={i} className="cw-row">
+          <span className="cw-row__icon" />
+          <span className="cw-row__text">
+            <Sk w={w} dark />
+            <Sk w={w + 3} />
+          </span>
+        </div>
+      ))}
+    </div>
+    <div className="cw-page__head cw-page__head--sub">
+      <span className="cw-h">Custom apps</span>
+    </div>
+    <div>
+      <span className={`cw-btn${on(t >= addAt && t < addAt + 350, 'is-pressed')}`} data-cw="add-custom">
+        + Add a custom app
+      </span>
+    </div>
+  </div>
+);
+
+const geminiApp: Flow = {
+  caption:
+    'An animated walkthrough of connecting the Gemini app to DocJacket: on gemini.google.com open Settings, then Connected Apps, add a custom app with the DocJacket address and click Next, sign in to DocJacket and click Allow, then type @, pick DocJacket and ask a question.',
+  note: "A simplified drawing. Gemini's own screens may look a little different; grey bars stand for text we don't spell out. Gemini asks you to confirm before it makes any change.",
+  steps: [
+    {
+      short: 'Open Connected Apps',
+      text: (
+        <>
+          On a computer, go to gemini.google.com. At the bottom, click <b>Settings</b>, then <b>Connected Apps</b>.
+        </>
+      ),
+      url: 'gemini.google.com',
+      duration: 4600,
+      cursor: [...click(400, 'settings'), ...click(2100, 'connected-apps')],
+      render: (t) => (
+        <GeminiShell settingsOn={t >= 1100 && t < 3100}>
+          <div className={`cw-layer cw-fade${on(t < 3100)}`}>
+            <div className="cw-empty">
+              <Sk w={10} dark />
+              <div className="cw-composer cw-composer--idle">
+                <Sk w={8} />
+              </div>
+            </div>
+          </div>
+          <GeminiSettingsMenu t={t < 3100 ? t : -1} at={1150} />
+          <div className={`cw-layer cw-fade${on(t >= 3100)}`}>
+            <GeminiConnectedApps t={t} addAt={-1} />
+          </div>
+        </GeminiShell>
+      ),
+    },
+    {
+      short: 'Add a custom app',
+      text: (
+        <>
+          Under <b>Custom apps</b>, click <b>Add a custom app</b>. Paste {code(MCP_URL)} and click <b>Next</b>.
+        </>
+      ),
+      url: 'gemini.google.com',
+      duration: 5600,
+      cursor: [...click(300, 'add-custom'), ...click(1500, 'f-url'), ...click(4000, 'next')],
+      render: (t) => (
+        <GeminiShell settingsOn={false}>
+          <GeminiConnectedApps t={t} addAt={1000} />
+          <div className={`cw-overlay cw-fade${on(t >= 1100)}`} />
+          <div className={`cw-dialog cw-pop${on(t >= 1100)}`}>
+            <span className="cw-dialog__title">
+              <Sk w={6} dark />
+            </span>
+            <span className="cw-field">
+              <span className="cw-field__label">
+                <Sk w={5} />
+              </span>
+              <span className={`cw-input${on(t >= 2000 && t < 4300, 'is-focus')}`} data-cw="f-url">
+                <Typed text={MCP_URL} t={t} start={2100} ms={35} />
+              </span>
+            </span>
+            <span className="cw-dialog__actions">
+              <span className="cw-btn">
+                <Sk w={2.5} />
+              </span>
+              <span className={`cw-btn cw-btn--dark${on(t >= 4700 && t < 5050, 'is-pressed')}`} data-cw="next">
+                Next
+              </span>
+            </span>
+          </div>
+        </GeminiShell>
+      ),
+    },
+    signInThenConsent(
+      <>
+        Gemini opens DocJacket. Sign in, check the access listed, and click <b>Allow</b>.
+      </>,
+      {name: 'Gemini', initial: 'G', tone: GEMINI_TONE},
+    ),
+    {
+      short: 'Pick DocJacket with @',
+      text: (
+        <>
+          In a new chat, type <b>@</b>, pick <b>DocJacket</b>, and ask your question.
+        </>
+      ),
+      url: 'gemini.google.com',
+      duration: 8400,
+      cursor: [...click(600, 'pick'), ...click(3700, 'send')],
+      render: (t) => (
+        <GeminiShell settingsOn={false}>
+          <ChatAnswer
+            t={t}
+            question="Use DocJacket to summarize what needs my attention today."
+            typeAt={1700}
+            sentAt={4400}
+            answerAt={5500}
+            chip={
+              <span className="cw-swap">
+                <span className={`cw-at cw-fade${on(t >= 300 && t < 1300)}`}>@</span>
+                <span className={`cw-chip cw-pop${on(t >= 1300)}`}>DocJacket</span>
+              </span>
+            }
+            popover={
+              <span className={`cw-popover cw-pop${on(t >= 400 && t < 1350)}`}>
+                <span className={`cw-menu__item${on(t >= 900, 'is-hover')}`} data-cw="pick">
+                  DocJacket
+                </span>
+                <span className="cw-menu__item">
+                  <Sk w={4} />
+                </span>
+                <span className="cw-menu__item">
+                  <Sk w={5} />
+                </span>
+              </span>
+            }
+          />
+        </GeminiShell>
+      ),
+    },
+  ],
+};
+
+// ─── Grok (docs/ai-access/grok.mdx, Quick start (Grok on the web)) ─────────────────────────
+// Labels from xAI's help page "Connectors" (docs.grok.com/grok/connectors).
+
+const GrokShell = ({children}: {children: React.ReactNode}) => (
+  <div className="cw-app">
+    <ChatSide items={[{w: 3.5}, {w: 4.5}, {w: 4}, {w: 3}]} />
+    <div className="cw-main">{children}</div>
+  </div>
+);
+
+const GrokConnectors = ({t, newAt}: {t: number; newAt: number}) => (
+  <div className="cw-page">
+    <div className="cw-page__head">
+      <span className="cw-h">Connectors</span>
+      <span className={`cw-btn cw-btn--dark${on(t >= newAt && t < newAt + 350, 'is-pressed')}`} data-cw="new">
+        + New Connector
+      </span>
+    </div>
+    <div className="cw-cards">
+      {[5, 4, 6, 4.5, 5.5, 3.5].map((w, i) => (
+        <span key={i} className="cw-cardlet">
+          <span className="cw-row__icon" />
+          <Sk w={w} dark />
+          <Sk w={w + 2} />
+        </span>
+      ))}
+    </div>
+  </div>
+);
+
+const grok: Flow = {
+  caption:
+    'An animated walkthrough of connecting Grok on the web to DocJacket: open grok.com/connectors, click New Connector and Custom, enter the DocJacket address, sign in to DocJacket and click Allow, then ask Grok a question that uses DocJacket.',
+  note: "A simplified drawing. Grok's own screens may look a little different; grey bars stand for text we don't spell out.",
+  steps: [
+    {
+      short: 'New Connector, Custom',
+      text: (
+        <>
+          Go to <b>grok.com/connectors</b>. Click <b>New Connector</b>, then <b>Custom</b>.
+        </>
+      ),
+      url: 'grok.com/connectors',
+      duration: 4200,
+      cursor: [...click(400, 'new'), ...click(1800, 'custom')],
+      render: (t) => (
+        <GrokShell>
+          <GrokConnectors t={t} newAt={1100} />
+          <div className={`cw-menu cw-pop${on(t >= 1150)}`}>
+            <span className="cw-menu__item">
+              <Sk w={5} />
+            </span>
+            <span className={`cw-menu__item${on(t >= 2100 && t < 2800, 'is-hover')}`} data-cw="custom">
+              Custom
+            </span>
+          </div>
+        </GrokShell>
+      ),
+    },
+    {
+      short: 'Enter the address',
+      text: <>Enter {code(MCP_URL)} as the MCP server URL and continue.</>,
+      url: 'grok.com/connectors',
+      duration: 5000,
+      cursor: [...click(0, 'f-url'), ...click(3400, 'continue')],
+      render: (t) => (
+        <GrokShell>
+          <GrokConnectors t={t} newAt={-1} />
+          <div className="cw-overlay is-on" />
+          <div className="cw-dialog">
+            <span className="cw-dialog__title">
+              <Sk w={6} dark />
+            </span>
+            <span className="cw-field">
+              <span className="cw-field__label">
+                <Sk w={5} />
+              </span>
+              <span className={`cw-input${on(t >= 600 && t < 3700, 'is-focus')}`} data-cw="f-url">
+                <Typed text={MCP_URL} t={t} start={700} ms={35} />
+              </span>
+            </span>
+            <span className="cw-dialog__actions">
+              <span className="cw-btn">
+                <Sk w={2.5} />
+              </span>
+              <span className={`cw-btn cw-btn--dark${on(t >= 4100 && t < 4450, 'is-pressed')}`} data-cw="continue">
+                <Sk w={3} />
+              </span>
+            </span>
+          </div>
+        </GrokShell>
+      ),
+    },
+    signInThenConsent(
+      <>
+        Grok opens DocJacket to finish the sign-in. Sign in, check the access listed, and click <b>Allow</b>.
+      </>,
+      {name: 'Grok', initial: 'G', tone: '#000000'},
+    ),
+    {
+      short: 'Ask Grok',
+      text: 'Start a new chat and ask about your deals. Grok uses DocJacket when your question is about it.',
+      url: 'grok.com',
+      duration: 7200,
+      cursor: click(1900, 'send'),
+      render: (t) => (
+        <GrokShell>
+          <ChatAnswer
+            t={t}
+            question="Use DocJacket to summarize what needs my attention today."
+            typeAt={300}
+            sentAt={2600}
+            answerAt={3800}
+          />
+        </GrokShell>
+      ),
+    },
+  ],
+};
+
+export const FLOWS = {claude, chatgpt, codex, 'claude-code': claudeCode, 'gemini-cli': geminiCli, gemini: geminiApp, grok} satisfies Record<
   string,
   Flow
 >;
