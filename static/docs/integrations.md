@@ -11,6 +11,12 @@ description: Connect DocJacket with Google Workspace, Microsoft 365, Follow Up B
 
 DocJacket connects with the tools you already use. Set up integrations in **Settings > Integrations**.
 
+:::tip Start here
+- **Connect your email first.** Deal emails then go out from your own address: [Google Workspace (Gmail)](./google-workspace.mdx) or [Microsoft Outlook](./microsoft-outlook.mdx).
+- **Microsoft says you need admin approval?** Send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx).
+- **Using Follow Up Boss?** [Follow Up Boss](./follow-up-boss.md) syncs contacts and deals.
+:::
+
 ## Available integrations
 
 ### Google Workspace
