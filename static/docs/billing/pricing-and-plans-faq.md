@@ -81,11 +81,11 @@ No. You sign up with Google or Microsoft and start on the free plan. Payment det
 
 ## Is there a plan for a brokerage whose agents run their own deals?
 
-Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by team member, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+There is no separate brokerage plan. Brokerages use the Free plan or Pro, like everyone else. Pro includes up to 5 users, and each user after the 5th is the same monthly price as Pro. Agents and clients who only use a portal are free. If you are planning a larger rollout, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
 
 ## Will my price go up?
 
-Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).
+Your rate is held for as long as your subscription stays active.
 
 ## Can I get a refund?
 
