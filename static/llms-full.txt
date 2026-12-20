@@ -57,9 +57,35 @@ This walkthrough covers steps 2 to 5 in about four minutes.
 
 [**Set up your first transaction**](./your-first-transaction.mdx) from the signed contract: apply your Playbook, confirm the key dates, share the client portal and send the intro email.
 
+This narrated video follows one signed contract from upload to an open file with its dates already on the timeline (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Every day after: run your day
 
 Each morning, check what's due across your deals, tick off finished tasks and key dates, and send the emails that are ready. See [A Day with One Deal](/docs/transactions/a-day-with-one-deal).
+
+Here is that daily loop in 42 seconds.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/6Dzx2zobCTU?rel=0"
+    title="Run your day: check off key dates and tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Find your way around
 
@@ -929,6 +955,19 @@ Notes, task history and comments that live only in your old system don't come ov
 
 Step by step, with screenshots: [Your First Transaction](./your-first-transaction.mdx). The same steps for a SkySlope or dotloop export: [Importing Deals from SkySlope](./importing-deals-from-skyslope.mdx).
 
+This narrated video shows one contract going in and the file opening with its parties, price and dates filled in (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## 3. Import past deals if you want them in your reports
 
 You don't need closed history to start working. If you want past deals, and the TC fee you were paid for each, in your reports, an Owner or Admin can import closed and cancelled deals from a CSV file in **Settings**. Re-uploading the same file doesn't create duplicates. See [Import past deals](./importing-past-deals.mdx).
@@ -936,6 +975,19 @@ You don't need closed history to start working. If you want past deals, and the 
 ## If your broker still needs dotloop, SkySlope or KW Command
 
 You can keep using both. The **Send to compliance** button on a deal's **Documents** tab can give you a bundle of the deal's documents, relabeled to match your compliance system's checklist, to download or email. Some organizations can also have Sofia file the deal in the compliance system while they watch, or bring a dotloop loop's documents into the deal. See [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx).
+
+This 36-second video shows the bundle: check each file's label, then download a ZIP or email it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oUNSuaI9qdY?rel=0"
+    title="Compliance: download or email a bundle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Other ways to bring data in
 
@@ -8541,6 +8593,19 @@ A Playbook covers everything a deal of that type needs:
 
 So instead of hand-adding tasks, key dates, and a document list to every new deal, the Playbook stamps all of it on at once.
 
+This 80-second video shows the three parts together, how to copy a Playbook safely, and how to add a key date only when it applies.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Where to find them
 
 Open **Templates** → **Playbooks** — the card at the top of the page. The reusable
@@ -10642,11 +10707,39 @@ This page is the place to start. The other Playbook pages go deeper:
 - [Build a Playbook with AI](./build-a-playbook-with-ai.md) has Sofia draft one from how you work.
 - [Add a Playbook to a deal](../tasks/task-templates.mdx) covers applying one to a deal that's already open.
 
+New to Playbooks? This 80-second video shows how a Playbook's key dates, tasks and documents fit together, before you build one.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Then build your own, step by step:
+
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
     src="https://app.supademo.com/embed/cmx3px6750001p9239d76e5q9?embed_v=2"
     title="Build a deal Playbook - walkthrough"
     allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Rather have Sofia draft them? In this video she asks which states, sides and kinds of deals you handle, then puts one Playbook on each card for you to approve (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oYW2vSznuuM?rel=0"
+    title="Tell Sofia how you work: set up your Playbooks from a short interview - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
     allowFullScreen
     loading="lazy"
     style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
@@ -10890,6 +10983,19 @@ Uploads accept PDFs, JPGs, JPEGs, and PNGs up to 25MB each, with up to 20 files 
 
 The upload wizard is the starting point for contract extraction when you are creating a new transaction or listing from documents. Choose the destination first, then upload the files for AI review.
 
+This narrated video walks through the whole thing on a sample contract: upload, extract, review, create the deal, and what to do if a date was read wrong (7 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Tips for best results
 
 - **Typed contracts work best** — AI handles typed text with high accuracy. Handwritten contracts may need more manual corrections.
@@ -11106,6 +11212,19 @@ Text plain-language questions — no special format. For example:
 
 Ask a follow-up in the same thread and the assistant keeps your last deal in mind (*"what about the inspection?"*).
 
+This 56-second video shows Sofia making a change you approve and undo in the app, and what texting the assistant can and can't do.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/v_aRNy4X6us?rel=0"
+    title="Ask Sofia to change a deal: approve, undo, and what texting can do - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Get a weekly recap
 
 Text **`weekly report`** (or *recap* / *summary*) any time for an instant rundown of your book of business:
@@ -11146,6 +11265,19 @@ Open her with **Ask Sofia** at the bottom of the left sidebar, or from the **Hel
 Sofia is an AI, not a person, and she says so if you ask. She never signs an email or text she drafts with her own name: what she writes goes out under your name, after you approve it.
 
 One rule holds for all of it: **Sofia prepares, you approve.** Nothing is saved until you press the form's own button, approve the change on a card, or, for [Online Forms](#online-forms), say yes to the preview in the chat.
+
+This 4-minute video shows Sofia answering a product question and a question about a deal, then preparing a change on a card that you approve, check with **Show me**, and undo.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/U1QhVaeb16k?rel=0"
+    title="Meet Sofia, the AI assistant inside DocJacket - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## It opens forms already filled in {#forms-filled-in}
 
@@ -12567,7 +12699,18 @@ An Owner or Admin can revoke the token under **Settings**, then **API & AI Acces
 
 # Contract Intake
 
-Drop a contract PDF in chat — extract → review → transaction created in under a minute
+In this 20-second video, a sample contract goes into Claude with *"Create a transaction from this contract"*, and the deal comes back with its contacts and key dates.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oFuT_NcmVi8?rel=0"
+    title="Create a transaction from a contract with AI - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 DocJacket can read a contract PDF, pull out the parties, addresses, key dates, and financials, and create the matching transaction.
 
