@@ -589,13 +589,11 @@ from the contract, are preserved either way.
 :::tip
 Leave **Replace** unticked when you're layering a second workflow onto a deal.
 
-If you're correcting a Playbook you applied by mistake and it's the **only** one
-on the deal, ticking Replace is fine. But if the deal already has **more than one**
-applied checklist and you only want to drop one of them, don't tick Replace — it
-clears every applied checklist's tasks (and every template-generated key date on
-the deal) at once, not just the one you meant to fix. Instead, go to the **Tasks**
-tab, click the trash icon on the specific checklist's header to remove just its
-tasks, then apply the right Playbook — it adds cleanly to what's left.
+If you applied the wrong Playbook, don't apply the right one beside it. Open the deal's **Tasks** tab, click the **...** menu on the wrong Playbook's header, and choose **Change Playbook…**. Pick the Playbook to use instead and click **Continue**. DocJacket lists what it will remove and add, and nothing changes until you click **Change Playbook**. Tasks with finished work stay under **Other tasks**. Key dates stay with their dates.
+
+To take a Playbook off with nothing in its place, choose **Remove Playbook** from the same menu.
+
+Ticking **Replace previously-applied template items** clears every applied checklist's tasks and every template-generated key date on the deal at once. Don't use it to drop one Playbook out of several.
 :::
 
 #### When both Playbooks have the same key date

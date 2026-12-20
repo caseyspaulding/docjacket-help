@@ -48,11 +48,13 @@ Skip this step if the deal came from a Playbook; no closing checklist was added.
 
 1. Open the deal's **Tasks** tab.
 2. Make sure the list is set to **Group by Playbook** (not **Group by stage**). Each checklist shows as a group with its name and a count such as `3 / 24`.
-3. On the closing checklist's group header, click the trash-can icon (hover text: *Remove this Playbook from the transaction*).
-4. A confirmation titled **Remove "[checklist name]"?** appears. It reads: *"This deletes its N tasks from this transaction. Key dates stay — clear those from the Overview tab if you need to. You can re-apply the Playbook afterwards. If any of those tasks had an email draft parked for review, it stays in your Review queue until you act on it or it expires."*
+3. On the closing checklist's group header, click the **...** menu and choose **Remove Playbook**.
+4. A confirmation titled **Remove "[checklist name]"?** appears. It starts: *"This removes its N tasks from this transaction, except tasks with finished work (completed, or with comments, attachments or a sent email): those stay on the deal under Other tasks."* It also says that key dates stay with their dates, and that email drafts waiting in your Review queue for the removed tasks are removed.
 5. Click **Remove Playbook**.
 
-Before you click, write down any work you want to keep. **Remove Playbook** deletes every task in that checklist, including tasks you already completed. You can re-apply the checklist afterwards, but the deleted tasks and their completion history don't come back. Tasks in the **Other tasks** group (ones you added yourself) have no remove button and are not affected.
+Tasks with finished work stay under **Other tasks**. Every other task in that checklist is deleted, and you can re-apply the checklist afterwards. Tasks you added yourself under **Other tasks** are not affected. That group has no **Remove Playbook**.
+
+To swap the closing checklist for a different Playbook instead, choose **Change Playbook…** from the same menu.
 
 ## Step 4: Delete the key dates the closing checklist added
 
