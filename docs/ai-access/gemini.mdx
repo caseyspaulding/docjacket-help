@@ -1,7 +1,7 @@
 ---
 sidebar_label: Connect Gemini
 sidebar_position: 6
-description: Where Gemini stands with DocJacket. The Gemini app steps are being verified; developers can connect the Gemini CLI with a personal token today.
+description: Connect the Gemini app to DocJacket as a custom app, step by step. Also covers Gemini in Google Workspace, Gemini Enterprise and the Gemini CLI for developers.
 ---
 
 import ConnectWalkthrough from '@site/src/components/ConnectWalkthrough';
@@ -17,7 +17,7 @@ import ConnectWalkthrough from '@site/src/components/ConnectWalkthrough';
       "name": "Can I connect DocJacket to Google Gemini?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We are verifying the Gemini app now and will add steps soon. The Gemini app for personal Google accounts accepts custom connectors since mid-2026. Gemini inside Google Workspace does not let you add your own connector yet; it only offers Google's partner list. Gemini Enterprise admins can add custom MCP servers. Developers can connect the Gemini CLI today with a personal DocJacket token."
+        "text": "Yes. In the Gemini web app at gemini.google.com, open Settings, then Connected Apps. Under Custom apps, click Add a custom app, paste https://mcp.docjacket.com/mcp and click Next. Sign in to DocJacket and click Allow. Then type @ in a chat and pick DocJacket. Google offers custom apps to people 18 or over in the US who use a personal Google account with History on. Gemini inside Google Workspace does not let you add your own connector yet. Gemini Enterprise admins can add custom MCP servers. Developers can connect the Gemini CLI with a personal DocJacket token."
       }
     },
     {
@@ -43,23 +43,66 @@ import ConnectWalkthrough from '@site/src/components/ConnectWalkthrough';
 
 # Connect Gemini
 
-:::caution Being verified: steps coming soon
-We are testing the DocJacket connection in the Gemini app now. We'll add step-by-step instructions here once it is confirmed to work.
-:::
+Connect the Gemini app to DocJacket as a **custom app**. Then Gemini can look up your deals, deadlines and documents, and make changes you confirm.
 
-Where Gemini stands today depends on which Gemini you use:
+## Before you start
 
-- **The Gemini app (personal Google accounts).** Since mid-2026, the Gemini app accepts custom connectors. Steps for DocJacket are being verified.
-- **Gemini inside Google Workspace** (a work or school Google account). You can't add your own connector here yet. Gemini only offers connectors from Google's partner list.
-- **Gemini Enterprise.** Admins can add custom MCP servers for their organization. Ask your Gemini admin.
+Google offers custom apps in the Gemini app when you:
 
-If you try the Gemini app before the steps are ready, use the DocJacket address:
+- Are 18 or over and in the US.
+- Use a **personal** Google account. Work and school Google accounts can't add custom apps yet (see [Gemini in Google Workspace](#workspace) below).
+- Have Gemini's **History** setting on. Custom apps don't work while it is off.
+- Use Gemini in English.
+
+You add the app in the Gemini web app at **gemini.google.com**. Once it is connected, it also works in the Gemini mobile app.
+
+You need the DocJacket address:
 
 ```
 https://mcp.docjacket.com/mcp
 ```
 
-Want something that works today? [Claude, ChatGPT and Codex](/docs/ai-access/use-from-your-assistant#which-ai-should-i-use) connect now.
+## Quick start (Gemini app)
+
+<ConnectWalkthrough flow="gemini" />
+
+1. On a computer, go to **gemini.google.com**. At the bottom, click **Settings**, then **Connected Apps**. If you don't see **Connected Apps**, click **Personal Intelligence** first, then **Connected Apps**.
+2. Under **Custom apps**, click **Add a custom app**. (If this is your first custom app, use the **Add a custom app** link to get started.)
+3. Paste the DocJacket address and click **Next**.
+4. Gemini opens DocJacket. Sign in to DocJacket if asked.
+5. On the DocJacket screen, check the access listed and click **Allow**. See [The consent screen](/docs/ai-access/use-from-your-assistant#the-consent-screen).
+6. Start a new chat, type **@**, pick **DocJacket**, and ask:
+
+   > "Use DocJacket to summarize what needs my attention today."
+
+You don't need to fill in anything under **Advanced features**. DocJacket registers Gemini for you when you click **Next**.
+
+## Making changes
+
+Gemini asks you to confirm each change before it makes it, such as moving a task or adding a key date. Emails also follow DocJacket's own rule: [your AI shows you every email first](/docs/ai-access/use-from-your-assistant#emails-are-always-shown-to-you-first).
+
+On DocJacket's Free plan, your organization gets 50 AI tool calls a month, and Gemini's calls count. Paid plans have no monthly limit. Details: [Free plan limit](/docs/ai-access/use-from-your-assistant#free-plan-limit).
+
+## Turn off or remove DocJacket in Gemini
+
+In Gemini, open **Settings**, then **Connected Apps**. Under **Custom apps**:
+
+- **Turn off** the DocJacket switch to pause it.
+- Click **More details**, then **Disconnect** to sign out. DocJacket stays in your list.
+- Click **More details**, then **Remove app** to take it away completely.
+
+To cut access from the DocJacket side too, see [See or remove a connection](/docs/ai-access/use-from-your-assistant#see-or-remove-a-connection).
+
+## Troubleshooting
+
+**I don't see Connected Apps or Custom apps.** Check that you're signed in with a personal Google account, in the US, with **History** on, and using gemini.google.com in English.
+
+**Gemini didn't use DocJacket.** Type **@** and pick **DocJacket** at the start of your question.
+
+## Gemini in Google Workspace and Gemini Enterprise {#workspace}
+
+- **Gemini inside Google Workspace** (a work or school Google account). You can't add your own connector here yet. Gemini only offers connectors from Google's partner list.
+- **Gemini Enterprise.** Admins can add custom MCP servers for their organization. Ask your Gemini admin to add the DocJacket address.
 
 ## For developers: Gemini CLI
 

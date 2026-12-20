@@ -176,6 +176,10 @@
   box-shadow: 0 0.6em 1.6em -0.4em rgba(20, 26, 33, 0.25);
   transform-origin: top right;
 }
+/* A menu that opens from the sidebar's bottom item (Gemini's Settings). */
+.cw-side:has([data-cw='settings']) .cw-side__list { flex: 1; }
+.cw-side__item[data-cw='settings'] { margin-top: auto; }
+.cw-menu--side { top: auto; right: auto; bottom: 1em; left: 0.6em; transform-origin: bottom left; }
 .cw-menu__item { display: flex; align-items: center; min-height: 1.7em; padding: 0 0.7em; border-radius: 0.4em; font-size: 0.62em; transition: background-color 150ms; }
 .cw-menu__item .cw-sk { font-size: 1.45em; }
 .cw-menu__item.is-hover { background: #eef1f4; }
