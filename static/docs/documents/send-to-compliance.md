@@ -78,6 +78,19 @@ This was the **Export bundle** button. It now lives under **Send to compliance**
 3. Review the list. Each file has a label for that system's checklist. Fix any that say **needs a label**, and untick files you don't want to send.
 4. Click **Download ZIP**. For systems that take documents by email, click **Open email…** instead. **Download ZIP** is still there as a backup.
 
+This 36-second video builds a bundle for SkySlope, checks each file's label, and downloads or emails it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oUNSuaI9qdY?rel=0"
+    title="Compliance: download or email a bundle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Other toolbar actions {#toolbar}
 
 The **⋯** menu (**More document actions**) next to **Send to compliance** holds **Batch Rename** and **Refresh**. See [Renaming all documents at once](./uploading-documents.mdx#renaming-all-documents-at-once-batch-rename).

@@ -57,9 +57,35 @@ This walkthrough covers steps 2 to 5 in about four minutes.
 
 [**Set up your first transaction**](./your-first-transaction.mdx) from the signed contract: apply your Playbook, confirm the key dates, share the client portal and send the intro email.
 
+This narrated video follows one signed contract from upload to an open file with its dates already on the timeline (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Every day after: run your day
 
 Each morning, check what's due across your deals, tick off finished tasks and key dates, and send the emails that are ready. See [A Day with One Deal](/docs/transactions/a-day-with-one-deal).
+
+Here is that daily loop in 42 seconds.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/6Dzx2zobCTU?rel=0"
+    title="Run your day: check off key dates and tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Find your way around
 

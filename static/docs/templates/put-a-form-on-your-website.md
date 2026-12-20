@@ -17,6 +17,19 @@ This page covers copying a snippet, pasting it into your site builder, sending p
 A form that starts a new deal (purpose **Create Transaction**) has a standalone public link, so it can be embedded. **Update Transaction** and **Additive** forms are sent from a specific deal instead and have no website snippet. See [Online Forms](./online-forms.md#sharing-forms).
 :::
 
+This 69-second video shows the share and embed options, and where a submission lands.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/1ExabORCOR8?rel=0"
+    title="Online forms, part 2: share, embed and where answers land - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Step 1: Copy a snippet
 
 1. Open the form and go to the builder's **Share** step.

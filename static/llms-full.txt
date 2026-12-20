@@ -57,9 +57,35 @@ This walkthrough covers steps 2 to 5 in about four minutes.
 
 [**Set up your first transaction**](./your-first-transaction.mdx) from the signed contract: apply your Playbook, confirm the key dates, share the client portal and send the intro email.
 
+This narrated video follows one signed contract from upload to an open file with its dates already on the timeline (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Every day after: run your day
 
 Each morning, check what's due across your deals, tick off finished tasks and key dates, and send the emails that are ready. See [A Day with One Deal](/docs/transactions/a-day-with-one-deal).
+
+Here is that daily loop in 42 seconds.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/6Dzx2zobCTU?rel=0"
+    title="Run your day: check off key dates and tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Find your way around
 
@@ -809,6 +835,19 @@ Use **Import past deals** to bring in deals that closed before you started with 
 
 Only an **Owner or Admin** can import past deals. Go to **Settings**, open the **Transactions** group, and click **Import past deals**.
 
+This 60-second video shows collected and expected TC income in **Reports**, then imports past deals so your year-to-date numbers are complete.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/O2FKybtB4yk?rel=0"
+    title="See your TC income and import past deals - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Before you start
 
 - Only **Closed** and **Cancelled** deals can be imported. An active deal is refused with a note to create it the normal way so its checklist applies. A closed deal's closing date can't be in the future.
@@ -942,6 +981,19 @@ Notes, task history and comments that live only in your old system don't come ov
 
 Step by step, with screenshots: [Your First Transaction](./your-first-transaction.mdx). The same steps for a SkySlope or dotloop export: [Importing Deals from SkySlope](./importing-deals-from-skyslope.mdx).
 
+This narrated video shows one contract going in and the file opening with its parties, price and dates filled in (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## 3. Import past deals if you want them in your reports
 
 You don't need closed history to start working. If you want past deals, and the TC fee you were paid for each, in your reports, an Owner or Admin can import closed and cancelled deals from a CSV file in **Settings**. Re-uploading the same file doesn't create duplicates. See [Import past deals](./importing-past-deals.mdx).
@@ -949,6 +1001,19 @@ You don't need closed history to start working. If you want past deals, and the 
 ## If your broker still needs dotloop, SkySlope or KW Command
 
 You can keep using both. The **Send to compliance** button on a deal's **Documents** tab can give you a bundle of the deal's documents, relabeled to match your compliance system's checklist, to download or email. Some organizations can also have Sofia file the deal in the compliance system while they watch, or bring a dotloop loop's documents into the deal. See [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx).
+
+This 36-second video shows the bundle: check each file's label, then download a ZIP or email it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oUNSuaI9qdY?rel=0"
+    title="Compliance: download or email a bundle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Other ways to bring data in
 
@@ -1413,7 +1478,20 @@ Depending on the extraction, merged review can:
 - Show source document chips and citations
 - Let you choose which eligible extracted dates should be added to the transaction timeline
 
-The final button still does the real save: **Create Transaction**, **Create Listing**, or **Update Transaction**.
+The final button still does the real save: **Create deal**, **Create listing**, or **Update Transaction**.
+
+This 73-second video shows a merged review of a contract and its addendum: settle the date they disagree on, then create the deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/mhbe1St58TM?rel=0"
+    title="Review and approve a new deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Is there a flag button on the review screen?
 
@@ -1956,6 +2034,19 @@ Always review the extracted data before saving. Nothing is final until you click
 Got a contract with multiple documents bundled into one PDF? DocJacket's AI can detect and split them automatically. See [Smart Document Splitting](/docs/ai-features/smart-document-splitting) for details.
 :::
 
+The short version, in 47 seconds: upload the signed contract, check what was read, create the deal and apply your Playbook.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/agsnNtYg-KQ?rel=0"
+    title="Start a deal from your contract and apply your Playbook - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### If the document isn't a purchase contract
 
 If you upload a document that DocJacket reads as something other than a purchase contract, listing agreement or offer, such as an addendum or other supporting document, and it doesn't belong to an existing deal, the review screen says "We read this as an addendum, not a purchase contract". The screen offers one of two ways forward:
@@ -2193,6 +2284,19 @@ Some dates are governed transaction dates, also called canonical key dates. A go
 
 Custom key dates are one-off dates for a specific deal. They can still appear on the timeline, link to tasks, and use reminders, but they do not replace governed transaction date fields.
 
+This video explains Contract Date and Effective Date, why some dates show red, where each date comes from, and how to clear past dates on a deal that's already under way (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/JE4yKQK6CGE?rel=0"
+    title="How contract dates work: Effective Date and overdue dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Why the timeline isn't in date order — and how to fix it
 
 The closing timeline is in **manual order**, not date order. It keeps whatever order you
@@ -2324,6 +2428,19 @@ Each configured contingency in DocJacket has a status:
 - **Not applicable** — The contingency does not apply to this deal
 
 As the deal progresses, use the status buttons in the **Contingencies** section to update each contingency. This is especially helpful when you're coordinating between multiple parties.
+
+This video waives the inspection period, skips the tasks that go with it, and marks documents the deal doesn't need (86 seconds).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Mr2t5RDzilU?rel=0"
+    title="Waive a contingency and mark documents not needed - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### Configuring contingencies
 
@@ -2581,6 +2698,19 @@ All four do the same thing. On the Edit form, picking a status that ends the dea
 
 ![Edit form with Status set to a status that ends the deal, showing the line "Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable." under the Status field](/img/transactions/edit-form-status-ends-the-deal.png)
 
+This 41-second video marks a deal Cancelled, so its open tasks and dates stop, then archives it to close the file.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/zkmUmltuQ6M?rel=0"
+    title="Cancel a deal and close the file - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Closing out a file
 
 When a deal has closed and you want to close out the file — mark it as closed — change its status to a **Closed**-type status:
@@ -2784,6 +2914,19 @@ Dates you type on the deal, and exact dates read from a contract, have no rule e
 
 Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Two limits: a period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one, and the main contingency dates are filled in as plain dates, so if you later change the binding date, check them. Check the dates on the deal after the contract is read.
 
+This video shows a key date change on a deal: which deadlines follow it, which stay put, and how to reset one you changed by hand (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/yBcbwkLtPuQ?rel=0"
+    title="Which deadlines recalculate, and which don't - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## What happens when you change an anchor date
 
 When a key date's value changes — say you push Closing back a week — DocJacket automatically recalculates everything built to depend on it. This happens however the date was set: typing it, the deal edit page, a contract uploaded onto the deal, a form submission, an e-signature confirmation, Follow Up Boss, the public API, Sofia or a connected assistant, and Undo.
@@ -2871,6 +3014,19 @@ See also [Transaction Statuses](./transaction-statuses.mdx) and [Listings](./lis
 DocJacket lets a transaction coordinator (or org admin) bill their **transaction coordination fee** to the agent, broker, or team on a deal, and collect it online by card or bank transfer. Each invoice is a **payment request** — you create it, DocJacket emails a branded PDF with a **Pay Invoice** button, and the invoice flips to **Paid** automatically once the payer checks out.
 
 For a fee you were paid outside an invoice, such as a check or Zelle, see [Add a TC fee to a deal and record that it was paid](./adding-a-tc-fee-to-a-deal.mdx).
+
+This 72-second video bills a TC fee from a deal's **Payments** tab: your own invoice number, a link or QR code to share, cancelling an invoice sent in error, and Zelle.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/WlmWQpCP2a0?rel=0"
+    title="Invoice your TC fee: invoice numbers, cancel and Zelle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Can I send an invoice without a transaction?
 
@@ -3266,6 +3422,19 @@ If the deal has no fees yet, the panel says "No fees logged yet." Click **+ Add 
 Read-only seats don't see **+ Add fee** or **Collect**.
 
 The deal's TC fee (the total of its fee lines) shows as **TC Fee** on that deal's agent portal. Clients never see it. See [Commissions and the TC fee](../client-portal/portal-for-agents.mdx#commissions-and-the-tc-fee).
+
+This 41-second video adds a fee to a deal, records a payment, and sets a default fee for every deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/OwwzEoZbyzg?rel=0"
+    title="Track your TC fee on a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Record that the fee was paid
 
@@ -3954,6 +4123,19 @@ If you use Google Drive to store transaction documents, DocJacket can connect di
 3. Sign in with your Google account and grant DocJacket access
 4. You're connected — the Drive actions will now appear in the **⋯** menu (**More document actions**) on your Documents tab
 
+This 28-second video shows both from a deal's **Documents** tab.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/UIANWm9s074?rel=0"
+    title="Google Drive: import and export deal documents - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Importing from Drive
 
 1. Open a transaction's **Documents** tab
@@ -4639,6 +4821,19 @@ This was the **Export bundle** button. It now lives under **Send to compliance**
 3. Review the list. Each file has a label for that system's checklist. Fix any that say **needs a label**, and untick files you don't want to send.
 4. Click **Download ZIP**. For systems that take documents by email, click **Open email…** instead. **Download ZIP** is still there as a backup.
 
+This 36-second video builds a bundle for SkySlope, checks each file's label, and downloads or emails it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oUNSuaI9qdY?rel=0"
+    title="Compliance: download or email a bundle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Other toolbar actions {#toolbar}
 
 The **⋯** menu (**More document actions**) next to **Send to compliance** holds **Batch Rename** and **Refresh**. See [Renaming all documents at once](./uploading-documents.mdx#renaming-all-documents-at-once-batch-rename).
@@ -4877,6 +5072,19 @@ Existing deals stay as they are. A fee you typed, edited, invoiced, or got paid 
 
 **For every agent you haven't assigned:** go to **Settings > Default Contacts** and pick someone under **Coordinator for agents you haven't assigned**. When a deal comes in from an intake form or email and none of its agents has a coordinator, it's assigned to this person. An agent's own coordinator always comes first.
 
+This 73-second video covers an agent's brokerage logo, assigned coordinator and send-from mailbox, plus the default coordinator.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/zJt8_zcYNOg?rel=0"
+    title="Set up your agents, brokerages and coordinator defaults - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Let Sofia set it up
 
 The setup assistant (**Set up with Sofia**) can set an agent's default TC fee or coordinator for you, and you approve each change. It doesn't add contacts, so add your agents first using the steps above.
@@ -4993,6 +5201,19 @@ From this tab you can:
 - Remove the contact from the transaction without deleting the contact from the directory
 
 The same person can appear on multiple transactions with different roles. The transaction role and merge display name live on the transaction relationship, not on the global contact record.
+
+A newer 55-second video shows the same job on today's deal page: add a contact, give them a role, edit their details on the deal, and open their contact page.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/RGNG3KKDTYY?rel=0"
+    title="Add and manage contacts on a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Removing someone from a transaction, and putting them back
 
@@ -8645,6 +8866,19 @@ A Playbook covers everything a deal of that type needs:
 
 So instead of hand-adding tasks, key dates, and a document list to every new deal, the Playbook stamps all of it on at once.
 
+This 80-second video shows the three parts together, how to copy a Playbook safely, and how to add a key date only when it applies.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Where to find them
 
 Open **Templates** → **Playbooks** — the card at the top of the page. The reusable
@@ -9574,6 +9808,19 @@ See [Applying Form Submissions](./applying-form-submissions.md) for the full map
 
 Online Forms collect structured answers. Once someone submits a form, you **review** the submission and **map** its values onto a transaction, so you don't re-key anything by hand.
 
+This narrated video shows the whole path on demo data: build the intake form, map its fields, the agent fills it in, and you review the submission and create the file (8 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F9sHZoaCLlw?rel=0"
+    title="Open a New File from the Agent's Form Without Retyping - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Where submissions show up
 
 - **Forms sent from a deal** (Update Transaction / Additive forms) — submissions appear on that transaction's **Forms** tab.
@@ -9703,6 +9950,19 @@ To send the onboarding form once an agent signs your agreement (for example a Ma
 They get the form link by email after the last signature. Until then, the file on the contact's **Files** tab shows **Next: (form name) when everyone has signed**.
 
 If **When everyone has signed, send** says "Build a contact onboarding form in Online Forms to send one here", you have no onboarding form to offer yet. Only your organization's own onboarding forms that are published and active appear in the list.
+
+This narrated video shows it end to end on demo data: send the agreement from the contact, the agent signs on a phone, you countersign, and the onboarding form fills in the contact card (8 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/ji0oV3Hwgao?rel=0"
+    title="Onboard a New Agent in 2 Minutes - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### What the agent sees
 
@@ -10617,6 +10877,19 @@ This page covers copying a snippet, pasting it into your site builder, sending p
 A form that starts a new deal (purpose **Create Transaction**) has a standalone public link, so it can be embedded. **Update Transaction** and **Additive** forms are sent from a specific deal instead and have no website snippet. See [Online Forms](./online-forms.md#sharing-forms).
 :::
 
+This 69-second video shows the share and embed options, and where a submission lands.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/1ExabORCOR8?rel=0"
+    title="Online forms, part 2: share, embed and where answers land - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Step 1: Copy a snippet
 
 1. Open the form and go to the builder's **Share** step.
@@ -10759,11 +11032,39 @@ This page is the place to start. The other Playbook pages go deeper:
 - [Build a Playbook with AI](./build-a-playbook-with-ai.md) has Sofia draft one from how you work.
 - [Add a Playbook to a deal](../tasks/task-templates.mdx) covers applying one to a deal that's already open.
 
+New to Playbooks? This 80-second video shows how a Playbook's key dates, tasks and documents fit together, before you build one.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Then build your own, step by step:
+
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
     src="https://app.supademo.com/embed/cmx3px6750001p9239d76e5q9?embed_v=2"
     title="Build a deal Playbook - walkthrough"
     allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Rather have Sofia draft them? In this video she asks which states, sides and kinds of deals you handle, then puts one Playbook on each card for you to approve (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oYW2vSznuuM?rel=0"
+    title="Tell Sofia how you work: set up your Playbooks from a short interview - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
     allowFullScreen
     loading="lazy"
     style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
@@ -11007,6 +11308,19 @@ Uploads accept PDFs, JPGs, JPEGs, and PNGs up to 25MB each, with up to 20 files 
 
 The upload wizard is the starting point for contract extraction when you are creating a new transaction or listing from documents. Choose the destination first, then upload the files for AI review.
 
+This narrated video walks through the whole thing on a sample contract: upload, extract, review, create the deal, and what to do if a date was read wrong (7 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Tips for best results
 
 - **Typed contracts work best** — AI handles typed text with high accuracy. Handwritten contracts may need more manual corrections.
@@ -11223,6 +11537,19 @@ Text plain-language questions — no special format. For example:
 
 Ask a follow-up in the same thread and the assistant keeps your last deal in mind (*"what about the inspection?"*).
 
+This 56-second video shows Sofia making a change you approve and undo in the app, and what texting the assistant can and can't do.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/v_aRNy4X6us?rel=0"
+    title="Ask Sofia to change a deal: approve, undo, and what texting can do - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Get a weekly recap
 
 Text **`weekly report`** (or *recap* / *summary*) any time for an instant rundown of your book of business:
@@ -11263,6 +11590,19 @@ Open her with **Ask Sofia** at the bottom of the left sidebar, or from the **Hel
 Sofia is an AI, not a person, and she says so if you ask. She never signs an email or text she drafts with her own name: what she writes goes out under your name, after you approve it.
 
 One rule holds for all of it: **Sofia prepares, you approve.** Nothing is saved until you press the form's own button, approve the change on a card, or, for [Online Forms](#online-forms), say yes to the preview in the chat.
+
+This 4-minute video shows Sofia answering a product question and a question about a deal, then preparing a change on a card that you approve, check with **Show me**, and undo.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/U1QhVaeb16k?rel=0"
+    title="Meet Sofia, the AI assistant inside DocJacket - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## It opens forms already filled in {#forms-filled-in}
 
@@ -12684,7 +13024,18 @@ An Owner or Admin can revoke the token under **Settings**, then **API & AI Acces
 
 # Contract Intake
 
-Drop a contract PDF in chat — extract → review → transaction created in under a minute
+In this 20-second video, a sample contract goes into Claude with *"Create a transaction from this contract"*, and the deal comes back with its contacts and key dates.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oFuT_NcmVi8?rel=0"
+    title="Create a transaction from a contract with AI - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 DocJacket can read a contract PDF, pull out the parties, addresses, key dates, and financials, and create the matching transaction.
 
@@ -21716,11 +22067,11 @@ See [Understanding Roles](../getting-started/understanding-roles.mdx) for what e
 
 ## Current pricing
 
-Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options — including early-bird pricing while it's available.
+Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options.
 
-## Early-bird pricing
+## Your rate
 
-If you signed up during the early-bird period, your locked-in rate stays the same for as long as you maintain your subscription. This rate is grandfathered and won't increase.
+Your rate stays the same for as long as your subscription stays active.
 
 ---
 
@@ -21892,11 +22243,11 @@ No. You sign up with Google or Microsoft and start on the free plan. Payment det
 
 ## Is there a plan for a brokerage whose agents run their own deals?
 
-Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by team member, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+There is no separate brokerage plan. Brokerages use the Free plan or Pro, like everyone else. Pro includes up to 5 users, and each user after the 5th is the same monthly price as Pro. Agents and clients who only use a portal are free. If you are planning a larger rollout, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
 
 ## Will my price go up?
 
-Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).
+Your rate is held for as long as your subscription stays active.
 
 ## Can I get a refund?
 

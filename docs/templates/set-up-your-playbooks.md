@@ -15,11 +15,39 @@ This page is the place to start. The other Playbook pages go deeper:
 - [Build a Playbook with AI](./build-a-playbook-with-ai.md) has Sofia draft one from how you work.
 - [Add a Playbook to a deal](../tasks/task-templates.mdx) covers applying one to a deal that's already open.
 
+New to Playbooks? This 80-second video shows how a Playbook's key dates, tasks and documents fit together, before you build one.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Then build your own, step by step:
+
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
     src="https://app.supademo.com/embed/cmx3px6750001p9239d76e5q9?embed_v=2"
     title="Build a deal Playbook - walkthrough"
     allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Rather have Sofia draft them? In this video she asks which states, sides and kinds of deals you handle, then puts one Playbook on each card for you to approve (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oYW2vSznuuM?rel=0"
+    title="Tell Sofia how you work: set up your Playbooks from a short interview - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
     allowFullScreen
     loading="lazy"
     style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
