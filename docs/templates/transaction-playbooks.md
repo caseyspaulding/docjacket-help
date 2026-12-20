@@ -8,6 +8,10 @@ description: What Playbooks are in DocJacket — reusable, per-deal-type setups 
 
 A **Playbook** is a reusable, ready-to-go setup for a **deal type**: the key dates, tasks, automations, and required documents a transaction of that type needs, applied in a single click. Set it up once, reuse it on every deal.
 
+:::tip Ready to set one up?
+See [Set up your Playbooks](./set-up-your-playbooks.md) for the step-by-step path.
+:::
+
 A Playbook is what DocJacket used to call a **checklist**. It's the same feature under a new name, not a second object that contains a checklist.
 
 ## What's in a Playbook

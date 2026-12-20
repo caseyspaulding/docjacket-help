@@ -1,7 +1,7 @@
 ---
 sidebar_label: Calendar Invites
 sidebar_position: 6
-description: Send a Google Calendar invitation for a key date to the people you choose on that date, with RSVP tracking, automatic updates, and what does and doesn't cancel an invite.
+description: Send a Google or Outlook calendar invitation for a key date to the people you choose on that date, with RSVP tracking, automatic updates, and what does and doesn't cancel an invite.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/calendar/calendar-invites -->
@@ -62,22 +62,22 @@ For the **Send invite** button to work, all of these need to be true:
 1. **The organization setting is on.** **Settings → Organization → Send calendar invites for key dates** (on by default). When it's off, the Calendar invite section still appears but says *"Calendar invites are turned off for this organization in Settings → Organization."*
 2. **The key date has a date.** Otherwise the section says *"Set a due date to send a calendar invite."*
 3. **At least one person is ticked.** Your deal contacts with an email address are listed, plus **Also add me**.
-4. **A Google Calendar is connected for the deal's organizer.** Each deal sends its invites from one Google Calendar: normally the calendar of the team member assigned to the deal, or the account owner's if no one is assigned. It has to be the same Google account the deal's email sends from. If that calendar isn't connected, the section shows *"Invites send from a connected Google Calendar"* with a link to **Settings → Integrations**.
+4. **A Google or Outlook calendar is connected for the deal's organizer.** Each deal sends its invites from one calendar: normally that of the team member assigned to the deal, or the account owner's if no one is assigned. DocJacket uses the calendar that matches the address the deal's email sends from. If that address has no connected calendar, it uses the organizer's main calendar instead, and the invite section names the address the invite comes from. If the organizer has no calendar connected at all, the section shows *"Invites send from a connected Google or Outlook calendar"* with a link to **Settings → Integrations**.
 
 ## Do the people you invite need a Google account?
 
-Only the **organizer** needs Google Calendar connected — the people you invite do not.
+No. Only the **organizer** needs a calendar connected — the people you invite do not.
 
-- **The organizer:** the invite is created on the organizer's connected Google Calendar and sent from there, so that person needs **Google Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) for how to connect.
+- **The organizer:** the invite is created on the organizer's connected calendar and sent from there, so that person needs **Google Calendar** or **Outlook Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) or [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 - **The people you invite:** nothing to connect, and they don't need a Google account. They receive a normal calendar-invitation email with Accept and Decline, and it works with whatever calendar they use — Google, Outlook, or Apple.
 
 If you're asked to connect Google Calendar even though you already have, disconnect it under **Settings → Integrations** and connect it again. That refreshes the connection and clears the prompt.
 
-## If you use Outlook: adding the closing date to your Outlook calendar
+## If you use Outlook
 
-Calendar Invites organizes from a connected **Google Calendar** only — there's no Outlook equivalent. Connecting Outlook Calendar under **Settings → Integrations** does not enable this feature, and it does **not** sync your closing dates or key dates into Outlook either.
+**Invites:** connect **Outlook Calendar** under **Settings → Integrations** (on a work account, your IT admin may need to approve DocJacket first). Once it says **Connected**, key-date invites on deals that send from your Outlook address come from your Outlook calendar. Check the line in the invite section that shows where the invite comes from before you click **Send invite**. See [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 
-To get your closing dates and other deadlines onto your Outlook calendar, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
+**Your own deadlines:** connecting Outlook Calendar does **not** put your closing dates or key dates on your Outlook calendar. For that, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
 
 ## See who accepted
 
