@@ -61,6 +61,25 @@ You can still build a text reminder on a live deal instead (open the task, expan
 
 **Text messages are shown before they're scheduled.** If a Playbook includes SMS reminders, the apply confirmation lists every text it's about to set up — who it goes to and how many days before its date — and you can untick any of them. Unticking a text keeps its key date or task; it only skips the message. If your organization can't send SMS yet (no texting plan or no business number), DocJacket sets up everything else and skips the texts.
 
+## Wrong Playbook on a deal? {#wrong-playbook-on-a-deal}
+
+If a deal has the wrong checklist, open the deal, then **Ask Sofia** in the left sidebar, and ask why it got that Playbook. Sofia reads the deal's history and your Playbooks and tells you what happened: for example, that the Playbook was changed by hand, or that two of your Playbooks match the deal equally, so neither counts as the right one.
+
+To fix the deal, tell Sofia which Playbook it should have and ask her to replace the current one in one step. She puts the swap on one card that lists the tasks it removes, the tasks and documents it adds, and that key dates you entered keep their dates. Nothing changes until you press **Approve all**, and **Dismiss** leaves the deal as it is.
+
+Then ask Sofia which Playbook your new deals will get. When two Playbooks tie, DocJacket doesn't apply either one on its own, so keep only one Playbook that matches each kind of deal. Sofia can prepare archiving the extra copy for your approval.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxw1g3f30912q70jtl0hwjz8?embed_v=2"
+    title="Wrong checklist on a deal? Ask Sofia why and fix it - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Not the same as AI "playbooks"
 
 If you use DocJacket's [AI Access](../ai-access/index.mdx) features, you may see the AI **slash commands** (e.g. `/docjacket:morning-briefing`) referred to as "playbooks." Those are a separate, developer/power-user thing — pre-written AI command recipes. **Playbooks** on this page are the reusable deal setups under Templates, and are what most people mean by "playbooks" in DocJacket.
