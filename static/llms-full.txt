@@ -7962,7 +7962,10 @@ Smart fields use double-brace syntax:
 - `{{seller_name}}`
 - `{{property_address}}`
 - `{{closing_date}}`
-- `{{agent_name}}`
+- `{{agent_name}}` — your own name (the sender), not the deal's agent
+- `{{deal_agent_name}}` — the deal's agent on your side
+
+To say you are the transaction coordinator for each deal's agent on every email, put the deal's agent in your signature once: see [Email signatures › Name the deal's agent in one signature](../templates/email-signatures.md#deal-agent-fields).
 
 Smart fields work in both the subject and body. See [Smart Fields](../templates/smart-fields.md) for the full library, groups, and conditional content.
 
@@ -9236,8 +9239,11 @@ Smart fields are placeholders that get replaced with real transaction data. They
 - `{{property_address}}`
 - `{{closing_date}}`
 - `{{purchase_price}}`
-- `{{agent_name}}`
+- `{{agent_name}}` — your own name (the sender), not the deal's agent
+- `{{deal_agent_name}}` — the deal's agent on your side
 - `{{brokerage_name}}`
+
+To say you are the transaction coordinator for each deal's agent on every email, put the deal's agent in your signature once: see [Email signatures › Name the deal's agent in one signature](./email-signatures.md#deal-agent-fields).
 
 Smart fields work in the subject and body. For example:
 
@@ -9466,7 +9472,7 @@ On a deal where one of those contacts is the agent, new emails use this signatur
 
 ## Name the deal's agent in one signature {#deal-agent-fields}
 
-If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal.
+If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal. This is how a coordinator who works for many agents makes every email say "Transaction Coordinator for" the agent on that deal.
 
 1. Go to **Templates > Email Signatures**
 2. Open the signature, or click **New Signature**
