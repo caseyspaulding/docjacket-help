@@ -112,8 +112,11 @@ Smart fields are placeholders that get replaced with real transaction data. They
 - `{{property_address}}`
 - `{{closing_date}}`
 - `{{purchase_price}}`
-- `{{agent_name}}`
+- `{{agent_name}}` — your own name (the sender), not the deal's agent
+- `{{deal_agent_name}}` — the deal's agent on your side
 - `{{brokerage_name}}`
+
+To say you are the transaction coordinator for each deal's agent on every email, put the deal's agent in your signature once: see [Email signatures › Name the deal's agent in one signature](./email-signatures.md#deal-agent-fields).
 
 Smart fields work in the subject and body. For example:
 
