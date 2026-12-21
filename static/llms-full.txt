@@ -21980,6 +21980,7 @@ When **Morning Briefing** is on, choose:
 
 - **Delivery Time** — The local time to send the briefing
 - **Timezone** — Eastern, Central, Mountain, Arizona, Pacific, Alaska, Hawaii, or UTC
+- **Also send on Saturday and Sunday** — Off by default, so the briefing comes Monday to Friday only. Turn it on to get it every day at your delivery time
 
 Use **Send Test Briefing** to send a real briefing email to your inbox immediately. If there is no briefing data available, DocJacket may show that there was nothing to send.
 
