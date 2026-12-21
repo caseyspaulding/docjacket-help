@@ -62,6 +62,16 @@ See [Playbooks](./timeline-templates.md) for the full builder walkthrough.
 
 To have the Playbook assistant draft one for you from a description or your existing checklist, choose **New Playbook → ✦ Create with AI**. See [Build a Playbook with AI](./build-a-playbook-with-ai.md).
 
+## Delete a task
+
+Open the task, then click **Delete task** at the bottom of the task panel. You can also hover over the task's row and click the trash icon. DocJacket asks you to confirm first.
+
+- A DocJacket Playbook is read-only, so copy it with **Copy to My Playbooks** or **Duplicate** first and delete from your copy; the button is turned off on the original.
+- Deleting a task that has subtasks deletes its subtasks too. The confirmation says how many.
+- Tasks due after the deleted one lose their due date. The confirmation says how many.
+
+The Playbook editor changes one task at a time. To change the phase or the assigned role on many tasks at once, ask the Playbook assistant instead; see [Change many tasks at once](./build-a-playbook-with-ai.md#change-many-tasks-at-once).
+
 ## Applying a Playbook to a deal
 
 Apply a Playbook to a transaction and DocJacket sets up the whole deal at once — its tasks, key dates, and required documents — in a **single click**.
