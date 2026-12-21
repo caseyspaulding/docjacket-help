@@ -3701,7 +3701,7 @@ Use the top-level **Documents** page when you need to search across all transact
 - **Adding files to a deal?** [Uploading Documents](./uploading-documents.mdx), or email them to the deal's own address: [DocDrop](./docdrop.mdx).
 - **Tracking what's still missing?** [Documents Needed and its row controls](./audit-mode.mdx).
 - **Getting something signed?** [E-Signatures](./esignatures.md).
-- **Your broker files in dotloop, SkySlope or KW Command?** [Send a Deal to Your Compliance System](./send-to-compliance.mdx).
+- **Your broker files in dotloop, SkySlope, KW Command or another system?** [Send a Deal to Your Compliance System](./send-to-compliance.mdx).
 :::
 
 ![Transaction Documents tab with Documents Needed and Documents Received](/img/documents/transaction-documents-tab.png)
@@ -3744,7 +3744,7 @@ If you need a single combined PDF, for example to send one file to a lender, com
 - [Approved Form Templates](./approved-form-templates.md) — Upload blank PDFs, map fields, and publish office-approved forms
 - [Form Packets](./esignature-form-packets.md) — Send approved form packets and track signer progress
 - [Disclosure Packages](./disclosure-packages.mdx) — Share disclosure packages from a transaction
-- [Send to Compliance](./send-to-compliance.mdx) — Have Sofia file a deal in dotloop, SkySlope or KW Command, or export a labeled bundle
+- [Send to Compliance](./send-to-compliance.mdx) — Have Sofia file a deal in dotloop, SkySlope, KW Command or another system, or export a labeled bundle
 - [Google Drive Integration](./google-drive-integration.mdx) — Import, export, and link Drive folders
 - [DocDrop](./docdrop.mdx) — Let contacts email documents directly into the transaction
 
@@ -4755,7 +4755,7 @@ Use Disclosure Packages for listing disclosures, buyer review packets, broker re
 
 If your brokerage files every deal in dotloop, SkySlope or KW Command, the **Send to compliance** button on a deal's **Documents** tab handles it. It has two choices:
 
-- **Have Sofia file it.** Sofia opens your compliance system in a browser you can watch, and enters the deal, its people and its documents.
+- **Have Sofia file it.** Sofia opens your compliance system in a browser you can watch, and enters the deal, its people and its documents. She can also work on another website you sign in to, such as BoldTrail, with limits: see [What works today](#what-works).
 - **Download or email a bundle.** DocJacket relabels the deal's documents to match the system's checklist and gives you a ZIP, or opens an email with it.
 
 ## Who can use it {#availability}
@@ -4768,8 +4768,11 @@ You need permission to edit the deal. Read-only seats don't see the **Send to co
 
 ## What works today {#what-works}
 
-- **dotloop** is the one Sofia has been proven on, from start to finish.
-- **SkySlope** and **KW Command** are early. Sofia's steps for them haven't been tried on real files yet. When you choose one, the drawer tells you the steps are new and asks you to watch closely and take control if anything looks off.
+- **dotloop** is the furthest along. Sofia's steps for it have been tested from start to finish.
+- **SkySlope** is early. Sofia has worked on real files there, and she often leaves details for you to finish.
+- **KW Command** is early. Sofia's steps for it haven't been tried on a real file.
+- **BoldTrail and other websites.** If your system isn't one of these three, Sofia can still work on the website you sign in to, such as BoldTrail BackOffice (formerly Brokermint). The first time, she asks for its address. She enters the deal's details and people. She doesn't upload documents, and you confirm the record before she writes. In BoldTrail she fills in part of the new transaction and leaves the rest for you: she hasn't completed a BoldTrail file from start to finish. <!-- until: docjacket-v3#10262 -->
+- For every system except dotloop, the drawer tells you the steps are new and asks you to watch closely and take control if anything looks off.
 - **Bring documents** works with dotloop only.
 
 ## Have Sofia file a deal {#file-a-deal}
@@ -4780,7 +4783,7 @@ You need permission to edit the deal. Read-only seats don't see the **Send to co
 4. **Say yes once.** The first time you use a system, DocJacket explains that your sign-in is kept in a browser DocJacket runs for you, so you don't sign in every time. Click **Accept and start**. You can disconnect anytime.
 5. Click **File this deal in** your system (for example, **File this deal in dotloop**).
 6. **Watch and sign in.** The browser shows live in the drawer, with a colored border. Blue means Sofia is working, amber means it's your turn, and green means she's finished. The first time, the system asks you to sign in. Sofia never types your password. She asks you to, and waits.
-7. Sofia finds this deal's loop (or file, or transaction) in your system, or asks before creating one. She enters the details, people and documents.
+7. Sofia finds this deal's loop (or file, or transaction) in your system, or asks before creating one. She enters the details, people and documents. On a website other than dotloop, SkySlope or KW Command, she doesn't upload documents.
 8. When she's done, **review it in your system and press Submit yourself.** Sofia never presses Submit.
 
 ### Stay in control {#control}
@@ -4814,7 +4817,7 @@ Run it again later and Sofia skips documents that are already on the deal. One r
 
 ## Download or email a bundle {#bundle}
 
-This was the **Export bundle** button. It now lives under **Send to compliance**.
+This was the **Export bundle** button. It now lives under **Send to compliance**. The bundle is for dotloop, SkySlope and KW Command only. KW Command is a ZIP download only.
 
 1. On the **Documents** tab, click **Send to compliance**, then **Download or email a bundle**.
 2. Choose where the documents are going and click **Continue**.
