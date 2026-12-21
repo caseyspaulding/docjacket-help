@@ -114,7 +114,7 @@ On a deal where one of those contacts is the agent, new emails use this signatur
 
 ## Name the deal's agent in one signature {#deal-agent-fields}
 
-If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal.
+If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal. This is how a coordinator who works for many agents makes every email say "Transaction Coordinator for" the agent on that deal.
 
 1. Go to **Templates > Email Signatures**
 2. Open the signature, or click **New Signature**
