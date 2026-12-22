@@ -95,7 +95,7 @@ A few things worth knowing:
 
 ### What closing a key date stops
 
-Marking a key date **Completed**, **Waived** or **N/A**, or deleting it, cancels the reminders and scheduled emails for that date that haven't gone out yet. Reopening the key date doesn't start them again; add a new reminder if you still want one.
+Marking a key date **Completed**, **Waived** or **N/A**, or deleting it, cancels the reminders and scheduled emails for that date that haven't gone out yet. Restoring the key date alone doesn't start them again. Changing its date afterwards does: its reminders move to the new day. Scheduled emails that were cancelled stay cancelled, so add those again if you still want them.
 
 Linked tasks are separate. **Waived** and **N/A** ask **Also skip the linked tasks?** (checked unless you uncheck it): skipped tasks stop their own reminders, and nothing is deleted. **Completed** offers to complete them instead. See [Key date won't complete](../calendar/key-date-wont-complete.md#waived-and-na-skip-the-linked-tasks-too). Once a date is closed, an email for it that was dismissed or is being held for approval can't be restored or approved.
 
