@@ -2363,7 +2363,7 @@ DocJacket treats a deal as Cash when it is marked cash or its **Financing type**
 
 On a Cash deal, DocJacket won't add **Appraisal Deadline**, **Financing Deadline**, **New Loan Terms Deadline** or **Loan Application Deadline** on its own: not from a contract upload, not from contract date rules, and not from a monday.com import. The extraction review lists each one as "Not added: this deal is recorded as Cash." If you fill in a loan or appraisal period yourself on the deal, the deadline it produces is still added.
 
-If you add one of these dates by hand (**Add Key Date**, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. Dates already on the deal are never removed.
+If you add one of these dates by hand (**Add Key Date**, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. An appraisal date you type when you create or duplicate a cash deal is kept too. A loan date typed there is left off. Dates already on the deal are never removed.
 
 When you move a key date, DocJacket may show a cascade preview before saving. Review the affected tasks, downstream key dates, manually overridden dates, completed dates, and missing-rule items before applying the change. For why some dates recalculate automatically and others don't, see [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
