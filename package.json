@@ -21,6 +21,7 @@
     "check-plan-name": "node scripts/check-plan-name.mjs",
     "test-plan-name": "node --test scripts/check-plan-name.test.mjs",
     "test-outlook-copy": "node --test scripts/outlook-mail-read-copy.test.mjs",
+    "test-calendar-invites-copy": "node --test scripts/calendar-invites-outlook-copy.test.mjs",
     "test-pro-price-copy": "node --test scripts/pro-price-copy.test.mjs",
     "test-help-gap-copy": "node --test scripts/askai-help-gap-copy.test.mjs",
     "test-outbound-referral-copy": "node --test scripts/outbound-referral-copy.test.mjs",
