@@ -18,7 +18,7 @@ There is no "Calendar invites" button on the Key Dates list or at the top of a d
 
 1. Open the transaction and click a **key date** (for example, the closing date) to open its details panel.
 2. Expand the **Calendar invite** section.
-3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar or Outlook Calendar, so it goes straight onto it. Google doesn't email you an invitation to your own event.
+3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar or Outlook Calendar, so it goes straight onto it. With Google Calendar, you aren't emailed an invitation to your own event.
 4. Click **Send invite** and confirm. If you ticked only yourself, the toast says **Added to your Google Calendar.** (or **Added to your Outlook Calendar.**).
 
 Repeat on the next date and pick a different set of people. Each key date keeps its own invitation and its own list — changing one never touches another.
@@ -74,7 +74,7 @@ If you're asked to connect a calendar you've already connected, disconnect it un
 
 **Invites:** connect **Outlook Calendar** under **Settings → Integrations** (on a work account, your IT admin may need to approve DocJacket first). Once it says **Connected**, key-date invites on deals that send from your Outlook address come from your Outlook calendar. Check the line in the invite section that shows where the invite comes from before you click **Send invite**. See [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 
-**Changing calendars:** invites already sent stay on the calendar they were sent from, and keep updating while it stays connected. If you disconnect that calendar, or the deal's organizer changes, and you then click **Update invite**, the new event is created on the new calendar. The earlier events stay on the old calendar. DocJacket doesn't cancel them.
+**Changing calendars:** invites already sent stay on the calendar they were sent from, and keep updating while that calendar stays connected and the deal keeps the same organizer. If you disconnect that calendar, or the deal's organizer changes, and you then click **Update invite**, the new event is created on the new calendar. The earlier events stay on the old calendar. DocJacket doesn't cancel them.
 
 **Your own deadlines:** connecting Outlook Calendar does **not** put your closing dates or key dates on your Outlook calendar. For that, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
 
