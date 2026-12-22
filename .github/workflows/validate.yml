@@ -70,6 +70,8 @@ jobs:
         run: npm run test-pro-price-copy
       - name: Test the outbound referral copy
         run: npm run test-outbound-referral-copy
+      - name: Test the Calendar Invites copy
+        run: npm run test-calendar-invites-copy
       - name: Test the Playbook task editing copy
         run: npm run test-playbook-task-copy
 
