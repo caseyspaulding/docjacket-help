@@ -640,9 +640,30 @@ If the deal has no closing date yet, the task is added without a due date. It ge
 
 ## Saving a transaction as a Playbook
 
-If you customize a transaction's key dates, tasks, and automations, you can save that work as a new Playbook template. This is useful when a live deal becomes the model for a better workflow.
+When a live deal has the key dates, tasks and automations you want to use again, save it as a new Playbook.
 
-After saving, open the new Playbook in the builder to clean up names, sections, assignments, and automations.
+**The whole deal**
+
+1. Open the deal and go to **Key Dates**.
+2. Click **Save as Template** in the toolbar.
+3. Type a **Playbook Name** and click **Save Template**.
+4. Click **Open in Builder** to clean up names, sections, assignments and automations.
+
+The new Playbook gets the deal's key dates, tasks and automation rules. The reminders you configured on key dates and tasks are captured too, text messages included, and re-created on every deal you apply the Playbook to.
+
+**One group of tasks**
+
+1. Open the deal and go to **Tasks**.
+2. Open the menu on the task group you want and choose **Save as a new Playbook**.
+3. Type a **Playbook Name** and click **Save Template**.
+
+Only that group's tasks are saved.
+
+**Ask Sofia**
+
+With the deal open, ask Sofia to save this deal as a Playbook. She prepares one card, and the Playbook is created when you approve it. Key dates are saved as days before or after closing. You can also ask for only some of the tasks. The deal does not change.
+
+Don't see these buttons? Owners and admins always have them. Other team members have them while **Allow team members to edit Playbooks and settings** is on under **Settings › Organization**. It is on unless an owner or admin has turned it off.
 
 ## Playbooks vs. key date rules
 
