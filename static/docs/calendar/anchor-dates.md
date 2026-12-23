@@ -101,7 +101,7 @@ To make one date follow another with a task:
 1. Go to **Templates → Playbooks** and open the Playbook.
 2. Click **Add Task** and name the task.
 3. Under **When it's due**, set **Due date is based on** to the key date the task should follow.
-4. Set **Days**, and choose **Before / after**.
+4. Set **Days**, and choose **Before / after**. Enter **0** for the day itself. If you leave **Days** empty, the task has no due date.
 5. Leave **Lives under**, under **Task Details**, on **No key date**, unless you want checking off this task to count toward completing a key date. See ["Lives under" and "Due date is based on" are separate settings](../templates/timeline-templates.md#lives-under-and-due-date-is-based-on-are-separate-settings).
 6. Click **Add task**.
 

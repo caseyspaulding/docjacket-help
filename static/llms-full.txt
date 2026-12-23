@@ -1635,7 +1635,7 @@ To set an anchored due date on a template task:
 
 1. Open the task in the Playbook.
 2. Under **When it's due**, pick the key date in **Due date is based on** (Inspection Deadline, Financing Deadline, Closing, and so on).
-3. Enter the number of **Days** and choose **Before / after**.
+3. Enter the number of **Days** and choose **Before / after**. Enter **0** for the day itself. If you leave **Days** empty, the task has no due date.
 
 ![Playbook task editor, When it's due section: Due date is based on Effective Date, Days 10, Before / after set to After, Count using Calendar days](/img/power-tc/phase-backbone-due-date.png)
 
@@ -2299,14 +2299,14 @@ This video explains Contract Date and Effective Date, why some dates show red, w
 
 ### Why the timeline isn't in date order — and how to fix it
 
-The closing timeline is in **manual order**, not date order. It keeps whatever order you
-arranged by dragging rows, which is deliberate — it lets you group related dates the way
-your office thinks about them.
+The closing timeline keeps its own order, not date order. When you first add a Playbook to a
+deal, its key dates are listed in the order saved in the Playbook, and other dates from the
+contract are fitted in by date. After that, rows stay where they are until you drag them, so
+you can group related dates the way your office thinks about them.
 
-The side effect is that the timeline can look **out of chronological order**. This
-usually shows up after dates shift: a Playbook sets the original order, then a
-deadline moves, and the row stays where it was rather than sliding to its new place in
-the sequence. Nothing is wrong with the dates themselves — only the display order.
+The side effect is that the timeline can look **out of chronological order**. That happens
+when your Playbook isn't saved in date order, or when a deadline moves later on and its row
+stays where it was. Nothing is wrong with the dates themselves — only the display order.
 
 To put everything back in date order, click **Sort by date** above the timeline. It
 reorders every key date **earliest first**, sends undated rows to the bottom, and saves
@@ -2324,7 +2324,7 @@ Use the transaction edit page for governed transaction dates. On the timeline, a
 
 Use the key-date drawer for custom or Playbook-generated timeline dates. You can update the due date, the time, status, notes, reminders, linked tasks, and portal note visibility. Reminders here can go by email, text message, or both — and when you save the deal as a Playbook, these reminders are captured (texts included) and re-created on future deals you apply it to. A row with no date shows a **Needs date** chip. Expand the row in the Key Dates list, or open the key date, to see why:
 
-- **Missing anchor** — the date this one is calculated from isn't set yet. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows.
+- **Missing anchor** — the date this one is calculated from isn't set yet, or was removed. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows. If it was removed, this one keeps the day it had, so check that the day is still right.
 - **Not calculated** — the date it depends on is set, but this one hasn't been calculated from it yet. Click **Recalculate** (read-only seats don't see the button).
 - **Needs a date** — there is nothing to calculate it from, or you typed a date and then cleared it. Open the key date and enter a date. If you had typed it and then cleared it, you can also choose **Overridden — reset** to calculate it again.
 
@@ -2953,6 +2953,10 @@ Dates can chain: Final Walkthrough counts from Closing, and Closing counts from 
 
 Dates and tasks with a plain fixed date are left alone. So are dates that are **Completed** or **N/A**, and any date you've manually overridden.
 
+### If you remove a date that others count from
+
+The key dates that count from it keep the day they had and show **Missing anchor**. Check that each day is still right, or open the key date and enter the right one. If you put the removed date back with a new day, they are worked out from it again.
+
 ## Getting every deadline right
 
 If you changed the contract or closing date and the other deadlines didn't follow, those deadlines were **manual** (typed or extracted) with no anchor. To fix them:
@@ -2972,9 +2976,13 @@ The date it depends on is set, but this date hasn't been filled in from it yet. 
 
 ## Why aren't my key dates in chronological order?
 
-The **timeline on a transaction is manually orderable** — you can drag rows into whatever sequence you want — so it sorts by that order, *not* strictly by date. The first Playbook you apply to a deal puts the dates it adds in date order (dates with no date yet go last). After that, nothing re-sorts on its own: when a date changes, or you apply another Playbook, each row keeps its position.
+The timeline on a deal has its own order. It isn't always in date order:
 
-To put them back in date order, **drag the handle on each row** to reorder the timeline the way you want it. (Date-driven views — like the upcoming-deadlines and calendar views — always list strictly by date, so if you just want to see what's next by date, use those.)
+- **When you first add a Playbook to a deal**, its key dates are listed in the order saved in the Playbook, including the ones with no date yet. Other dates already on the deal, from the contract or typed by you, are fitted in by date. Any of those with no date go last.
+- **After that, rows stay where they are.** Nothing moves when a date changes, or when you add another Playbook. A new date you type, or one read from a later contract, goes at the bottom.
+- **You can drag rows** into any order you want.
+
+To put them all in date order, click **Sort by date** above the timeline. It lists the earliest date first and the ones with no date last, and saves that order. (Date-driven views, like upcoming deadlines and the calendar, always go strictly by date.)
 
 ## A note on task due dates
 
@@ -5660,7 +5668,7 @@ To make one date follow another with a task:
 1. Go to **Templates → Playbooks** and open the Playbook.
 2. Click **Add Task** and name the task.
 3. Under **When it's due**, set **Due date is based on** to the key date the task should follow.
-4. Set **Days**, and choose **Before / after**.
+4. Set **Days**, and choose **Before / after**. Enter **0** for the day itself. If you leave **Days** empty, the task has no due date.
 5. Leave **Lives under**, under **Task Details**, on **No key date**, unless you want checking off this task to count toward completing a key date. See ["Lives under" and "Due date is based on" are separate settings](../templates/timeline-templates.md#lives-under-and-due-date-is-based-on-are-separate-settings).
 6. Click **Add task**.
 
@@ -6170,7 +6178,7 @@ In the task drawer, the **Due Date** control has two modes: **Date** (pick a cal
 
 To make a task due **on the same day** as a key date, enter **0** days. The preview reads *"This task will be due on Closing Date."* The quick-add calendar button next to **Add a task...** opens the same choices.
 
-In a Playbook the control is different: under **When it's due**, pick the date in **Due date is based on**, then set **Days** and **Before / after**. There is no **Relative** option there. To build same-day tasks into every deal, see [A task due the same day as a key date](../templates/timeline-templates.md#a-task-due-the-same-day-as-a-key-date).
+In a Playbook the control is different: under **When it's due**, pick the date in **Due date is based on**, then set **Days** and **Before / after**. If you leave **Days** empty, the task has no due date; enter **0** for the day itself. There is no **Relative** option there. To build same-day tasks into every deal, see [A task due the same day as a key date](../templates/timeline-templates.md#a-task-due-the-same-day-as-a-key-date).
 
 ## Repeating tasks (recurring weekly tasks)
 
@@ -6453,6 +6461,8 @@ An email linked to a task has **two** moments where it can fire. Understanding t
 | **You complete the task** | You check the task off | Prepares the email for your **Review queue**, or sends it if that email doesn't require review, unless you choose **Skip these** (see below) |
 
 The same linked email carries both. You don't choose one or the other — you configure the email once, and set its date and its delivery mode.
+
+If an email is timed on the task's due date and the task has no due date, only the second moment applies: the email goes out, or waits for your review, when you complete the task. This happens when a Playbook task has a date to count from but nothing in **Days**. See [If you leave Days empty](../templates/timeline-templates.md#if-you-leave-days-empty).
 
 ### Do I have to send the email to complete the task?
 
@@ -8423,7 +8433,19 @@ Yes — a task can be due **on** a key date, not just before or after it. Enter 
 3. Type **0** in **Days**. **Before / after** doesn't matter when the offset is zero
 4. The **Preview** reads *"This task will be due on Closing Date."* and the task row shows **Due on Closing Date**
 
-Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0 — if you leave **Days** empty, the preview reads *"This task will be due during …"* instead.
+Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0. An empty **Days** box doesn't mean 0.
+
+### If you leave Days empty
+
+A task with a date in **Due date is based on** but nothing in **Days** has no due date, on the Playbook or on the deals you add it to, until you enter the days. Enter **0** for the day itself.
+
+- The **Preview** reads *"No due date until you enter the days. Use 0 for the day itself."*
+- The task list shows **No due date: enter the days**, and the task has a **Needs timing** tag.
+- An email timed on that task's due date has no date to go out on. It goes out, or waits for your review, when the task is completed.
+
+Entering the days in the Playbook changes new deals only. On a deal that already has the task, set its due date there.
+
+### Weekends, holidays and moved dates
 
 A zero-day task lands on exactly the key date's day, even when **Count using** is **Business days**. If that day is a weekend or holiday, the task stays there unless you set **Weekend / holiday handling** to **Use next business day** or **Use previous business day**. When the key date moves on a deal, the task's due date moves with it (unless someone pinned the task's date by hand).
 
@@ -11179,7 +11201,7 @@ In **Combined View**, tasks sit under the key date they belong to. A key date co
 
 ![Playbook builder Combined View with tasks under Inspection Period End, some showing Needs timing](/img/templates/playbook-builder-tasks.jpg)
 
-- **Needs timing** means a task has no due date rule yet, so it gets no due date on your deals. The count at the top filters the list down to just those. Open each one and set **Due date is based on**: count from a key date, a deal date or another task, then set the days and before or after. The **Preview** reads the rule back.
+- **Needs timing** means a task has no due date rule yet, or has a date to count from but nothing in **Days**, so it gets no due date on your deals. The count at the top filters the list down to just those. Open each one and set **Due date is based on**: count from a key date, a deal date or another task, then set the days (0 for the day itself) and before or after. The **Preview** reads the rule back.
 - **Lives under** links a task to a key date. It counts toward that key date being done but sets no due date. The **phase** tag only labels the stage of the deal.
 - To add a task, click **Add task here** under its key date, name it and set its priority.
 
