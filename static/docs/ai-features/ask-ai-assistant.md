@@ -16,6 +16,8 @@ Sofia is the AI assistant inside DocJacket. She used to be called **Ask AI**; on
 
 Open her with **Ask Sofia** at the bottom of the left sidebar, or from the **Help** menu at the top of the page. She answers questions, and she can also do work for you: fill in a form, complete or skip tasks, add a note, change key dates, check a deal for problems, and help set up your organization.
 
+For the full list of jobs, see [What Sofia can do](../what-sofia-can-do/index.mdx). For wording to copy, see [Prompts that work](../what-sofia-can-do/prompts-that-work.mdx).
+
 ![The bottom of the left sidebar, with the Ask Sofia button showing Sofia's avatar](/img/sofia/ask-sofia-sidebar.png)
 
 ![Sofia's panel open on the right, with her avatar, "Hi, I'm Sofia", suggested questions, and the Ask Sofia message box](/img/sofia/sofia-panel.png)
@@ -428,6 +430,8 @@ Some things stay with you, even if you ask and would approve:
 
 ## Related
 
+- [What Sofia can do](../what-sofia-can-do/index.mdx)
+- [Prompts that work](../what-sofia-can-do/prompts-that-work.mdx)
 - [AI Features overview](./index.mdx)
 - [Text the Assistant (SMS)](./text-the-assistant.mdx)
 - [Restoring an Archived Transaction](../transactions/restoring-an-archived-transaction.mdx)

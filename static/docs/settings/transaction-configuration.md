@@ -184,4 +184,6 @@ Terminal statuses close out a key date and can cancel related scheduled emails. 
 
 DocJacket starts with a shared system status list. The first time your organization changes key date statuses, DocJacket creates an organization-owned copy so your changes do not affect other organizations.
 
+You can also ask Sofia to change the order, for example *"Put the Waived key date status after Completed."* The card shows the order before and after, and **Undo** is there for 7 days.
+
 Archived statuses are hidden from the Key Date status dropdown, but existing key dates keep their saved status. If you archive your only **Completed** system status, the green Complete shortcut on Key Date drawers can disappear; add or keep another terminal status if you still need that shortcut.

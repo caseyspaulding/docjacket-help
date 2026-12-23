@@ -137,6 +137,12 @@ Signatures can be set per deal. DocJacket picks the signature for a new email in
 
 You can always change or clear the signature on a single message in the composer.
 
+## Ask Sofia to change a signature {#ask-sofia}
+
+Sofia can create, edit or delete your own signatures, make one your default, and choose which one a deal's emails use. For example: *"Add my cell number to my signature."*
+
+She shows the signature on a card, and nothing changes until you approve it. Before she deletes one, the card lists the agents, deals and Playbooks that use it. **Undo** is there for 7 days. She can't change a teammate's signature.
+
 ## Leaving the signature off {#no-signature}
 
 - **One message:** in the deal's **Messages** tab, open the composer **Signature** menu and, under **This email**, choose **No signature**.

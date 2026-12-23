@@ -36,19 +36,23 @@ From a transaction's **Documents** tab, you can:
 
 The transaction tab has two subtabs: **Files** for uploaded documents and **Forms & signatures** for e-sign packet workflows.
 
-## Downloading documents, and why there is no "merge into one PDF" {#downloading-and-merging}
-
-DocJacket can't merge documents together into one PDF. There is no button or setting that combines or joins several documents, PDFs or files into a single file.
-
-The **Merge** button on the **Transactions** list is something else: when you tick exactly two deals, it combines two duplicate deals (files) into one. It does not combine PDFs.
-
-What you can do instead:
+## Downloading documents and merging PDFs {#downloading-and-merging}
 
 - **One document:** download it from its row on the **Documents** tab.
 - **Several documents:** tick them in the **Files** list. A bar shows how many are selected, with **Download All**. It opens each file in its own browser tab; it does not make one combined file. Your browser may block some of the tabs; if it does, allow pop-ups for DocJacket.
 - **A labeled bundle:** **Send to compliance**, then **Download or email a bundle**, then **Download ZIP**, gives you one ZIP with the deal's documents as separate files, labeled for that system's checklist. See [Send to Compliance](./send-to-compliance.mdx#bundle).
 
-If you need a single combined PDF, for example to send one file to a lender, combine the downloaded files with a PDF tool on your computer first, then upload the result back to the deal if you want to keep it there.
+### Merge PDFs into one {#merge-pdfs}
+
+1. On the deal's **Documents** tab, tick two or more PDFs in the **Files** list.
+2. In the bar that appears, open the **More actions** menu (the three dots) and choose **Merge into one PDF**.
+3. Put the files in order with the arrows, check the **Name**, and click **Merge**.
+
+The merged file is a new PDF on the deal, and the originals are kept. Only PDFs can be merged; anything else you ticked is listed as left out.
+
+You can also ask Sofia: *"Merge the contract and both addenda into one PDF."* She shows one card with the files in order and the new file's name, and makes it after you approve. She can merge up to 25 PDFs at once. **Undo** archives the merged file for 7 days. She can also put the files you name first in the list.
+
+The **Merge** button on the **Transactions** list is something else: when you tick exactly two deals, it combines two duplicate deals into one. It does not combine PDFs.
 
 ## In this section
 

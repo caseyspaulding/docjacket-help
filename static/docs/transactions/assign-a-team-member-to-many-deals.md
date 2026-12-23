@@ -27,6 +27,12 @@ DocJacket assigns each selected deal to that person and confirms with a message 
 - **The new Assignee is notified** with a "Transaction assigned to you" notification for each deal.
 - Each change is recorded in the activity log.
 
+## Hand one deal over with Sofia {#ask-sofia}
+
+Open the deal and ask Sofia, for example *"Give this deal and its open tasks to Dana."* The card shows how many open tasks move. When you approve, the deal and those tasks move and your teammate is notified. **Undo** puts back the deal, and the tasks that haven't changed since, for 7 days.
+
+If you ask to move only the deal, the tasks stay with the people they are assigned to.
+
 ## Limits
 
 - **One page at a time.** The header checkbox selects the deals on the page you are looking at. To cover more than that, set the list's page size to 100, or repeat on each page. Use the list's filters first (for example by status) to narrow the list to the deals you mean.

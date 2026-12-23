@@ -54,6 +54,10 @@ PDF branding uses your organization's report colors and footer text from organiz
 The Reports tab holds two different things. The **status report** is what you send to a client — property details, key dates, task progress. The **file record** is the compliance archive you keep: the full email and text history plus every document. If you already use CTM, SkySlope, or Dotloop for broker review, the file record is what you export at closing to file alongside it.
 :::
 
+### Ask Sofia for the PDF {#ask-sofia}
+
+Open the deal and ask Sofia for its Transaction Summary or commission statement. She makes the same PDF and gives you a link that works for 7 days. You can name a template for the summary, or add a short note to print on either one. She doesn't email the PDF or save it in the deal's documents.
+
 ### Commission statement
 
 DocJacket can generate a realtor commission statement as a PDF for a deal. On the deal's **Reports** tab, click **More**, then **Commission Statement**. The file downloads as `CommissionStatement-` followed by the date, for example `CommissionStatement-2026-01-15.pdf`.

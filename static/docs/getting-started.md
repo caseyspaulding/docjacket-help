@@ -93,4 +93,4 @@ Here is that daily loop in 42 seconds.
 - [**Understand roles**](./understanding-roles.mdx) — team permissions and transaction contact roles
 - **Video Courses** — every walkthrough, in the app under **Video Courses**
 
-If you ever get stuck, open **Sofia** from the right side of the app and ask. She can answer how-to questions and show you where things are.
+If you ever get stuck, open **Sofia** from the right side of the app and ask. She can answer how-to questions and show you where things are. See [what Sofia can do](../what-sofia-can-do/index.mdx) and [prompts to copy](../what-sofia-can-do/prompts-that-work.mdx).

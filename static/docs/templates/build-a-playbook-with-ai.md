@@ -94,6 +94,12 @@ You can also set up Playbooks without opening the builder first. On any deal, op
   />
 </div>
 
+## Give Sofia your checklist in the chat {#checklist-in-chat}
+
+Open **Ask Sofia**, attach your checklist as a PDF, Word (.docx), .txt or .csv file, or paste the whole list, and ask for a Playbook. She keeps your task names, puts them in a draft and tells you what she added. If another draft is already open, she asks what to do with it first.
+
+Nothing is created until you approve the card in the chat or create the Playbook in the builder.
+
 ## Review and create
 
 The **Review** step lists everything the draft will add. Untick any line you don't want. **Test it** shows the key dates worked out against a sample date so you can check the timing.

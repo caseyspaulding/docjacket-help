@@ -27,6 +27,7 @@
     "test-outbound-referral-copy": "node --test scripts/outbound-referral-copy.test.mjs",
     "test-playbook-task-copy": "node --test scripts/playbook-task-editing-copy.test.mjs",
     "test-compliance-filing-copy": "node --test scripts/compliance-filing-copy.test.mjs",
+    "test-what-sofia-can-do-copy": "node --test scripts/what-sofia-can-do-copy.test.mjs",
     "build-corpus": "node scripts/build-help-corpus.mjs",
     "prebuild": "node scripts/regen-llms-full.mjs && node scripts/mirror-docs-md.mjs && node scripts/build-help-corpus.mjs",
     "build": "docusaurus build",

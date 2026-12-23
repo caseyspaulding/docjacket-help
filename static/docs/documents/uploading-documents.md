@@ -123,6 +123,17 @@ The panel then lists each document as **old name → new name**, plus any that w
 
 Batch Rename always applies to **all** documents on the deal — there's no option to rename only the ones you've ticked, and no preview before **Rename All**. New names come from your organization's naming rule (your default **Split** rule) in **Settings > Documents > Naming Rules**, using tokens like `{PropertyAddress}`, `{DocType}`, and `{Date}`. If you haven't set up a rule, each file is named after its document type (for example `Purchase Agreement.pdf`). Admins can edit naming rules; see [Document Settings](../settings/document-settings.md).
 
+## Ask Sofia to tidy a deal's files {#ask-sofia}
+
+Open the deal, then **Ask Sofia**, and say what you want:
+
+- *"Add a Lender folder on this deal."* She can add, rename, nest and delete the deal's own folders. When she deletes one, the card says where its files go.
+- *"Move the appraisal into the Lender folder."* She can also rename files, change their type or review status, and archive them.
+
+Each change goes on a card. Nothing changes until you approve it, and **Undo** is there for 7 days. A notice already sent to the person who uploaded a file can't be taken back. She never deletes a file: she archives it instead.
+
+If a folder is shared by all your deals, she says so before anything changes, because the change would reach every deal.
+
 ## Deleting a document
 
 To remove a file from a transaction:

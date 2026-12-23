@@ -89,6 +89,16 @@ Select multiple intake items to assign or dismiss them together. Bulk assignment
 
 Click a row to open the message. The checkbox on the row only selects it for **Assign** or **Dismiss**; it does not open the message.
 
+## Ask Sofia to clear the Inbox {#ask-sofia}
+
+Ask Sofia *"What's waiting in my Inbox?"* and she lists the emails, form submissions and notes that aren't on a deal. Then tell her which ones to file and on which deal, or which to dismiss. She puts up to 25 on one card, and nothing moves until you approve it.
+
+There is no **Undo** button for this:
+
+- **A filed email** can be [unlinked or moved](#unlink-or-move-a-filed-email).
+- **A dismissed email** can be restored from **Dismissed** for 30 days.
+- **A dismissed form submission or note** can't be restored.
+
 ## Dismissing items
 
 Dismiss items that do not need to be routed. Dismissed items are removed from the routing workflow; use this for spam, duplicates, or messages that do not belong in a transaction record.

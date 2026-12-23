@@ -18,7 +18,7 @@ These are the AI features inside DocJacket. They are separate from **[AI Access]
 
 :::tip Start here
 - **Most people start with** [Contract Extraction](./contract-extraction.mdx): upload a signed contract and DocJacket fills in the deal for you to check.
-- **To have Sofia make a change on a deal,** open **Ask Sofia** on the deal and ask in plain words. See [Sofia, your AI assistant](./ask-ai-assistant.mdx).
+- **To have Sofia make a change on a deal,** open **Ask Sofia** on the deal and ask in plain words. See [Sofia, your AI assistant](./ask-ai-assistant.mdx), or the full list of [what Sofia can do](../what-sofia-can-do/index.mdx).
 - **Reviewing what the AI may do for your brokerage?** See [How DocJacket's AI is controlled](./ai-controls.mdx).
 :::
 
