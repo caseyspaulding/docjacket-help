@@ -94,7 +94,9 @@ See [Email Automation](./email-automation.mdx) for the task-email behavior, and 
 
 ## Saving a transaction as a Playbook
 
-If a transaction has a useful set of key dates, tasks, and automation rules, save it as a new Playbook template. Then open the new Playbook in the builder to clean it up before using it as a standard workflow.
+Open the deal, go to **Key Dates**, click **Save as Template**, type a **Playbook Name** and click **Save Template**. To save only one group of tasks, go to **Tasks**, open the group's menu and choose **Save as a new Playbook**. You can also ask Sofia to save the deal as a Playbook.
+
+See [Saving a transaction as a Playbook](../templates/timeline-templates.md#saving-a-transaction-as-a-playbook) for each step and what is saved.
 
 ## Tips
 
