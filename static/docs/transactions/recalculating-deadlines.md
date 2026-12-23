@@ -54,6 +54,10 @@ Dates can chain: Final Walkthrough counts from Closing, and Closing counts from 
 
 Dates and tasks with a plain fixed date are left alone. So are dates that are **Completed** or **N/A**, and any date you've manually overridden.
 
+### If you remove a date that others count from
+
+The key dates that count from it keep the day they had and show **Missing anchor**. Check that each day is still right, or open the key date and enter the right one. If you put the removed date back with a new day, they are worked out from it again.
+
 ## Getting every deadline right
 
 If you changed the contract or closing date and the other deadlines didn't follow, those deadlines were **manual** (typed or extracted) with no anchor. To fix them:
@@ -73,9 +77,13 @@ The date it depends on is set, but this date hasn't been filled in from it yet. 
 
 ## Why aren't my key dates in chronological order?
 
-The **timeline on a transaction is manually orderable** — you can drag rows into whatever sequence you want — so it sorts by that order, *not* strictly by date. The first Playbook you apply to a deal puts the dates it adds in date order (dates with no date yet go last). After that, nothing re-sorts on its own: when a date changes, or you apply another Playbook, each row keeps its position.
+The timeline on a deal has its own order. It isn't always in date order:
 
-To put them back in date order, **drag the handle on each row** to reorder the timeline the way you want it. (Date-driven views — like the upcoming-deadlines and calendar views — always list strictly by date, so if you just want to see what's next by date, use those.)
+- **When you first add a Playbook to a deal**, its key dates are listed in the order saved in the Playbook, including the ones with no date yet. Other dates already on the deal, from the contract or typed by you, are fitted in by date. Any of those with no date go last.
+- **After that, rows stay where they are.** Nothing moves when a date changes, or when you add another Playbook. A new date you type, or one read from a later contract, goes at the bottom.
+- **You can drag rows** into any order you want.
+
+To put them all in date order, click **Sort by date** above the timeline. It lists the earliest date first and the ones with no date last, and saves that order. (Date-driven views, like upcoming deadlines and the calendar, always go strictly by date.)
 
 ## A note on task due dates
 

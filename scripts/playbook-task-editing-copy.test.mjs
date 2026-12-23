@@ -1,6 +1,6 @@
 import {describe, it} from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {readdir, readFile} from 'node:fs/promises';
 
 const EDITOR_PAGE = 'docs/templates/transaction-playbooks.md';
 const BUILDER_PAGE = 'docs/templates/build-a-playbook-with-ai.md';
@@ -57,5 +57,41 @@ describe('PlaybookTaskEditingCopyTests', () => {
       const t = await readFile(page, 'utf8');
       assert.doesNotMatch(t, /select (several|multiple) tasks/i, `${page} claims a task multi-select`);
     }
+  });
+});
+
+describe('KeyDateOrderCopyTests', () => {
+  const RECALC_PAGE = 'docs/transactions/recalculating-deadlines.mdx';
+  const KEY_DATES_PAGE = 'docs/transactions/key-dates-and-financials.mdx';
+
+  it('a: the recalculating page says a new deal follows the Playbook order, and names Sort by date', async () => {
+    const s = section(await readFile(RECALC_PAGE, 'utf8'), /chronological order/i);
+    assert.ok(s, 'has the "chronological order" section');
+    assert.match(s, /order saved in the Playbook/);
+    assert.match(s, /fitted in by date/);
+    assert.ok(s.includes('**Sort by date**'), 'names the Sort by date button');
+    for (const name of await readdir('docs', {recursive: true})) {
+      if (!/\.mdx?$/.test(name)) continue;
+      assert.doesNotMatch(await readFile(`docs/${name}`, 'utf8'), /puts the dates it adds in date order/, name);
+    }
+  });
+
+  it('b: the key dates page says the same', async () => {
+    const s = section(await readFile(KEY_DATES_PAGE, 'utf8'), /isn't in date order/i);
+    assert.ok(s, 'has the "isn\'t in date order" section');
+    assert.match(s, /order saved in the Playbook/);
+    assert.match(s, /fitted in by date/);
+    assert.ok(s.includes('**Sort by date**'), 'names the Sort by date button');
+  });
+
+  it('c: both pages say dates keep their day when the date they count from is removed', async () => {
+    const recalc = section(await readFile(RECALC_PAGE, 'utf8'), /remove a date that others count from/i);
+    assert.ok(recalc, 'has a section on removing a date');
+    assert.match(recalc, /keep the day they had/);
+    assert.ok(recalc.includes('**Missing anchor**'), 'names the badge');
+    const line = (await readFile(KEY_DATES_PAGE, 'utf8')).split('\n').find((l) => l.startsWith('- **Missing anchor**'));
+    assert.ok(line, 'explains Missing anchor');
+    assert.match(line, /was removed/);
+    assert.match(line, /keeps the day it had/);
   });
 });

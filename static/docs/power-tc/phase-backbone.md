@@ -56,7 +56,7 @@ To set an anchored due date on a template task:
 
 1. Open the task in the Playbook.
 2. Under **When it's due**, pick the key date in **Due date is based on** (Inspection Deadline, Financing Deadline, Closing, and so on).
-3. Enter the number of **Days** and choose **Before / after**.
+3. Enter the number of **Days** and choose **Before / after**. Enter **0** for the day itself. If you leave **Days** empty, the task has no due date.
 
 ![Playbook task editor, When it's due section: Due date is based on Effective Date, Days 10, Before / after set to After, Count using Calendar days](/img/power-tc/phase-backbone-due-date.png)
 
