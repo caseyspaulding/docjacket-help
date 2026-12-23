@@ -429,6 +429,7 @@ Some things stay with you, even if you ask and would approve:
 ## Related
 
 - [AI Features overview](./index.mdx)
+- [What Sofia Remembers](./what-sofia-remembers.mdx)
 - [Text the Assistant (SMS)](./text-the-assistant.mdx)
 - [Restoring an Archived Transaction](../transactions/restoring-an-archived-transaction.mdx)
 - [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx)
