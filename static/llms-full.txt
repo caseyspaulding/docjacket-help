@@ -24,16 +24,76 @@ Whether you're an independent TC juggling 30+ files or an agent keeping tabs on 
 - **Messages and inbox** — Keep transaction communication connected to the right deal.
 - **Reports and calculators** — Prepare transaction reports, commission statements, and deal-specific calculations.
 
-## Ready to dive in?
+## Your first week
 
-Here's the best path for new users:
+Customers who stay with DocJacket get through the same short path in their first week. Do these in order.
 
-1. [**Create your account**](./creating-your-account.mdx) — Sign up, create your workspace, and land on the dashboard
-2. [**Set up your first transaction**](./your-first-transaction.mdx) — Upload documents or create a deal manually
-3. [**Learn the layout**](./navigating-docjacket.mdx) — Get comfortable with the dashboard and sidebar
-4. [**Understand roles**](./understanding-roles.mdx) — Learn team permissions and transaction contact roles
+### Day 1: set up once
 
-If you ever get stuck, hit the **help chat button** in the bottom-right corner of the app — our AI assistant can answer questions in real time.
+1. [**Create your account**](./creating-your-account.mdx) and your workspace.
+2. **Build your Playbooks.** A Playbook holds the key dates, tasks, emails and documents for one kind of deal, so every new deal sets itself up. Start from a DocJacket starter for your state, or [build one with Sofia](/docs/templates/build-a-playbook-with-ai) by answering a few questions. See [Playbooks](/docs/templates/timeline-templates).
+3. **Install an email starter pack** under **Templates > Email Templates**. See [Email Templates](/docs/templates/email-templates).
+4. **Connect Gmail or Outlook** so emails go out from your own address. See [Google Workspace](/docs/integrations/google-workspace) or [Microsoft Outlook](/docs/integrations/microsoft-outlook).
+5. **Invite your team** and give each person a role. See [User Management](/docs/settings/user-management).
+
+Coming from dotloop, SkySlope or another system? Sofia can bring your checklist, emails and summary sheet over for you. See [Switching to DocJacket](./switching-to-docjacket.mdx).
+
+### The full setup, start to finish
+
+This walkthrough covers steps 2 to 5 in about four minutes.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2dyzh903riry22ym7uenje?embed_v=2"
+    title="The full setup, start to finish - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+### Day 2: your first real deal
+
+[**Set up your first transaction**](./your-first-transaction.mdx) from the signed contract: apply your Playbook, confirm the key dates, share the client portal and send the intro email.
+
+This narrated video follows one signed contract from upload to an open file with its dates already on the timeline (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+### Every day after: run your day
+
+Each morning, check what's due across your deals, tick off finished tasks and key dates, and send the emails that are ready. See [A Day with One Deal](/docs/transactions/a-day-with-one-deal).
+
+Here is that daily loop in 42 seconds.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/6Dzx2zobCTU?rel=0"
+    title="Run your day: check off key dates and tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## Find your way around
+
+- [**Learn the layout**](./navigating-docjacket.mdx) — the dashboard and sidebar
+- [**Understand roles**](./understanding-roles.mdx) — team permissions and transaction contact roles
+- **Video Courses** — every walkthrough, in the app under **Video Courses**
+
+If you ever get stuck, open **Sofia** from the right side of the app and ask. She can answer how-to questions and show you where things are.
 
 ---
 
@@ -90,101 +150,109 @@ Next up: [Set up your first transaction](./your-first-transaction.mdx)
 
 # Your First Transaction
 
-Let's walk through creating a transaction from scratch. By the end, you'll have a deal set up with contacts, key dates, and tasks — ready to manage.
+Your first real deal is where DocJacket starts saving you time. Customers who stay with DocJacket do the same few things on their first deal: they apply a Playbook, check the key dates, share the client portal and send the intro email. This page walks through each one.
 
-## Two ways to create a transaction
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2c1pwi03iwry22pj9qjycs?embed_v=2"
+    title="Your first real deal - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
-From the **Transactions** page, click **New Transaction** to start with document upload and extraction. If you prefer to enter everything yourself, use the manual transaction form.
+:::tip Set up your Playbooks first
+A Playbook adds the key dates, tasks and emails every deal of that kind needs. If you haven't built one yet, start with [The full setup, start to finish](/docs/getting-started) or [Build a Playbook with AI](/docs/templates/build-a-playbook-with-ai). You can still create the deal first and add a Playbook later.
+:::
 
-- **Upload Documents** — Upload a contract PDF and let AI do the heavy lifting
-- **Create manually** — Fill in the deal details yourself
+## 1. Upload the signed contract
 
-![Transactions page with the New Transaction button in the upper-right corner](/img/transactions/transactions-list.png)
+1. Open **Transactions** and click **New Transaction**.
+2. Keep **Create New Transaction** selected, then drop in the signed purchase contract (PDF, JPG or PNG) or click **Browse Files**.
+3. DocJacket asks **Who do you represent on this deal?** Both sides sign the same contract, so it can't tell from the PDF. Pick **buyer**, **seller** or **both (dual agent)**. Your answer picks the Playbook.
+4. Confirm the document type and state, then click **Extract**.
 
-### Option A: Upload Documents (recommended)
+![Who do you represent on this deal? with buyer, seller and both options over the Upload Documents screen](/img/getting-started/who-do-you-represent.jpg)
 
-This is the fastest way. Upload contract documents and DocJacket will read through them and pull out:
+If the PDF holds several documents, **Smart Split** lets you separate them first. If you drop in something that isn't a purchase contract, such as an addendum, see [If the document isn't a purchase contract](../transactions/creating-a-transaction.mdx#if-the-document-isnt-a-purchase-contract).
 
-- Buyer and seller names
-- Property address
-- Purchase price and earnest money
-- Contract date, closing date, and key deadlines
-- Contingency periods
+## 2. Check what was read from the contract
 
-1. Click **New Transaction**
-2. Choose **Create New Transaction**
-3. Choose the transaction side
-4. Drop in PDFs, JPGs, or PNGs
-5. Click **Upload & Continue**
-6. Review **Smart Split** if it appears
-7. Review the extracted data and save the transaction
+DocJacket reads the address, parties, price and dates, and shows a confidence score at the top.
 
-![Upload Documents screen with Create New Transaction selected and a document drop zone](/img/getting-started/new-transaction-upload.png)
+- Click **See all extracted fields** to check everything.
+- Each **page badge** links a field back to its page in the contract. Check any field that has no badge.
+- Dates marked **Calculated** were worked out from the contract, for example Earnest Money Due 3 days after the Effective Date.
+- Click any field to fix it. When everything looks right, click **Create deal**.
 
-If you drop in something that isn't a purchase contract, such as an addendum, the review screen tells you and offers a way forward. See [If the document isn't a purchase contract](../transactions/creating-a-transaction.mdx#if-the-document-isnt-a-purchase-contract).
+## 3. Apply your Playbook
 
-### Option B: Create manually
+Once the deal is created, the **Set up this deal** card suggests the Playbook that matches the deal's state, side and type.
 
-If you don't have a contract handy or prefer to enter details yourself:
+![Set up this deal card suggesting a Florida buyer-side Playbook, with Choose a Playbook, Skip for now and Apply buttons](/img/getting-started/set-up-this-deal.jpg)
 
-1. Open the manual transaction form: on the dashboard, click **Create Transaction** in the quick actions. If you uploaded a document that isn't a purchase contract and no property address was found, the review screen offers **Enter the deal by hand**.
-2. Fill in the basics under **Basic Information**: property address, status, type, and side. Pick **Type** and **Side** from the dropdowns, whichever kind of deal it is
-3. Add any known key dates, financials, agents, and parties
-4. Click **Create Transaction**
+- **Apply** adds the Playbook's key dates and tasks in one step. Dates from your contract are kept, and the Playbook adds its own.
+- **Choose a Playbook** lists every Playbook you have, with what each one matches.
+- **Skip for now** leaves the deal without one. You can add a Playbook later from the deal's Overview or Tasks tab.
 
-You can always add more details later from the transaction overview.
+If the suggested Playbook isn't the one you expected, ask Sofia why on the deal. See [Wrong Playbook on a deal](/docs/templates/transaction-playbooks).
+
+## 4. Confirm the key dates
+
+Open the deal's **Overview**. The timeline shows every key date and where it came from, for example *14 key dates · 6 from your contract · 8 from your template*.
+
+![Deal Overview with What needs attention, the applied Playbook and the key date timeline](/img/getting-started/new-deal-overview.jpg)
+
+On day one, check each key date against the contract. Click a date to fix it, and dates that depend on it move with it. **What needs attention** at the top lists anything overdue or due in the next 72 hours.
+
+## 5. Share the client portal on day one
+
+The portal is your client's own view of the deal: key dates, people and progress, without emailing you for updates. Sharing it on the first day is one of the habits customers who stay with DocJacket have in common.
+
+1. Open the deal's **Portal** tab. The preview shows what your client sees on their phone.
+2. Click **Send portal links**.
+3. Tick each person and how they get their link (email, text or both). You can also type in another address, such as a lender.
+4. Click **Send Portal Links**.
+
+![Send Portal Links dialog with the buyer and buying agent selected by email](/img/client-portal/send-portal-links.jpg)
+
+Visits and downloads show at the top of the Portal tab. For agent links, branding and sending the portal as an email, see [Sharing Portal Links](/docs/client-portal/sharing-portal-links).
+
+## 6. Send the intro email
+
+If your Playbook includes an intro email, its task shows **Review & send** on the Tasks tab.
+
+1. Click **Review & send**.
+2. Check the recipients and the wording. Smart fields are already filled in from the deal.
+3. Click **Send & complete task** when you're ready.
+
+Nothing goes out until you send it. See [Sending Emails](/docs/messages/sending-emails) for more.
+
+## 7. See what documents are still missing
+
+Open **Documents needed** on the deal to see which documents the deal still needs. See [Documents Needed](/docs/documents/audit-mode).
+
+## No contract yet? Create the deal by hand
+
+1. On the dashboard, click **Create Transaction** in the quick actions. If you uploaded a document that isn't a purchase contract and no address was found, the review screen offers **Enter the deal by hand**.
+2. Fill in the property address, status, type and side under **Basic Information**.
+3. Add any key dates, financials, agents and parties you know.
+4. Click **Create Transaction**, then apply a Playbook from the Overview.
 
 ![Manual New Transaction form with basic information, workflow, property address, and key date fields](/img/getting-started/manual-transaction-form.png)
 
-## Add your contacts
+## Add the rest of the people
 
-Every deal has people involved. Use the transaction **Contacts** tab or contacts section to add the key players:
+The contract fills in the buyers, sellers and agents it names. Add anyone else, such as title, the lender or an inspector, from the deal's **Contacts** tab. Their role decides which emails reach them. See [Contact Roles](/docs/contacts/contact-roles).
 
-- **Buyers and Sellers** — The principals in the deal
-- **Agents** — The listing agent, buying agent, or both
-- **Title Company** — Who's handling closing
-- **Lender** — If there's financing involved
-- **Other vendors** — Inspectors, surveyors, appraisers, etc.
+## Next steps
 
-You can pick from your existing contacts or create new ones on the fly.
-
-![Transaction Contacts tab with buyers, sellers, agents, and professional services organized by role](/img/contacts/transaction-contacts-tab.png)
-
-## Add your workflow
-
-Use the **Tasks** tab to get the work moving:
-
-1. Add one-off tasks with the quick-add bar
-2. Use **Add Playbook** when you have a reusable Playbook ready
-3. Use **Generate** to get suggested tasks for this transaction
-4. Review due dates, assignees, priorities, and task status
-
-Use the closing timeline on the **Overview** to track closing, contract, inspection, financing, appraisal, possession, and other important dates.
-
-![Transaction Overview timeline showing key dates and checklist controls](/img/transactions/transaction-overview.png)
-
-## Check your tasks
-
-Head to the **Tasks** tab. Tasks can be grouped by Playbook and filtered by status or assignee.
-
-Priorities are:
-
-- **Urgent**
-- **High**
-- **Medium**
-- **Low**
-
-You can add tasks manually, add a Playbook, or let AI suggest tasks based on the transaction details.
-
-![Transaction Tasks tab with Playbook tasks, due dates, completion status, and task controls](/img/tasks/transaction-tasks-tab.png)
-
-## You're all set!
-
-Your first transaction is up and running. Here's what to explore next:
-
-- [**Documents**](/docs/documents) — Upload contracts, disclosures, and other files
-- [**Client Portal**](/docs/client-portal) — Share a branded portal with your clients and agents
-- [**AI Features**](/docs/ai-features) — Let AI handle the busy work
+- [**A Day with One Deal**](/docs/transactions/a-day-with-one-deal) — what to check each day once the deal is running
+- [**Sharing Portal Links**](/docs/client-portal/sharing-portal-links) — agent links, branding and portal emails
+- [**Creating Tasks**](/docs/tasks/creating-tasks) — add a task the Playbook doesn't have
+- [**Meet Sofia**](/docs/ai-features/ask-ai-assistant) — ask your AI assistant about the deal
 
 ---
 
@@ -277,6 +345,19 @@ DocJacket includes these built-in roles:
 Only Owners and Admins can permanently delete a deal, and only they can restore a deleted deal from **Recently deleted** on the Transactions page. Every other role that can edit deals can archive and restore archived deals. **Settings > Roles** shows this as **Permanently delete deals**.
 
 **By default, every team member sees every deal.** A role decides what a person can change — settings, the team, billing, saved passwords — and Viewer is read-only. To focus on your own work, use the **Mine** view on Transactions or **Assigned to me** on Tasks; these filter your own view and don't hide anything from anyone else. To actually keep a role to its own deals, use the **Deal visibility** setting below.
+
+Not sure whether someone needs a login at all? This 49-second video compares a team login, read-only Viewer access and a plain portal link.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/M1FBUWIFrkw?rel=0"
+    title="Team member, Viewer or portal link: who gets what access - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### Limit a role to the deals its members are on
 
@@ -674,6 +755,10 @@ Ask Sofia, or send a request from the **Contact Support** page inside the app. S
 
 Switching to DocJacket from **SkySlope** — or Dotloop, dotloop, Brokermint, or another transaction platform? You can bring your active deals over yourself in a few minutes each. There's no live SkySlope sync, but you don't have to re-type anything: **export the documents you already have and let DocJacket rebuild the deal from them.**
 
+:::tip Moving your whole setup, not just deals?
+[Switching to DocJacket](./switching-to-docjacket.mdx) covers the full move: bringing your checklist, emails and summary sheet over with Sofia, then your active deals, then past deals.
+:::
+
 ## Is there a SkySlope integration or automatic import?
 
 **Not a live, one-click sync.** DocJacket doesn't connect to SkySlope's system to pull loops in automatically. Instead, you use DocJacket's **Upload & Extract** to recreate each deal from its documents — the AI reads the contract and fills in the property, parties, key dates, and contract terms for you. For most files this takes a couple of minutes and you're not entering data by hand.
@@ -749,6 +834,19 @@ Use **Import past deals** to bring in deals that closed before you started with 
 ## Who can use it, and where
 
 Only an **Owner or Admin** can import past deals. Go to **Settings**, open the **Transactions** group, and click **Import past deals**.
+
+This 60-second video shows collected and expected TC income in **Reports**, then imports past deals so your year-to-date numbers are complete.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/O2FKybtB4yk?rel=0"
+    title="See your TC income and import past deals - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Before you start
 
@@ -841,11 +939,101 @@ There is no undo button for an import, so check the preview before you click **I
 
 ---
 
+# Switching to DocJacket from dotloop, SkySlope or another system
+
+You don't have to rebuild your business by hand. Most coordinators move over in this order: bring the way you work (checklist, emails, summary sheet), move the deals that are live today, then bring past deals only if you want them in your reports.
+
+There's no live sync with dotloop, SkySlope or other systems. Everything below works from what you already have: your checklist, your email wording and each deal's documents.
+
+## 1. Bring your checklist, emails and summary sheet
+
+Sofia, your AI assistant, can carry your old setup over one piece at a time. Nothing changes until you approve it.
+
+1. Go to **Settings › Organization** and click **Set up with Sofia**.
+2. Tell her you're coming from another system. She asks what to bring first. Most coordinators start with the checklist, because the emails hang off its tasks.
+3. For the checklist, Sofia opens the Playbook builder and points to **Start from my checklist and emails**. Paste your checklist one task per line (or upload a PDF, .txt or .csv), add your emails, pick the state and side, and click **Prepare my draft**. The draft keeps your own task names. Nothing is created until you click **Create Playbook**.
+4. Back in Sofia's chat, paste your old emails and the column names from your summary sheet. She puts your email templates and your summary on one card. Read each line, then click **Approve all**. You can undo it for seven days.
+
+Each new email waits in your **Review queue** the first time it sends, so you can check it before it reaches a client.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzc4xq0798q70jegexfp0d?embed_v=2"
+    title="Coming from another system - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+More detail: [Coming from another system](../ai-features/ask-ai-assistant.mdx#coming-from-another-system) and [Build a Playbook with AI](../templates/build-a-playbook-with-ai.md).
+
+## 2. Move your active deals
+
+Start with the deals that are live today, so nothing in flight slips.
+
+1. In your old system, download the deal's documents as PDFs: the purchase contract at minimum, plus addenda and disclosures. One combined PDF is fine.
+2. In DocJacket, go to **Transactions**, click **New Transaction**, choose **Create New Transaction** and drop the PDFs in.
+3. DocJacket reads the contract and fills in the property, the people, the key dates and the price. Check the fields, then create the deal. Its Playbook, key dates and documents are ready, the same as any new deal.
+
+Notes, task history and comments that live only in your old system don't come over. Add anything you still need as a note or task on the deal.
+
+Step by step, with screenshots: [Your First Transaction](./your-first-transaction.mdx). The same steps for a SkySlope or dotloop export: [Importing Deals from SkySlope](./importing-deals-from-skyslope.mdx).
+
+This narrated video shows one contract going in and the file opening with its parties, price and dates filled in (7 minutes, demo data).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## 3. Import past deals if you want them in your reports
+
+You don't need closed history to start working. If you want past deals, and the TC fee you were paid for each, in your reports, an Owner or Admin can import closed and cancelled deals from a CSV file in **Settings**. Re-uploading the same file doesn't create duplicates. See [Import past deals](./importing-past-deals.mdx).
+
+## If your broker still needs dotloop, SkySlope or KW Command
+
+You can keep using both. The **Send to compliance** button on a deal's **Documents** tab can give you a bundle of the deal's documents, relabeled to match your compliance system's checklist, to download or email. Some organizations can also have Sofia file the deal in the compliance system while they watch, or bring a dotloop loop's documents into the deal. See [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx).
+
+This 36-second video shows the bundle: check each file's label, then download a ZIP or email it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oUNSuaI9qdY?rel=0"
+    title="Compliance: download or email a bundle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## Other ways to bring data in
+
+- **Follow Up Boss:** sync contacts and deals. See [Follow Up Boss](../integrations/follow-up-boss.md).
+- **Your email:** connect Gmail or Outlook so deal emails come in and go out from your own address. See [Google Workspace](../integrations/google-workspace.mdx) and [Microsoft Outlook](../integrations/microsoft-outlook.mdx).
+- **A large batch:** if you have many deals to move, [contact support](./contacting-support.md) and we'll help you plan it.
+
+---
+
 ## Operations
 
 # Operations
 
 Operations pages are the surfaces your team checks during the day to decide what needs attention next. They are not one single queue; each surface answers a different operational question.
+
+:::tip Start here
+- **Each morning:** open the [Dashboard](./dashboard.md), then the **Tasks** page in the sidebar.
+- **Anything waiting for your OK** (emails, Sofia's changes, portal links) is in the [Review Queue](./pending-review.md), the icon in the top bar. The bell is different: it lists what already happened.
+- **A contract you uploaded but never saved** waits under [Extraction Review](./extraction-review.md).
+:::
 
 ## In this section
 
@@ -871,7 +1059,7 @@ Uploading a contract starts a workflow, but it does not create or update transac
 1. **Upload** - Add documents through **Upload Documents** or transaction **Extract Data**.
 2. **Scan** - DocJacket runs extraction and shows progress.
 3. **Review** - Open the extracted data, citations, confidence, warnings, and changed-field comparison.
-4. **Save** - Click **Create Transaction**, **Create Listing**, or **Update Transaction**.
+4. **Save** - Click **Create deal**, **Create Listing**, or **Update Transaction**.
 
 If the scan finishes but the save step does not happen, the work is unfinished. Look for it in **Pending Uploads**, the topbar **Review queue**, or the **AI Extractions** page.
 
@@ -1290,7 +1478,20 @@ Depending on the extraction, merged review can:
 - Show source document chips and citations
 - Let you choose which eligible extracted dates should be added to the transaction timeline
 
-The final button still does the real save: **Create Transaction**, **Create Listing**, or **Update Transaction**.
+The final button still does the real save: **Create deal**, **Create listing**, or **Update Transaction**.
+
+This 73-second video shows a merged review of a contract and its addendum: settle the date they disagree on, then create the deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/mhbe1St58TM?rel=0"
+    title="Review and approve a new deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Is there a flag button on the review screen?
 
@@ -1731,6 +1932,12 @@ Once this is in place, a new file looks like: pick the right Playbook → DocJac
 
 Transactions are the heart of DocJacket. Every real estate deal you manage — from the moment a contract is signed to the day it closes — lives here.
 
+:::tip Start here
+- **New deal?** Upload the signed contract: [Creating a Transaction](./creating-a-transaction.mdx), or forward it: [Start a Deal by Email](./start-a-deal-by-email.mdx).
+- **Working a deal day to day?** [A Day with One Deal](./a-day-with-one-deal.mdx) follows one deal from contract to closing.
+- **Dates wrong or moved?** [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
+:::
+
 ![Transactions page with filters, columns, saved views, and transaction rows](/img/transactions/transactions-list.png)
 
 Your **Transactions** page is home base. It shows every deal you're managing in a searchable, filterable table. You can:
@@ -1786,6 +1993,19 @@ There are two main ways to create a transaction in DocJacket: upload documents a
 You can also forward a signed contract to your organization's new-deal address and DocJacket creates the deal for you. See [Start a Deal by Email](./start-a-deal-by-email.mdx).
 :::
 
+This walkthrough shows all three ways a new deal comes in (uploading the contract, emailing it to your new-deal address, and an online form) and what runs once a Playbook is on.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx4yhrj700bpo621oj8xnxz7?embed_v=2"
+    title="How a new deal comes in - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Upload Documents (recommended)
 
 The fastest way to get a deal set up is the **Upload Documents** flow.
@@ -1808,11 +2028,24 @@ DocJacket can extract:
    - Contract date, closing date, and key deadlines
    - Contingency periods
 
-Always review the extracted data before saving. Nothing is final until you click **Create Transaction**, **Create Listing**, or **Update Transaction** on the review screen.
+Always review the extracted data before saving. Nothing is final until you click **Create deal**, **Create Listing**, or **Update Transaction** on the review screen.
 
 :::tip
 Got a contract with multiple documents bundled into one PDF? DocJacket's AI can detect and split them automatically. See [Smart Document Splitting](/docs/ai-features/smart-document-splitting) for details.
 :::
+
+The short version, in 47 seconds: upload the signed contract, check what was read, create the deal and apply your Playbook.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/agsnNtYg-KQ?rel=0"
+    title="Start a deal from your contract and apply your Playbook - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### If the document isn't a purchase contract
 
@@ -1822,6 +2055,40 @@ If you upload a document that DocJacket reads as something other than a purchase
 - **No property address was found:** there is nothing to name a deal by yet. Click **Upload the purchase contract**, or **Enter the deal by hand**.
 
 The Dates card names the document it read, for example "We found 3 dates in this addendum".
+
+## Check before you save
+
+The review screen puts what DocJacket read on the left and the contract on the right. A field with a page tag, such as **p.1**, shows the page it came from, so you can check it against the contract without scrolling.
+
+![The review screen: seller names, email and phone read from the contract, each with a p.1 page tag, and the source contract open beside them](/img/transactions/review-fields-with-source.jpg)
+
+A two-minute check here saves fixing emails and dates later. Look at these first:
+
+- **Property address.** Every email, the portal and your reports use it. Check the street number and the city.
+- **Your side.** It picks the Playbook, the key dates and the tasks. If DocJacket asked who you represent, make sure the answer was right.
+- **Names and emails of the parties.** Emails go to these addresses. A misread letter sends mail to the wrong person.
+- **Price, earnest money and loan amount.** After a counter-offer, the loan amount can still use the old price. Work it out from the final price.
+- **Contract date, effective date and closing date.** Most deadlines count from these, so one wrong date moves every task after it.
+- **Blank dates.** Only dates found on the contract are filled in. A blank date is normal when the contract doesn't have it; add the ones you know.
+
+When it looks right, click **Create deal**. DocJacket then suggests the Playbook for your state and side. Click **Apply this checklist**, or choose another. You can change anything on the deal later.
+
+## Fix a field after the deal is created
+
+If you spot a wrong field after you save, open the deal, click **Edit**, change the field, and click **Save Changes**. Anything built from that field, like the **Financial Summary**, uses the new value.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx6p53jd001qn621ob6izuca?embed_v=2"
+    title="Fix a field the contract got wrong - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+If you change a date that other deadlines count from, see [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
 ## Create manually
 
@@ -2017,6 +2284,19 @@ Some dates are governed transaction dates, also called canonical key dates. A go
 
 Custom key dates are one-off dates for a specific deal. They can still appear on the timeline, link to tasks, and use reminders, but they do not replace governed transaction date fields.
 
+This video explains Contract Date and Effective Date, why some dates show red, where each date comes from, and how to clear past dates on a deal that's already under way (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/JE4yKQK6CGE?rel=0"
+    title="How contract dates work: Effective Date and overdue dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Why the timeline isn't in date order — and how to fix it
 
 The closing timeline is in **manual order**, not date order. It keeps whatever order you
@@ -2071,7 +2351,7 @@ A few things worth knowing:
 
 ### What closing a key date stops
 
-Marking a key date **Completed**, **Waived** or **N/A**, or deleting it, cancels the reminders and scheduled emails for that date that haven't gone out yet. Reopening the key date doesn't start them again; add a new reminder if you still want one.
+Marking a key date **Completed**, **Waived** or **N/A**, or deleting it, cancels the reminders and scheduled emails for that date that haven't gone out yet. Restoring the key date alone doesn't start them again. Changing its date afterwards does: its reminders move to the new day. Scheduled emails that were cancelled stay cancelled, so add those again if you still want them.
 
 Linked tasks are separate. **Waived** and **N/A** ask **Also skip the linked tasks?** (checked unless you uncheck it): skipped tasks stop their own reminders, and nothing is deleted. **Completed** offers to complete them instead. See [Key date won't complete](../calendar/key-date-wont-complete.md#waived-and-na-skip-the-linked-tasks-too). Once a date is closed, an email for it that was dismissed or is being held for approval can't be restored or approved.
 
@@ -2083,7 +2363,7 @@ DocJacket treats a deal as Cash when it is marked cash or its **Financing type**
 
 On a Cash deal, DocJacket won't add **Appraisal Deadline**, **Financing Deadline**, **New Loan Terms Deadline** or **Loan Application Deadline** on its own: not from a contract upload, not from contract date rules, and not from a monday.com import. The extraction review lists each one as "Not added: this deal is recorded as Cash." If you fill in a loan or appraisal period yourself on the deal, the deadline it produces is still added.
 
-If you add one of these dates by hand (**Add Key Date**, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. Dates already on the deal are never removed.
+If you add one of these dates by hand (**Add Key Date**, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. An appraisal date you type when you create or duplicate a cash deal is kept too. A loan date typed there is left off. Dates already on the deal are never removed.
 
 When you move a key date, DocJacket may show a cascade preview before saving. Review the affected tasks, downstream key dates, manually overridden dates, completed dates, and missing-rule items before applying the change. For why some dates recalculate automatically and others don't, see [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
@@ -2148,6 +2428,19 @@ Each configured contingency in DocJacket has a status:
 - **Not applicable** — The contingency does not apply to this deal
 
 As the deal progresses, use the status buttons in the **Contingencies** section to update each contingency. This is especially helpful when you're coordinating between multiple parties.
+
+This video waives the inspection period, skips the tasks that go with it, and marks documents the deal doesn't need (86 seconds).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Mr2t5RDzilU?rel=0"
+    title="Waive a contingency and mark documents not needed - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### Configuring contingencies
 
@@ -2296,6 +2589,16 @@ You can change a transaction's status in a few ways:
 2. **From the pipeline** — Drag the card to a different column
 3. **From the list** — Use inline status controls when available
 
+### When a closing is postponed and you have no new dates
+
+1. Click the status chip at the top of the deal and choose **On Hold**. On Hold is a label: reminders and scheduled emails keep going until you do step 2.
+2. Open each pending key date that no longer applies and set its status to **N/A**. Leave **Also skip the linked tasks?** checked. This stops that date's reminders and scheduled emails, and the emails scheduled from the tasks it skips.
+3. Check the deal for tasks still open and emails still scheduled, and skip or cancel any you don't want.
+
+When you have new dates, open each key date and click **Restore**. Its skipped tasks reopen. Then type the new date: the tasks and reminders that count from it move to the new day. Scheduled emails that were cancelled don't come back, so add those again. Change the status back last.
+
+Don't clear the date instead: a key date with no date keeps its reminders on the old day. Don't archive or cancel the deal either: restoring it doesn't bring back its tasks, dates or scheduled emails.
+
 ## Custom statuses
 
 If the default statuses don't match your workflow, create custom statuses in **Settings > Statuses** (the **Transaction Statuses** page). For example, some TCs add statuses like:
@@ -2354,11 +2657,13 @@ Skip this step if the deal came from a Playbook; no closing checklist was added.
 
 1. Open the deal's **Tasks** tab.
 2. Make sure the list is set to **Group by Playbook** (not **Group by stage**). Each checklist shows as a group with its name and a count such as `3 / 24`.
-3. On the closing checklist's group header, click the trash-can icon (hover text: *Remove this Playbook from the transaction*).
-4. A confirmation titled **Remove "[checklist name]"?** appears. It reads: *"This deletes its N tasks from this transaction. Key dates stay — clear those from the Overview tab if you need to. You can re-apply the Playbook afterwards. If any of those tasks had an email draft parked for review, it stays in your Review queue until you act on it or it expires."*
+3. On the closing checklist's group header, click the **...** menu and choose **Remove Playbook**.
+4. A confirmation titled **Remove "[checklist name]"?** appears. It starts: *"This removes its N tasks from this transaction, except tasks with finished work (completed, or with comments, attachments or a sent email): those stay on the deal under Other tasks."* It also says that key dates stay with their dates, and that email drafts waiting in your Review queue for the removed tasks are removed.
 5. Click **Remove Playbook**.
 
-Before you click, write down any work you want to keep. **Remove Playbook** deletes every task in that checklist, including tasks you already completed. You can re-apply the checklist afterwards, but the deleted tasks and their completion history don't come back. Tasks in the **Other tasks** group (ones you added yourself) have no remove button and are not affected.
+Tasks with finished work stay under **Other tasks**. Every other task in that checklist is deleted, and you can re-apply the checklist afterwards. Tasks you added yourself under **Other tasks** are not affected. That group has no **Remove Playbook**.
+
+To swap the closing checklist for a different Playbook instead, choose **Change Playbook…** from the same menu.
 
 ## Step 4: Delete the key dates the closing checklist added
 
@@ -2402,6 +2707,19 @@ Cancelling is a status change. Move the transaction into any status whose type i
 All four do the same thing. On the Edit form, picking a status that ends the deal shows the same line under **Status** as the status chip does (*"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."*). Saving then does what the status chip does: the change is recorded as **Changed Status** in the deal's activity, your Automation Rules for that status run, and a cancel asks the calendar-invite question described below. Closing a completed deal works the same way, using a **Closed**-type status. See [Transaction Statuses](./transaction-statuses.mdx) for how status types work and how to add your own.
 
 ![Edit form with Status set to a status that ends the deal, showing the line "Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable." under the Status field](/img/transactions/edit-form-status-ends-the-deal.png)
+
+This 41-second video marks a deal Cancelled, so its open tasks and dates stop, then archives it to close the file.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/zkmUmltuQ6M?rel=0"
+    title="Cancel a deal and close the file - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Closing out a file
 
@@ -2606,6 +2924,19 @@ Dates you type on the deal, and exact dates read from a contract, have no rule e
 
 Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Two limits: a period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one, and the main contingency dates are filled in as plain dates, so if you later change the binding date, check them. Check the dates on the deal after the contract is read.
 
+This video shows a key date change on a deal: which deadlines follow it, which stay put, and how to reset one you changed by hand (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/yBcbwkLtPuQ?rel=0"
+    title="Which deadlines recalculate, and which don't - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## What happens when you change an anchor date
 
 When a key date's value changes — say you push Closing back a week — DocJacket automatically recalculates everything built to depend on it. This happens however the date was set: typing it, the deal edit page, a contract uploaded onto the deal, a form submission, an e-signature confirmation, Follow Up Boss, the public API, Sofia or a connected assistant, and Undo.
@@ -2690,9 +3021,22 @@ See also [Transaction Statuses](./transaction-statuses.mdx) and [Listings](./lis
 
 # Invoices & Payment Requests
 
-DocJacket lets a transaction coordinator (or org admin) bill their **transaction coordination fee** to the agent, broker, or team on a deal, and collect it online by card or bank transfer. Each invoice is a **payment request** — you create it, DocJacket emails a branded PDF with a **Pay Invoice** button, and the invoice flips to **Paid** automatically once the payer checks out.
+DocJacket lets a transaction coordinator (or org admin) bill their **transaction coordination fee** to the agent, broker, or team on a deal, and collect it online by card. Each invoice is a **payment request** — you create it, DocJacket emails a branded PDF with a **Pay Invoice** button, and the invoice flips to **Paid** automatically once the payer checks out.
 
 For a fee you were paid outside an invoice, such as a check or Zelle, see [Add a TC fee to a deal and record that it was paid](./adding-a-tc-fee-to-a-deal.mdx).
+
+This 72-second video bills a TC fee from a deal's **Payments** tab: your own invoice number, a link or QR code to share, cancelling an invoice sent in error, and Zelle.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/WlmWQpCP2a0?rel=0"
+    title="Invoice your TC fee: invoice numbers, cancel and Zelle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Can I send an invoice without a transaction?
 
@@ -2747,7 +3091,7 @@ Click **Send**. DocJacket:
 - **Emails the payer** the invoice with the PDF attached and a **Pay Invoice** button
 - Moves the invoice to **Sent**
 
-The payer clicks **Pay Invoice**, pays by card or bank on a secure checkout page, and the invoice automatically updates to **Paid** — no manual reconciling. You'll see the **Paid** status right on the Payments tab.
+The payer clicks **Pay Invoice**, pays by card on a secure checkout page, and the invoice automatically updates to **Paid** — no manual reconciling. You'll see the **Paid** status right on the Payments tab.
 
 :::tip Copy a pay link instead of emailing
 If you'd rather send the pay link yourself (over text, in your own email, etc.), you can generate a payment link for the invoice instead of having DocJacket email it.
@@ -2992,6 +3336,29 @@ DocJacket assigns each selected deal to that person and confirms with a message 
 
 This page follows one purchase deal from a signed contract to closing, the way a transaction coordinator works it. Each step names the screen and the control, and links to the page that explains it in full.
 
+## Each morning: start on the Tasks page
+
+Before you open any one deal, open **Tasks** in the left sidebar. It lists every task across your deals. The cards at the top count what is **Overdue**, **Due Today** and due **This Week**, and overdue rows sit at the top of the list with a red edge and how many days late they are.
+
+![The Tasks page with Overdue, Due Today, This Week and Completed counts at the top and two overdue tasks first in the list](/img/transactions/tasks-across-deals.jpg)
+
+Work down the list. When a task is done, tick the circle at the start of its row: it leaves your list and the deal moves forward. Type an address in the search box to see one deal's tasks. See [Tasks](../tasks/index.mdx).
+
+Then check the **Review queue** icon in the top bar. A number on it means emails or other actions are waiting for your OK. See [Review Queue](../operations/pending-review.md).
+
+This walkthrough runs the morning on a demo deal: the Tasks page, an overdue task checked off, then the deal's key dates.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2j6b9004bjry22zcu1a57x?embed_v=2"
+    title="Run your day: check off key dates and tasks - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## 1. Start the deal
 
 Start from the signed contract if you have it. Click **New Transaction** on the **Transactions** page, choose **Create New Transaction**, pick the side, and drop in the contract. Or forward it to your new-deal address. See [Creating a Transaction](./creating-a-transaction.mdx) and [Start a Deal by Email](./start-a-deal-by-email.mdx).
@@ -3001,6 +3368,8 @@ With no contract yet, click **Create Transaction** in the dashboard's quick acti
 ## 2. See what needs attention on the Overview
 
 Open the deal. The **Overview** tab holds the key dates timeline, **Waiting On**, **Tasks** and **Documents**. The **What needs attention** panel at the top counts the required documents received (for example "0 of 9 documents received"); the checklist itself is on the **Documents** tab. Check the dates first, then set **Waiting On** to what the deal is stuck on. See [Transaction Overview](./transaction-overview.mdx).
+
+![A demo deal's Overview tab: What needs attention at the top and the key dates timeline below it](/img/transactions/deal-overview-key-dates.jpg)
 
 ## 3. Work the Documents tab
 
@@ -3013,15 +3382,32 @@ Open the **Documents** tab. **Documents Needed** is the checklist above the docu
 
 Every control on the row is explained in [What each control on a row does](../documents/audit-mode.mdx#row-controls).
 
-## 4. Know what the agent sees
+## 4. Send the deal's emails
+
+Tasks that send an email carry a **Review & send** button. The email is already written from your template and addressed from the deal's contacts. Check who it goes to and that the wording is right. Leave **Complete task after sending** ticked and click **Send & complete task**: the email goes and the task closes. See [Review before sending](../tasks/email-automation.mdx#review-before-sending).
+
+Emails that go out on their own, such as the ones completing a task starts, can wait for your OK first, depending on how your workspace is set up. They collect in the **Review queue** under **Ready for Review**. Each one shows the deal, who it is going to and the draft. Change anything you need, then approve it. Nothing leaves until you do. See [Ready for Review](../operations/pending-review.md#ready-for-review).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2j6che04c9ry223ot24u1w?embed_v=2"
+    title="Send the deal's emails - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## 5. Know what the agent sees
 
 An agent with their own portal link sees a **Documents needed from you** card for any row you set **Needed from** to them: the document's name and due date, and the deal's email address to send files to. The card does not show your internal note or the date you asked. To see it, open the agent's contact page, go to the **Agent Portal** tab and click **Open Portal**. See [Agent portal](../client-portal/portal-for-agents.mdx#documents-needed-from-you).
 
-## 5. Watch the key dates
+## 6. Watch the key dates
 
-As dates move, the key dates timeline on the Overview shows what is coming up and what is overdue. See [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
+As dates move, the key dates timeline on the Overview shows what is coming up and what is overdue. Each key date shows how many of its tasks are done. When a deadline is met, open the key date and mark it **Completed**, so nobody chases it again and its reminders stop. See [Key Dates & Financials](./key-dates-and-financials.mdx) and [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
-## 6. At closing, make the commission statement
+## 7. At closing, make the commission statement
 
 On the deal's **Reports** tab (under **More** in the row of tabs if you don't see it), click **More**, then **Commission Statement**. Under **Fees and referrals**, add each line that comes out of a brokerage's commission. A warranty, a survey or another invoice paid at closing is a Fee line with the vendor as **Payee** and **Paid at closing** ticked. The dialog also suggests the deal's own fees under **Suggested from this deal**. Click **Generate PDF** to download the statement. See [Commission statement](../reports/transaction-reports.mdx#commission-statement).
 
@@ -3046,6 +3432,19 @@ If the deal has no fees yet, the panel says "No fees logged yet." Click **+ Add 
 Read-only seats don't see **+ Add fee** or **Collect**.
 
 The deal's TC fee (the total of its fee lines) shows as **TC Fee** on that deal's agent portal. Clients never see it. See [Commissions and the TC fee](../client-portal/portal-for-agents.mdx#commissions-and-the-tc-fee).
+
+This 41-second video adds a fee to a deal, records a payment, and sets a default fee for every deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/OwwzEoZbyzg?rel=0"
+    title="Track your TC fee on a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Record that the fee was paid
 
@@ -3308,6 +3707,13 @@ Every real estate transaction generates a mountain of paperwork — contracts, d
 
 Use the top-level **Documents** page when you need to search across all transaction documents. Use a transaction's **Documents** tab when you need to manage files for one deal.
 
+:::tip Start here
+- **Adding files to a deal?** [Uploading Documents](./uploading-documents.mdx), or email them to the deal's own address: [DocDrop](./docdrop.mdx).
+- **Tracking what's still missing?** [Documents Needed and its row controls](./audit-mode.mdx).
+- **Getting something signed?** [E-Signatures](./esignatures.md).
+- **Your broker files in dotloop, SkySlope, KW Command or another system?** [Send a Deal to Your Compliance System](./send-to-compliance.mdx).
+:::
+
 ![Transaction Documents tab with Documents Needed and Documents Received](/img/documents/transaction-documents-tab.png)
 
 From a transaction's **Documents** tab, you can:
@@ -3348,7 +3754,7 @@ If you need a single combined PDF, for example to send one file to a lender, com
 - [Approved Form Templates](./approved-form-templates.md) — Upload blank PDFs, map fields, and publish office-approved forms
 - [Form Packets](./esignature-form-packets.md) — Send approved form packets and track signer progress
 - [Disclosure Packages](./disclosure-packages.mdx) — Share disclosure packages from a transaction
-- [Send to Compliance](./send-to-compliance.mdx) — Have Sofia file a deal in dotloop, SkySlope or KW Command, or export a labeled bundle
+- [Send to Compliance](./send-to-compliance.mdx) — Have Sofia file a deal in dotloop, SkySlope, KW Command or another system, or export a labeled bundle
 - [Google Drive Integration](./google-drive-integration.mdx) — Import, export, and link Drive folders
 - [DocDrop](./docdrop.mdx) — Let contacts email documents directly into the transaction
 
@@ -3726,6 +4132,19 @@ If you use Google Drive to store transaction documents, DocJacket can connect di
 2. Find **Google Drive** and click **Connect**
 3. Sign in with your Google account and grant DocJacket access
 4. You're connected — the Drive actions will now appear in the **⋯** menu (**More document actions**) on your Documents tab
+
+This 28-second video shows both from a deal's **Documents** tab.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/UIANWm9s074?rel=0"
+    title="Google Drive: import and export deal documents - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Importing from Drive
 
@@ -4346,7 +4765,7 @@ Use Disclosure Packages for listing disclosures, buyer review packets, broker re
 
 If your brokerage files every deal in dotloop, SkySlope or KW Command, the **Send to compliance** button on a deal's **Documents** tab handles it. It has two choices:
 
-- **Have Sofia file it.** Sofia opens your compliance system in a browser you can watch, and enters the deal, its people and its documents.
+- **Have Sofia file it.** Sofia opens your compliance system in a browser you can watch, and enters the deal, its people and its documents. She can also work on another website you sign in to, such as BoldTrail, with limits: see [What works today](#what-works).
 - **Download or email a bundle.** DocJacket relabels the deal's documents to match the system's checklist and gives you a ZIP, or opens an email with it.
 
 ## Who can use it {#availability}
@@ -4359,8 +4778,11 @@ You need permission to edit the deal. Read-only seats don't see the **Send to co
 
 ## What works today {#what-works}
 
-- **dotloop** is the one Sofia has been proven on, from start to finish.
-- **SkySlope** and **KW Command** are early. Sofia's steps for them haven't been tried on real files yet. When you choose one, the drawer tells you the steps are new and asks you to watch closely and take control if anything looks off.
+- **dotloop** is the furthest along. Sofia's steps for it have been tested from start to finish.
+- **SkySlope** is early. Sofia has worked on real files there, and she often leaves details for you to finish.
+- **KW Command** is early. Sofia's steps for it haven't been tried on a real file.
+- **BoldTrail and other websites.** If your system isn't one of these three, Sofia can still work on the website you sign in to, such as BoldTrail BackOffice (formerly Brokermint). The first time, she asks for its address. She enters the deal's details and people. She doesn't upload documents, and you confirm the record before she writes. In BoldTrail she fills in part of the new transaction and leaves the rest for you: she hasn't completed a BoldTrail file from start to finish. <!-- until: docjacket-v3#10262 -->
+- For every system except dotloop, the drawer tells you the steps are new and asks you to watch closely and take control if anything looks off.
 - **Bring documents** works with dotloop only.
 
 ## Have Sofia file a deal {#file-a-deal}
@@ -4371,7 +4793,7 @@ You need permission to edit the deal. Read-only seats don't see the **Send to co
 4. **Say yes once.** The first time you use a system, DocJacket explains that your sign-in is kept in a browser DocJacket runs for you, so you don't sign in every time. Click **Accept and start**. You can disconnect anytime.
 5. Click **File this deal in** your system (for example, **File this deal in dotloop**).
 6. **Watch and sign in.** The browser shows live in the drawer, with a colored border. Blue means Sofia is working, amber means it's your turn, and green means she's finished. The first time, the system asks you to sign in. Sofia never types your password. She asks you to, and waits.
-7. Sofia finds this deal's loop (or file, or transaction) in your system, or asks before creating one. She enters the details, people and documents.
+7. Sofia finds this deal's loop (or file, or transaction) in your system, or asks before creating one. She enters the details, people and documents. On a website other than dotloop, SkySlope or KW Command, she doesn't upload documents.
 8. When she's done, **review it in your system and press Submit yourself.** Sofia never presses Submit.
 
 ### Stay in control {#control}
@@ -4405,12 +4827,25 @@ Run it again later and Sofia skips documents that are already on the deal. One r
 
 ## Download or email a bundle {#bundle}
 
-This was the **Export bundle** button. It now lives under **Send to compliance**.
+This was the **Export bundle** button. It now lives under **Send to compliance**. The bundle is for dotloop, SkySlope and KW Command only. KW Command is a ZIP download only.
 
 1. On the **Documents** tab, click **Send to compliance**, then **Download or email a bundle**.
 2. Choose where the documents are going and click **Continue**.
 3. Review the list. Each file has a label for that system's checklist. Fix any that say **needs a label**, and untick files you don't want to send.
 4. Click **Download ZIP**. For systems that take documents by email, click **Open email…** instead. **Download ZIP** is still there as a backup.
+
+This 36-second video builds a bundle for SkySlope, checks each file's label, and downloads or emails it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oUNSuaI9qdY?rel=0"
+    title="Compliance: download or email a bundle - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Other toolbar actions {#toolbar}
 
@@ -4650,6 +5085,19 @@ Existing deals stay as they are. A fee you typed, edited, invoiced, or got paid 
 
 **For every agent you haven't assigned:** go to **Settings > Default Contacts** and pick someone under **Coordinator for agents you haven't assigned**. When a deal comes in from an intake form or email and none of its agents has a coordinator, it's assigned to this person. An agent's own coordinator always comes first.
 
+This 73-second video covers an agent's brokerage logo, assigned coordinator and send-from mailbox, plus the default coordinator.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/zJt8_zcYNOg?rel=0"
+    title="Set up your agents, brokerages and coordinator defaults - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Let Sofia set it up
 
 The setup assistant (**Set up with Sofia**) can set an agent's default TC fee or coordinator for you, and you approve each change. It doesn't add contacts, so add your agents first using the steps above.
@@ -4766,6 +5214,19 @@ From this tab you can:
 - Remove the contact from the transaction without deleting the contact from the directory
 
 The same person can appear on multiple transactions with different roles. The transaction role and merge display name live on the transaction relationship, not on the global contact record.
+
+A newer 55-second video shows the same job on today's deal page: add a contact, give them a role, edit their details on the deal, and open their contact page.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/RGNG3KKDTYY?rel=0"
+    title="Add and manage contacts on a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Removing someone from a transaction, and putting them back
 
@@ -4963,6 +5424,25 @@ DocJacket gives you two ways to manage dates: the **key-date timeline** inside e
 
 Use the Calendar to see closings, key dates, task due dates, and custom events in one place.
 
+:::tip Start here
+- **Put your deadlines on your own calendar:** turn on Google Calendar sync under **Settings > Calendar**, or use the subscription link there for Apple, Outlook or another app. See [Calendar and Holidays](../settings/calendar-and-holidays.md).
+- **Invite the other people on a deal to a key date:** [Calendar Invites](./calendar-invites.md).
+- **A date won't complete, or moved unexpectedly:** [Key date won't complete](./key-date-wont-complete.md) and [Anchor Dates](./anchor-dates.md).
+:::
+
+This walkthrough covers Google Calendar sync and which deals and dates it sends, the subscription link, your time zone, sending a key-date invite, and coloring the Calendar page by agent.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx3h4ty20001sh25p9x8mzzy?embed_v=2"
+    title="Calendar sync, time zone and invites - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## In this section
 
 - [Playbooks & Key Dates](./timeline-templates.mdx) — Pre-built workflows with key dates, tasks, and automations
@@ -4976,6 +5456,10 @@ Use the Calendar to see closings, key dates, task due dates, and custom events i
 # Playbooks & Key Dates
 
 Playbook templates are pre-built workflows for different transaction types. Use one on a transaction and DocJacket can create the key dates, tasks, due-date rules, and automations that belong to that deal.
+
+:::tip Setting up your Playbooks?
+This page covers the key dates a Playbook puts on a deal. To build or tune the Playbooks themselves, start with [Set up your Playbooks](../templates/set-up-your-playbooks.md).
+:::
 
 The **Key Date Library** holds reusable date rules. **Playbooks** consume those key dates and add the tasks, due-date offsets, phases, assignments, and automation that use them.
 
@@ -5321,8 +5805,8 @@ There is no "Calendar invites" button on the Key Dates list or at the top of a d
 
 1. Open the transaction and click a **key date** (for example, the closing date) to open its details panel.
 2. Expand the **Calendar invite** section.
-3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar, so it goes straight onto it. Google doesn't email you an invitation to your own event.
-4. Click **Send invite** and confirm. If you ticked only yourself, the toast says **Added to your Google Calendar.**
+3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar or Outlook Calendar, so it goes straight onto it. With Google Calendar, you aren't emailed an invitation to your own event.
+4. Click **Send invite** and confirm. If you ticked only yourself, the toast says **Added to your Google Calendar.** (or **Added to your Outlook Calendar.**).
 
 Repeat on the next date and pick a different set of people. Each key date keeps its own invitation and its own list — changing one never touches another.
 
@@ -5342,10 +5826,10 @@ When an invite doesn't go out, DocJacket says why instead of "Calendar invite se
 - **Not sent: this date has no due date.**
 - **Not sent: calendar invites are turned off for this deal.**
 - **Not sent: nobody with an email address was selected.**
-- **Not sent: Google Calendar did not create the event.**
+- **Not sent: Google Calendar did not create the event.** (or **Outlook Calendar**)
 - **Not sent: this date was not found on this deal.**
 
-If the organizer's Google Calendar has been disconnected, the message reads **Saved — the invite will send once Google Calendar reconnects.** Reconnect it under **Settings → Integrations** and the invite goes out.
+If the organizer's calendar has been disconnected, the message reads **Saved — the invite will send once Google Calendar reconnects.** (or **Outlook Calendar**). Reconnect it under **Settings → Integrations** and the invite goes out.
 
 The deal's Activity also records each one as "Calendar invite not sent for *date name*: *reason*."
 
@@ -5362,22 +5846,37 @@ For the **Send invite** button to work, all of these need to be true:
 1. **The organization setting is on.** **Settings → Organization → Send calendar invites for key dates** (on by default). When it's off, the Calendar invite section still appears but says *"Calendar invites are turned off for this organization in Settings → Organization."*
 2. **The key date has a date.** Otherwise the section says *"Set a due date to send a calendar invite."*
 3. **At least one person is ticked.** Your deal contacts with an email address are listed, plus **Also add me**.
-4. **A Google Calendar is connected for the deal's organizer.** Each deal sends its invites from one Google Calendar: normally the calendar of the team member assigned to the deal, or the account owner's if no one is assigned. It has to be the same Google account the deal's email sends from. If that calendar isn't connected, the section shows *"Invites send from a connected Google Calendar"* with a link to **Settings → Integrations**.
+4. **A Google or Outlook calendar is connected for the deal's organizer.** Each deal sends its invites from one calendar: normally that of the team member assigned to the deal, or the account owner's if no one is assigned. DocJacket uses the calendar that matches the address the deal's email sends from. If that address has no connected calendar, it uses the organizer's main calendar instead, and the invite section names the address the invite comes from. If the organizer has no calendar connected at all, the section shows *"Invites send from a connected Google or Outlook calendar"* with a link to **Settings → Integrations**.
 
 ## Do the people you invite need a Google account?
 
-Only the **organizer** needs Google Calendar connected — the people you invite do not.
+No. Only the **organizer** needs a calendar connected — the people you invite do not.
 
-- **The organizer:** the invite is created on the organizer's connected Google Calendar and sent from there, so that person needs **Google Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) for how to connect.
+- **The organizer:** the invite is created on the organizer's connected calendar and sent from there, so that person needs **Google Calendar** or **Outlook Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) or [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 - **The people you invite:** nothing to connect, and they don't need a Google account. They receive a normal calendar-invitation email with Accept and Decline, and it works with whatever calendar they use — Google, Outlook, or Apple.
 
-If you're asked to connect Google Calendar even though you already have, disconnect it under **Settings → Integrations** and connect it again. That refreshes the connection and clears the prompt.
+If you're asked to connect a calendar you've already connected, disconnect it under **Settings → Integrations** and connect it again. That refreshes the connection and clears the prompt.
 
-## If you use Outlook: adding the closing date to your Outlook calendar
+## If you use Outlook
 
-Calendar Invites organizes from a connected **Google Calendar** only — there's no Outlook equivalent. Connecting Outlook Calendar under **Settings → Integrations** does not enable this feature, and it does **not** sync your closing dates or key dates into Outlook either.
+**Invites:** connect **Outlook Calendar** under **Settings → Integrations** (on a work account, your IT admin may need to approve DocJacket first). Once it says **Connected**, key-date invites on deals that send from your Outlook address come from your Outlook calendar. Check the line in the invite section that shows where the invite comes from before you click **Send invite**. See [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 
-To get your closing dates and other deadlines onto your Outlook calendar, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
+**Changing calendars:** invites already sent stay on the calendar they were sent from, and keep updating while that calendar stays connected and the deal keeps the same organizer. If you disconnect that calendar, or the deal's organizer changes, and you then click **Update invite**, the new event is created on the new calendar. The earlier events stay on the old calendar. DocJacket doesn't cancel them.
+
+**Your own deadlines:** connecting Outlook Calendar does **not** put your closing dates or key dates on your Outlook calendar. For that, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
+
+This 68-second video connects Outlook Calendar, sends key-date invites from it, and checks who replied.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/I9cKSgAfrk4?rel=0"
+    title="Send calendar invites from Outlook - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## See who accepted
 
@@ -5394,7 +5893,7 @@ Responses update over time, so check back to see who has confirmed.
 
 You don't have to resend invites when things change:
 
-- **A date moves** — everyone invited to that date gets one updated invitation and the event shifts on their calendar. If both the old date and the new date have already passed, the event is corrected without emailing anyone.
+- **A date moves** — everyone invited to that date gets one updated invitation and the event shifts on their calendar. If both the old date and the new date have already passed, nobody is emailed (see [Dates that have already passed](#dates-that-have-already-passed)).
 - **Other changes on the deal** — guests are only emailed an updated invitation when something they can see changes: the event's title, description, location, date or time, all-day setting, or who is invited. Edits elsewhere on the deal don't re-send an invite that hasn't changed.
 - **A date is completed** — nothing happens to the invite. It stays on everyone's calendar, and it still updates if the date later moves.
 - **A date is cleared or the key date is deleted** — the invite is cancelled, everyone invited is emailed a cancellation, and the event drops off their calendar.
@@ -5447,7 +5946,7 @@ Clicking **Cancel invite** on a date that has already passed doesn't email anyon
 
 Marking a past date **Waived** or **N/A** doesn't ask about the invite at all, and leaves it as it is.
 
-Editing a date that has already passed (moving it to another past date, renaming it, changing its place, or changing who's invited) updates the event without emailing anyone. Guests who use Google Calendar see the change on their calendar. Guests on Outlook or Apple keep the version they were sent. Moving a past date to a date that is still ahead emails everyone an updated invitation, and so does moving a date that is ahead to one that has passed. Sending a new invite for a date that has already passed still emails the people you invite.
+Editing a date that has already passed (moving it to another past date, renaming it, changing its place, or changing who's invited) never emails anyone. If the invite comes from a Google Calendar, the event is updated: guests who use Google Calendar see the change, and guests on Outlook or Apple keep the version they were sent. If the invite comes from an Outlook calendar, the event is not updated at all, because Outlook can't change an event without emailing guests. Moving a past date to a date that is still ahead emails everyone an updated invitation, and so does moving a date that is ahead to one that has passed. Sending a new invite for a date that has already passed still emails the people you invite.
 
 ### Closing out dates from Sofia {#closing-out-dates-from-ask-ai}
 
@@ -5464,12 +5963,12 @@ Calendar invites are on by default. The **Calendar invite** section always appea
 
 If the setting is turned off while a date still has an invite out, the panel says **Sending new invites is turned off in Settings → Organization.** and still offers **Cancel invite**.
 
-If you turned the setting on and still can't send, check the other items under [What has to be in place](#what-has-to-be-in-place): the date needs a due date, someone needs to be ticked, and the deal's organizer needs a connected Google Calendar.
+If you turned the setting on and still can't send, check the other items under [What has to be in place](#what-has-to-be-in-place): the date needs a due date, someone needs to be ticked, and the deal's organizer needs a connected Google or Outlook calendar.
 
 ## Good to know
 
 - **Key dates only.** Invitations are sent for key dates. Tasks are never sent as invitations. They appear on your own calendar if you have task sync turned on, but they aren't sent to anyone else.
-- **Multiple businesses or brands.** If you send email from more than one connected account (for example, a team brand and your own company), invites go out from the calendar that matches the account the deal sends from. Connect a Google Calendar for each account you send from.
+- **Multiple businesses or brands.** If you send email from more than one connected account (for example, a team brand and your own company), invites go out from the calendar that matches the account the deal sends from. Connect the Google or Outlook calendar for each account you send from.
 - **First-time recipients on Gmail.** The first time you invite someone on Gmail who hasn't corresponded with you, Google may show the invitation as an email they click to add, rather than adding it to their calendar automatically. They still receive it and can respond. This is Google's behavior, not a DocJacket setting.
 - **Invite selectively.** Because you choose per date, you can invite agents to the milestones they care about — acceptance, deposit due, contingency removals, closing — without putting your internal dates on anyone else's calendar.
 
@@ -5582,6 +6081,19 @@ The organization-wide **Tasks** page is for daily work across all transactions. 
 - Show selected tasks on the client portal
 - Track subtasks and team comments in the drawer
 
+This 42-second video shows the daily routine on the **Tasks** page: clear what's overdue and keep key dates moving.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/6Dzx2zobCTU?rel=0"
+    title="Run your day: check off key dates and tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Print a task list
 
 To print a transaction's tasks, or save them as a PDF:
@@ -5617,7 +6129,7 @@ There are several ways to add tasks to a transaction. Use quick add for one-off 
 
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
-    src="https://app.supademo.com/embed/cmt791jia4sp9qm83x1z9lz09?embed_v=2"
+    src="https://app.supademo.com/embed/cmx3pxa0u001up923v0l0gula?embed_v=2"
     title="Build your task list and set due dates - walkthrough"
     allow="fullscreen"
     allowFullScreen
@@ -5731,9 +6243,13 @@ Scheduled emails are client-facing emails tied to a date. Reminders are internal
 
 ---
 
-# Playbooks
+# Add a Playbook to a deal
 
 Playbooks are reusable transaction workflows. A Playbook can add the key dates, task list, due-date offsets, assignee roles, and email automation you use for a transaction type.
+
+:::tip Setting up your Playbooks?
+This page covers adding a Playbook to a deal. To build or tune the Playbooks themselves, start with [Set up your Playbooks](../templates/set-up-your-playbooks.md).
+:::
 
 A Playbook is different from the **Key Date Library**. The Key Date Library defines reusable date rules. The Playbook consumes those dates and creates the tasks, due-date offsets, phases, assignments, and automation that depend on them.
 
@@ -5946,6 +6462,19 @@ No. When you check off a task that still has an email to go out, DocJacket opens
 
 When you complete several tasks at once and emails would go out, you get the same **Skip these** or **Send now and complete** question before anything is completed. Skipping never stops you completing a task.
 
+This 60-second video marks a task done and skips its email, then shows where the task says the email was skipped.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/BwKqr2BUjI4?rel=0"
+    title="Complete a task without sending its email - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Can an email fire when a document arrives?
 
 Yes, with an Automation Rule, but only when a document is filed under a document category, and the email is only ever prepared and held for your review. It never sends on its own.
@@ -6131,6 +6660,19 @@ You control whether an automated email waits for your approval or sends on its o
 
 Either way, the promise is the same: **nothing reaches a client or agent until you approve it.** Automation does the tedious part — picking the template, resolving recipients by role, filling smart fields, attaching documents — and leaves the send button to you.
 
+This 46-second video reviews and sends the emails a deal's tasks have ready, and approves the ones waiting in **Review**.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/YzYJ0VQ_qys?rel=0"
+    title="Send the deal's emails - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### A merge field isn't recognized
 
 If a merge field isn't one DocJacket knows, for example a typo like `{{buyer_nmae}}`, Review & send still sends. An amber banner reads "1 merge field isn't a DocJacket field, so it was left out of this email." (with more than one, "2 merge fields aren't DocJacket fields, so they were left out of this email."). It lists each field, and the email goes out with that field left out.
@@ -6304,8 +6846,12 @@ These circles are not the Documents panel's icons. They live on tasks.
 
 The little icons on a deal's **Tasks** tab, from the top of a section to the end of each task row:
 
-- **Save icon (floppy disk)** at the top right of a Playbook section: **Save as a new Playbook**. It saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
-- **Trash can** next to it: **Remove this Playbook from the transaction**. A confirmation lists what happens: the section's tasks are deleted from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later. The hand-added **Other tasks** section has no trash can.
+- **... (more) button** at the top right of a Playbook section: opens the Playbook's menu. Screen readers read it as *Playbook actions for [Playbook name]*. It shows when the list is set to **Group by Playbook**. It has up to three choices:
+  - **Change Playbook…** swaps this Playbook for another one in one step. You pick the new Playbook, read what will be removed and added, and confirm. It is not offered on an archived deal.
+  - **Save as a new Playbook** saves that section's tasks as a new Playbook you can apply to other deals. You see it only if you can edit your organization's Playbooks.
+  - **Remove Playbook** takes the Playbook off this deal. A confirmation lists what happens: the section's tasks are removed from this deal, except tasks with finished work (completed, or with comments, attachments or a sent email), which stay under **Other tasks**. Key dates stay. You can apply the Playbook again later.
+
+  The hand-added **Other tasks** section has no **Change Playbook…** or **Remove Playbook**.
 - **C, A, L, T circles** in the **Sent** column: your record of whether the task went to the Client, Agent, Lender or Title. See [The Sent circles](#sent-circles).
 - **Eye**: **Show on client portal**. An eye with a slash through it means the task is hidden from the portal. Click it to turn **Show on Portal** on and, if you want, choose which portal contacts see it. See [Portal Visibility](#portal-visibility).
 - **Document with a small eye**: **Show on Transaction Summaries**. Blue means the task appears on the deal's Transaction Summaries; gray means it is left out. See [Report Visibility](#report-visibility).
@@ -6915,6 +7461,12 @@ You can remove a custom domain if traffic should stop resolving to your Front Do
 
 DocJacket keeps communication attached to the transaction where the work is happening. Open a transaction's **Email** tab to review the transaction inbox, communication timeline, scheduled email, and internal notes for that deal.
 
+:::tip Start here
+- **Haven't connected email yet?** Do that first, so deal emails go out from your address: [Google Workspace (Gmail)](../integrations/google-workspace.mdx) or [Microsoft Outlook](../integrations/microsoft-outlook.mdx).
+- **Sending a deal's emails:** [Sending Emails](./sending-emails.mdx).
+- **Getting replies and attachments onto the deal:** every deal has its own email address. See [Getting Email Into DocJacket](./getting-email-into-docjacket.mdx).
+:::
+
 ![Transaction Email tab with Inbox, Timeline, Scheduled, and Notes views](/img/messages/email-inbox-list.png)
 
 The transaction Email workspace includes:
@@ -6929,6 +7481,21 @@ The day-to-day email workflow starts from the transaction's **Email** tab.
 :::note Inbox vs. the Email tab
 The **Inbox** item in the left sidebar takes you to inbound work waiting to be routed — not a global transaction email inbox. A deal's own email history lives inside that transaction's **Email** tab.
 :::
+
+## Email documents into a deal
+
+Every deal has its own email address. Forward an email with attachments to it, and the email lands on the deal's **Timeline** and its files land in **Documents**, waiting under **Needs review** until you confirm the type and folder.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx7s3zl9006aor1jhow6mfbf?embed_v=2"
+    title="Email documents into a deal - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## In this section
 
@@ -7277,6 +7844,19 @@ After adding a recipient, use the chip controls to switch that person between **
 
 If your organization turned on **Always BCC on deal emails** or **BCC the TC assigned to the deal** in **Settings > Organization > Deal emails**, those addresses are already on the **Bcc** line when you start a new message, **Reply**, **Reply all**, or **Forward**. They appear as normal Bcc chips — remove one with its **×** to leave it off this email. See [Deal emails: always BCC](../settings/organization-settings.mdx#deal-emails-always-bcc-an-address-or-the-assigned-tc).
 
+This 63-second video shows every place DocJacket adds Cc and Bcc addresses, on reminders, deal emails and signature requests, and how to change them on one email.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/FWvm-yvEjHA?rel=0"
+    title="Who gets copied on deal emails - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### A contact won't populate in the To field
 
 If someone has a contact record, their email has been added, and they are attached to the transaction, but they still do not appear when you search:
@@ -7397,7 +7977,10 @@ Smart fields use double-brace syntax:
 - `{{seller_name}}`
 - `{{property_address}}`
 - `{{closing_date}}`
-- `{{agent_name}}`
+- `{{agent_name}}` — your own name (the sender), not the deal's agent
+- `{{deal_agent_name}}` — the deal's agent on your side
+
+To say you are the transaction coordinator for each deal's agent on every email, put the deal's agent in your signature once: see [Email signatures › Name the deal's agent in one signature](../templates/email-signatures.md#deal-agent-fields).
 
 Smart fields work in both the subject and body. See [Smart Fields](../templates/smart-fields.md) for the full library, groups, and conditional content.
 
@@ -7468,6 +8051,19 @@ Then:
 - **Give the address to people who send you documents.** If they are contacts on the deal, their files go straight to Documents. If they aren't (a lender or inspector you haven't added, for example), their files are held until you click **Save to Documents**. Adding them as a contact on the deal lets their future attachments file on their own.
 
 See [DocDrop](../documents/docdrop.mdx) for more.
+
+This 46-second video forwards files to a deal's own address and shows them land in its **Documents**, ready to review.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/z5aUvVx12YY?rel=0"
+    title="Email documents into a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Option 2: Forward a single email to the deal
 
@@ -7609,9 +8205,13 @@ The **Key Date Library** is the *date logic* (for example, "Final Walkthrough = 
 
 ---
 
-# Playbooks
+# Playbook builder reference
 
 Playbooks define the reusable workflow for a transaction type. A Playbook can include **Key Dates**, **Tasks**, and **Automations** so a new transaction starts with the right deadlines, task list, and prepared emails.
+
+:::tip New to Playbooks?
+Start with [Set up your Playbooks](./set-up-your-playbooks.md) for the short path. This page is the full reference for every builder setting.
+:::
 
 :::info Playbooks were previously called Checklists
 If you set your workflow up before August 2026, or you're following older notes, this
@@ -7863,6 +8463,19 @@ situational ones conditional. A conditional task whose condition isn't met is **
 back** when you apply the Playbook, so the deal only gets the work that applies. If the
 deal changes later, DocJacket offers the held-back task back to you
 (see [Held-back tasks and key dates](#held-back-tasks-and-key-dates)).
+
+This 43-second video makes a task conditional on **Cash deal**, so only cash deals get it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F11vkAlfoQI?rel=0"
+    title="Playbooks: add a task only when it applies - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 To make a task conditional, open the task in the Playbook builder and, under
 **Options**, tick **Conditional Task**. You then pick the condition one of two ways:
@@ -8187,13 +8800,11 @@ from the contract, are preserved either way.
 :::tip
 Leave **Replace** unticked when you're layering a second workflow onto a deal.
 
-If you're correcting a Playbook you applied by mistake and it's the **only** one
-on the deal, ticking Replace is fine. But if the deal already has **more than one**
-applied checklist and you only want to drop one of them, don't tick Replace — it
-clears every applied checklist's tasks (and every template-generated key date on
-the deal) at once, not just the one you meant to fix. Instead, go to the **Tasks**
-tab, click the trash icon on the specific checklist's header to remove just its
-tasks, then apply the right Playbook — it adds cleanly to what's left.
+If you applied the wrong Playbook, don't apply the right one beside it. Open the deal's **Tasks** tab, click the **...** menu on the wrong Playbook's header, and choose **Change Playbook…**. Pick the Playbook to use instead and click **Continue**. DocJacket lists what it will remove and add, and nothing changes until you click **Change Playbook**. Tasks with finished work stay under **Other tasks**. Key dates stay with their dates.
+
+To take a Playbook off with nothing in its place, choose **Remove Playbook** from the same menu.
+
+Ticking **Replace previously-applied template items** clears every applied checklist's tasks and every template-generated key date on the deal at once. Don't use it to drop one Playbook out of several.
 :::
 
 #### When both Playbooks have the same key date
@@ -8257,6 +8868,10 @@ Example:
 
 A **Playbook** is a reusable, ready-to-go setup for a **deal type**: the key dates, tasks, automations, and required documents a transaction of that type needs, applied in a single click. Set it up once, reuse it on every deal.
 
+:::tip Ready to set one up?
+See [Set up your Playbooks](./set-up-your-playbooks.md) for the step-by-step path.
+:::
+
 A Playbook is what DocJacket used to call a **checklist**. It's the same feature under a new name, not a second object that contains a checklist.
 
 ## What's in a Playbook
@@ -8268,6 +8883,19 @@ A Playbook covers everything a deal of that type needs:
 - **Automations** — the rules and reminders that run for that deal type, by email, text message (SMS), or both. You author them in the Playbook builder: each task automation has a **Deliver by** choice, and every key date has its own **Reminders** panel (see below).
 
 So instead of hand-adding tasks, key dates, and a document list to every new deal, the Playbook stamps all of it on at once.
+
+This 80-second video shows the three parts together, how to copy a Playbook safely, and how to add a key date only when it applies.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Where to find them
 
@@ -8291,6 +8919,16 @@ See [Playbooks](./timeline-templates.md) for the full builder walkthrough.
 
 To have the Playbook assistant draft one for you from a description or your existing checklist, choose **New Playbook → ✦ Create with AI**. See [Build a Playbook with AI](./build-a-playbook-with-ai.md).
 
+## Delete a task
+
+Open the task, then click **Delete task** at the bottom of the task panel. You can also hover over the task's row and click the trash icon. DocJacket asks you to confirm first.
+
+- A DocJacket Playbook is read-only, so copy it with **Copy to My Playbooks** or **Duplicate** first and delete from your copy; the button is turned off on the original.
+- Deleting a task that has subtasks deletes its subtasks too. The confirmation says how many.
+- Tasks due after the deleted one lose their due date. The confirmation says how many.
+
+The Playbook editor changes one task at a time. To change the phase or the assigned role on many tasks at once, ask the Playbook assistant instead; see [Change many tasks at once](./build-a-playbook-with-ai.md#change-many-tasks-at-once).
+
 ## Applying a Playbook to a deal
 
 Apply a Playbook to a transaction and DocJacket sets up the whole deal at once — its tasks, key dates, and required documents — in a **single click**.
@@ -8309,6 +8947,25 @@ Two conveniences:
 You can still build a text reminder on a live deal instead (open the task, expand **My Reminders**, and use **Remind someone…**; key dates have the same composer in their drawer) and then click **Save as Template** on the deal's Key Dates tab — the saved Playbook keeps those reminders, text messages included.
 
 **Text messages are shown before they're scheduled.** If a Playbook includes SMS reminders, the apply confirmation lists every text it's about to set up — who it goes to and how many days before its date — and you can untick any of them. Unticking a text keeps its key date or task; it only skips the message. If your organization can't send SMS yet (no texting plan or no business number), DocJacket sets up everything else and skips the texts.
+
+## Wrong Playbook on a deal? {#wrong-playbook-on-a-deal}
+
+If a deal has the wrong checklist, open the deal, then **Ask Sofia** in the left sidebar, and ask why it got that Playbook. Sofia reads the deal's history and your Playbooks and tells you what happened: for example, that the Playbook was changed by hand, or that two of your Playbooks match the deal equally, so neither counts as the right one.
+
+To fix the deal, tell Sofia which Playbook it should have and ask her to replace the current one in one step. She puts the swap on one card that lists the tasks it removes, the tasks and documents it adds, and that key dates you entered keep their dates. Nothing changes until you press **Approve all**, and **Dismiss** leaves the deal as it is.
+
+Then ask Sofia which Playbook your new deals will get. When two Playbooks tie, DocJacket doesn't apply either one on its own, so keep only one Playbook that matches each kind of deal. Sofia can prepare archiving the extra copy for your approval.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxw1g3f30912q70jtl0hwjz8?embed_v=2"
+    title="Wrong checklist on a deal? Ask Sofia why and fix it - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Not the same as AI "playbooks"
 
@@ -8520,6 +9177,19 @@ On **My Email Templates**, each template you can change has two icon buttons at 
 
 This works the same for every template under **My Email Templates**, including the starter templates that were already in your workspace when you signed up: they are your organization's own copies, so you can deactivate or delete them like any template you wrote. The **DocJacket Email Templates** tab is read-only and has neither button; to change one, use **Copy to My Email Templates** first.
 
+Starting from a starter pack? This 52-second video rewords a template in your own voice and adds the steps you always do to your Playbook.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/yTJpwrqqJYg?rel=0"
+    title="Make it yours: edit an email template and your Playbook's tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Creating an email template
 
 ![New Email Template builder with template settings, recipients, AI generator, rich editor, smart fields, and auto-attach documents](/img/email-templates/email-template-editor.png)
@@ -8584,8 +9254,11 @@ Smart fields are placeholders that get replaced with real transaction data. They
 - `{{property_address}}`
 - `{{closing_date}}`
 - `{{purchase_price}}`
-- `{{agent_name}}`
+- `{{agent_name}}` — your own name (the sender), not the deal's agent
+- `{{deal_agent_name}}` — the deal's agent on your side
 - `{{brokerage_name}}`
+
+To say you are the transaction coordinator for each deal's agent on every email, put the deal's agent in your signature once: see [Email signatures › Name the deal's agent in one signature](./email-signatures.md#deal-agent-fields).
 
 Smart fields work in the subject and body. For example:
 
@@ -8814,7 +9487,7 @@ On a deal where one of those contacts is the agent, new emails use this signatur
 
 ## Name the deal's agent in one signature {#deal-agent-fields}
 
-If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal.
+If you only want the agent's name or details to change from deal to deal, you do not need one signature per agent. Put the deal's agent into a single signature and DocJacket fills it in for each deal. For example, a coordinator can end every email with "Transaction Coordinator for Jane Smith", with the name changing to match the deal. This is how a coordinator who works for many agents makes every email say "Transaction Coordinator for" the agent on that deal.
 
 1. Go to **Templates > Email Signatures**
 2. Open the signature, or click **New Signature**
@@ -9166,6 +9839,19 @@ See [Applying Form Submissions](./applying-form-submissions.md) for the full map
 
 Online Forms collect structured answers. Once someone submits a form, you **review** the submission and **map** its values onto a transaction, so you don't re-key anything by hand.
 
+This narrated video shows the whole path on demo data: build the intake form, map its fields, the agent fills it in, and you review the submission and create the file (8 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F9sHZoaCLlw?rel=0"
+    title="Open a New File from the Agent's Form Without Retyping - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Where submissions show up
 
 - **Forms sent from a deal** (Update Transaction / Additive forms) — submissions appear on that transaction's **Forms** tab.
@@ -9295,6 +9981,19 @@ To send the onboarding form once an agent signs your agreement (for example a Ma
 They get the form link by email after the last signature. Until then, the file on the contact's **Files** tab shows **Next: (form name) when everyone has signed**.
 
 If **When everyone has signed, send** says "Build a contact onboarding form in Online Forms to send one here", you have no onboarding form to offer yet. Only your organization's own onboarding forms that are published and active appear in the list.
+
+This narrated video shows it end to end on demo data: send the agreement from the contact, the agent signs on a phone, you countersign, and the onboarding form fills in the contact card (8 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/ji0oV3Hwgao?rel=0"
+    title="Onboard a New Agent in 2 Minutes - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### What the agent sees
 
@@ -10123,6 +10822,22 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
 
+## Change many tasks at once {#change-many-tasks-at-once}
+
+The regular Playbook editor changes one task at a time. The assistant can change many in one step. Ask for what you want, for example "set the phase to Under Contract on every inspection task" or "assign all the lender tasks to the Lender role". It changes every task you named in one step and shows the result in the draft for you to review before anything is created or saved. The same works for a task's priority and who it is assigned to.
+
+To remove tasks you don't need, click **Remove** on a task in the draft, or ask the assistant to remove them.
+
+## Split one Playbook into two {#split-a-playbook}
+
+DocJacket has no single "split" button. You make two Playbooks from one:
+
+1. Go to **Templates → Playbooks → My Playbooks** and click **Duplicate** on the Playbook (on a DocJacket Playbook, use **Copy to My Playbooks**).
+2. Open the first Playbook, click **Improve with Sofia**, remove the tasks that belong in the other Playbook, and save the changes.
+3. Open the copy the same way and remove the tasks that belong in the first one.
+
+Or build the second Playbook from scratch: click **New Playbook → ✦ Create with AI**, then ask the assistant to copy the tasks or phases you want from the first Playbook. It tells you what it copied and what it skipped. The first Playbook is left as it is until you remove its tasks.
+
 ## Subtasks in the builder
 
 If a task has a group of small checks under it, ask for them as subtasks. For example: "Add a task called Due Diligence Research with these checks under it as subtasks: Request HOA Verification, Research Septic Details, Research Well Details." The assistant adds each check as a subtask of the task, not as a list in the task's description.
@@ -10138,6 +10853,21 @@ If a task has a group of small checks under it, ask for them as subtasks. For ex
 ![The assistant's checklist of tasks in the draft, where one checkbox reads "Due Diligence Research (Effective Date) and its 3 subtasks"](/img/templates/builder-task-card-subtask-count.png)
 
 After the Playbook is created, the subtasks work like any others. See [Subtasks](../tasks/subtasks.mdx#adding-subtasks-to-a-task-in-a-playbook).
+
+## Tell Sofia how you work {#tell-sofia-how-you-work}
+
+You can also set up Playbooks without opening the builder first. On any deal, open **Ask Sofia** and ask her to set up your Playbooks from how you work. Sofia asks one question at a time: the states you work in, the sides you work (buyer, seller or both), the kinds of deals you handle, and any brokerage that needs its own Playbook. She then shows which of your deals would get a Playbook today, offers DocJacket's starters for each kind of deal with none, and puts one Playbook on each card. Nothing is created until you approve the card.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
+    title="Tell Sofia how you work - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Review and create
 
@@ -10193,6 +10923,19 @@ This page covers copying a snippet, pasting it into your site builder, sending p
 :::note Only Create Transaction forms can be put on a website
 A form that starts a new deal (purpose **Create Transaction**) has a standalone public link, so it can be embedded. **Update Transaction** and **Additive** forms are sent from a specific deal instead and have no website snippet. See [Online Forms](./online-forms.md#sharing-forms).
 :::
+
+This 69-second video shows the share and embed options, and where a submission lands.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/1ExabORCOR8?rel=0"
+    title="Online forms, part 2: share, embed and where answers land - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Step 1: Copy a snippet
 
@@ -10325,6 +11068,146 @@ If you only want a button or a menu item that opens the form, you do not need a 
 
 ---
 
+# Set up your Playbooks
+
+A **Playbook** sets up every deal of one kind: its key dates, tasks, emails and documents. Set it up once, and every new deal of that kind starts with the right work. Playbooks were called Checklists before August 2026.
+
+This page is the place to start. The other Playbook pages go deeper:
+
+- [What a Playbook Is](./transaction-playbooks.md) explains the idea and how a deal picks one.
+- [Playbook builder reference](./timeline-templates.md) covers every setting in the builder.
+- [Build a Playbook with AI](./build-a-playbook-with-ai.md) has Sofia draft one from how you work.
+- [Add a Playbook to a deal](../tasks/task-templates.mdx) covers applying one to a deal that's already open.
+
+New to Playbooks? This 80-second video shows how a Playbook's key dates, tasks and documents fit together, before you build one.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Then build your own, step by step:
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx3px6750001p9239d76e5q9?embed_v=2"
+    title="Build a deal Playbook - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+Rather have Sofia draft them? In this video she asks which states, sides and kinds of deals you handle, then puts one Playbook on each card for you to approve (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oYW2vSznuuM?rel=0"
+    title="Tell Sofia how you work: set up your Playbooks from a short interview - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## 1. Start from a DocJacket starter
+
+You don't need to build a Playbook from scratch.
+
+1. Open **Templates > Playbooks**.
+2. Open the **DocJacket Playbooks** tab. These are ready-made starters, and they're read-only.
+3. Search for your state and side, for example *Florida Sale*.
+4. Click **Copy to My Playbooks**. Tick several to copy them at once.
+
+![DocJacket Playbooks tab with a Florida Sale - Buyer Side starter and its Copy to My Playbooks button](/img/templates/playbook-starters.jpg)
+
+No starter fits? Click **New Playbook** to draft one with AI or start blank, or answer a few questions and let Sofia draft it. See [Build a Playbook with AI](./build-a-playbook-with-ai.md).
+
+Set up one Playbook for each kind of deal you handle most, usually buyer side, seller side and listings in your main state.
+
+## 2. Pick which deals get it
+
+On **My Playbooks**, the **star** makes a Playbook the default for its state and side. New deals of that state and side start with it.
+
+Click the pencil to open the builder, then **Edit template settings**:
+
+- **State** and **side** decide which new deals get this Playbook.
+- **Applies to** can limit it to certain agents.
+
+If two of your Playbooks match the same state and side equally, a new deal can't pick between them. Keep one default for each state and side, and archive copies you don't use.
+
+## 3. Check the key dates
+
+The **Key dates** tab lists each key date with its **date rule**. A date rule works out the key date from a contract date. For example, Earnest Money Due lands 3 days after the Effective Date. On each deal, DocJacket works the date out from that deal's own contract.
+
+Click a key date to read its rule in plain words, and change the days, before or after, calendar or business days, and what happens on a weekend so they match your state's contract.
+
+## 4. Check the tasks
+
+In **Combined View**, tasks sit under the key date they belong to. A key date completes once every task under it is done.
+
+![Playbook builder Combined View with tasks under Inspection Period End, some showing Needs timing](/img/templates/playbook-builder-tasks.jpg)
+
+- **Needs timing** means a task has no due date rule yet, so it gets no due date on your deals. The count at the top filters the list down to just those. Open each one and set **Due date is based on**: count from a key date, a deal date or another task, then set the days and before or after. The **Preview** reads the rule back.
+- **Lives under** links a task to a key date. It counts toward that key date being done but sets no due date. The **phase** tag only labels the stage of the deal.
+- To add a task, click **Add task here** under its key date, name it and set its priority.
+
+## 5. Trim what you don't need
+
+Starters cover a lot. If a starter has more than you use, cut it down now rather than on every deal:
+
+- **Delete** tasks you never do.
+- Untick **Add to every deal** to make a task optional.
+- Turn on **Conditional Task** so a task is added only when the deal calls for it, for example only when there's a radon contingency. A short **If** label then shows on the row. See [Playbooks: add a task only when it applies](./timeline-templates.md#conditional-tasks).
+
+## 6. Attach the emails
+
+A task can prepare an email when you complete it. Recipients are roles, such as the buyer or the listing agent, so they fill in on every deal. The **Automations** tab lists every email rule in the Playbook. Click **Edit** to change one.
+
+You'll need email templates first. Install a starter pack under **Templates > Email Templates**. See [Email Templates](./email-templates.md).
+
+## 7. Add the documents
+
+The **Documents** tab sets the paperwork each deal needs. Some documents are always required, and some only when they apply, like a lead paint disclosure for homes built before 1978. See [Required Documents Lists](./required-documents-lists.md).
+
+## 8. Test it, then save
+
+Click **Test template** and pick a sample **Effective Date**. DocJacket lays out every key date and task so you can check them before a real deal uses the Playbook.
+
+![Test template panel laying out a Playbook's key dates and tasks against a sample Effective Date](/img/templates/playbook-test-template.jpg)
+
+When it looks right, click **Save**. Changes apply to new deals. Deals already set up don't change.
+
+## Due dates, Needs timing and stacking
+
+This walkthrough covers date rules, fixing tasks that need timing, and adding a second Playbook to a deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx3b5dqg06e9ry22fkq62c1l?embed_v=2"
+    title="Playbooks that work: date rules, Needs timing and stacking - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## Next
+
+- [Your First Transaction](../getting-started/your-first-transaction.mdx) — use your Playbook on a real deal
+- [Playbook builder reference](./timeline-templates.md) — every builder setting in detail
+
+---
+
 ## Workflows
 
 # Workflows
@@ -10395,7 +11278,26 @@ DocJacket uses in-app AI workflows to handle the tedious parts of transaction co
 
 Here's the important thing: **DocJacket separates AI suggestions from the final action.** Extraction results, review-queue drafts, and automation output are surfaced for review so you can approve, edit, reject, or save the work intentionally.
 
-These are the AI features inside DocJacket. They are separate from **[AI Access](/docs/ai-access)**, which connects external assistants like Claude, ChatGPT, Codex, Cowork, and Gemini to your DocJacket data.
+These are the AI features inside DocJacket. They are separate from **[AI Access](/docs/ai-access)**, which connects external assistants like Claude, ChatGPT, Codex, Cowork, Gemini and Grok to your DocJacket data.
+
+:::tip Start here
+- **Most people start with** [Contract Extraction](./contract-extraction.mdx): upload a signed contract and DocJacket fills in the deal for you to check.
+- **To have Sofia make a change on a deal,** open **Ask Sofia** on the deal and ask in plain words. See [Sofia, your AI assistant](./ask-ai-assistant.mdx).
+- **Reviewing what the AI may do for your brokerage?** See [How DocJacket's AI is controlled](./ai-controls.mdx).
+:::
+
+This walkthrough asks Sofia to change a deal: each change goes on a card, nothing happens until you click **Approve all**, and a task she completed keeps an **Undo** button for 7 days. Texting the assistant answers questions and sends recaps, but can't change a deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxgpr13f0020mg239p8vprd6?embed_v=2"
+    title="Ask Sofia to change a deal - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## What AI can do for you
 
@@ -10452,6 +11354,19 @@ Uploads accept PDFs, JPGs, JPEGs, and PNGs up to 25MB each, with up to 20 files 
 ![Upload Documents wizard with destination choices for creating a transaction, creating a listing, or adding extraction results to an existing transaction](/img/ai-extraction/upload-documents-wizard.png)
 
 The upload wizard is the starting point for contract extraction when you are creating a new transaction or listing from documents. Choose the destination first, then upload the files for AI review.
+
+This narrated video walks through the whole thing on a sample contract: upload, extract, review, create the deal, and what to do if a date was read wrong (7 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/hnyOtFWn0do?rel=0"
+    title="Open a New File from the Contract Without Retyping Dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Tips for best results
 
@@ -10669,6 +11584,19 @@ Text plain-language questions — no special format. For example:
 
 Ask a follow-up in the same thread and the assistant keeps your last deal in mind (*"what about the inspection?"*).
 
+This 56-second video shows Sofia making a change you approve and undo in the app, and what texting the assistant can and can't do.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/v_aRNy4X6us?rel=0"
+    title="Ask Sofia to change a deal: approve, undo, and what texting can do - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Get a weekly recap
 
 Text **`weekly report`** (or *recap* / *summary*) any time for an instant rundown of your book of business:
@@ -10709,6 +11637,19 @@ Open her with **Ask Sofia** at the bottom of the left sidebar, or from the **Hel
 Sofia is an AI, not a person, and she says so if you ask. She never signs an email or text she drafts with her own name: what she writes goes out under your name, after you approve it.
 
 One rule holds for all of it: **Sofia prepares, you approve.** Nothing is saved until you press the form's own button, approve the change on a card, or, for [Online Forms](#online-forms), say yes to the preview in the chat.
+
+This 4-minute video shows Sofia answering a product question and a question about a deal, then preparing a change on a card that you approve, check with **Show me**, and undo.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/U1QhVaeb16k?rel=0"
+    title="Meet Sofia, the AI assistant inside DocJacket - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## It opens forms already filled in {#forms-filled-in}
 
@@ -10850,7 +11791,7 @@ Open a task on a deal's **Tasks** tab and click **Ask Sofia** in the task's draw
 
 ### Emailing an update to someone on the deal {#client-update-email}
 
-Ask Sofia to email the buyer, seller or co-agent where the deal stands, and it puts the email on a card. The card shows who it goes to (a contact already on the deal), the subject, the full message and when it sends. It can't attach files.
+Ask Sofia to email the buyer, seller or co-agent where the deal stands, and it puts the email on a card. The card shows who it goes to (a contact already on the deal), the subject, the full message, any files from the deal's Documents attached to it (listed by name), and when it sends.
 
 The email sends only from **your own** connected Gmail or Outlook mailbox. It never goes from DocJacket's email service or from the account owner's mailbox, whatever your organization's **Only send transaction email from a connected mailbox** setting says. Connect a mailbox under **Settings > Integrations** first. With no connected mailbox, approving the card sends nothing: "Connect your Gmail or Outlook account to send this email. Nothing was sent."
 
@@ -11031,6 +11972,21 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
+
+### Coming from another system {#coming-from-another-system}
+
+If you're moving to DocJacket from another system, tell the setup assistant where you're coming from. It asks one thing at a time. Your old checklist goes to the Playbook builder's **Start from my checklist and emails**, where it becomes a draft that keeps your own task names, and nothing is created until you press **Create Playbook**. Your old emails and summary sheet columns go on one card in the Sofia panel for you to approve.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzc4xq0798q70jegexfp0d?embed_v=2"
+    title="Coming from another system - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### Who can use it
 
@@ -11396,7 +12352,7 @@ The DocJacket number behaves like any other business text line for the people in
 
 # AI Access
 
-AI Access lets you bring DocJacket into Claude, ChatGPT, Codex, Gemini, and any other AI assistant that speaks the Model Context Protocol (MCP). Instead of switching tabs to triage your pipeline, you ask the assistant directly:
+AI Access lets you bring DocJacket into Claude, ChatGPT, Codex, Gemini, Grok, and any other AI assistant that speaks the Model Context Protocol (MCP). Instead of switching tabs to triage your pipeline, you ask the assistant directly:
 
 > "What needs my attention today?"
 > "Which deals are missing inspection reports?"
@@ -11436,8 +12392,8 @@ Start with **[Connect your AI](/docs/ai-access/use-from-your-assistant)**: which
 - [Connect Claude](/docs/ai-access/claude) — Claude on the web, Claude Desktop, Claude Code
 - [Connect Codex / ChatGPT](/docs/ai-access/codex) — Codex and ChatGPT connectors
 - [Connect Cowork](/docs/ai-access/cowork) — Claude's workspace for longer tasks, plus the optional DocJacket plugin
-- [Connect Gemini](/docs/ai-access/gemini) — Gemini app being verified; Gemini CLI for developers
-- [Connect Grok](/docs/ai-access/grok) — being verified
+- [Connect Gemini](/docs/ai-access/gemini) — the Gemini app, plus the Gemini CLI for developers
+- [Connect Grok](/docs/ai-access/grok) — Grok on the web, and Grok Business or Enterprise teams
 
 Each guide walks you through the connector setup and the OAuth consent flow.
 
@@ -11474,8 +12430,8 @@ Use the one you already pay for. They all connect to the same DocJacket account.
 | **[Claude](/docs/ai-access/claude)** (web, Claude Desktop, [Cowork](/docs/ai-access/cowork)) | Any Claude plan. The Free plan allows one custom connector. On Team or Enterprise, an owner adds connectors. | Yes | Paste the address, sign in |
 | **[ChatGPT](/docs/ai-access/codex)** | ChatGPT Business, Enterprise or Edu for a full connection; Pro for read-only | Business, Enterprise and Edu: yes. Pro: no, read only. | Add a custom MCP server in Plugins, sign in |
 | **[Codex](/docs/ai-access/codex)** | A ChatGPT plan that includes Codex | Yes | Install the DocJacket plugin, sign in |
-| **[Gemini](/docs/ai-access/gemini)** | Coming soon | Being verified | Steps coming soon |
-| **[Grok](/docs/ai-access/grok)** | Coming soon | Being verified | Steps coming soon |
+| **[Gemini](/docs/ai-access/gemini)** (Gemini app) | No paid plan needed. A personal Google account, 18 or over, in the US. Not yet for work or school accounts. | Yes. Gemini asks you to confirm each change. | Add a custom app in Connected Apps, sign in |
+| **[Grok](/docs/ai-access/grok)** | Any Grok plan. On Grok Business or Enterprise, a team admin adds the connector. | Yes | Add a custom connector at grok.com/connectors, sign in |
 
 Not sure? Claude is the simplest to set up today.
 
@@ -11507,7 +12463,7 @@ https://mcp.docjacket.com/mcp
 
 That's it. Start a new chat and ask, "What needs my attention today?"
 
-Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/ai-access/cowork), [Connect Codex / ChatGPT](/docs/ai-access/codex).
+Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/ai-access/cowork), [Connect Codex / ChatGPT](/docs/ai-access/codex), [Connect Gemini](/docs/ai-access/gemini), [Connect Grok](/docs/ai-access/grok).
 
 ### Connect Claude
 
@@ -11527,6 +12483,24 @@ On a Claude Team or Enterprise plan, an owner of your Claude organization may ne
 4. Sign in to DocJacket, choose the access you want, and click **Allow**.
 
 ChatGPT Business, Enterprise and Edu get a full connection; on Business, only an admin or owner can add it. ChatGPT Pro connects with read access only, so it can't make changes whatever access you choose. If Plugins has no **Add custom MCP server** option, your ChatGPT plan doesn't offer it. Details: [Connect Codex / ChatGPT](/docs/ai-access/codex).
+
+### Connect Gemini
+
+1. On a computer, go to **gemini.google.com**. At the bottom, click **Settings**, then **Connected Apps**.
+2. Under **Custom apps**, click **Add a custom app**, paste the address above and click **Next**.
+3. Sign in to DocJacket, check the access listed and click **Allow**.
+4. In a chat, type **@**, pick **DocJacket**, and ask your question.
+
+Google offers custom apps to people 18 or over in the US who use a personal Google account with **History** on. Work and school Google accounts can't add one yet. Details: [Connect Gemini](/docs/ai-access/gemini).
+
+### Connect Grok
+
+1. Go to **grok.com/connectors**.
+2. Click **New Connector**, then **Custom**.
+3. Enter the address above as the MCP server URL and continue.
+4. Sign in to DocJacket, check the access listed and click **Allow**.
+
+On Grok Business or Enterprise, a team admin adds the connector first in the xAI console. Details: [Connect Grok](/docs/ai-access/grok).
 
 ## Not seeing a new tool?
 
@@ -11569,7 +12543,7 @@ Who can connect:
 On DocJacket's **Free plan**, your organization gets **50 AI tool calls a month**. Paid plans have no monthly limit.
 
 - **What is a call?** Each time your AI looks something up or makes a change in DocJacket, that is one call. One question can use several calls.
-- **Who shares it?** Everyone in your organization shares the same 100.
+- **Who shares it?** Everyone in your organization shares the same 50.
 - **When does it reset?** On the 1st of each month, in your organization's time zone.
 - **What doesn't count?** Calls that fail, checking the connection, and looking up your plan or the upgrade link. Sofia inside DocJacket does not count either.
 
@@ -12046,23 +13020,64 @@ Each person's Cowork connection shows up in DocJacket like any other AI connecti
 
 # Connect Gemini
 
-:::caution Being verified: steps coming soon
-We are testing the DocJacket connection in the Gemini app now. We'll add step-by-step instructions here once it is confirmed to work.
-:::
+Connect the Gemini app to DocJacket as a **custom app**. Then Gemini can look up your deals, deadlines and documents, and make changes you confirm.
 
-Where Gemini stands today depends on which Gemini you use:
+## Before you start
 
-- **The Gemini app (personal Google accounts).** Since mid-2026, the Gemini app accepts custom connectors. Steps for DocJacket are being verified.
-- **Gemini inside Google Workspace** (a work or school Google account). You can't add your own connector here yet. Gemini only offers connectors from Google's partner list.
-- **Gemini Enterprise.** Admins can add custom MCP servers for their organization. Ask your Gemini admin.
+Google offers custom apps in the Gemini app when you:
 
-If you try the Gemini app before the steps are ready, use the DocJacket address:
+- Are 18 or over and in the US.
+- Use a **personal** Google account. Work and school Google accounts can't add custom apps yet (see [Gemini in Google Workspace](#workspace) below).
+- Have Gemini's **History** setting on. Custom apps don't work while it is off.
+- Use Gemini in English.
+
+You add the app in the Gemini web app at **gemini.google.com**. Once it is connected, it also works in the Gemini mobile app.
+
+You need the DocJacket address:
 
 ```
 https://mcp.docjacket.com/mcp
 ```
 
-Want something that works today? [Claude, ChatGPT and Codex](/docs/ai-access/use-from-your-assistant#which-ai-should-i-use) connect now.
+## Quick start (Gemini app)
+
+1. On a computer, go to **gemini.google.com**. At the bottom, click **Settings**, then **Connected Apps**. If you don't see **Connected Apps**, click **Personal Intelligence** first, then **Connected Apps**.
+2. Under **Custom apps**, click **Add a custom app**. (If this is your first custom app, use the **Add a custom app** link to get started.)
+3. Paste the DocJacket address and click **Next**.
+4. Gemini opens DocJacket. Sign in to DocJacket if asked.
+5. On the DocJacket screen, check the access listed and click **Allow**. See [The consent screen](/docs/ai-access/use-from-your-assistant#the-consent-screen).
+6. Start a new chat, type **@**, pick **DocJacket**, and ask:
+
+   > "Use DocJacket to summarize what needs my attention today."
+
+You don't need to fill in anything under **Advanced features**. DocJacket registers Gemini for you when you click **Next**.
+
+## Making changes
+
+Gemini asks you to confirm each change before it makes it, such as moving a task or adding a key date. Emails also follow DocJacket's own rule: [your AI shows you every email first](/docs/ai-access/use-from-your-assistant#emails-are-always-shown-to-you-first).
+
+On DocJacket's Free plan, your organization gets 50 AI tool calls a month, and Gemini's calls count. Paid plans have no monthly limit. Details: [Free plan limit](/docs/ai-access/use-from-your-assistant#free-plan-limit).
+
+## Turn off or remove DocJacket in Gemini
+
+In Gemini, open **Settings**, then **Connected Apps**. Under **Custom apps**:
+
+- **Turn off** the DocJacket switch to pause it.
+- Click **More details**, then **Disconnect** to sign out. DocJacket stays in your list.
+- Click **More details**, then **Remove app** to take it away completely.
+
+To cut access from the DocJacket side too, see [See or remove a connection](/docs/ai-access/use-from-your-assistant#see-or-remove-a-connection).
+
+## Troubleshooting
+
+**I don't see Connected Apps or Custom apps.** Check that you're signed in with a personal Google account, in the US, with **History** on, and using gemini.google.com in English.
+
+**Gemini didn't use DocJacket.** Type **@** and pick **DocJacket** at the start of your question.
+
+## Gemini in Google Workspace and Gemini Enterprise {#workspace}
+
+- **Gemini inside Google Workspace** (a work or school Google account). You can't add your own connector here yet. Gemini only offers connectors from Google's partner list.
+- **Gemini Enterprise.** Admins can add custom MCP servers for their organization. Ask your Gemini admin to add the DocJacket address.
 
 ## For developers: Gemini CLI
 
@@ -12115,7 +13130,18 @@ An Owner or Admin can revoke the token under **Settings**, then **API & AI Acces
 
 # Contract Intake
 
-Drop a contract PDF in chat — extract → review → transaction created in under a minute
+In this 20-second video, a sample contract goes into Claude with *"Create a transaction from this contract"*, and the deal comes back with its contacts and key dates.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/oFuT_NcmVi8?rel=0"
+    title="Create a transaction from a contract with AI - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 DocJacket can read a contract PDF, pull out the parties, addresses, key dates, and financials, and create the matching transaction.
 
@@ -16629,27 +17655,61 @@ Tenant isolation is enforced at the SQL layer. Every MCP tool call adds `WHERE O
 
 # Connect Grok
 
-:::caution Being verified: steps coming soon
-We are testing the DocJacket connection in Grok now. We'll add step-by-step instructions here once it is confirmed to work. Until then, we can't promise Grok will connect.
-:::
+Connect Grok to DocJacket as a **custom connector**. Then Grok can look up your deals, deadlines and documents when you ask about them.
 
-Grok lets you add your own connectors. There are two places this may work:
-
-- **Grok on the web**, at grok.com/connectors, under **New Connector**, then **Custom**.
-- **Grok Bot.**
-
-If you try it before the steps are ready, use the DocJacket address:
+You need the DocJacket address:
 
 ```
 https://mcp.docjacket.com/mcp
 ```
 
-Want something that works today? [Claude, ChatGPT and Codex](/docs/ai-access/use-from-your-assistant#which-ai-should-i-use) connect now.
+xAI says connectors are available to all Grok users. On a **Grok Business or Enterprise** team, an admin adds the connector first; see [Grok Business and Enterprise](#business) below.
+
+## Quick start (Grok on the web)
+
+1. Go to **grok.com/connectors**.
+2. Click **New Connector**, then **Custom**.
+3. Enter the DocJacket address as the MCP server URL and continue.
+4. Grok opens DocJacket to finish the sign-in. Sign in to DocJacket if asked.
+5. On the DocJacket screen, check the access listed and click **Allow**. See [The consent screen](/docs/ai-access/use-from-your-assistant#the-consent-screen).
+6. Start a new chat and ask:
+
+   > "Use DocJacket to summarize what needs my attention today."
+
+Grok uses DocJacket on its own when your question is about your deals. You don't need to pick it first.
+
+## Making changes
+
+xAI's help pages don't say whether Grok asks you before it makes a change in a connected app, such as moving a task.
+
+Emails follow DocJacket's own rule either way: [your AI shows you every email first](/docs/ai-access/use-from-your-assistant#emails-are-always-shown-to-you-first).
+
+On DocJacket's Free plan, your organization gets 50 AI tool calls a month, and Grok's calls count. Paid plans have no monthly limit. Details: [Free plan limit](/docs/ai-access/use-from-your-assistant#free-plan-limit).
+
+## Grok Business and Enterprise {#business}
+
+On a Grok Business or Enterprise team, a team admin adds DocJacket once for the team in the xAI console. The admin needs the **Team Read-Write** role.
+
+1. Sign in to **console.x.ai** and select your team.
+2. Under **Grok Business**, open **Connectors**.
+3. Click **Add Connector**, then **Other**.
+4. Enter the DocJacket address and finish the sign-in.
+
+The admin can change or take away the connector later with **Configure** or **Remove**. Each person still signs in to their own DocJacket account and clicks **Allow**.
+
+## Remove DocJacket from Grok
+
+To cut Grok's access, an Owner or Admin can revoke the connection in DocJacket. See [See or remove a connection](/docs/ai-access/use-from-your-assistant#see-or-remove-a-connection).
+
+## Troubleshooting
+
+**Grok didn't use DocJacket.** Name it in your question, for example "Use DocJacket to …".
 
 ## Read more
 
 - [Connect your AI](/docs/ai-access/use-from-your-assistant): which AI to pick and how connecting works
-- [Permissions & Scopes](/docs/ai-access/permissions)
+- [Permissions & Scopes](/docs/ai-access/permissions): what read, draft and actions allow
+- [How the OAuth flow works](/docs/ai-access/oauth)
 
 ---
 
@@ -17929,11 +18989,27 @@ flowchart LR
 
 # Client Portal
 
-See what your clients experience when they open their portal link
+This walkthrough opens a demo deal's client portal, then the agent portal, so you can see what each person gets.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxgni6dm00iepz22sptqdvsk?embed_v=2"
+    title="Client portal vs. agent portal - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 The Client Portal gives your buyers, sellers, and agents a branded transaction overview — without requiring a DocJacket account. They can see key dates, shared documents, portal-visible tasks, transaction details, service providers, and status updates through a secure link you send them.
 
-Portal links are recipient-specific. A transaction can have separate buyer/seller, agent, and vendor links, and agents can also receive an agent hub link that shows all of their active transactions in one place.
+Portal links are recipient-specific. A transaction can have separate buyer/seller, agent, and vendor links.
+
+- **Client portal:** your buyer or seller sees one deal: its key dates, a short summary and the people on it.
+- **Agent portal:** each of your own agents gets one link that covers all of their deals with you, with **Active** and **All Deals** views and **My Tasks** across every deal. The other side's agent gets this deal's link instead.
+
+See [Agent portal](./portal-for-agents.mdx).
 
 It's a professional touch that keeps everyone informed and cuts down on "where are we?" calls and emails.
 
@@ -18341,6 +19417,28 @@ There are two transaction-level places to work with portal links:
 - **Portal tab** — Send portal links, preview the portal, manage branding, review analytics, and manage link details.
 - **Contacts tab** — Manage each transaction contact's link from their contact card, including create, copy, regenerate, revoke, and send portal-link delivery options.
 
+## Send it on day one
+
+The best time to send the portal is the day the deal starts, while your client is most eager for news. From then on they can check dates, people and progress without emailing you for an update.
+
+1. Open the deal and go to the **Portal** tab. The **Preview** on the right shows exactly what your client sees; switch between **Mobile** and **Desktop** at the top.
+2. Click **Send portal links**. Each person gets their own link, by email, text or both.
+3. To include someone who isn't on the deal yet, like a lender, type their email address.
+4. Send. Visits and downloads then show in the counts at the top of the **Portal** tab, so you know they're looking.
+
+![A demo deal's Portal tab: link and visit counts at the top, This deal's portal links with the Send portal links button, the Agent portal list, and a mobile preview of the client portal](/img/client-portal/portal-tab-preview.jpg)
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2j6a6c04awry229fb0d2xa?embed_v=2"
+    title="Share the client portal on day one - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Creating a portal link
 
 Most of the time you don't need to create a link. **Send portal links** gives each person their own link and sends it. Create one yourself only when you want a link without sending it, an agent or vendor view, or a link that expires.
@@ -18546,6 +19644,12 @@ Use the transaction's **Portal** tab when you are sending or previewing links fo
 
 DocJacket connects with the tools you already use. Set up integrations in **Settings > Integrations**.
 
+:::tip Start here
+- **Connect your email first.** Deal emails then go out from your own address: [Google Workspace (Gmail)](./google-workspace.mdx) or [Microsoft Outlook](./microsoft-outlook.mdx).
+- **Microsoft says you need admin approval?** Send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx).
+- **Using Follow Up Boss?** [Follow Up Boss](./follow-up-boss.md) syncs contacts and deals.
+:::
+
 ## Available integrations
 
 ### Google Workspace
@@ -18641,12 +19745,34 @@ DocJacket does not connect to Google Contacts. To bring your Google contacts in,
 ## Connecting
 
 1. Go to **Settings > Integrations**
-2. Find the Google service you want to connect
-3. Click **Connect**
-4. Sign in with your Google account
-5. Grant the requested permissions
+2. Find the Google service you want to connect. For Gmail, click **Connect** on the Gmail card (if Gmail is already connected, click **Manage accounts**)
+3. Google asks which account to use. Pick the one you send deal email from
+4. Google shows what DocJacket asks for. For Gmail, that is permission to send email for you. Click **Continue**
+5. You land back on **Integrations** with the address listed
 
-If the card shows **Expired**, click **Reconnect** so DocJacket can refresh the permission.
+![The Google Workspace cards on Settings > Integrations: Gmail, Google Calendar and Google Drive, each marked Connected](/img/integrations/google-workspace-cards.jpg)
+
+Then check it on a deal: open the deal's **Email** tab, click **Compose**, and look at **From**. Click it to pick another mailbox, and tick **Use this mailbox for all email on this file** to keep that address for the whole deal.
+
+This walkthrough connects Gmail and then sends from it on a deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxrt56ux000dmn1p9q1gvb4p?embed_v=2"
+    title="Connect your Gmail - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## If Gmail won't connect
+
+- **The card shows Expired, or a mailbox shows Reconnect needed.** Click **Reconnect** (on the card, or on the mailbox's row under **Manage accounts**) and sign in again. Reconnect before you rely on scheduled sends from that mailbox.
+- **The wrong Google account got connected.** Open **Manage accounts**, click **+ Add another Gmail account** and pick the right one, then select it as **Default for sending**. Remove the wrong one if you don't need it.
+- **Google says your organization doesn't allow the app.** On a work Google account, your Google Workspace admin decides which apps can connect. Ask them to allow DocJacket, then click **Connect** again.
+- **Emails still go out from the wrong address.** The deal may have its own mailbox set. Open **Compose** on the deal's **Email** tab and check **From**. See [Which mailbox an email sends from](../messages/how-email-sending-works.mdx#which-mailbox-an-email-sends-from).
 
 ## Tips
 
@@ -18676,9 +19802,20 @@ Sofia reads a connected Outlook inbox by default once you approve Microsoft's pe
 
 ### Outlook Calendar
 
-The Outlook Calendar card connects Microsoft calendar access from the integrations page.
+Connect **Outlook Calendar** to send [calendar invites](../calendar/calendar-invites.md) for key dates from your Outlook calendar. On a work account, your IT admin may need to approve DocJacket first. Once the card says **Connected**, open a deal, click a key date, open **Calendar invite**, check the address the invite comes from, tick who should get it and click **Send invite**. Each person gets an invitation they can accept or decline, and their answers show on the key date.
 
-Connecting Outlook Calendar does **not** put your closing dates, key dates, or tasks on your Outlook calendar, and it can't send [calendar invites](../calendar/calendar-invites.md) (those are organized from Google Calendar). To get your deadlines into Outlook, use the subscription link at **Settings > Calendar > Subscribe from any calendar** and add it to Outlook as a subscribed calendar. See [Calendar and Holidays](../settings/calendar-and-holidays.md#outlook-apple-calendar-or-any-other-calendar-subscribe).
+Connecting Outlook Calendar does **not** put your closing dates, key dates, or tasks on your own Outlook calendar. To get your deadlines into Outlook, use the subscription link at **Settings > Calendar > Subscribe from any calendar** and add it to Outlook as a subscribed calendar. See [Calendar and Holidays](../settings/calendar-and-holidays.md#outlook-apple-calendar-or-any-other-calendar-subscribe).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxrnpre80912nq1jnp7t2ow9?embed_v=2"
+    title="Send calendar invites from Outlook - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ### OneDrive
 
@@ -18686,15 +19823,34 @@ The OneDrive card connects Microsoft file access from the integrations page. The
 
 ## Connecting
 
-1. Go to **Settings > Integrations**
-2. Find the Microsoft service you want to connect
-3. Click **Connect**
-4. Sign in with your Microsoft account
-5. Grant the requested permissions
+1. Go to **Settings > Integrations** and find **Outlook Mail** under **Microsoft 365**
+2. Click **Connect**
+3. Sign in with your Microsoft account and approve Microsoft's permission screen
+4. Your address appears under **Connected Outlook accounts**. Select the circle next to it to make it your default mailbox for sending
 
-If Microsoft says you need admin approval, send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx).
+![The Outlook Mail card on Settings > Integrations, with one connected Outlook account, its default-mailbox circle, and the Turn off link for Sofia reading the inbox](/img/integrations/outlook-mail-card.jpg)
 
-If the card shows **Expired**, click **Reconnect** so DocJacket can refresh the permission.
+Sofia reads a connected Outlook inbox to file mail about your deals. Click **Turn off** on the mailbox's row if you'd rather she didn't. Sending isn't affected.
+
+To send from Outlook on a deal, open the deal's **Email** tab, click **Compose**, click **From** and pick your Outlook mailbox. Tick **Use this mailbox for all email on this file** and the deal always sends from Outlook.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxryrdtt0004qe1jlvm8sinf?embed_v=2"
+    title="Connect your Outlook email - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+## If Outlook won't connect
+
+- **Microsoft says you need admin approval, or you see "Need admin consent. Please ask your admin."** Your organization's Microsoft 365 settings ask an administrator to approve apps. Send your admin [Approve DocJacket for your Microsoft 365 organization](./microsoft-365-admin-approval.mdx). If only reading needs approval, DocJacket asks Microsoft again for sending alone, so you can still send while reading waits. Personal accounts such as outlook.com have no admin, so this applies to work and school accounts.
+- **The card shows Expired.** Click **Reconnect** so DocJacket can refresh the permission. Reconnect before you rely on scheduled sends.
+- **Emails still go out from the wrong address.** The deal may have its own mailbox set. Open **Compose** on the deal's **Email** tab and check **From**. See [Which mailbox an email sends from](../messages/how-email-sending-works.mdx#which-mailbox-an-email-sends-from).
+- **Sofia isn't reading the inbox.** See [Let Sofia read your Outlook inbox](./outlook-mail-reading.mdx).
 
 ## Tips
 
@@ -19325,7 +20481,7 @@ A warranty, a survey, or any other invoice that is paid at closing is entered as
 
 When the deal already has its own fees, the dialog also shows **Suggested from this deal**, each one ticked so it is added when you click **Generate PDF**. The suggestions come from the deal's unpaid TC fees that are paid at closing or deducted from commission, a dollar Broker Fee, and the Referral Fee. Use **Edit** on a suggestion to change its fields. Changing a suggestion here does not change the deal's own fee. A referral suggestion has no payee until you type one. If a referral line is on the statement, the deal's Referral Fee text is not printed a second time.
 
-The statement downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
+A statement you generate yourself from the Reports menu downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
 
 ## Send to clients
 
@@ -20030,6 +21186,19 @@ Plenty of people you invite will have used DocJacket before — at a previous br
 **If more than one organization has invited them**, DocJacket won't choose on their behalf — they'll be asked to use the invitation link for the one they mean to join.
 
 If you invited someone and they aren't showing up on your Team Members page, check whether the invitation is still listed as pending. If it is, resend it and have them click the link in the email.
+
+This video shows how many seats you use, picks a role when you invite, and sets which roles see only the deals they're on (105 seconds).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Or_LLgVEUFo?rel=0"
+    title="Team seats, roles and who sees which deals - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Roles and permissions
 
@@ -20858,6 +22027,7 @@ When **Morning Briefing** is on, choose:
 
 - **Delivery Time** — The local time to send the briefing
 - **Timezone** — Eastern, Central, Mountain, Arizona, Pacific, Alaska, Hawaii, or UTC
+- **Also send on Saturday and Sunday** — Off by default, so the briefing comes Monday to Friday only. Turn it on to get it every day at your delivery time
 
 Use **Send Test Briefing** to send a real briefing email to your inbox immediately. If there is no briefing data available, DocJacket may show that there was nothing to send.
 
@@ -20989,12 +22159,36 @@ All paid plans include the full DocJacket feature set:
 The free plan is a great way to try DocJacket before committing. It includes:
 
 - **3 deals in total**, with AI contract extraction on them. Marking one deal Cancelled returns one slot; see [the free plan answer in the FAQ](./pricing-and-plans-faq.md#is-there-a-free-plan-and-what-does-it-include)
+- **30 AI contract extractions in total**, counted separately from deals
 - **Up to 2 team members**
 - Unlimited intake forms and unlimited client & agent portals
 - Email automation, templates, and Playbook templates
 - AI Access: connect Claude, ChatGPT, Codex and other AI assistants (included with every plan; on Free, your organization gets 50 AI tool calls a month, while paid plans have no monthly limit; see [Connect your AI](../ai-access/use-from-your-assistant.mdx#free-plan-limit))
 
 Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
+
+### What happens at your third deal
+
+The free plan counts every deal you've ever created, not just the open ones, and the count doesn't reset each month.
+
+- **Where to see your count:** the badge at the top of every page, and **Settings › Billing**. At 3 of 3, a banner appears.
+- **Your 3 deals keep working.** Keep running their tasks, emails and documents right through closing.
+- **Archiving or deleting a deal doesn't free a slot.** If a deal fell through, mark it **Cancelled** instead; that returns one slot.
+- **An addendum or counter for a deal you already have** needs no new slot. When you upload it, choose **Add to Existing Transaction**.
+- **Starting a fourth deal is paused** until you upgrade. Nothing you've already built is touched. **Upgrade to Pro** removes the limit, and your deals, documents and settings stay as they are.
+
+Not sure where you stand? Ask Sofia, your AI assistant. She checks your own account and explains the limit.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxgkwxr0005eu023pnap4lqf?embed_v=2"
+    title="Free plan: what your 3 deals mean - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Team members
 
@@ -21014,11 +22208,11 @@ See [Understanding Roles](../getting-started/understanding-roles.mdx) for what e
 
 ## Current pricing
 
-Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options — including early-bird pricing while it's available.
+Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options.
 
-## Early-bird pricing
+## Your rate
 
-If you signed up during the early-bird period, your locked-in rate stays the same for as long as you maintain your subscription. This rate is grandfathered and won't increase.
+Your rate stays the same for as long as your subscription stays active.
 
 ---
 
@@ -21190,11 +22384,11 @@ No. You sign up with Google or Microsoft and start on the free plan. Payment det
 
 ## Is there a plan for a brokerage whose agents run their own deals?
 
-Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by team member, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+There is no separate brokerage plan. Brokerages use the Free plan or Pro, like everyone else. Pro includes up to 5 users, and each user after the 5th is the same monthly price as Pro. Agents and clients who only use a portal are free. If you are planning a larger rollout, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
 
 ## Will my price go up?
 
-Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).
+Your rate is held for as long as your subscription stays active.
 
 ## Can I get a refund?
 

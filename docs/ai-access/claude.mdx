@@ -4,6 +4,8 @@ sidebar_position: 3
 description: Connect DocJacket to Claude.ai, Claude Desktop, Claude Code, or Cowork using the official Claude plugin. Paste-URL-and-go via OAuth 2.1.
 ---
 
+import ConnectWalkthrough from '@site/src/components/ConnectWalkthrough';
+
 <head>
 <script type="application/ld+json">
 {JSON.stringify({
@@ -109,6 +111,9 @@ New to this? Start with [Connect your AI](/docs/ai-access/use-from-your-assistan
 
 ## Quick start (Claude on the web)
 
+<ConnectWalkthrough flow="claude" />
+
+
 1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab.
 2. Click **Add** at the top right, then **Add custom connector**.
 3. Type a name, such as DocJacket, paste `https://mcp.docjacket.com/mcp`, and add the connector.
@@ -171,6 +176,9 @@ The DocJacket plugin (version 0.9.0) adds fourteen skills, ten `/docjacket:` sla
 To use the plugin in Cowork, see [Connect Cowork](/docs/ai-access/cowork).
 
 ## Claude Code: install the plugin
+
+<ConnectWalkthrough flow="claude-code" />
+
 
 In Claude Code (the CLI), run:
 

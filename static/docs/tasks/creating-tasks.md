@@ -13,7 +13,7 @@ There are several ways to add tasks to a transaction. Use quick add for one-off 
 
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
-    src="https://app.supademo.com/embed/cmt791jia4sp9qm83x1z9lz09?embed_v=2"
+    src="https://app.supademo.com/embed/cmx3pxa0u001up923v0l0gula?embed_v=2"
     title="Build your task list and set due dates - walkthrough"
     allow="fullscreen"
     allowFullScreen

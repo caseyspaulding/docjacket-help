@@ -1,12 +1,16 @@
 ---
-sidebar_label: Playbooks
+sidebar_label: Playbook builder reference
 sidebar_position: 2
 description: Create Playbook templates with key dates, tasks, and automations — organized by transaction type, state, category, and side of the deal.
 ---
 
-# Playbooks
+# Playbook builder reference
 
 Playbooks define the reusable workflow for a transaction type. A Playbook can include **Key Dates**, **Tasks**, and **Automations** so a new transaction starts with the right deadlines, task list, and prepared emails.
+
+:::tip New to Playbooks?
+Start with [Set up your Playbooks](./set-up-your-playbooks.md) for the short path. This page is the full reference for every builder setting.
+:::
 
 :::info Playbooks were previously called Checklists
 If you set your workflow up before August 2026, or you're following older notes, this
@@ -258,6 +262,19 @@ situational ones conditional. A conditional task whose condition isn't met is **
 back** when you apply the Playbook, so the deal only gets the work that applies. If the
 deal changes later, DocJacket offers the held-back task back to you
 (see [Held-back tasks and key dates](#held-back-tasks-and-key-dates)).
+
+This 43-second video makes a task conditional on **Cash deal**, so only cash deals get it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F11vkAlfoQI?rel=0"
+    title="Playbooks: add a task only when it applies - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 To make a task conditional, open the task in the Playbook builder and, under
 **Options**, tick **Conditional Task**. You then pick the condition one of two ways:
@@ -582,13 +599,11 @@ from the contract, are preserved either way.
 :::tip
 Leave **Replace** unticked when you're layering a second workflow onto a deal.
 
-If you're correcting a Playbook you applied by mistake and it's the **only** one
-on the deal, ticking Replace is fine. But if the deal already has **more than one**
-applied checklist and you only want to drop one of them, don't tick Replace — it
-clears every applied checklist's tasks (and every template-generated key date on
-the deal) at once, not just the one you meant to fix. Instead, go to the **Tasks**
-tab, click the trash icon on the specific checklist's header to remove just its
-tasks, then apply the right Playbook — it adds cleanly to what's left.
+If you applied the wrong Playbook, don't apply the right one beside it. Open the deal's **Tasks** tab, click the **...** menu on the wrong Playbook's header, and choose **Change Playbook…**. Pick the Playbook to use instead and click **Continue**. DocJacket lists what it will remove and add, and nothing changes until you click **Change Playbook**. Tasks with finished work stay under **Other tasks**. Key dates stay with their dates.
+
+To take a Playbook off with nothing in its place, choose **Remove Playbook** from the same menu.
+
+Ticking **Replace previously-applied template items** clears every applied checklist's tasks and every template-generated key date on the deal at once. Don't use it to drop one Playbook out of several.
 :::
 
 #### When both Playbooks have the same key date

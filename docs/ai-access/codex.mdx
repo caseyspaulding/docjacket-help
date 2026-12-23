@@ -5,6 +5,8 @@ sidebar_position: 4
 description: Connect DocJacket to OpenAI Codex (CLI, Codex for Work) and ChatGPT using the official Codex plugin. Paste-URL-and-go via OAuth 2.1.
 ---
 
+import ConnectWalkthrough from '@site/src/components/ConnectWalkthrough';
+
 <head>
 <script type="application/ld+json">
 {JSON.stringify({
@@ -105,6 +107,9 @@ The same DocJacket MCP server backs all three. Connect once per surface.
 
 ## Quick start (Codex)
 
+<ConnectWalkthrough flow="codex" />
+
+
 Install the DocJacket plugin for Codex:
 
 ```bash
@@ -117,6 +122,9 @@ On the first DocJacket tool call, your browser opens the DocJacket sign-in and c
 The plugin is on GitHub at [docjacket-inc/codex-plugin](https://github.com/docjacket-inc/codex-plugin).
 
 ## Quick start (ChatGPT)
+
+<ConnectWalkthrough flow="chatgpt" />
+
 
 1. In ChatGPT on the web, open **Plugins** (chatgpt.com/plugins). Click **Add**, then **Add custom MCP server**.
 2. Name it **DocJacket**. Under **Connection**, keep **Server URL** and paste `https://mcp.docjacket.com/mcp`. Leave **Authentication** set to **OAuth**.

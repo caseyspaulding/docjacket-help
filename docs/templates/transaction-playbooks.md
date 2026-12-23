@@ -8,6 +8,10 @@ description: What Playbooks are in DocJacket — reusable, per-deal-type setups 
 
 A **Playbook** is a reusable, ready-to-go setup for a **deal type**: the key dates, tasks, automations, and required documents a transaction of that type needs, applied in a single click. Set it up once, reuse it on every deal.
 
+:::tip Ready to set one up?
+See [Set up your Playbooks](./set-up-your-playbooks.md) for the step-by-step path.
+:::
+
 A Playbook is what DocJacket used to call a **checklist**. It's the same feature under a new name, not a second object that contains a checklist.
 
 ## What's in a Playbook
@@ -19,6 +23,19 @@ A Playbook covers everything a deal of that type needs:
 - **Automations** — the rules and reminders that run for that deal type, by email, text message (SMS), or both. You author them in the Playbook builder: each task automation has a **Deliver by** choice, and every key date has its own **Reminders** panel (see below).
 
 So instead of hand-adding tasks, key dates, and a document list to every new deal, the Playbook stamps all of it on at once.
+
+This 80-second video shows the three parts together, how to copy a Playbook safely, and how to add a key date only when it applies.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Pb3pbp_uVL0?rel=0"
+    title="How Playbooks, key dates and documents fit together - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Where to find them
 
@@ -42,6 +59,16 @@ See [Playbooks](./timeline-templates.md) for the full builder walkthrough.
 
 To have the Playbook assistant draft one for you from a description or your existing checklist, choose **New Playbook → ✦ Create with AI**. See [Build a Playbook with AI](./build-a-playbook-with-ai.md).
 
+## Delete a task
+
+Open the task, then click **Delete task** at the bottom of the task panel. You can also hover over the task's row and click the trash icon. DocJacket asks you to confirm first.
+
+- A DocJacket Playbook is read-only, so copy it with **Copy to My Playbooks** or **Duplicate** first and delete from your copy; the button is turned off on the original.
+- Deleting a task that has subtasks deletes its subtasks too. The confirmation says how many.
+- Tasks due after the deleted one lose their due date. The confirmation says how many.
+
+The Playbook editor changes one task at a time. To change the phase or the assigned role on many tasks at once, ask the Playbook assistant instead; see [Change many tasks at once](./build-a-playbook-with-ai.md#change-many-tasks-at-once).
+
 ## Applying a Playbook to a deal
 
 Apply a Playbook to a transaction and DocJacket sets up the whole deal at once — its tasks, key dates, and required documents — in a **single click**.
@@ -60,6 +87,25 @@ Two conveniences:
 You can still build a text reminder on a live deal instead (open the task, expand **My Reminders**, and use **Remind someone…**; key dates have the same composer in their drawer) and then click **Save as Template** on the deal's Key Dates tab — the saved Playbook keeps those reminders, text messages included.
 
 **Text messages are shown before they're scheduled.** If a Playbook includes SMS reminders, the apply confirmation lists every text it's about to set up — who it goes to and how many days before its date — and you can untick any of them. Unticking a text keeps its key date or task; it only skips the message. If your organization can't send SMS yet (no texting plan or no business number), DocJacket sets up everything else and skips the texts.
+
+## Wrong Playbook on a deal? {#wrong-playbook-on-a-deal}
+
+If a deal has the wrong checklist, open the deal, then **Ask Sofia** in the left sidebar, and ask why it got that Playbook. Sofia reads the deal's history and your Playbooks and tells you what happened: for example, that the Playbook was changed by hand, or that two of your Playbooks match the deal equally, so neither counts as the right one.
+
+To fix the deal, tell Sofia which Playbook it should have and ask her to replace the current one in one step. She puts the swap on one card that lists the tasks it removes, the tasks and documents it adds, and that key dates you entered keep their dates. Nothing changes until you press **Approve all**, and **Dismiss** leaves the deal as it is.
+
+Then ask Sofia which Playbook your new deals will get. When two Playbooks tie, DocJacket doesn't apply either one on its own, so keep only one Playbook that matches each kind of deal. Sofia can prepare archiving the extra copy for your approval.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxw1g3f30912q70jtl0hwjz8?embed_v=2"
+    title="Wrong checklist on a deal? Ask Sofia why and fix it - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Not the same as AI "playbooks"
 

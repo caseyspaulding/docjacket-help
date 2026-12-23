@@ -35,6 +35,19 @@ On **My Email Templates**, each template you can change has two icon buttons at 
 
 This works the same for every template under **My Email Templates**, including the starter templates that were already in your workspace when you signed up: they are your organization's own copies, so you can deactivate or delete them like any template you wrote. The **DocJacket Email Templates** tab is read-only and has neither button; to change one, use **Copy to My Email Templates** first.
 
+Starting from a starter pack? This 52-second video rewords a template in your own voice and adds the steps you always do to your Playbook.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/yTJpwrqqJYg?rel=0"
+    title="Make it yours: edit an email template and your Playbook's tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Creating an email template
 
 ![New Email Template builder with template settings, recipients, AI generator, rich editor, smart fields, and auto-attach documents](/img/email-templates/email-template-editor.png)
@@ -99,8 +112,11 @@ Smart fields are placeholders that get replaced with real transaction data. They
 - `{{property_address}}`
 - `{{closing_date}}`
 - `{{purchase_price}}`
-- `{{agent_name}}`
+- `{{agent_name}}` — your own name (the sender), not the deal's agent
+- `{{deal_agent_name}}` — the deal's agent on your side
 - `{{brokerage_name}}`
+
+To say you are the transaction coordinator for each deal's agent on every email, put the deal's agent in your signature once: see [Email signatures › Name the deal's agent in one signature](./email-signatures.md#deal-agent-fields).
 
 Smart fields work in the subject and body. For example:
 

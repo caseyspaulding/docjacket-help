@@ -1,7 +1,7 @@
 ---
 sidebar_label: Calendar Invites
 sidebar_position: 6
-description: Send a Google Calendar invitation for a key date to the people you choose on that date, with RSVP tracking, automatic updates, and what does and doesn't cancel an invite.
+description: Send a Google or Outlook calendar invitation for a key date to the people you choose on that date, with RSVP tracking, automatic updates, and what does and doesn't cancel an invite.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/calendar/calendar-invites -->
@@ -21,8 +21,8 @@ There is no "Calendar invites" button on the Key Dates list or at the top of a d
 
 1. Open the transaction and click a **key date** (for example, the closing date) to open its details panel.
 2. Expand the **Calendar invite** section.
-3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar, so it goes straight onto it. Google doesn't email you an invitation to your own event.
-4. Click **Send invite** and confirm. If you ticked only yourself, the toast says **Added to your Google Calendar.**
+3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar or Outlook Calendar, so it goes straight onto it. With Google Calendar, you aren't emailed an invitation to your own event.
+4. Click **Send invite** and confirm. If you ticked only yourself, the toast says **Added to your Google Calendar.** (or **Added to your Outlook Calendar.**).
 
 Repeat on the next date and pick a different set of people. Each key date keeps its own invitation and its own list — changing one never touches another.
 
@@ -42,10 +42,10 @@ When an invite doesn't go out, DocJacket says why instead of "Calendar invite se
 - **Not sent: this date has no due date.**
 - **Not sent: calendar invites are turned off for this deal.**
 - **Not sent: nobody with an email address was selected.**
-- **Not sent: Google Calendar did not create the event.**
+- **Not sent: Google Calendar did not create the event.** (or **Outlook Calendar**)
 - **Not sent: this date was not found on this deal.**
 
-If the organizer's Google Calendar has been disconnected, the message reads **Saved — the invite will send once Google Calendar reconnects.** Reconnect it under **Settings → Integrations** and the invite goes out.
+If the organizer's calendar has been disconnected, the message reads **Saved — the invite will send once Google Calendar reconnects.** (or **Outlook Calendar**). Reconnect it under **Settings → Integrations** and the invite goes out.
 
 The deal's Activity also records each one as "Calendar invite not sent for *date name*: *reason*."
 
@@ -62,22 +62,37 @@ For the **Send invite** button to work, all of these need to be true:
 1. **The organization setting is on.** **Settings → Organization → Send calendar invites for key dates** (on by default). When it's off, the Calendar invite section still appears but says *"Calendar invites are turned off for this organization in Settings → Organization."*
 2. **The key date has a date.** Otherwise the section says *"Set a due date to send a calendar invite."*
 3. **At least one person is ticked.** Your deal contacts with an email address are listed, plus **Also add me**.
-4. **A Google Calendar is connected for the deal's organizer.** Each deal sends its invites from one Google Calendar: normally the calendar of the team member assigned to the deal, or the account owner's if no one is assigned. It has to be the same Google account the deal's email sends from. If that calendar isn't connected, the section shows *"Invites send from a connected Google Calendar"* with a link to **Settings → Integrations**.
+4. **A Google or Outlook calendar is connected for the deal's organizer.** Each deal sends its invites from one calendar: normally that of the team member assigned to the deal, or the account owner's if no one is assigned. DocJacket uses the calendar that matches the address the deal's email sends from. If that address has no connected calendar, it uses the organizer's main calendar instead, and the invite section names the address the invite comes from. If the organizer has no calendar connected at all, the section shows *"Invites send from a connected Google or Outlook calendar"* with a link to **Settings → Integrations**.
 
 ## Do the people you invite need a Google account?
 
-Only the **organizer** needs Google Calendar connected — the people you invite do not.
+No. Only the **organizer** needs a calendar connected — the people you invite do not.
 
-- **The organizer:** the invite is created on the organizer's connected Google Calendar and sent from there, so that person needs **Google Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) for how to connect.
+- **The organizer:** the invite is created on the organizer's connected calendar and sent from there, so that person needs **Google Calendar** or **Outlook Calendar** connected under **Settings → Integrations**. See [Google Workspace](../integrations/google-workspace.mdx) or [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 - **The people you invite:** nothing to connect, and they don't need a Google account. They receive a normal calendar-invitation email with Accept and Decline, and it works with whatever calendar they use — Google, Outlook, or Apple.
 
-If you're asked to connect Google Calendar even though you already have, disconnect it under **Settings → Integrations** and connect it again. That refreshes the connection and clears the prompt.
+If you're asked to connect a calendar you've already connected, disconnect it under **Settings → Integrations** and connect it again. That refreshes the connection and clears the prompt.
 
-## If you use Outlook: adding the closing date to your Outlook calendar
+## If you use Outlook
 
-Calendar Invites organizes from a connected **Google Calendar** only — there's no Outlook equivalent. Connecting Outlook Calendar under **Settings → Integrations** does not enable this feature, and it does **not** sync your closing dates or key dates into Outlook either.
+**Invites:** connect **Outlook Calendar** under **Settings → Integrations** (on a work account, your IT admin may need to approve DocJacket first). Once it says **Connected**, key-date invites on deals that send from your Outlook address come from your Outlook calendar. Check the line in the invite section that shows where the invite comes from before you click **Send invite**. See [Microsoft Outlook](../integrations/microsoft-outlook.mdx#outlook-calendar).
 
-To get your closing dates and other deadlines onto your Outlook calendar, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
+**Changing calendars:** invites already sent stay on the calendar they were sent from, and keep updating while that calendar stays connected and the deal keeps the same organizer. If you disconnect that calendar, or the deal's organizer changes, and you then click **Update invite**, the new event is created on the new calendar. The earlier events stay on the old calendar. DocJacket doesn't cancel them.
+
+**Your own deadlines:** connecting Outlook Calendar does **not** put your closing dates or key dates on your Outlook calendar. For that, use the subscription feed: go to **Settings → Calendar → Subscribe from any calendar**, click **Create subscription link**, and add that link to Outlook as a subscribed (internet) calendar. It works with Outlook, Apple Calendar, and Google Calendar, needs no account connection, and keeps itself up to date as dates change. It's a feed for your own calendar, not an invitation to other people on the deal.
+
+This 68-second video connects Outlook Calendar, sends key-date invites from it, and checks who replied.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/I9cKSgAfrk4?rel=0"
+    title="Send calendar invites from Outlook - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## See who accepted
 
@@ -94,7 +109,7 @@ Responses update over time, so check back to see who has confirmed.
 
 You don't have to resend invites when things change:
 
-- **A date moves** — everyone invited to that date gets one updated invitation and the event shifts on their calendar. If both the old date and the new date have already passed, the event is corrected without emailing anyone.
+- **A date moves** — everyone invited to that date gets one updated invitation and the event shifts on their calendar. If both the old date and the new date have already passed, nobody is emailed (see [Dates that have already passed](#dates-that-have-already-passed)).
 - **Other changes on the deal** — guests are only emailed an updated invitation when something they can see changes: the event's title, description, location, date or time, all-day setting, or who is invited. Edits elsewhere on the deal don't re-send an invite that hasn't changed.
 - **A date is completed** — nothing happens to the invite. It stays on everyone's calendar, and it still updates if the date later moves.
 - **A date is cleared or the key date is deleted** — the invite is cancelled, everyone invited is emailed a cancellation, and the event drops off their calendar.
@@ -147,7 +162,7 @@ Clicking **Cancel invite** on a date that has already passed doesn't email anyon
 
 Marking a past date **Waived** or **N/A** doesn't ask about the invite at all, and leaves it as it is.
 
-Editing a date that has already passed (moving it to another past date, renaming it, changing its place, or changing who's invited) updates the event without emailing anyone. Guests who use Google Calendar see the change on their calendar. Guests on Outlook or Apple keep the version they were sent. Moving a past date to a date that is still ahead emails everyone an updated invitation, and so does moving a date that is ahead to one that has passed. Sending a new invite for a date that has already passed still emails the people you invite.
+Editing a date that has already passed (moving it to another past date, renaming it, changing its place, or changing who's invited) never emails anyone. If the invite comes from a Google Calendar, the event is updated: guests who use Google Calendar see the change, and guests on Outlook or Apple keep the version they were sent. If the invite comes from an Outlook calendar, the event is not updated at all, because Outlook can't change an event without emailing guests. Moving a past date to a date that is still ahead emails everyone an updated invitation, and so does moving a date that is ahead to one that has passed. Sending a new invite for a date that has already passed still emails the people you invite.
 
 ### Closing out dates from Sofia {#closing-out-dates-from-ask-ai}
 
@@ -164,12 +179,12 @@ Calendar invites are on by default. The **Calendar invite** section always appea
 
 If the setting is turned off while a date still has an invite out, the panel says **Sending new invites is turned off in Settings → Organization.** and still offers **Cancel invite**.
 
-If you turned the setting on and still can't send, check the other items under [What has to be in place](#what-has-to-be-in-place): the date needs a due date, someone needs to be ticked, and the deal's organizer needs a connected Google Calendar.
+If you turned the setting on and still can't send, check the other items under [What has to be in place](#what-has-to-be-in-place): the date needs a due date, someone needs to be ticked, and the deal's organizer needs a connected Google or Outlook calendar.
 
 ## Good to know
 
 - **Key dates only.** Invitations are sent for key dates. Tasks are never sent as invitations. They appear on your own calendar if you have task sync turned on, but they aren't sent to anyone else.
-- **Multiple businesses or brands.** If you send email from more than one connected account (for example, a team brand and your own company), invites go out from the calendar that matches the account the deal sends from. Connect a Google Calendar for each account you send from.
+- **Multiple businesses or brands.** If you send email from more than one connected account (for example, a team brand and your own company), invites go out from the calendar that matches the account the deal sends from. Connect the Google or Outlook calendar for each account you send from.
 - **First-time recipients on Gmail.** The first time you invite someone on Gmail who hasn't corresponded with you, Google may show the invitation as an email they click to add, rather than adding it to their calendar automatically. They still receive it and can respond. This is Google's behavior, not a DocJacket setting.
 - **Invite selectively.** Because you choose per date, you can invite agents to the milestones they care about — acceptance, deposit due, contingency removals, closing — without putting your internal dates on anyone else's calendar.
 

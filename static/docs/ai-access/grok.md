@@ -1,7 +1,7 @@
 ---
 sidebar_label: Connect Grok
 sidebar_position: 6.5
-description: Connecting DocJacket to Grok is being verified. Steps are coming soon.
+description: Connect Grok to DocJacket as a custom connector, step by step. Covers Grok on the web and Grok Business or Enterprise teams.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/ai-access/grok -->
@@ -9,24 +9,58 @@ description: Connecting DocJacket to Grok is being verified. Steps are coming so
 
 # Connect Grok
 
-:::caution Being verified: steps coming soon
-We are testing the DocJacket connection in Grok now. We'll add step-by-step instructions here once it is confirmed to work. Until then, we can't promise Grok will connect.
-:::
+Connect Grok to DocJacket as a **custom connector**. Then Grok can look up your deals, deadlines and documents when you ask about them.
 
-Grok lets you add your own connectors. There are two places this may work:
-
-- **Grok on the web**, at grok.com/connectors, under **New Connector**, then **Custom**.
-- **Grok Bot.**
-
-If you try it before the steps are ready, use the DocJacket address:
+You need the DocJacket address:
 
 ```
 https://mcp.docjacket.com/mcp
 ```
 
-Want something that works today? [Claude, ChatGPT and Codex](/docs/ai-access/use-from-your-assistant#which-ai-should-i-use) connect now.
+xAI says connectors are available to all Grok users. On a **Grok Business or Enterprise** team, an admin adds the connector first; see [Grok Business and Enterprise](#business) below.
+
+## Quick start (Grok on the web)
+
+1. Go to **grok.com/connectors**.
+2. Click **New Connector**, then **Custom**.
+3. Enter the DocJacket address as the MCP server URL and continue.
+4. Grok opens DocJacket to finish the sign-in. Sign in to DocJacket if asked.
+5. On the DocJacket screen, check the access listed and click **Allow**. See [The consent screen](/docs/ai-access/use-from-your-assistant#the-consent-screen).
+6. Start a new chat and ask:
+
+   > "Use DocJacket to summarize what needs my attention today."
+
+Grok uses DocJacket on its own when your question is about your deals. You don't need to pick it first.
+
+## Making changes
+
+xAI's help pages don't say whether Grok asks you before it makes a change in a connected app, such as moving a task.
+
+Emails follow DocJacket's own rule either way: [your AI shows you every email first](/docs/ai-access/use-from-your-assistant#emails-are-always-shown-to-you-first).
+
+On DocJacket's Free plan, your organization gets 50 AI tool calls a month, and Grok's calls count. Paid plans have no monthly limit. Details: [Free plan limit](/docs/ai-access/use-from-your-assistant#free-plan-limit).
+
+## Grok Business and Enterprise {#business}
+
+On a Grok Business or Enterprise team, a team admin adds DocJacket once for the team in the xAI console. The admin needs the **Team Read-Write** role.
+
+1. Sign in to **console.x.ai** and select your team.
+2. Under **Grok Business**, open **Connectors**.
+3. Click **Add Connector**, then **Other**.
+4. Enter the DocJacket address and finish the sign-in.
+
+The admin can change or take away the connector later with **Configure** or **Remove**. Each person still signs in to their own DocJacket account and clicks **Allow**.
+
+## Remove DocJacket from Grok
+
+To cut Grok's access, an Owner or Admin can revoke the connection in DocJacket. See [See or remove a connection](/docs/ai-access/use-from-your-assistant#see-or-remove-a-connection).
+
+## Troubleshooting
+
+**Grok didn't use DocJacket.** Name it in your question, for example "Use DocJacket to …".
 
 ## Read more
 
 - [Connect your AI](/docs/ai-access/use-from-your-assistant): which AI to pick and how connecting works
-- [Permissions & Scopes](/docs/ai-access/permissions)
+- [Permissions & Scopes](/docs/ai-access/permissions): what read, draft and actions allow
+- [How the OAuth flow works](/docs/ai-access/oauth)

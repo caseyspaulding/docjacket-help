@@ -8,6 +8,12 @@ description: Use DocJacket's day-to-day work queues to see what needs attention,
 
 Operations pages are the surfaces your team checks during the day to decide what needs attention next. They are not one single queue; each surface answers a different operational question.
 
+:::tip Start here
+- **Each morning:** open the [Dashboard](./dashboard.md), then the **Tasks** page in the sidebar.
+- **Anything waiting for your OK** (emails, Sofia's changes, portal links) is in the [Review Queue](./pending-review.md), the icon in the top bar. The bell is different: it lists what already happened.
+- **A contract you uploaded but never saved** waits under [Extraction Review](./extraction-review.md).
+:::
+
 ## In this section
 
 - [Dashboard](./dashboard.md) - Your daily overview, quick actions, pending uploads, closings, tasks, blocked deals, payments, and briefing
@@ -32,7 +38,7 @@ Uploading a contract starts a workflow, but it does not create or update transac
 1. **Upload** - Add documents through **Upload Documents** or transaction **Extract Data**.
 2. **Scan** - DocJacket runs extraction and shows progress.
 3. **Review** - Open the extracted data, citations, confidence, warnings, and changed-field comparison.
-4. **Save** - Click **Create Transaction**, **Create Listing**, or **Update Transaction**.
+4. **Save** - Click **Create deal**, **Create Listing**, or **Update Transaction**.
 
 If the scan finishes but the save step does not happen, the work is unfinished. Look for it in **Pending Uploads**, the topbar **Review queue**, or the **AI Extractions** page.
 

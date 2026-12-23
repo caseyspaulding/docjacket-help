@@ -44,6 +44,22 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
 
+## Change many tasks at once {#change-many-tasks-at-once}
+
+The regular Playbook editor changes one task at a time. The assistant can change many in one step. Ask for what you want, for example "set the phase to Under Contract on every inspection task" or "assign all the lender tasks to the Lender role". It changes every task you named in one step and shows the result in the draft for you to review before anything is created or saved. The same works for a task's priority and who it is assigned to.
+
+To remove tasks you don't need, click **Remove** on a task in the draft, or ask the assistant to remove them.
+
+## Split one Playbook into two {#split-a-playbook}
+
+DocJacket has no single "split" button. You make two Playbooks from one:
+
+1. Go to **Templates → Playbooks → My Playbooks** and click **Duplicate** on the Playbook (on a DocJacket Playbook, use **Copy to My Playbooks**).
+2. Open the first Playbook, click **Improve with Sofia**, remove the tasks that belong in the other Playbook, and save the changes.
+3. Open the copy the same way and remove the tasks that belong in the first one.
+
+Or build the second Playbook from scratch: click **New Playbook → ✦ Create with AI**, then ask the assistant to copy the tasks or phases you want from the first Playbook. It tells you what it copied and what it skipped. The first Playbook is left as it is until you remove its tasks.
+
 ## Subtasks in the builder
 
 If a task has a group of small checks under it, ask for them as subtasks. For example: "Add a task called Due Diligence Research with these checks under it as subtasks: Request HOA Verification, Research Septic Details, Research Well Details." The assistant adds each check as a subtask of the task, not as a list in the task's description.
@@ -59,6 +75,21 @@ If a task has a group of small checks under it, ask for them as subtasks. For ex
 ![The assistant's checklist of tasks in the draft, where one checkbox reads "Due Diligence Research (Effective Date) and its 3 subtasks"](/img/templates/builder-task-card-subtask-count.png)
 
 After the Playbook is created, the subtasks work like any others. See [Subtasks](../tasks/subtasks.mdx#adding-subtasks-to-a-task-in-a-playbook).
+
+## Tell Sofia how you work {#tell-sofia-how-you-work}
+
+You can also set up Playbooks without opening the builder first. On any deal, open **Ask Sofia** and ask her to set up your Playbooks from how you work. Sofia asks one question at a time: the states you work in, the sides you work (buyer, seller or both), the kinds of deals you handle, and any brokerage that needs its own Playbook. She then shows which of your deals would get a Playbook today, offers DocJacket's starters for each kind of deal with none, and puts one Playbook on each card. Nothing is created until you approve the card.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
+    title="Tell Sofia how you work - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Review and create
 
