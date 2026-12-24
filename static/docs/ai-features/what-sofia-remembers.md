@@ -36,7 +36,7 @@ A memory never gives Sofia a new permission and never skips an approval. It neve
 Go to **Settings > Profile > Sofia**, to **What Sofia remembers**.
 
 - **See** everything she remembers, including what she learned from your chats.
-- **Add, edit or delete** any memory.
+- **Add, edit or delete** a memory. Only an Owner or Admin can change what she remembers for the whole organization.
 - **Forget what Sofia learned** clears everything she learned from your chats in one step.
 - **Learn from my chats** is the switch. Turn it off and she stops learning new things from your chats. What she already remembers stays until you delete it.
 
