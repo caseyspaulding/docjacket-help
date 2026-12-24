@@ -40,14 +40,14 @@ This video explains Contract Date and Effective Date, why some dates show red, w
 
 ### Why the timeline isn't in date order — and how to fix it
 
-The closing timeline is in **manual order**, not date order. It keeps whatever order you
-arranged by dragging rows, which is deliberate — it lets you group related dates the way
-your office thinks about them.
+The closing timeline keeps its own order, not date order. When you first add a Playbook to a
+deal, its key dates are listed in the order saved in the Playbook, and other dates from the
+contract are fitted in by date. After that, rows stay where they are until you drag them, so
+you can group related dates the way your office thinks about them.
 
-The side effect is that the timeline can look **out of chronological order**. This
-usually shows up after dates shift: a Playbook sets the original order, then a
-deadline moves, and the row stays where it was rather than sliding to its new place in
-the sequence. Nothing is wrong with the dates themselves — only the display order.
+The side effect is that the timeline can look **out of chronological order**. That happens
+when your Playbook isn't saved in date order, or when a deadline moves later on and its row
+stays where it was. Nothing is wrong with the dates themselves — only the display order.
 
 To put everything back in date order, click **Sort by date** above the timeline. It
 reorders every key date **earliest first**, sends undated rows to the bottom, and saves
@@ -65,7 +65,7 @@ Use the transaction edit page for governed transaction dates. On the timeline, a
 
 Use the key-date drawer for custom or Playbook-generated timeline dates. You can update the due date, the time, status, notes, reminders, linked tasks, and portal note visibility. Reminders here can go by email, text message, or both — and when you save the deal as a Playbook, these reminders are captured (texts included) and re-created on future deals you apply it to. A row with no date shows a **Needs date** chip. Expand the row in the Key Dates list, or open the key date, to see why:
 
-- **Missing anchor** — the date this one is calculated from isn't set yet. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows.
+- **Missing anchor** — the date this one is calculated from isn't set yet, or was removed. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows. If it was removed, this one keeps the day it had, so check that the day is still right.
 - **Not calculated** — the date it depends on is set, but this one hasn't been calculated from it yet. Click **Recalculate** (read-only seats don't see the button).
 - **Needs a date** — there is nothing to calculate it from, or you typed a date and then cleared it. Open the key date and enter a date. If you had typed it and then cleared it, you can also choose **Overridden — reset** to calculate it again.
 

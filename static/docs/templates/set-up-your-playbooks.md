@@ -95,7 +95,7 @@ In **Combined View**, tasks sit under the key date they belong to. A key date co
 
 ![Playbook builder Combined View with tasks under Inspection Period End, some showing Needs timing](/img/templates/playbook-builder-tasks.jpg)
 
-- **Needs timing** means a task has no due date rule yet, so it gets no due date on your deals. The count at the top filters the list down to just those. Open each one and set **Due date is based on**: count from a key date, a deal date or another task, then set the days and before or after. The **Preview** reads the rule back.
+- **Needs timing** means a task has no due date rule yet, or has a date to count from but nothing in **Days**, so it gets no due date on your deals. The count at the top filters the list down to just those. Open each one and set **Due date is based on**: count from a key date, a deal date or another task, then set the days (0 for the day itself) and before or after. The **Preview** reads the rule back.
 - **Lives under** links a task to a key date. It counts toward that key date being done but sets no due date. The **phase** tag only labels the stage of the deal.
 - To add a task, click **Add task here** under its key date, name it and set its priority.
 

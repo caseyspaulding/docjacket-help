@@ -1635,7 +1635,7 @@ To set an anchored due date on a template task:
 
 1. Open the task in the Playbook.
 2. Under **When it's due**, pick the key date in **Due date is based on** (Inspection Deadline, Financing Deadline, Closing, and so on).
-3. Enter the number of **Days** and choose **Before / after**.
+3. Enter the number of **Days** and choose **Before / after**. Enter **0** for the day itself. If you leave **Days** empty, the task has no due date.
 
 ![Playbook task editor, When it's due section: Due date is based on Effective Date, Days 10, Before / after set to After, Count using Calendar days](/img/power-tc/phase-backbone-due-date.png)
 
@@ -2299,14 +2299,14 @@ This video explains Contract Date and Effective Date, why some dates show red, w
 
 ### Why the timeline isn't in date order — and how to fix it
 
-The closing timeline is in **manual order**, not date order. It keeps whatever order you
-arranged by dragging rows, which is deliberate — it lets you group related dates the way
-your office thinks about them.
+The closing timeline keeps its own order, not date order. When you first add a Playbook to a
+deal, its key dates are listed in the order saved in the Playbook, and other dates from the
+contract are fitted in by date. After that, rows stay where they are until you drag them, so
+you can group related dates the way your office thinks about them.
 
-The side effect is that the timeline can look **out of chronological order**. This
-usually shows up after dates shift: a Playbook sets the original order, then a
-deadline moves, and the row stays where it was rather than sliding to its new place in
-the sequence. Nothing is wrong with the dates themselves — only the display order.
+The side effect is that the timeline can look **out of chronological order**. That happens
+when your Playbook isn't saved in date order, or when a deadline moves later on and its row
+stays where it was. Nothing is wrong with the dates themselves — only the display order.
 
 To put everything back in date order, click **Sort by date** above the timeline. It
 reorders every key date **earliest first**, sends undated rows to the bottom, and saves
@@ -2324,7 +2324,7 @@ Use the transaction edit page for governed transaction dates. On the timeline, a
 
 Use the key-date drawer for custom or Playbook-generated timeline dates. You can update the due date, the time, status, notes, reminders, linked tasks, and portal note visibility. Reminders here can go by email, text message, or both — and when you save the deal as a Playbook, these reminders are captured (texts included) and re-created on future deals you apply it to. A row with no date shows a **Needs date** chip. Expand the row in the Key Dates list, or open the key date, to see why:
 
-- **Missing anchor** — the date this one is calculated from isn't set yet. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows.
+- **Missing anchor** — the date this one is calculated from isn't set yet, or was removed. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows. If it was removed, this one keeps the day it had, so check that the day is still right.
 - **Not calculated** — the date it depends on is set, but this one hasn't been calculated from it yet. Click **Recalculate** (read-only seats don't see the button).
 - **Needs a date** — there is nothing to calculate it from, or you typed a date and then cleared it. Open the key date and enter a date. If you had typed it and then cleared it, you can also choose **Overridden — reset** to calculate it again.
 
@@ -2953,6 +2953,10 @@ Dates can chain: Final Walkthrough counts from Closing, and Closing counts from 
 
 Dates and tasks with a plain fixed date are left alone. So are dates that are **Completed** or **N/A**, and any date you've manually overridden.
 
+### If you remove a date that others count from
+
+The key dates that count from it keep the day they had and show **Missing anchor**. Check that each day is still right, or open the key date and enter the right one. If you put the removed date back with a new day, they are worked out from it again.
+
 ## Getting every deadline right
 
 If you changed the contract or closing date and the other deadlines didn't follow, those deadlines were **manual** (typed or extracted) with no anchor. To fix them:
@@ -2972,9 +2976,13 @@ The date it depends on is set, but this date hasn't been filled in from it yet. 
 
 ## Why aren't my key dates in chronological order?
 
-The **timeline on a transaction is manually orderable** — you can drag rows into whatever sequence you want — so it sorts by that order, *not* strictly by date. The first Playbook you apply to a deal puts the dates it adds in date order (dates with no date yet go last). After that, nothing re-sorts on its own: when a date changes, or you apply another Playbook, each row keeps its position.
+The timeline on a deal has its own order. It isn't always in date order:
 
-To put them back in date order, **drag the handle on each row** to reorder the timeline the way you want it. (Date-driven views — like the upcoming-deadlines and calendar views — always list strictly by date, so if you just want to see what's next by date, use those.)
+- **When you first add a Playbook to a deal**, its key dates are listed in the order saved in the Playbook, including the ones with no date yet. Other dates already on the deal, from the contract or typed by you, are fitted in by date. Any of those with no date go last.
+- **After that, rows stay where they are.** Nothing moves when a date changes, or when you add another Playbook. A new date you type, or one read from a later contract, goes at the bottom.
+- **You can drag rows** into any order you want.
+
+To put them all in date order, click **Sort by date** above the timeline. It lists the earliest date first and the ones with no date last, and saves that order. (Date-driven views, like upcoming deadlines and the calendar, always go strictly by date.)
 
 ## A note on task due dates
 
@@ -5660,7 +5668,7 @@ To make one date follow another with a task:
 1. Go to **Templates → Playbooks** and open the Playbook.
 2. Click **Add Task** and name the task.
 3. Under **When it's due**, set **Due date is based on** to the key date the task should follow.
-4. Set **Days**, and choose **Before / after**.
+4. Set **Days**, and choose **Before / after**. Enter **0** for the day itself. If you leave **Days** empty, the task has no due date.
 5. Leave **Lives under**, under **Task Details**, on **No key date**, unless you want checking off this task to count toward completing a key date. See ["Lives under" and "Due date is based on" are separate settings](../templates/timeline-templates.md#lives-under-and-due-date-is-based-on-are-separate-settings).
 6. Click **Add task**.
 
@@ -6170,7 +6178,7 @@ In the task drawer, the **Due Date** control has two modes: **Date** (pick a cal
 
 To make a task due **on the same day** as a key date, enter **0** days. The preview reads *"This task will be due on Closing Date."* The quick-add calendar button next to **Add a task...** opens the same choices.
 
-In a Playbook the control is different: under **When it's due**, pick the date in **Due date is based on**, then set **Days** and **Before / after**. There is no **Relative** option there. To build same-day tasks into every deal, see [A task due the same day as a key date](../templates/timeline-templates.md#a-task-due-the-same-day-as-a-key-date).
+In a Playbook the control is different: under **When it's due**, pick the date in **Due date is based on**, then set **Days** and **Before / after**. If you leave **Days** empty, the task has no due date; enter **0** for the day itself. There is no **Relative** option there. To build same-day tasks into every deal, see [A task due the same day as a key date](../templates/timeline-templates.md#a-task-due-the-same-day-as-a-key-date).
 
 ## Repeating tasks (recurring weekly tasks)
 
@@ -6453,6 +6461,8 @@ An email linked to a task has **two** moments where it can fire. Understanding t
 | **You complete the task** | You check the task off | Prepares the email for your **Review queue**, or sends it if that email doesn't require review, unless you choose **Skip these** (see below) |
 
 The same linked email carries both. You don't choose one or the other — you configure the email once, and set its date and its delivery mode.
+
+If an email is timed on the task's due date and the task has no due date, only the second moment applies: the email goes out, or waits for your review, when you complete the task. This happens when a Playbook task has a date to count from but nothing in **Days**. See [If you leave Days empty](../templates/timeline-templates.md#if-you-leave-days-empty).
 
 ### Do I have to send the email to complete the task?
 
@@ -8423,7 +8433,19 @@ Yes — a task can be due **on** a key date, not just before or after it. Enter 
 3. Type **0** in **Days**. **Before / after** doesn't matter when the offset is zero
 4. The **Preview** reads *"This task will be due on Closing Date."* and the task row shows **Due on Closing Date**
 
-Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0 — if you leave **Days** empty, the preview reads *"This task will be due during …"* instead.
+Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0. An empty **Days** box doesn't mean 0.
+
+### If you leave Days empty
+
+A task with a date in **Due date is based on** but nothing in **Days** has no due date, on the Playbook or on the deals you add it to, until you enter the days. Enter **0** for the day itself.
+
+- The **Preview** reads *"No due date until you enter the days. Use 0 for the day itself."*
+- The task list shows **No due date: enter the days**, and the task has a **Needs timing** tag.
+- An email timed on that task's due date has no date to go out on. It goes out, or waits for your review, when the task is completed.
+
+Entering the days in the Playbook changes new deals only. On a deal that already has the task, set its due date there.
+
+### Weekends, holidays and moved dates
 
 A zero-day task lands on exactly the key date's day, even when **Count using** is **Business days**. If that day is a weekend or holiday, the task stays there unless you set **Weekend / holiday handling** to **Use next business day** or **Use previous business day**. When the key date moves on a deal, the task's due date moves with it (unless someone pinned the task's date by hand).
 
@@ -10831,7 +10853,7 @@ The page is titled **Build a Playbook**: "Answer a few questions and review the 
 
 The buttons at the top of the page:
 
-- **Leave** goes back to Playbooks. Your draft is kept, and you can pick it up later.
+- **Leave** goes back to Playbooks. Your draft and your conversation with the assistant are kept, and you can pick them up later. If you leave while the assistant is working, its reply is there when you come back.
 - **Start from…** replaces your draft with one based on another Playbook, either one of yours or a DocJacket starter.
 - **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. Pick the **State** and **Who is it for?**, then let it read them. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
 - **Start over** throws the current draft away and opens a blank one. DocJacket asks first: "Your current draft is thrown away and a blank one opens. Nothing has been created in your account yet."
@@ -10842,6 +10864,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
+- **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
 
@@ -11179,7 +11202,7 @@ In **Combined View**, tasks sit under the key date they belong to. A key date co
 
 ![Playbook builder Combined View with tasks under Inspection Period End, some showing Needs timing](/img/templates/playbook-builder-tasks.jpg)
 
-- **Needs timing** means a task has no due date rule yet, so it gets no due date on your deals. The count at the top filters the list down to just those. Open each one and set **Due date is based on**: count from a key date, a deal date or another task, then set the days and before or after. The **Preview** reads the rule back.
+- **Needs timing** means a task has no due date rule yet, or has a date to count from but nothing in **Days**, so it gets no due date on your deals. The count at the top filters the list down to just those. Open each one and set **Due date is based on**: count from a key date, a deal date or another task, then set the days (0 for the day itself) and before or after. The **Preview** reads the rule back.
 - **Lives under** links a task to a key date. It counts toward that key date being done but sets no due date. The **phase** tag only labels the stage of the deal.
 - To add a task, click **Add task here** under its key date, name it and set its priority.
 
@@ -12066,6 +12089,7 @@ Some things stay with you, even if you ask and would approve:
 ## Related
 
 - [AI Features overview](./index.mdx)
+- [What Sofia Remembers](./what-sofia-remembers.mdx)
 - [Text the Assistant (SMS)](./text-the-assistant.mdx)
 - [Restoring an Archived Transaction](../transactions/restoring-an-archived-transaction.mdx)
 - [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx)
@@ -12151,6 +12175,47 @@ Changes applied by a setting, such as document auto-filing, say so and name no p
 ## What this is not
 
 DocJacket supports your supervision; it doesn't replace it. Using DocJacket doesn't make a file compliant with any law, regulation or MLS rule.
+
+---
+
+# What Sofia Remembers
+
+When you chat with Sofia, she may remember lasting preferences and facts you tell her, so she can work the way you like. You are told once, in the Sofia panel, when this starts. You stay in control of everything she keeps.
+
+## What she keeps
+
+Lasting things about how you work, your firm, a contact or company, or a deal. For example: how you like your emails worded, a standing preference about a task, or a fact about a client's company that you told her.
+
+## What she never keeps
+
+- One-off requests and questions
+- Deal data that has its own field in DocJacket (dates, prices and so on)
+- Who gets a message, when it is sent, and requirements
+- Anything she read from an email, a document, a web page or a tool
+- Passwords, card, bank or ID numbers, codes, email addresses and phone numbers
+- A client's personal information or protected characteristics
+- Opinions about teammates
+- Anything that would change what she is allowed to do, which tools she uses, or what needs your approval
+
+## What a memory can never do
+
+A memory never gives Sofia a new permission and never skips an approval. It never changes who receives a message, when it is sent, or a date. Anything that needs your approval still waits for it.
+
+## See, edit, delete or turn it off
+
+Go to **Settings > Profile > Sofia**, to **What Sofia remembers**.
+
+- **See** everything she remembers, including what she learned from your chats.
+- **Add, edit or delete** any memory.
+- **Forget what Sofia learned** clears everything she learned from your chats in one step.
+- **Learn from my chats** is the switch. Turn it off and she stops learning new things from your chats. What she already remembers stays until you delete it.
+
+Memories she learned expire after 180 days if they go unused. What she learns in one organization is never used in another. The switch is yours alone: it does not change anything for your teammates.
+
+## Related
+
+- [Meet Sofia, Your AI Assistant](./ask-ai-assistant.mdx)
+- [AI Features overview](./index.mdx)
 
 ---
 
@@ -19115,7 +19180,7 @@ You can also refresh the preview or open the portal in a new browser tab. If no 
 The public portal is primarily a branded overview page. Depending on the portal type, shared data, and visibility settings, it can show:
 
 - Transaction address, status, and portal type badge
-- Key dates and deadlines
+- Key dates and deadlines, with an optional [progress track](./portal-progress-track.md) at the top
 - Portal-visible documents grouped by category
 - Portal-visible tasks with completion progress
 - Buyers, sellers, agents, title, lender, and service providers
@@ -19216,6 +19281,69 @@ The portal is read-only for transaction data. Clients can view status, dates, co
 ## Multiple active properties
 
 If the same contact has portal access to more than one active transaction in your organization, DocJacket shows a **Your properties** switcher near the top of the portal. Each property opens its own secure portal link, so the contact can move between active deals without mixing the underlying transaction views.
+
+---
+
+# Show a progress track on the portal
+
+You can open every client and agent portal with a progress track: a bar that shows what's done, where the deal is now, and what's next. It uses the deal's key dates, so there is nothing extra to set up on each deal.
+
+The track is **off** until you turn it on. While it's off, the portal looks the way it always has.
+
+![Client portal with the progress track on: a bar with checks on finished steps, a ring on the current step and a star on the closing date, above the list of key dates](/img/client-portal/portal-progress-track.png)
+
+## Turn it on
+
+You need to be an owner or admin.
+
+1. Go to **Settings > Organization**.
+2. Scroll to **Client portal**.
+3. Tick **Show a progress track at the top of the portal**.
+4. Select **Save Changes**.
+
+The setting covers every deal in your organization. Links you already sent keep working, and people see the track the next time they open or refresh the portal. To go back to the earlier look, clear the checkbox and save.
+
+You can also ask Sofia to turn it on or off. She prepares the change, and nothing happens until you approve it.
+
+## What clients and agents see
+
+**The bar** has up to six steps:
+
+- A **check** marks a key date that's done.
+- A **ring** marks the current step.
+- A **star** marks the closing date while it's still open.
+
+On a deal with many key dates, earlier finished ones are combined into one step, such as "3 more done". Every date is still in the **Key Dates** list below.
+
+**The headline** under the bar names the next key date and its day, then the closing day.
+
+**Key Dates** becomes a full-width list. Each row shows the date and a status, such as **Completed**, **Up next**, **Upcoming**, or **Overdue**. Appointment times show too, along with any notes you chose to show on the portal.
+
+On a phone or a narrow window, the bar shows without step names. The headline and the list carry the details.
+
+![The same portal at phone width, with the bar, the next key date and the list of key dates](/img/client-portal/portal-progress-track-phone.png)
+
+## Keep it moving
+
+The track moves when you mark a key date done on the deal. If a date passes and isn't marked done, its row shows **Overdue** and the headline moves on to the next upcoming date.
+
+When you close the deal, the bar fills and the portal says "This transaction is closed".
+
+## What stays private
+
+The track only shows key dates that person can already see. A key date marked **Agent only** never appears on a client's portal, on the bar or in the list.
+
+## If the track doesn't show
+
+- **The deal has fewer than two key dates** that person can see. Add or date another one.
+- **The deal is cancelled.** Cancelled deals don't show a track.
+- **The page was already open.** Refresh it after you save the setting.
+
+## Related
+
+- [Setting Up the Portal](./setting-up-the-portal.mdx)
+- [Portal for Clients](./portal-for-clients.mdx)
+- [Portal for Agents](./portal-for-agents.mdx)
 
 ---
 

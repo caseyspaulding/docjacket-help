@@ -223,7 +223,19 @@ Yes — a task can be due **on** a key date, not just before or after it. Enter 
 3. Type **0** in **Days**. **Before / after** doesn't matter when the offset is zero
 4. The **Preview** reads *"This task will be due on Closing Date."* and the task row shows **Due on Closing Date**
 
-Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0 — if you leave **Days** empty, the preview reads *"This task will be due during …"* instead.
+Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0. An empty **Days** box doesn't mean 0.
+
+### If you leave Days empty
+
+A task with a date in **Due date is based on** but nothing in **Days** has no due date, on the Playbook or on the deals you add it to, until you enter the days. Enter **0** for the day itself.
+
+- The **Preview** reads *"No due date until you enter the days. Use 0 for the day itself."*
+- The task list shows **No due date: enter the days**, and the task has a **Needs timing** tag.
+- An email timed on that task's due date has no date to go out on. It goes out, or waits for your review, when the task is completed.
+
+Entering the days in the Playbook changes new deals only. On a deal that already has the task, set its due date there.
+
+### Weekends, holidays and moved dates
 
 A zero-day task lands on exactly the key date's day, even when **Count using** is **Business days**. If that day is a weekend or holiday, the task stays there unless you set **Weekend / holiday handling** to **Use next business day** or **Use previous business day**. When the key date moves on a deal, the task's due date moves with it (unless someone pinned the task's date by hand).
 
