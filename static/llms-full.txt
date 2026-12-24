@@ -1084,6 +1084,15 @@ New users see a guided first step before the operational widgets fill in:
 - A collapsed walkthrough video
 - Review quick facts about the account
 
+### The setup card
+
+In your first 14 days, one setup card shows on the dashboard, under the upload choices or, once you have a deal, at the top of the main column. It offers the choices that are open for your account:
+
+- **Set up with Sofia** opens her panel and starts a guided setup.
+- **Start from my checklist and emails** opens the Playbook builder with the upload window, so you can upload what you use today.
+
+Press **Not now** and the card returns after 2 days. After the third time it stays away. The card goes once your required setup steps are done. It is shown to people who may change your account's settings.
+
 After your workspace has activity, the dashboard shifts into daily operations mode.
 
 ## Daily sections
@@ -12003,7 +12012,7 @@ The setup assistant helps you get your organization set up, one step at a time, 
 
 - **From an answer.** Ask Sofia for setup help, such as *"Help me get set up"* or *"Set my default TC fee to $350"*. The answer carries a **Set up with Sofia** button just above it. Press it and the setup assistant picks up your request in the same conversation.
 - **From Settings > Organization.** Click **Set up with Sofia** at the top of the page.
-- **From your dashboard.** While required setup steps are still open, your dashboard may show a card offering to set DocJacket up with Sofia. Click **Start**.
+- **From your dashboard.** In your first 14 days, while required setup steps are still open, your dashboard shows a card called **Set up DocJacket**. Click **Set up with Sofia**. After that, the card offering Sofia may still show on a dashboard that has deals; click **Start**.
 
 While it is running, the Sofia panel's header shows **Setup assistant**.
 
