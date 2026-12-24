@@ -100,7 +100,7 @@ Use **My Reminders** for your own notifications. Each signed-in teammate has sep
 
 You can use each timing once. Removing one leaves your other reminders and your teammates' settings alone. SMS needs a verified mobile number and an available organization SMS service.
 
-The scheduled-date preview helps you check the timing. Past send times are skipped; completing or skipping the task, or archiving the transaction, stops pending delivery. Removing and re-adding the same timing does not replay an occurrence already sent or cancelled for that due date.
+The scheduled-date preview helps you check the timing. Past send times are skipped; completing or skipping the task, or archiving the transaction, stops pending delivery. Removing and re-adding the same timing does not replay an occurrence already sent for that due date. If you take a timing off and put it back before its send time, the reminder still goes out on its date.
 
 **Example:** For "Order home warranty," choose **7 days before** and click **Add reminder**. Then choose **2 days before** and click **Add reminder** again. With both rows visible, click **Save my reminders**. You now have two personal reminders; your teammates' settings are unchanged.
 
