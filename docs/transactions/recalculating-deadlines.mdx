@@ -22,6 +22,19 @@ Dates you type on the deal, and exact dates read from a contract, have no rule e
 
 Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Two limits: a period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one, and the main contingency dates are filled in as plain dates, so if you later change the binding date, check them. Check the dates on the deal after the contract is read.
 
+This video shows a key date change on a deal: which deadlines follow it, which stay put, and how to reset one you changed by hand (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/yBcbwkLtPuQ?rel=0"
+    title="Which deadlines recalculate, and which don't - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## What happens when you change an anchor date
 
 When a key date's value changes — say you push Closing back a week — DocJacket automatically recalculates everything built to depend on it. This happens however the date was set: typing it, the deal edit page, a contract uploaded onto the deal, a form submission, an e-signature confirmation, Follow Up Boss, the public API, Sofia or a connected assistant, and Undo.
@@ -32,9 +45,15 @@ What follows the change:
 - **Task due dates** that were anchored to it (from a Playbook) move too
 - DocJacket may show a **cascade preview** first, so you can review the affected dates and tasks before saving
 
+A changed key date's own **reminders** and **scheduled emails** move with it only when the change is made on the deal edit form, on the Listing tab, by approving a counter-offer or an [Amendment changes](./amendments-and-counter-offers.mdx) card, or by Undo. The other ways a date can change above move computed key dates and Playbook task due dates, not that date's reminders and scheduled emails.
+
 Dates can chain: Final Walkthrough counts from Closing, and Closing counts from the Effective Date. One recalculation updates a chain in order, starting with the date it counts from, so you don't need to recalculate again. It doesn't matter where each row sits in the timeline.
 
 Dates and tasks with a plain fixed date are left alone. So are dates that are **Completed** or **N/A**, and any date you've manually overridden.
+
+### If you remove a date that others count from
+
+The key dates that count from it keep the day they had and show **Missing anchor**. Check that each day is still right, or open the key date and enter the right one. If you put the removed date back with a new day, they are worked out from it again.
 
 ## Getting every deadline right
 
@@ -55,9 +74,13 @@ The date it depends on is set, but this date hasn't been filled in from it yet. 
 
 ## Why aren't my key dates in chronological order?
 
-The **timeline on a transaction is manually orderable** — you can drag rows into whatever sequence you want — so it sorts by that order, *not* strictly by date. The first Playbook you apply to a deal puts the dates it adds in date order (dates with no date yet go last). After that, nothing re-sorts on its own: when a date changes, or you apply another Playbook, each row keeps its position.
+The timeline on a deal has its own order. It isn't always in date order:
 
-To put them back in date order, **drag the handle on each row** to reorder the timeline the way you want it. (Date-driven views — like the upcoming-deadlines and calendar views — always list strictly by date, so if you just want to see what's next by date, use those.)
+- **When you first add a Playbook to a deal**, its key dates are listed in the order saved in the Playbook, including the ones with no date yet. Other dates already on the deal, from the contract or typed by you, are fitted in by date. Any of those with no date go last.
+- **After that, rows stay where they are.** Nothing moves when a date changes, or when you add another Playbook. A new date you type, or one read from a later contract, goes at the bottom.
+- **You can drag rows** into any order you want.
+
+To put them all in date order, click **Sort by date** above the timeline. It lists the earliest date first and the ones with no date last, and saves that order. (Date-driven views, like upcoming deadlines and the calendar, always go strictly by date.)
 
 ## A note on task due dates
 

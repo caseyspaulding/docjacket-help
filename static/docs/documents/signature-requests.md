@@ -40,6 +40,19 @@ Watch it first, then follow the steps below:
 
 When a document has transaction contacts available, DocJacket can suggest signers so you do not have to retype every recipient.
 
+## Place signing fields on the document
+
+Before you send, you can place the signature, initials, date, and text boxes where each signer should sign.
+
+1. In the **Send for Signature** drawer, find the document name at the top. Under it, click the **Place fields** link.
+2. The **Place signing fields** screen opens with the document's pages.
+3. Under **Signer**, pick who the next box is for. On a document in a deal, each signer in the drawer has a button (the signer's number and name). On a contact's file or a File Library file, **Signer 1** is the contact and **Signer 2** countersigns, for example you.
+4. Under **Add a field**, pick a tool: **Signature**, **Initials**, **Date signed**, or **Text**.
+5. Click the page where the box should go. Drag a box to move it, or drag its corner to resize it. A **Text** box has a **Label** you can fill in, for example "License number". When a box is selected, a **Required** tick box and a **Delete field** button appear.
+6. Click **Save**.
+
+Each box belongs to the signer chosen when you placed it, and each signer gets only the boxes placed for their number. **Suggest fields** (when it shows) adds signature, initials, and date boxes where the PDF has blanks. Nothing is saved until you click **Save**.
+
 For a document-level request, signer roles are simple labels. They do not need to match approved-form template roles.
 
 ## Can I send a signature request for a contact instead of a deal?

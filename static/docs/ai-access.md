@@ -10,7 +10,7 @@ description: Connect your DocJacket transactions, deadlines, contingencies, and 
 
 # AI Access
 
-AI Access lets you bring DocJacket into Claude, ChatGPT, Codex, Gemini, and any other AI assistant that speaks the Model Context Protocol (MCP). Instead of switching tabs to triage your pipeline, you ask the assistant directly:
+AI Access lets you bring DocJacket into Claude, ChatGPT, Codex, Gemini, Grok, and any other AI assistant that speaks the Model Context Protocol (MCP). Instead of switching tabs to triage your pipeline, you ask the assistant directly:
 
 > "What needs my attention today?"
 > "Which deals are missing inspection reports?"
@@ -50,8 +50,8 @@ Start with **[Connect your AI](/docs/ai-access/use-from-your-assistant)**: which
 - [Connect Claude](/docs/ai-access/claude) — Claude on the web, Claude Desktop, Claude Code
 - [Connect Codex / ChatGPT](/docs/ai-access/codex) — Codex and ChatGPT connectors
 - [Connect Cowork](/docs/ai-access/cowork) — Claude's workspace for longer tasks, plus the optional DocJacket plugin
-- [Connect Gemini](/docs/ai-access/gemini) — Gemini app being verified; Gemini CLI for developers
-- [Connect Grok](/docs/ai-access/grok) — being verified
+- [Connect Gemini](/docs/ai-access/gemini) — the Gemini app, plus the Gemini CLI for developers
+- [Connect Grok](/docs/ai-access/grok) — Grok on the web, and Grok Business or Enterprise teams
 
 Each guide walks you through the connector setup and the OAuth consent flow.
 

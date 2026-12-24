@@ -28,16 +28,29 @@ Some dates are governed transaction dates, also called canonical key dates. A go
 
 Custom key dates are one-off dates for a specific deal. They can still appear on the timeline, link to tasks, and use reminders, but they do not replace governed transaction date fields.
 
+This video explains Contract Date and Effective Date, why some dates show red, where each date comes from, and how to clear past dates on a deal that's already under way (2 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/JE4yKQK6CGE?rel=0"
+    title="How contract dates work: Effective Date and overdue dates - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ### Why the timeline isn't in date order — and how to fix it
 
-The closing timeline is in **manual order**, not date order. It keeps whatever order you
-arranged by dragging rows, which is deliberate — it lets you group related dates the way
-your office thinks about them.
+The closing timeline keeps its own order, not date order. When you first add a Playbook to a
+deal, its key dates are listed in the order saved in the Playbook, and other dates from the
+contract are fitted in by date. After that, rows stay where they are until you drag them, so
+you can group related dates the way your office thinks about them.
 
-The side effect is that the timeline can look **out of chronological order**. This
-usually shows up after dates shift: a Playbook sets the original order, then a
-deadline moves, and the row stays where it was rather than sliding to its new place in
-the sequence. Nothing is wrong with the dates themselves — only the display order.
+The side effect is that the timeline can look **out of chronological order**. That happens
+when your Playbook isn't saved in date order, or when a deadline moves later on and its row
+stays where it was. Nothing is wrong with the dates themselves — only the display order.
 
 To put everything back in date order, click **Sort by date** above the timeline. It
 reorders every key date **earliest first**, sends undated rows to the bottom, and saves
@@ -55,7 +68,7 @@ Use the transaction edit page for governed transaction dates. On the timeline, a
 
 Use the key-date drawer for custom or Playbook-generated timeline dates. You can update the due date, the time, status, notes, reminders, linked tasks, and portal note visibility. Reminders here can go by email, text message, or both — and when you save the deal as a Playbook, these reminders are captured (texts included) and re-created on future deals you apply it to. A row with no date shows a **Needs date** chip. Expand the row in the Key Dates list, or open the key date, to see why:
 
-- **Missing anchor** — the date this one is calculated from isn't set yet. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows.
+- **Missing anchor** — the date this one is calculated from isn't set yet, or was removed. The list shows "Missing anchor — Waiting on: *date name*". Fill in that date and this one follows. If it was removed, this one keeps the day it had, so check that the day is still right.
 - **Not calculated** — the date it depends on is set, but this one hasn't been calculated from it yet. Click **Recalculate** (read-only seats don't see the button).
 - **Needs a date** — there is nothing to calculate it from, or you typed a date and then cleared it. Open the key date and enter a date. If you had typed it and then cleared it, you can also choose **Overridden — reset** to calculate it again.
 
@@ -82,7 +95,7 @@ A few things worth knowing:
 
 ### What closing a key date stops
 
-Marking a key date **Completed**, **Waived** or **N/A**, or deleting it, cancels the reminders and scheduled emails for that date that haven't gone out yet. Reopening the key date doesn't start them again; add a new reminder if you still want one.
+Marking a key date **Completed**, **Waived** or **N/A**, or deleting it, cancels the reminders and scheduled emails for that date that haven't gone out yet. Restoring the key date alone doesn't start them again. Changing its date afterwards does: its reminders move to the new day. Scheduled emails that were cancelled stay cancelled, so add those again if you still want them.
 
 Linked tasks are separate. **Waived** and **N/A** ask **Also skip the linked tasks?** (checked unless you uncheck it): skipped tasks stop their own reminders, and nothing is deleted. **Completed** offers to complete them instead. See [Key date won't complete](../calendar/key-date-wont-complete.md#waived-and-na-skip-the-linked-tasks-too). Once a date is closed, an email for it that was dismissed or is being held for approval can't be restored or approved.
 
@@ -94,7 +107,7 @@ DocJacket treats a deal as Cash when it is marked cash or its **Financing type**
 
 On a Cash deal, DocJacket won't add **Appraisal Deadline**, **Financing Deadline**, **New Loan Terms Deadline** or **Loan Application Deadline** on its own: not from a contract upload, not from contract date rules, and not from a monday.com import. The extraction review lists each one as "Not added: this deal is recorded as Cash." If you fill in a loan or appraisal period yourself on the deal, the deadline it produces is still added.
 
-If you add one of these dates by hand (**Add Key Date**, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. Dates already on the deal are never removed.
+If you add one of these dates by hand (**Add Key Date**, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. An appraisal date you type when you create or duplicate a cash deal is kept too. A loan date typed there is left off. Dates already on the deal are never removed.
 
 When you move a key date, DocJacket may show a cascade preview before saving. Review the affected tasks, downstream key dates, manually overridden dates, completed dates, and missing-rule items before applying the change. For why some dates recalculate automatically and others don't, see [Recalculating Deadlines](./recalculating-deadlines.mdx).
 

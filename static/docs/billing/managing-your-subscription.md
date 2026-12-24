@@ -1,7 +1,7 @@
 ---
 sidebar_label: Managing Your Subscription
 sidebar_position: 3
-description: Manage your DocJacket subscription — view your plan, add or remove seats, update payment info, and cancel from Settings > Billing.
+description: Manage your DocJacket subscription — view your plan, add team members, update payment info, and cancel from Settings > Billing.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/billing/managing-your-subscription -->
@@ -16,18 +16,18 @@ Handle all billing and subscription tasks from **Settings > Billing** (or the **
 The billing page shows:
 
 - Your current plan and pricing
-- Number of seats (active users)
+- Number of team members (active users)
 - Usage for active transactions, AI extractions, and team members
 - Next billing date
 - Payment method on file
 
-## Adding or removing seats
+## Adding team members
 
-As your team grows or shrinks:
+A Pro plan includes up to 5 team members, you included, with no extra charge per person. Viewers and ReadOnly members, and clients and agents on a portal, never count.
 
-- **Add a seat** — Invite a new team member and a seat is added automatically. You'll be billed for the additional seat on your next billing cycle.
-- **Remove a seat** — Deactivate a user in Settings > Team Members. The seat is freed up and your bill adjusts on the next cycle.
-- **Cancel an invitation** — If an invitation added a paid seat, cancelling it from **Settings > Team Members** (the **X** on the invitation row) removes that seat again, with proration. The seat stays if removing it would leave fewer seats than the members and pending invitations you have. See [Cancelling an invitation](../settings/user-management.mdx#cancelling-an-invitation).
+- **Add a team member** — Invite them from **Settings > Team Members**. Inviting team members up to 5 costs nothing extra. If you're asked to pay for a seat when you invite your 3rd, 4th or 5th team member, contact support and it will be set up for you.
+- **Free up a spot** — Deactivate a user in **Settings > Team Members**. They stop counting toward your 5.
+- **Cancel an invitation** — A pending invitation counts until it is accepted or cancelled. Click the **X** on the invitation row. See [Cancelling an invitation](../settings/user-management.mdx#cancelling-an-invitation).
 
 ## Updating payment info
 
@@ -44,12 +44,6 @@ The banner says one of these:
 - **Account limited.** "Your payment didn't go through, so your account is limited to Free features. Update your payment method to restore Pro access."
 
 DocJacket also emails you. The email explains what kind of decline it was and, when a retry is coming, the date of the next automatic try. It gives the date by which the payment needs to go through, and says your account still has full access for now and your deals and documents stay. Its **Update payment method** button takes an owner or admin straight to Stripe's page for updating the card; anyone else lands on the billing page.
-
-## Managing seats
-
-Paid plans can manage seat count from **Settings > Billing**.
-
-Open **Manage Seats**, choose the total seats you want, and confirm the change. The minimum seat count is based on your current active members and pending invitations.
 
 ## Canceling
 

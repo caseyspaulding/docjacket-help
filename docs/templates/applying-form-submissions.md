@@ -8,6 +8,19 @@ description: Review an online form submission and map its answers onto a transac
 
 Online Forms collect structured answers. Once someone submits a form, you **review** the submission and **map** its values onto a transaction, so you don't re-key anything by hand.
 
+This narrated video shows the whole path on demo data: build the intake form, map its fields, the agent fills it in, and you review the submission and create the file (8 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F9sHZoaCLlw?rel=0"
+    title="Open a New File from the Agent's Form Without Retyping - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Where submissions show up
 
 - **Forms sent from a deal** (Update Transaction / Additive forms) — submissions appear on that transaction's **Forms** tab.

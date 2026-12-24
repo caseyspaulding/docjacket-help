@@ -181,6 +181,9 @@ A map link builds from the **address on file** (street, city, state, ZIP) for th
 | Role | `{{role}}` |
 | Earnest Money Location | `{{em_location}}` |
 | Alt EM Holder | `{{em_alt_title_company}}` |
+| Utility Providers | `{{utility_providers}}` |
+
+**Utility Providers** (`{{utility_providers}}`) prints the deal's Utility Providers card: one line per provider, with the provider's name, phone, and account number, for example `Electric: APS, (602) 371-7171`. If the card is empty, the field prints nothing. To fill the card, see [Tracking utility providers](../transactions/transaction-overview.mdx#tracking-utility-providers).
 
 ### Contacts
 

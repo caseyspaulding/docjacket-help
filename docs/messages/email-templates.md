@@ -58,7 +58,10 @@ Smart fields use double-brace syntax:
 - `{{seller_name}}`
 - `{{property_address}}`
 - `{{closing_date}}`
-- `{{agent_name}}`
+- `{{agent_name}}` — your own name (the sender), not the deal's agent
+- `{{deal_agent_name}}` — the deal's agent on your side
+
+To say you are the transaction coordinator for each deal's agent on every email, put the deal's agent in your signature once: see [Email signatures › Name the deal's agent in one signature](../templates/email-signatures.md#deal-agent-fields).
 
 Smart fields work in both the subject and body. See [Smart Fields](../templates/smart-fields.md) for the full library, groups, and conditional content.
 

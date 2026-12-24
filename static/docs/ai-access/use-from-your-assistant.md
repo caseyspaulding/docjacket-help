@@ -23,8 +23,8 @@ Use the one you already pay for. They all connect to the same DocJacket account.
 | **[Claude](/docs/ai-access/claude)** (web, Claude Desktop, [Cowork](/docs/ai-access/cowork)) | Any Claude plan. The Free plan allows one custom connector. On Team or Enterprise, an owner adds connectors. | Yes | Paste the address, sign in |
 | **[ChatGPT](/docs/ai-access/codex)** | ChatGPT Business, Enterprise or Edu for a full connection; Pro for read-only | Business, Enterprise and Edu: yes. Pro: no, read only. | Add a custom MCP server in Plugins, sign in |
 | **[Codex](/docs/ai-access/codex)** | A ChatGPT plan that includes Codex | Yes | Install the DocJacket plugin, sign in |
-| **[Gemini](/docs/ai-access/gemini)** | Coming soon | Being verified | Steps coming soon |
-| **[Grok](/docs/ai-access/grok)** | Coming soon | Being verified | Steps coming soon |
+| **[Gemini](/docs/ai-access/gemini)** (Gemini app) | No paid plan needed. A personal Google account, 18 or over, in the US. Not yet for work or school accounts. | Yes. Gemini asks you to confirm each change. | Add a custom app in Connected Apps, sign in |
+| **[Grok](/docs/ai-access/grok)** | Any Grok plan. On Grok Business or Enterprise, a team admin adds the connector. | Yes | Add a custom connector at grok.com/connectors, sign in |
 
 Not sure? Claude is the simplest to set up today.
 
@@ -56,7 +56,7 @@ https://mcp.docjacket.com/mcp
 
 That's it. Start a new chat and ask, "What needs my attention today?"
 
-Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/ai-access/cowork), [Connect Codex / ChatGPT](/docs/ai-access/codex).
+Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/ai-access/cowork), [Connect Codex / ChatGPT](/docs/ai-access/codex), [Connect Gemini](/docs/ai-access/gemini), [Connect Grok](/docs/ai-access/grok).
 
 ### Connect Claude
 
@@ -76,6 +76,24 @@ On a Claude Team or Enterprise plan, an owner of your Claude organization may ne
 4. Sign in to DocJacket, choose the access you want, and click **Allow**.
 
 ChatGPT Business, Enterprise and Edu get a full connection; on Business, only an admin or owner can add it. ChatGPT Pro connects with read access only, so it can't make changes whatever access you choose. If Plugins has no **Add custom MCP server** option, your ChatGPT plan doesn't offer it. Details: [Connect Codex / ChatGPT](/docs/ai-access/codex).
+
+### Connect Gemini
+
+1. On a computer, go to **gemini.google.com**. At the bottom, click **Settings**, then **Connected Apps**.
+2. Under **Custom apps**, click **Add a custom app**, paste the address above and click **Next**.
+3. Sign in to DocJacket, check the access listed and click **Allow**.
+4. In a chat, type **@**, pick **DocJacket**, and ask your question.
+
+Google offers custom apps to people 18 or over in the US who use a personal Google account with **History** on. Work and school Google accounts can't add one yet. Details: [Connect Gemini](/docs/ai-access/gemini).
+
+### Connect Grok
+
+1. Go to **grok.com/connectors**.
+2. Click **New Connector**, then **Custom**.
+3. Enter the address above as the MCP server URL and continue.
+4. Sign in to DocJacket, check the access listed and click **Allow**.
+
+On Grok Business or Enterprise, a team admin adds the connector first in the xAI console. Details: [Connect Grok](/docs/ai-access/grok).
 
 ## Not seeing a new tool?
 
@@ -118,7 +136,7 @@ Who can connect:
 On DocJacket's **Free plan**, your organization gets **50 AI tool calls a month**. Paid plans have no monthly limit.
 
 - **What is a call?** Each time your AI looks something up or makes a change in DocJacket, that is one call. One question can use several calls.
-- **Who shares it?** Everyone in your organization shares the same 100.
+- **Who shares it?** Everyone in your organization shares the same 50.
 - **When does it reset?** On the 1st of each month, in your organization's time zone.
 - **What doesn't count?** Calls that fail, checking the connection, and looking up your plan or the upgrade link. Sofia inside DocJacket does not count either.
 

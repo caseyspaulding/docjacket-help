@@ -1,5 +1,5 @@
 ---
-sidebar_label: Playbooks
+sidebar_label: Playbook builder reference
 sidebar_position: 2
 description: Create Playbook templates with key dates, tasks, and automations — organized by transaction type, state, category, and side of the deal.
 ---
@@ -7,9 +7,13 @@ description: Create Playbook templates with key dates, tasks, and automations �
 <!-- Canonical: https://help.docjacket.com/docs/templates/timeline-templates -->
 <!-- Source: docs/templates/timeline-templates.md -->
 
-# Playbooks
+# Playbook builder reference
 
 Playbooks define the reusable workflow for a transaction type. A Playbook can include **Key Dates**, **Tasks**, and **Automations** so a new transaction starts with the right deadlines, task list, and prepared emails.
+
+:::tip New to Playbooks?
+Start with [Set up your Playbooks](./set-up-your-playbooks.md) for the short path. This page is the full reference for every builder setting.
+:::
 
 :::info Playbooks were previously called Checklists
 If you set your workflow up before August 2026, or you're following older notes, this
@@ -71,9 +75,9 @@ Use the filters to narrow the list by:
 - **Complexity** — Lite or Standard
 - **Search** — Playbook name or description
 
-On **My Playbooks**, you can mark an active Playbook as the default. Default Playbooks can auto-apply when creating transactions for the matching state and type.
+On **My Playbooks**, you can mark an active Playbook as the default: click the star at the end of the Playbook's row (hover text **Set as the default for** that state, category, and side). A filled star means it is the default; click it again (**Remove as the default**) to clear it. The star shows only on your own active Playbooks, and only if you can edit templates. Whether DocJacket applies a Playbook for you depends on where the deal starts: on the **contract review** screen and for a deal started by **email**, DocJacket suggests a matching Playbook and you choose; a deal created through the **assistant**, the **API** or a **connected assistant** gets an unambiguous Playbook applied, and anything less is only suggested. See [Applying a Playbook to a deal](./transaction-playbooks.md#applying-a-playbook-to-a-deal).
 
-An **Inactive** Playbook can't auto-apply and can't be set as the default. To bring one back, click **Activate** on its row in the list — the Inactive badge clears immediately, and the Playbook is usable and default-eligible again. (DocJacket system Playbooks can't be activated or deactivated; copy one to My Playbooks instead.)
+An **Inactive** Playbook can't be set as the default. To bring one back, click **Activate** on its row in the list — the Inactive badge clears immediately, and the Playbook is usable and default-eligible again. (DocJacket system Playbooks can't be activated or deactivated; copy one to My Playbooks instead.)
 
 ## Creating a Playbook template
 
@@ -219,7 +223,19 @@ Yes — a task can be due **on** a key date, not just before or after it. Enter 
 3. Type **0** in **Days**. **Before / after** doesn't matter when the offset is zero
 4. The **Preview** reads *"This task will be due on Closing Date."* and the task row shows **Due on Closing Date**
 
-Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0 — if you leave **Days** empty, the preview reads *"This task will be due during …"* instead.
+Use this for same-day work such as "Confirm wire received" on the closing date or "Send inspection notice" on the inspection deadline. Type the 0. An empty **Days** box doesn't mean 0.
+
+### If you leave Days empty
+
+A task with a date in **Due date is based on** but nothing in **Days** has no due date, on the Playbook or on the deals you add it to, until you enter the days. Enter **0** for the day itself.
+
+- The **Preview** reads *"No due date until you enter the days. Use 0 for the day itself."*
+- The task list shows **No due date: enter the days**, and the task has a **Needs timing** tag.
+- An email timed on that task's due date has no date to go out on. It goes out, or waits for your review, when the task is completed.
+
+Entering the days in the Playbook changes new deals only. On a deal that already has the task, set its due date there.
+
+### Weekends, holidays and moved dates
 
 A zero-day task lands on exactly the key date's day, even when **Count using** is **Business days**. If that day is a weekend or holiday, the task stays there unless you set **Weekend / holiday handling** to **Use next business day** or **Use previous business day**. When the key date moves on a deal, the task's due date moves with it (unless someone pinned the task's date by hand).
 
@@ -261,6 +277,19 @@ situational ones conditional. A conditional task whose condition isn't met is **
 back** when you apply the Playbook, so the deal only gets the work that applies. If the
 deal changes later, DocJacket offers the held-back task back to you
 (see [Held-back tasks and key dates](#held-back-tasks-and-key-dates)).
+
+This 43-second video makes a task conditional on **Cash deal**, so only cash deals get it.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F11vkAlfoQI?rel=0"
+    title="Playbooks: add a task only when it applies - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 To make a task conditional, open the task in the Playbook builder and, under
 **Options**, tick **Conditional Task**. You then pick the condition one of two ways:
@@ -585,13 +614,11 @@ from the contract, are preserved either way.
 :::tip
 Leave **Replace** unticked when you're layering a second workflow onto a deal.
 
-If you're correcting a Playbook you applied by mistake and it's the **only** one
-on the deal, ticking Replace is fine. But if the deal already has **more than one**
-applied checklist and you only want to drop one of them, don't tick Replace — it
-clears every applied checklist's tasks (and every template-generated key date on
-the deal) at once, not just the one you meant to fix. Instead, go to the **Tasks**
-tab, click the trash icon on the specific checklist's header to remove just its
-tasks, then apply the right Playbook — it adds cleanly to what's left.
+If you applied the wrong Playbook, don't apply the right one beside it. Open the deal's **Tasks** tab, click the **...** menu on the wrong Playbook's header, and choose **Change Playbook…**. Pick the Playbook to use instead and click **Continue**. DocJacket lists what it will remove and add, and nothing changes until you click **Change Playbook**. Tasks with finished work stay under **Other tasks**. Key dates stay with their dates.
+
+To take a Playbook off with nothing in its place, choose **Remove Playbook** from the same menu.
+
+Ticking **Replace previously-applied template items** clears every applied checklist's tasks and every template-generated key date on the deal at once. Don't use it to drop one Playbook out of several.
 :::
 
 #### When both Playbooks have the same key date
@@ -625,9 +652,30 @@ If the deal has no closing date yet, the task is added without a due date. It ge
 
 ## Saving a transaction as a Playbook
 
-If you customize a transaction's key dates, tasks, and automations, you can save that work as a new Playbook template. This is useful when a live deal becomes the model for a better workflow.
+When a live deal has the key dates, tasks and automations you want to use again, save it as a new Playbook.
 
-After saving, open the new Playbook in the builder to clean up names, sections, assignments, and automations.
+**The whole deal**
+
+1. Open the deal and go to **Key Dates**.
+2. Click **Save as Template** in the toolbar.
+3. Type a **Playbook Name** and click **Save Template**.
+4. Click **Open in Builder** to clean up names, sections, assignments and automations.
+
+The new Playbook gets the deal's key dates, tasks and automation rules. The reminders you configured on key dates and tasks are captured too, text messages included, and re-created on every deal you apply the Playbook to.
+
+**One group of tasks**
+
+1. Open the deal and go to **Tasks**.
+2. Open the menu on the task group you want and choose **Save as a new Playbook**.
+3. Type a **Playbook Name** and click **Save Template**.
+
+Only that group's tasks are saved.
+
+**Ask Sofia**
+
+With the deal open, ask Sofia to save this deal as a Playbook. She prepares one card, and the Playbook is created when you approve it. Key dates are saved as days before or after closing. You can also ask for only some of the tasks. The deal does not change.
+
+Don't see these buttons? Owners and admins always have them. Other team members have them while **Allow team members to edit Playbooks and settings** is on under **Settings › Organization**. It is on unless an owner or admin has turned it off.
 
 ## Playbooks vs. key date rules
 

@@ -13,7 +13,7 @@ There are several ways to add tasks to a transaction. Use quick add for one-off 
 
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
-    src="https://app.supademo.com/embed/cmt791jia4sp9qm83x1z9lz09?embed_v=2"
+    src="https://app.supademo.com/embed/cmx3pxa0u001up923v0l0gula?embed_v=2"
     title="Build your task list and set due dates - walkthrough"
     allow="fullscreen"
     allowFullScreen
@@ -54,7 +54,7 @@ In the task drawer, the **Due Date** control has two modes: **Date** (pick a cal
 
 To make a task due **on the same day** as a key date, enter **0** days. The preview reads *"This task will be due on Closing Date."* The quick-add calendar button next to **Add a task...** opens the same choices.
 
-In a Playbook the control is different: under **When it's due**, pick the date in **Due date is based on**, then set **Days** and **Before / after**. There is no **Relative** option there. To build same-day tasks into every deal, see [A task due the same day as a key date](../templates/timeline-templates.md#a-task-due-the-same-day-as-a-key-date).
+In a Playbook the control is different: under **When it's due**, pick the date in **Due date is based on**, then set **Days** and **Before / after**. If you leave **Days** empty, the task has no due date; enter **0** for the day itself. There is no **Relative** option there. To build same-day tasks into every deal, see [A task due the same day as a key date](../templates/timeline-templates.md#a-task-due-the-same-day-as-a-key-date).
 
 ## Repeating tasks (recurring weekly tasks)
 

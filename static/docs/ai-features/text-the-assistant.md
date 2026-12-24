@@ -51,6 +51,19 @@ Text plain-language questions — no special format. For example:
 
 Ask a follow-up in the same thread and the assistant keeps your last deal in mind (*"what about the inspection?"*).
 
+This 56-second video shows Sofia making a change you approve and undo in the app, and what texting the assistant can and can't do.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/v_aRNy4X6us?rel=0"
+    title="Ask Sofia to change a deal: approve, undo, and what texting can do - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Get a weekly recap
 
 Text **`weekly report`** (or *recap* / *summary*) any time for an instant rundown of your book of business:

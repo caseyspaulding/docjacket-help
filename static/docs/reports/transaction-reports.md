@@ -84,7 +84,7 @@ A warranty, a survey, or any other invoice that is paid at closing is entered as
 
 When the deal already has its own fees, the dialog also shows **Suggested from this deal**, each one ticked so it is added when you click **Generate PDF**. The suggestions come from the deal's unpaid TC fees that are paid at closing or deducted from commission, a dollar Broker Fee, and the Referral Fee. Use **Edit** on a suggestion to change its fields. Changing a suggestion here does not change the deal's own fee. A referral suggestion has no payee until you type one. If a referral line is on the statement, the deal's Referral Fee text is not printed a second time.
 
-The statement downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
+A statement you generate yourself from the Reports menu downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
 
 ## Send to clients
 

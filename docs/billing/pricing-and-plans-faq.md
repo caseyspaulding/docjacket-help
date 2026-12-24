@@ -1,7 +1,7 @@
 ---
 sidebar_label: Pricing and Plans FAQ
 sidebar_position: 5
-description: Short answers to the questions people ask before and after they pay for DocJacket — the free plan, what a seat is, who needs one, adding seats, monthly or annual billing, who can subscribe, what happens when you cancel, and whether clients pay.
+description: Short answers to the questions people ask before and after they pay for DocJacket — the free plan, how many team members each plan includes, who counts, adding team members, monthly or annual billing, who can subscribe, what happens when you cancel, and whether clients pay.
 ---
 
 # Pricing and plans: common questions
@@ -24,29 +24,29 @@ Yes. The free plan lets you try DocJacket before you pay. It includes:
 
 Creating an account asks for no payment details. You enter them at secure Stripe checkout when you [upgrade](./upgrading-to-professional.md). When you reach a limit, upgrade to a paid plan to lift it.
 
-## What is a seat, and who uses one?
+## How many team members does Pro include?
 
-A seat is a team member who logs in to DocJacket to run transactions. These people use a seat:
+A Pro plan includes up to 5 team members who log in to DocJacket to run transactions, with no extra charge per person. The free plan includes 2. These people count toward the limit:
 
 - Every active team member, **the owner included**.
 - Every pending invitation, until it is accepted or cancelled.
 
-These people never use a seat:
+These people never count:
 
 - **Viewers and ReadOnly members.** They can look but not change anything, and they are free.
 - **Clients and agents on a portal.** Anyone you share a [portal link](../client-portal/index.mdx) with is free, however many there are.
 
-## Does my own login count as a seat?
+## Does my own login count as a team member?
 
-Yes. The owner is a team member like any other, so the owner uses one seat. A paid plan includes 2 seats, so the owner and one more person fit without buying anything extra. On the free plan, you and one other team member fit within the 2 team members.
+Yes. The owner is a team member like any other, so you count as one of the 5 on Pro. That leaves room for 4 more people at no extra cost. On the free plan, you and one other team member fit within the 2 team members.
 
 ## Do my clients and agents pay?
 
-No. Clients and agents who use a portal are not seats and never pay. An agent only uses a seat if you invite them as a team member who logs in to work inside DocJacket. See [Plans & Pricing](./plans-and-pricing.md#seats-and-team-members).
+No. Clients and agents who use a portal are not team members and never pay. An agent only counts toward your team-member limit if you invite them as a team member who logs in to work inside DocJacket. See [Plans & Pricing](./plans-and-pricing.md#team-members).
 
-## How do I add more seats?
+## How do I add team members?
 
-Invite a new team member in **Settings > Team Members** and a seat is added for them. Each extra seat is added one at a time. You can also set the total from **Manage Seats** on the billing page. The number can't go below your active members plus pending invitations. See [Managing Your Subscription](./managing-your-subscription.md#managing-seats). For what an extra seat costs, ask Sofia or see [docjacket.com/pricing](https://www.docjacket.com/pricing).
+Invite a new team member in **Settings > Team Members**. Inviting team members up to 5 on Pro costs nothing extra. If you're asked to pay for a seat when you invite your 3rd, 4th or 5th team member, contact support and it will be set up for you. See [Managing Your Subscription](./managing-your-subscription.md#adding-team-members).
 
 ## Can I pay monthly or yearly?
 
@@ -56,7 +56,7 @@ Both are offered. You choose monthly or annual billing at checkout when you [upg
 
 On the free plan, 3 deals in total, plus one more while a deal is marked Cancelled (see [the free plan answer above](#is-there-a-free-plan-and-what-does-it-include)). On a paid plan, there is no limit on deals, and the AI extraction limit is lifted too. See [Plans & Pricing](./plans-and-pricing.md).
 
-## Who can subscribe, change seats or cancel?
+## Who can subscribe, manage billing or cancel?
 
 Owners and admins. They are the roles with access to billing, so other roles can't change it. See [Understanding Roles](../getting-started/understanding-roles.mdx).
 
@@ -78,11 +78,11 @@ No. You sign up with Google or Microsoft and start on the free plan. Payment det
 
 ## Is there a plan for a brokerage whose agents run their own deals?
 
-Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by seat, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+There is no separate brokerage plan. Brokerages use the Free plan or Pro, like everyone else. Pro includes up to 5 users, and each user after the 5th is the same monthly price as Pro. Agents and clients who only use a portal are free. If you are planning a larger rollout, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
 
 ## Will my price go up?
 
-Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).
+Your rate is held for as long as your subscription stays active.
 
 ## Can I get a refund?
 

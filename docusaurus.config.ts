@@ -82,6 +82,13 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        // GA4: the same property the app and signup flow report to
+        // (ga4MeasurementId in docjacket-v3 ClientApp/src/environments), so help
+        // page views can be read next to signups, filtered by hostname.
+        gtag: {
+          trackingID: 'G-M6F4XVZM25',
+          anonymizeIP: true,
+        },
       } satisfies Preset.Options,
     ],
   ],
