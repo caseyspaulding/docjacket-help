@@ -136,7 +136,7 @@ Use **Recipients by Role** for common cases:
 - Cc: Agent
 - Cc: Transaction Coordinator
 
-Use **Recipient rules** when recipients need conditions. A rule can target To, Cc, or Bcc, use a merge-field source or quoted email address, and optionally include a condition such as `role == "Dual"`.
+Use **Recipient rules** when recipients need conditions. A rule can target To, Cc, or Bcc, use an email address, a smart field or a contact role as its source, and optionally include a condition such as `role == "Dual"`.
 
 Leave recipient rules blank if the role checkboxes are enough.
 
