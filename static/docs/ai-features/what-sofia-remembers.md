@@ -40,6 +40,8 @@ Go to **Settings > Profile > Sofia**, to **What Sofia remembers**.
 - **Forget what Sofia learned** clears everything she learned from your chats in one step.
 - **Learn from my chats** is the switch. Turn it off and she stops learning new things from your chats. What she already remembers stays until you delete it.
 
+You can also tell Sofia in chat to forget one thing she learned. She does it right after her answer, without asking. Something you added yourself you delete here. When a message won't be remembered or acted on, for example while **Learn from my chats** is off, she says so and names this page, **Settings > Profile > Sofia**.
+
 Memories she learned expire after 180 days if they go unused. What she learns in one organization is never used in another. The switch is yours alone: it does not change anything for your teammates.
 
 ## Related
