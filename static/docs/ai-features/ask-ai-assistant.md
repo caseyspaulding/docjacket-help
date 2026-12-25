@@ -355,7 +355,7 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 
 - **It starts with your Primary State.** If your organization doesn't have one yet, the setup assistant asks which state you mainly work in.
   - **When most of your deals are in one state**, it offers that state as a button with the number of deals, such as **Florida (431 deals)**, beside **Another state**. It does this when at least 80% of your deals that have a state are in that one state. Pick the state and the change appears on a card marked "nothing happens until you approve". Approve it, and use **Undo** on the card if you change your mind.
-  - **Another state, or no state with a clear majority**, takes you to **Settings > Organization** with the **Primary State** dropdown highlighted. Choose your state there and click **Save Primary State**.
+  - **Another state, or no state with a clear majority:** Sofia asks which state you work in most. Type it in the chat, such as *"Virginia"* or *"VA"*, and the change appears on the same kind of card. If your answer isn't one clear state, she asks once more. You can also ask her to open the page, or skip the step for now.
   - It never offers a state taken from a single address, contract, Playbook or client agent.
 - **With no deals yet, it focuses on your first contract.** You can upload it, or email it to your new-deal intake address.
 - **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, and your email templates. It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
