@@ -3104,6 +3104,7 @@ DocJacket needs a payer name and a valid payer email before it creates an invoic
 - **"This deal has no agent to bill. Enter the payer's name."** The deal has no agent to pre-fill from, so type the payer's name.
 - **"Enter the payer's name."** The deal's agent has no name on file. Type the payer's name.
 - **"This deal's agent has no email address. Enter the payer's email."** Type the email to bill.
+- **"The email saved for this deal's agent belongs to another contact. Enter the payer's email."** The agent on the deal was changed, but the email saved on the deal is still another contact's. Type the email to bill.
 - **"Enter a valid payer email."** The address you typed isn't a valid email address.
 
 When an invoice is billed to a contact, the messages are **"Enter the payer's name."** and **"This contact has no email address. Enter the payer's email."**
