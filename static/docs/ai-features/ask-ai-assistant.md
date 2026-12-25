@@ -193,6 +193,12 @@ On a deal, Sofia can look up the deal's internal notes, email, text messages, sc
 
 AI apps you connect to DocJacket can read the same parts of a deal. See [AI Access](../ai-access/index.mdx).
 
+### Questions about your earlier chats {#earlier-chats}
+
+Sofia can look up what you told her in an earlier chat in the app. Ask, for example, *"Like I explained last week, how do I want the intro emails?"* She says which day you wrote it. She sees what you wrote, not her own answers, and only your own chats, never a teammate's. She leaves out old dates and amounts, and reads the deal again for those.
+
+This is separate from [what she remembers](./what-sofia-remembers.mdx): it works with **Learn from my chats** off too. It doesn't work by text message or in the setup assistant.
+
 ## Building, publishing and sharing an Online Form {#online-forms}
 
 Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This is about Sofia; it doesn't read form submissions. For example:
@@ -358,10 +364,17 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
   - **Another state, or no state with a clear majority:** Sofia asks which state you work in most. Type it in the chat, such as *"Virginia"* or *"VA"*, and the change appears on the same kind of card. If your answer isn't one clear state, she asks once more. You can also ask her to open the page, or skip the step for now.
   - It never offers a state taken from a single address, contract, Playbook or client agent.
 - **With no deals yet, it focuses on your first contract.** You can upload it, or email it to your new-deal intake address.
-- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, and your email templates. It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
+- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, your email templates, and your own [email signature](#setup-signature). It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
+- **It shows the next step.** Once a card is approved, a line under Sofia's newest answer names what comes next, such as **Next: Email signature**, with a **Continue** button. If the step isn't done, the line says **Still open:** and the step's name. There is no line while a card or question is waiting for you.
+
+### Your email signature {#setup-signature}
+
+Ask the setup assistant, for example, *"Set up my email signature with my name and phone number"*. Sofia uses only what you type and what is on your profile, and asks once for anything missing. The card shows how the signature will look, and nothing is saved until you approve it.
+
+She can also change a signature you have, make it your default, or use it on the deals of agents you name. When a change takes a signature away from an agent, the card says so. If an agent already has another of your signatures, she tells you. Add a logo or photo yourself in **Templates > Email Signatures**. See [Email Signatures](../templates/email-signatures.md).
 
 ### Coming from another system {#coming-from-another-system}
 
@@ -381,6 +394,14 @@ If you're moving to DocJacket from another system, tell the setup assistant wher
 ### A Playbook you left half built {#unfinished-playbook}
 
 When you come back to a Playbook you left half built, ask *"Where did we leave off with my Playbook?"* in any chat or in setup. Sofia names the draft and asks whether to go on with it. With two drafts open, she asks which one. This is for people who can edit your organization's Playbooks and settings. She doesn't mention a draft with nothing added to it, or one you haven't worked on in more than 30 days. See [Drafts](../templates/build-a-playbook-with-ai.md#drafts).
+
+### What is left of what you asked for {#asked-for}
+
+Ask for several Playbooks or email templates at once, such as *"I need buyer and seller Playbooks for Virginia, Maryland and DC"*, and Sofia keeps a list of them. When you come back and say *"Help me get set up"*, or ask *"What is left of the Playbooks I asked for?"*, she names the ones still to make and offers the next one.
+
+If you don't want the others, say *"leave the rest"*. She names them and asks whether to stop offering them. Only a plain *"yes"* to that question takes them off the list. Any other answer changes nothing.
+
+She keeps no list while **Learn from my chats** is off, and deleting what she learned deletes the list too. See [What Sofia Remembers](./what-sofia-remembers.mdx).
 
 ### Who can use it
 
