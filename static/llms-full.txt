@@ -597,7 +597,7 @@ Not the ones the AI prepares. Dates, tasks and emails it prepares from a contrac
 
 ### Does DocJacket create deadlines automatically?
 
-Yes. When you upload a contract, DocJacket extracts the key dates (effective date, closing date, inspection period, financing contingency and so on) and prepares the timeline for you to approve. Dates that a Playbook sets relative to another date, such as five days before closing, recalculate when that date moves, while dates typed in by hand stay put. See [Key Dates](../calendar/key-dates.md) and [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
+Yes. When you upload a contract, DocJacket extracts the key dates (effective date, closing date, inspection period, financing contingency and so on) and prepares the timeline for you to approve. Dates that a Playbook sets relative to another date, such as five days before closing, recalculate when that date moves. So do the main deadlines a contract gives as a number of days, such as inspection within 10 days. Dates typed in by hand, and dates the contract states outright, stay put. See [Key Dates](../calendar/key-dates.md) and [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
 
 ### Can I make reusable checklists?
 
@@ -2927,11 +2927,19 @@ A key date follows another date only when it has a **rule**: an anchor date plus
 - **Manual entry** — no rule. The date starts blank on the deal, and you type it in, or the contract fills it in when it states that date. A Manual date never moves on its own.
 - **Fixed day number** — uses a fixed day number. See [Key Date Library](../templates/task-templates.md).
 
-Dates you type on the deal, and exact dates read from a contract, have no rule either, so they stay put until you change them.
+Dates you type on the deal, and exact dates read from a contract, have no rule either, so they stay put until you change them. A deadline the contract gives as a number of days does have a rule: see the next question.
 
 ### My contract only gives the number of days. Will DocJacket work out the date?
 
-Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Two limits: a period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one, and the main contingency dates are filled in as plain dates, so if you later change the binding date, check them. Check the dates on the deal after the contract is read.
+Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. A period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one. Check the dates on the deal after the contract is read.
+
+**If you correct the start date later, these deadlines move with it.** This covers the inspection, appraisal, financing, title, earnest money and additional deposit deadlines, when the contract gives them as a number of days. One counted from closing moves when the Closing Date changes. These stay where they are:
+
+- a date the contract states outright
+- a date you changed yourself
+- a date that is **Completed**, **Waived** or **N/A**
+
+This applies to contracts read on or after December 25, 2026. On a deal whose contract was read before that, those deadlines stay put, so check them when you change the start date.
 
 This video shows a key date change on a deal: which deadlines follow it, which stay put, and how to reset one you changed by hand (2 minutes).
 
@@ -2968,10 +2976,10 @@ The key dates that count from it keep the day they had and show **Missing anchor
 
 ## Getting every deadline right
 
-If you changed the contract or closing date and the other deadlines didn't follow, those deadlines were **manual** (typed or extracted) with no anchor. To fix them:
+If you changed the contract or closing date and the other deadlines didn't follow, those deadlines have no rule: they were typed in, stated as a date in the contract, or read from a contract before December 25, 2026. To fix them:
 
-1. **Apply a Playbook / timeline template** to the transaction. The template stamps the anchor + offset rules, so those deadlines become computed dates that recalculate from your contract/closing date from then on. See [Playbooks](../templates/timeline-templates.md).
-2. Or **edit each deadline by hand** — manual dates won't move on their own.
+1. **Apply a Playbook / timeline template** to the transaction. The deadlines it adds, and the ones that had no date yet, are computed dates that recalculate from your contract/closing date from then on. A date that was read from the contract keeps its date and doesn't take the Playbook's rule. See [Playbooks](../templates/timeline-templates.md).
+2. Or **edit each deadline by hand** — dates with no rule won't move on their own.
 
 If a key date *is* computed but shows a stale value because it was manually overridden, open its drawer and use **Overridden — reset** to recompute it from its anchor.
 
@@ -9458,6 +9466,10 @@ New signatures open the template picker automatically. Starter layouts include:
 
 The starter layouts give you editable sample content. Replace the sample name, company, phone, email, and website with the exact text you want recipients to see.
 
+## Ask Sofia to write it
+
+Sofia can write your signature with you while you [set up with her](../ai-features/ask-ai-assistant.mdx#setup-signature). Nothing is saved until you approve the card.
+
 ## Editing content
 
 The signature editor uses the same rich editor used elsewhere in DocJacket. You can:
@@ -10875,6 +10887,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
 - **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
+- **Ask for the task emails.** For example, *"Suggest the task emails."* She takes who gets each email from the task's name, such as "Send lender introduction email", and tells you who each one goes to. If she can't tell who an email is for, she asks **Who should get this email?** and doesn't draft it until you answer. An email she writes greets the person it goes to, uses the deal agent's name for the agent, and is signed with your name. Check the recipients on **Review**.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
 
 ## Change many tasks at once {#change-many-tasks-at-once}
@@ -10940,9 +10953,9 @@ When a task's condition changes, Review lists it as **Condition: before → afte
 
 ## Drafts
 
-You have one open draft at a time. Leaving the builder keeps it, and **Create with AI** opens that draft again instead of starting a new one.
+You can have two drafts open at a time: one new Playbook, and one set of changes to a Playbook you already have (**Improve with Sofia**). Leaving the builder keeps both. **Create with AI** opens your new Playbook's draft again instead of starting another one.
 
-While a draft is open, the Playbooks page shows "You have a Playbook draft in progress. Nothing in it has been created yet." with three buttons:
+While a new Playbook's draft is open, the Playbooks page shows "You have a Playbook draft in progress. Nothing in it has been created yet." with three buttons:
 
 - **Continue your draft** reopens it.
 - **Dismiss** hides the notice. The draft is kept.
@@ -11862,6 +11875,12 @@ On a deal, Sofia can look up the deal's internal notes, email, text messages, sc
 
 AI apps you connect to DocJacket can read the same parts of a deal. See [AI Access](../ai-access/index.mdx).
 
+### Questions about your earlier chats {#earlier-chats}
+
+Sofia can look up what you told her in an earlier chat in the app. Ask, for example, *"Like I explained last week, how do I want the intro emails?"* She says which day you wrote it. She sees what you wrote, not her own answers, and only your own chats, never a teammate's. She leaves out old dates and amounts, and reads the deal again for those.
+
+This is separate from [what she remembers](./what-sofia-remembers.mdx): it works with **Learn from my chats** off too. It doesn't work by text message or in the setup assistant.
+
 ## Building, publishing and sharing an Online Form {#online-forms}
 
 Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This is about Sofia; it doesn't read form submissions. For example:
@@ -12027,10 +12046,17 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
   - **Another state, or no state with a clear majority**, takes you to **Settings > Organization** with the **Primary State** dropdown highlighted. Choose your state there and click **Save Primary State**.
   - It never offers a state taken from a single address, contract, Playbook or client agent.
 - **With no deals yet, it focuses on your first contract.** You can upload it, or email it to your new-deal intake address.
-- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, and your email templates. It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
+- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, your email templates, and your own [email signature](#setup-signature). It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
+- **It shows the next step.** Once a card is approved, a line under Sofia's newest answer names what comes next, such as **Next: Email signature**, with a **Continue** button. If the step isn't done, the line says **Still open:** and the step's name. There is no line while a card or question is waiting for you.
+
+### Your email signature {#setup-signature}
+
+Ask the setup assistant, for example, *"Set up my email signature with my name and phone number"*. Sofia uses only what you type and what is on your profile, and asks once for anything missing. The card shows how the signature will look, and nothing is saved until you approve it.
+
+She can also change a signature you have, make it your default, or use it on the deals of agents you name. When a change takes a signature away from an agent, the card says so. If an agent already has another of your signatures, she tells you. Add a logo or photo yourself in **Templates > Email Signatures**. See [Email Signatures](../templates/email-signatures.md).
 
 ### Coming from another system {#coming-from-another-system}
 
@@ -12050,6 +12076,14 @@ If you're moving to DocJacket from another system, tell the setup assistant wher
 ### A Playbook you left half built {#unfinished-playbook}
 
 When you come back to a Playbook you left half built, ask *"Where did we leave off with my Playbook?"* in any chat or in setup. Sofia names the draft and asks whether to go on with it. With two drafts open, she asks which one. This is for people who can edit your organization's Playbooks and settings. She doesn't mention a draft with nothing added to it, or one you haven't worked on in more than 30 days. See [Drafts](../templates/build-a-playbook-with-ai.md#drafts).
+
+### What is left of what you asked for {#asked-for}
+
+Ask for several Playbooks or email templates at once, such as *"I need buyer and seller Playbooks for Virginia, Maryland and DC"*, and Sofia keeps a list of them. When you come back and say *"Help me get set up"*, or ask *"What is left of the Playbooks I asked for?"*, she names the ones still to make and offers the next one.
+
+If you don't want the others, say *"leave the rest"*. She names them and asks whether to stop offering them. Only a plain *"yes"* to that question takes them off the list. Any other answer changes nothing.
+
+She keeps no list while **Learn from my chats** is off, and deleting what she learned deletes the list too. See [What Sofia Remembers](./what-sofia-remembers.mdx).
 
 ### Who can use it
 
@@ -12201,11 +12235,13 @@ When you chat with Sofia, she may remember lasting preferences and facts you tel
 
 ## What she keeps
 
-Lasting things about how you work, your firm, a contact or company, or a deal. For example: how you like your emails worded, a standing preference about a task, or a fact about a client's company that you told her.
+Lasting things about how you work, your firm, a contact or company, or a deal. For example: how you like your emails worded, a standing preference about a task, or a fact about a client's company that you told her. You can say it outright: *"Never forget that I like short emails."*
+
+She also keeps a list of the Playbooks and email templates you asked her to make, so she can offer the ones that are left. See [What is left of what you asked for](./ask-ai-assistant.mdx#asked-for).
 
 ## What she never keeps
 
-- One-off requests and questions
+- One-off requests and questions, apart from the list above
 - Deal data that has its own field in DocJacket (dates, prices and so on)
 - Who gets a message, when it is sent, and requirements
 - Anything she read from an email, a document, a web page or a tool
@@ -12224,10 +12260,18 @@ Go to **Settings > Profile > Sofia**, to **What Sofia remembers**.
 
 - **See** everything she remembers, including what she learned from your chats.
 - **Add, edit or delete** a memory. Only an Owner or Admin can change what she remembers for the whole organization.
-- **Forget what Sofia learned** clears everything she learned from your chats in one step.
+- **Forget what Sofia learned** deletes everything she learned from your chats in one step, and the list of what you asked her to make. It can't be undone. Things you added stay, and so does what she remembers for the whole organization.
 - **Learn from my chats** is the switch. Turn it off and she stops learning new things from your chats. What she already remembers stays until you delete it.
 
-You can also tell Sofia in chat to forget one thing she learned. She does it right after her answer, without asking. Something you added yourself you delete here. When a message won't be remembered or acted on, for example while **Learn from my chats** is off, she says so and names this page, **Settings > Profile > Sofia**.
+You can also do this in chat:
+
+- **Forget one thing she learned**, for example *"Remove that rule about short emails"*. She removes one thing at most, right after her answer, without a card. If it isn't clear which one you mean, she removes nothing and asks.
+- **Replace a preference**, for example *"Scrap that rule, I like long emails now"*. The new one takes the place of the old one.
+- **Delete everything she learned**: *"Clear my memory"*. She shows a card that says how many things will be deleted. Nothing is deleted until you approve it. It deletes the same things as **Forget what Sofia learned**.
+
+Something you added yourself you delete here, in Settings. When a message won't be remembered or acted on, for example while **Learn from my chats** is off, she says so and names this page, **Settings > Profile > Sofia**.
+
+Your chats are separate from this. When you ask, Sofia can still look up what you wrote in [your own earlier chats](./ask-ai-assistant.mdx#earlier-chats), also when **Learn from my chats** is off.
 
 Memories she learned expire after 180 days if they go unused. What she learns in one organization is never used in another. The switch is yours alone: it does not change anything for your teammates.
 

@@ -31,6 +31,10 @@ New signatures open the template picker automatically. Starter layouts include:
 
 The starter layouts give you editable sample content. Replace the sample name, company, phone, email, and website with the exact text you want recipients to see.
 
+## Ask Sofia to write it
+
+Sofia can write your signature with you while you [set up with her](../ai-features/ask-ai-assistant.mdx#setup-signature). Nothing is saved until you approve the card.
+
 ## Editing content
 
 The signature editor uses the same rich editor used elsewhere in DocJacket. You can:

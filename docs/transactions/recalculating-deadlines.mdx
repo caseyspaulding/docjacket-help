@@ -16,11 +16,19 @@ A key date follows another date only when it has a **rule**: an anchor date plus
 - **Manual entry** — no rule. The date starts blank on the deal, and you type it in, or the contract fills it in when it states that date. A Manual date never moves on its own.
 - **Fixed day number** — uses a fixed day number. See [Key Date Library](../templates/task-templates.md).
 
-Dates you type on the deal, and exact dates read from a contract, have no rule either, so they stay put until you change them.
+Dates you type on the deal, and exact dates read from a contract, have no rule either, so they stay put until you change them. A deadline the contract gives as a number of days does have a rule: see the next question.
 
 ### My contract only gives the number of days. Will DocJacket work out the date?
 
-Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. Two limits: a period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one, and the main contingency dates are filled in as plain dates, so if you later change the binding date, check them. Check the dates on the deal after the contract is read.
+Usually, yes. When DocJacket reads a contract that says, for example, "inspection within 10 days", it counts the date from the date the contract counts from (usually your state's binding date) and fills it in. A period that counts from an event that hasn't happened yet, such as receiving the title commitment, gets no date until you enter one. Check the dates on the deal after the contract is read.
+
+**If you correct the start date later, these deadlines move with it.** This covers the inspection, appraisal, financing, title, earnest money and additional deposit deadlines, when the contract gives them as a number of days. One counted from closing moves when the Closing Date changes. These stay where they are:
+
+- a date the contract states outright
+- a date you changed yourself
+- a date that is **Completed**, **Waived** or **N/A**
+
+This applies to contracts read on or after December 25, 2026. On a deal whose contract was read before that, those deadlines stay put, so check them when you change the start date.
 
 This video shows a key date change on a deal: which deadlines follow it, which stay put, and how to reset one you changed by hand (2 minutes).
 
@@ -57,10 +65,10 @@ The key dates that count from it keep the day they had and show **Missing anchor
 
 ## Getting every deadline right
 
-If you changed the contract or closing date and the other deadlines didn't follow, those deadlines were **manual** (typed or extracted) with no anchor. To fix them:
+If you changed the contract or closing date and the other deadlines didn't follow, those deadlines have no rule: they were typed in, stated as a date in the contract, or read from a contract before December 25, 2026. To fix them:
 
-1. **Apply a Playbook / timeline template** to the transaction. The template stamps the anchor + offset rules, so those deadlines become computed dates that recalculate from your contract/closing date from then on. See [Playbooks](../templates/timeline-templates.md).
-2. Or **edit each deadline by hand** — manual dates won't move on their own.
+1. **Apply a Playbook / timeline template** to the transaction. The deadlines it adds, and the ones that had no date yet, are computed dates that recalculate from your contract/closing date from then on. A date that was read from the contract keeps its date and doesn't take the Playbook's rule. See [Playbooks](../templates/timeline-templates.md).
+2. Or **edit each deadline by hand** — dates with no rule won't move on their own.
 
 If a key date *is* computed but shows a stale value because it was manually overridden, open its drawer and use **Overridden — reset** to recompute it from its anchor.
 

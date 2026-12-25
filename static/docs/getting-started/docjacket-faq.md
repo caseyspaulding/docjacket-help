@@ -39,7 +39,7 @@ Not the ones the AI prepares. Dates, tasks and emails it prepares from a contrac
 
 ### Does DocJacket create deadlines automatically?
 
-Yes. When you upload a contract, DocJacket extracts the key dates (effective date, closing date, inspection period, financing contingency and so on) and prepares the timeline for you to approve. Dates that a Playbook sets relative to another date, such as five days before closing, recalculate when that date moves, while dates typed in by hand stay put. See [Key Dates](../calendar/key-dates.md) and [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
+Yes. When you upload a contract, DocJacket extracts the key dates (effective date, closing date, inspection period, financing contingency and so on) and prepares the timeline for you to approve. Dates that a Playbook sets relative to another date, such as five days before closing, recalculate when that date moves. So do the main deadlines a contract gives as a number of days, such as inspection within 10 days. Dates typed in by hand, and dates the contract states outright, stay put. See [Key Dates](../calendar/key-dates.md) and [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
 
 ### Can I make reusable checklists?
 
