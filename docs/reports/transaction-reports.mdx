@@ -34,14 +34,16 @@ See [Transaction Summary Templates](/docs/templates/sitrep-templates) for templa
 
 The **Report Sections** controls decide what goes into the generated report. If the transaction already has a delivery schedule, section changes are saved to that schedule automatically after a short delay. If there is no schedule yet, section changes apply to the current Generate PDF or Send to Client action.
 
-Use **Custom Notes** for one-off report notes, such as a cover message or client-facing update. Internal transaction notes are separate and come from the transaction overview.
+**Internal Notes (team-only)** and **Commission Details** are for your team, so they start unticked. **Contract Details** starts unticked too. Without a default template or a delivery schedule, the other sections start ticked. If your default template, a template you pick or the deal's delivery schedule includes one of these three sections, it is ticked.
+
+Use **Custom Notes** for one-off report notes, such as a cover message or client-facing update. **Internal Notes** is a separate section. It prints the notes on the deal's **Notes** tab and in the Notes field on its **Overview**.
 
 ## Generate files
 
 The transaction Reports tab includes these file actions:
 
 - **Export file record** — exports the transaction's communication log and documents as one archive for your compliance file. See [File Record & Communication Log](/docs/reports/file-record).
-- **Generate PDF** — downloads the Transaction Summary PDF with the selected sections (file name `Transaction-Summary-yyyy-MM-dd.pdf`)
+- **Generate PDF** — downloads the Transaction Summary PDF with the selected sections (file name `Transaction-Summary-yyyy-MM-dd.pdf`). When **Internal Notes** or **Commission Details** is in it, that section's title in the PDF ends with "(TEAM ONLY)".
 - **Print Checklist** (under **More**) — prints the transaction's task list as a checklist PDF, with due dates and completed tasks checked off. The **Print** button on the transaction's **Tasks** tab opens the same PDF. See [Print a task list](/docs/tasks#print-a-task-list).
 - **Commission Statement** (under **More**) — downloads a commission statement PDF for the transaction. See [Commission statement](#commission-statement).
 
@@ -83,9 +85,17 @@ When the deal already has its own fees, the dialog also shows **Suggested from t
 
 A statement you generate yourself from the Reports menu downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
 
+## Ask Sofia for the report
+
+Ask Sofia, or an assistant you connected to DocJacket, for a deal's Transaction Summary, and you get a link to the PDF. It emails nothing.
+
+Anyone with the link can open the PDF for 7 days, so **Internal Notes** and **Commission Details** stay out of it. If the template has one of them, the answer says which was left out and asks if you want it in. On a deal with no notes, it doesn't mention Internal Notes. When you say yes, you get a new link to a PDF that has it.
+
 ## Send to clients
 
 Click **Send to Client** to send a Transaction Summary with the selected report sections by email. You can choose transaction contacts with email addresses and add extra email addresses manually.
+
+The deal's contacts who get updates start ticked, and you can untick any of them. When **Internal Notes** or **Commission Details** is in the report, nobody starts ticked, and the dialog names those sections. Everyone you pick gets the same report, so pick only people who may read them.
 
 If Gmail or Outlook is connected, the report email sends from your connected mailbox. Otherwise, DocJacket sends it and BCCs you.
 
@@ -100,5 +110,7 @@ Use **Schedule Delivery** to send recurring Transaction Summaries. A schedule in
 - Send time and time zone
 - Report template
 - Recipients from transaction contacts or typed email addresses
+
+Every scheduled report goes to everyone on the schedule, with the sections that the schedule or its template has. Leave **Internal Notes** and **Commission Details** out of a schedule that goes to a client.
 
 You can pause, resume, edit, or delete the schedule from the Delivery Schedule card.
