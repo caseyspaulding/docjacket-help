@@ -17,7 +17,7 @@ Before you open any one deal, open **Tasks** in the left sidebar. It lists every
 
 ![The Tasks page with Overdue, Due Today, This Week and Completed counts at the top and two overdue tasks first in the list](/img/transactions/tasks-across-deals.jpg)
 
-Work down the list. When a task is done, tick the circle at the start of its row: it leaves your list and the deal moves forward. Type an address in the search box to see one deal's tasks. See [Tasks](../tasks/index.mdx).
+Work down the list. When a task is done, tick the circle at the start of its row: it leaves your list and the deal moves forward. When a task has an email to send, its row has a **Review & send** button, so you can send it without opening the deal first; with more than one email, the button opens the task on its deal. Type an address in the search box to see one deal's tasks. See [Tasks](../tasks/index.mdx).
 
 Then check the **Review queue** icon in the top bar. A number on it means emails or other actions are waiting for your OK. See [Review Queue](../operations/pending-review.md).
 
