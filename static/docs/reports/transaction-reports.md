@@ -100,7 +100,7 @@ Click **Send to Client** to send a Transaction Summary with the selected report 
 
 The deal's contacts who get updates start ticked, and you can untick any of them. When **Internal Notes** or **Commission Details** is in the report, nobody starts ticked, and the dialog names those sections. Everyone you pick gets the same report, so pick only people who may read them.
 
-If Gmail or Outlook is connected, the report email sends from your connected mailbox. Otherwise, DocJacket sends it and BCCs you.
+If Gmail or Outlook is connected, the report email sends from your connected mailbox. If none is connected and your organization does not require a connected mailbox, DocJacket sends it and BCCs you.
 
 To send a client their deal status by email instead of a portal link, use **Send to Client**. The email has a **Download** button for the Transaction Summary PDF, and that link expires after 7 days. The PDF is not attached to the email. To send the file itself, click **Generate PDF**, then attach it in the deal's email composer with **Attach > Upload from computer**. For portal links, see [Sharing Portal Links](/docs/client-portal/sharing-portal-links#send-the-portal-as-an-email-instead-of-a-link).
 
@@ -115,5 +115,7 @@ Use **Schedule Delivery** to send recurring Transaction Summaries. A schedule in
 - Recipients from transaction contacts or typed email addresses
 
 Every scheduled report goes to everyone on the schedule, with the sections that the schedule or its template has. Leave **Internal Notes** and **Commission Details** out of a schedule that goes to a client.
+
+If your organization requires a connected mailbox and none is connected, the schedule says **On hold** and nothing goes out.
 
 You can pause, resume, edit, or delete the schedule from the Delivery Schedule card.
