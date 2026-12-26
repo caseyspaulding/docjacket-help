@@ -86,6 +86,8 @@ When the deal already has its own fees, the dialog also shows **Suggested from t
 
 A statement you generate yourself from the Reports menu downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
 
+Or ask Sofia to email it. She prepares the email to the title rep, the closing attorney or the other agent on the deal with the statement attached, and the card lists every fee line and the PDF. When you approve the card, the PDF is filed in the deal's **Documents** and sent as an attachment. She will not prepare a statement email to a buyer, seller or other client of the deal.
+
 ## Send to clients
 
 Click **Send to Client** to send a Transaction Summary with the selected report sections by email. You can choose transaction contacts with email addresses and add extra email addresses manually.
