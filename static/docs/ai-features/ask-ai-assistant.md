@@ -77,7 +77,7 @@ If the form already has something typed in it, or is still saving, the assistant
 
 When you ask for a change, the assistant puts it on a card under its answer. For example, it can prepare:
 
-- Adding, renaming, rescheduling or reassigning tasks
+- Adding tasks with everything the task form has (see [below](#adding-tasks)), and renaming, rescheduling or reassigning them
 - Completing, skipping or reopening tasks (see [below](#task-outcomes))
 - Moving a key date, or marking it done, waived or not applicable
 - Adding a key date, changing its details, resetting or recalculating dates, and more (see [Key dates](#key-dates))
@@ -96,6 +96,20 @@ The card's heading reads **Ready to do — nothing happens until you approve**. 
 - When a change can be undone, its row shows **Undo** after you approve it. For example, taking someone off a deal can be undone for 7 days.
 
 If your seat is view-only, the card says *"Your seat is view-only, so this can't be applied."*
+
+### Adding tasks {#adding-tasks}
+
+Tell Sofia what the task is and anything else you want on it. For example:
+
+- *"Add a task to order the payoff, 10 days before closing."*
+- *"Add a weekly task to check in with the lender every Friday."*
+- *"Add Order the final walkthrough to the Closing group, waiting on Order title."*
+
+She can set the due date or a rule that counts from one of the deal's dates, a weekly repeat, the task it depends on, the stage, the Playbook group, the key date flag, a condition note, estimated and actual hours, and instructions. The card lists each one before you approve.
+
+- **A task with a rule moves with its date.** The card shows the rule and the day it gives now. If that date isn't on the deal yet, the task has no due date until you add it.
+- **A new task goes last** in the Playbook group you name. If you don't name one, it goes under **Other tasks**.
+- **What the task form doesn't allow, Sofia doesn't either.** A task can't have both a date and a rule, a repeating task can't use a rule, and a subtask can't repeat or have its own group. She tells you why. If a name could mean more than one group, she asks which one.
 
 ### Completing, skipping or reopening tasks {#task-outcomes}
 
