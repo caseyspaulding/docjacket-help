@@ -3748,26 +3748,21 @@ From a transaction's **Documents** tab, you can:
 - **Track completeness** — Use **Documents Needed** to add requirements, apply document templates, link uploads, and track received/overdue/blocking items.
 - **Review received documents** — Search, filter, reorder, rename, batch-rename, change document type/status, download, share, delete, and mark documents as sent.
 - **Extract data** — Use **Extract Data** to upload documents, run extraction, review changed fields, and update an existing transaction.
-- **Control portal visibility** — Use the eye icon to show or hide documents on the Agent and Client Portals, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
+- **Control portal visibility** — From a file's **...** menu, choose **Show on Agent & Client Portals** or **Hide from Agent & Client Portals**, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
 - **Connect to Google Drive** — From the **⋯** menu, import from Drive, export selected/all documents, and link or change the transaction's Drive folder.
 - **Share disclosure packages** — From the **⋯** menu, curate received documents and share them with recipients.
 - **Send for e-signature** — Use the **Forms & signatures** subtab for office-approved form packets and packet tracking, or send a single uploaded document for signature from its row actions.
 
 The transaction tab has two subtabs: **Files** for uploaded documents and **Forms & signatures** for e-sign packet workflows.
 
-## Downloading documents, and why there is no "merge into one PDF" {#downloading-and-merging}
-
-DocJacket can't merge documents together into one PDF. There is no button or setting that combines or joins several documents, PDFs or files into a single file.
-
-The **Merge** button on the **Transactions** list is something else: when you tick exactly two deals, it combines two duplicate deals (files) into one. It does not combine PDFs.
-
-What you can do instead:
+## Downloading and merging documents {#downloading-and-merging}
 
 - **One document:** download it from its row on the **Documents** tab.
-- **Several documents:** tick them in the **Files** list. A bar shows how many are selected, with **Download All**. It opens each file in its own browser tab; it does not make one combined file. Your browser may block some of the tabs; if it does, allow pop-ups for DocJacket.
+- **Several documents, as separate files:** tick them in the **Files** list, then click **Download All** in the bar above the list. It opens each file in its own browser tab. Your browser may block some of the tabs; if it does, allow pop-ups for DocJacket.
+- **Several PDFs, as one file:** use [Merge into one PDF](./uploading-documents.mdx#merge-pdfs).
 - **A labeled bundle:** **Send to compliance**, then **Download or email a bundle**, then **Download ZIP**, gives you one ZIP with the deal's documents as separate files, labeled for that system's checklist. See [Send to Compliance](./send-to-compliance.mdx#bundle).
 
-If you need a single combined PDF, for example to send one file to a lender, combine the downloaded files with a PDF tool on your computer first, then upload the result back to the deal if you want to keep it there.
+The **Merge** button on the **Transactions** list is something else: when you tick exactly two deals, it combines two duplicate deals into one. It does not combine PDFs.
 
 ## In this section
 
@@ -3852,6 +3847,52 @@ Tick the checkbox on each row, then click **Set status** in the bar above the li
 None of these statuses emails the other party in the deal or checks anything off **Documents Needed**. To request a corrected copy from someone, see [When a received document is wrong](./audit-mode.mdx#when-a-received-document-is-wrong).
 
 Team members on a read-only seat cannot change a status.
+
+## What do the icons on the Documents tab mean? {#row-icons}
+
+On a file's row in the **Files** list:
+
+- **Pencil** next to the name (**Rename**)
+- **Download** arrow at the right of the row
+- **...** (**More actions**): share link, rename, move to a section, set status, **Show on Agent & Client Portals**, delete and more
+
+The **Document Type**, **Section** and **Document Status** labels on a row are also buttons: click one to change it.
+
+Looking for something else?
+
+- **N/A**, the **#** revision counter with minus and plus, **+ sent** and **+ fully executed** are on **Documents Needed** rows. See [What each control on a row does](./audit-mode.mdx#row-controls).
+- The circles marked **C**, **A**, **L** and **T** are on the **Tasks** tab, not on documents. See [The Sent circles](../tasks/task-options.md#sent-circles).
+
+## Folders on the Documents tab {#folders}
+
+When a deal has folders (sections), the file list is grouped by folder. Files without a folder are listed under **Uncategorized**.
+
+### Do folders start open or closed? {#folders-open}
+
+Until you change it, only **Uncategorized** starts open. Click a folder's heading to open or close it, or open the **...** menu (**More document actions**) and choose **Expand all** or **Collapse all**. DocJacket remembers which folders you left open. Turn **Group by folder** off in the same menu to see one flat list.
+
+### How do I get documents into the right folder? {#file-into-folders}
+
+- **Automatically by type:** an admin goes to **Settings > Documents**, adds folders on the **Sections** tab with **Add Section**, then on the **Document Types** tab picks a section for each document type, such as your listing agreement and listing disclosures.
+- **One file:** click the label in the file's **Section** column, or choose **Move to section** from its **...** menu. **Auto (by type)** puts it back to following its document type.
+- **A folder for one deal only:** click the **New folder** icon in the folder list on the deal's **Documents** tab.
+
+## Merge PDFs into one file {#merge-pdfs}
+
+1. Open the deal's **Documents** tab, **Files** subtab.
+2. Tick two or more PDFs.
+3. In the bar above the list, click **...** (**More actions for selected documents**), then **Merge into one PDF**.
+4. Use the up and down arrows to set the order, check the **Name**, and click **Merge**.
+
+The merged PDF is added to the deal and the originals are kept. You can merge up to 25 files, 150 MB in total. Selected files that are not PDFs are left out. A damaged or password-protected PDF stops the merge, and the message names it.
+
+## How do I request a document from someone?
+
+On the document's **Documents Needed** row, choose the person in **Needed from**, email them, and click **+ sent** to record the date. See [Request a document so it tracks](./audit-mode.mdx#request-a-document-so-it-tracks).
+
+## I marked a row "Doesn't apply". Where did it go?
+
+Click **N/A** on a **Documents Needed** row that doesn't apply. The row stays on the deal, leaves the progress count, and moves to the **Doesn't apply** list at the bottom of the checklist. Click **Applies** there to bring it back.
 
 ## Required-document uploads
 
@@ -4222,15 +4263,15 @@ Use portal visibility when someone should have ongoing access to a document from
 2. Go to **Documents**
 3. Stay on the **Files** subtab
 4. Find the document in **Documents Received**
-5. Use the eye icon in the row actions
+5. Open the file's **...** menu and choose **Show on Agent & Client Portals**
 
-The eye icon toggles whether the document appears on Agent and Client Portals. When you turn visibility on, DocJacket opens the **Portal Visibility** dialog so you can choose who can see it and whether downloads are allowed.
+When you turn visibility on, DocJacket opens the **Portal Visibility** dialog so you can choose who can see it and whether downloads are allowed.
 
 ## Are there visibility triggers?
 
 No. There is no automatic or scheduled visibility trigger that shows a document, task, or field on a portal at a set time or when something happens. Visibility is something you set:
 
-- **Documents**: per document with the eye icon, as described above.
+- **Documents**: per document from its **...** menu, as described above.
 - **Tasks**: per task with **Show on Portal**. See [Task options](../tasks/task-options.md).
 - **Custom fields**: a **Show when** rule can show or hide a custom field depending on the deal. See [Transaction Configuration](../settings/transaction-configuration.md#show-a-field-only-on-some-deals-show-when-rules).
 - **Playbook tasks**: tasks in a Playbook can be conditional, so they only appear on deals that match. See [Conditional tasks](../templates/timeline-templates.md#conditional-tasks).
@@ -4242,7 +4283,7 @@ The **Portal Visibility** panel lists the transaction's portal contacts, each wi
 - **Everyone with portal access**: leave every contact unchecked.
 - **Only some people**: check the contacts who should see it.
 
-Then click **Show on Portals** (or **Save** when the document is already visible). To hide the document from the portal entirely, turn its eye icon off.
+Then click **Show on Portals** (or **Save** when the document is already visible). For a file already on the portal, open this panel with **Restrict to specific portal contacts** (or **Edit portal contacts**) in its **...** menu. To hide the document from the portal entirely, choose **Hide from Agent & Client Portals** from its **...** menu.
 
 Contact restrictions use the transaction's portal contacts. If no contacts have portal access on the transaction, there may be no contact list to choose from yet.
 
@@ -4517,6 +4558,14 @@ In the template editor, place fields on the PDF:
 
 Click a field to edit its role, label, binding, requirement status, or placement. Use zoom and page controls when working with long forms.
 
+### How do I move, resize or delete a field? {#move-or-delete-a-field}
+
+While the template is a draft, drag a field to move it and drag its corner to resize it. To delete one, click it, then click the trash icon (**Delete field**) under **Field properties**, or press **Delete** on your keyboard. Then click **Save Draft**. On a published template, click **Create new draft to edit** first.
+
+### Can a text box or checkbox go without a signer? {#text-box-without-a-signer}
+
+Yes. Text and checkbox fields can stay on **No signer (sender fills in)** under **Signer role**: you fill them in before sending. Signature, initials and date of signing fields need a signer role.
+
 When DocJacket can read the blank PDF, it may propose field mappings automatically. Large or multi-page forms can take a minute or two before proposed fields appear. You can still place or adjust fields manually.
 
 ## Review draft fields
@@ -4535,6 +4584,12 @@ Autofill fields need a smart-field binding, and signer fields need a signer role
 Click **Save Draft** while mapping fields. Drafts do not send.
 
 Click **Publish** when the template is ready. The draft must be saved before publishing. In Review mode, every page with fields must be reviewed or skipped before publishing.
+
+### What do I do after placing the fields? {#after-placing-fields}
+
+1. Click **Save Draft**.
+2. Click **Publish**. It stays unavailable while there are unsaved changes.
+3. To send it, open the deal, click **Documents**, open **Forms & signatures** and start a packet. See [Start a packet](./esignature-form-packets.md#start-a-packet).
 
 Published versions are locked so Signature Requests already in flight continue to render against a stable form layout.
 
@@ -5183,6 +5238,23 @@ To label a buyer-side or listing-side coordinator separately, add custom roles i
 
 Your team role (Owner, Admin, and so on) is separate from deal roles and doesn't appear on deals.
 
+## How do I put the same coordinator on every deal? {#same-coordinator-on-every-deal}
+
+For **new** deals, go to **Settings > Default Contacts**. Under **Add a default contact**, pick the coordinator in **Contact**, choose **Transaction Coordinator** in **Role on the transaction**, and click **Add default contact**. Keep **Add default contacts to new transactions** turned on. Changing these needs an Owner or Admin, unless your owner has allowed team members to edit settings.
+
+This does not add anyone to deals you already have. On those, add the coordinator from each deal's **Contacts** tab.
+
+To give an agent's deals to a teammate instead, see [Set each agent's coordinator](./add-your-client-agents.mdx).
+
+## Why is someone on my deal who shouldn't be? {#extra-people-on-a-deal}
+
+Besides being added by hand or from the contract, a person can come in automatically:
+
+- another contact on the deal has them on its [**Auto-add to deals**](./linking-contacts.md) card, or
+- they are listed in **Settings > Default Contacts**.
+
+Remove them from the deal (see [Removing someone](#removing-someone-from-a-transaction-and-putting-them-back)), then change that card or default so it doesn't happen on the next deal.
+
 ## Why roles matter
 
 Roles do more than label contacts:
@@ -5374,7 +5446,7 @@ DocJacket has three ways to link contacts to each other. Which one you want depe
 | Automatically add an escrow officer's assistant (or a lender's processor) to every deal the officer joins | **Auto-add to deals** (companions) |
 | Record that two people are connected, such as an assistant and the officer they work for, or a spouse | **Connections** (relationships) |
 | Link a person to their title company, escrow company, lender, or brokerage | **Organization** |
-| Show that two agents are on the same team | **Connections** (Colleague), a shared **Organization**, or a **Contact Group** |
+| Put an agent in a team or brokerage, or show that two agents are on the same team | **Brokerages & teams**, **Connections** (Colleague), a shared **Organization**, or a **Contact Group** |
 
 All three are on the contact's detail page. Open **Contacts**, click the person, and look for the cards and fields below.
 
@@ -5424,13 +5496,18 @@ Company records live under **Contacts → Organizations**. Linking people to one
 
 Linking a person to an organization does not, by itself, add anyone to a deal. To have an assistant follow a specific officer onto deals, use **Auto-add to deals** on the officer.
 
-## Show that two agents are on the same team
+## How do I link an agent to their team and brokerage? {#link-agent-to-team}
 
-DocJacket doesn't have a separate Team record for contacts. To show that two agents work together, use one of these:
+1. Go to **Settings > Advanced > Brokerages & teams** and add the brokerage. To add a team, choose its brokerage in **Part of brokerage**.
+2. Open the team (or brokerage), go to the **Agents** tab, click **Add agent**, pick the contact and click **Add**.
+
+An agent belongs to one brokerage or team, so adding them to a team under a brokerage is enough. The **Agents** tab is for Owners and Admins, and shows once you have two or more active brokerages or teams, or it already has agents. See [Brokerages & teams](../settings/offices.md#adding-an-agent).
+
+## Other ways to show that two agents work together
 
 - **Connections, labelled Colleague.** Open one agent, click **+** on the **Connections** card, pick the other agent, and choose **Colleague**. The link shows on both agents' cards. This records a pair.
-- **The same Organization.** Create an organization named for the team or brokerage under **Contacts > Organizations**, then set it in the **Organization** field on each agent. This groups everyone at one company.
-- **A Contact Group.** Add both agents to a group under **Contacts > Groups**, for example one named for the team. This gives you a reusable list you can pick when you send to the whole team. See [Contact Groups](./contact-groups.md).
+- **The same Organization.** Set the same company in the **Organization** field on each agent.
+- **A Contact Group.** Add both agents to a group under **Contacts > Groups**. This gives you a reusable list you can pick when you send to the whole team. See [Contact Groups](./contact-groups.md).
 
 None of these add anyone to a deal. To have one person follow another onto deals, use **Auto-add to deals**.
 
@@ -5584,6 +5661,15 @@ Use the filters at the top of the page to narrow the list by:
 - This week
 - This month
 
+## Why does a key date still show as overdue? {#why-still-overdue}
+
+A date passing doesn't close it. It stays **Overdue** until someone marks it complete, both in DocJacket and on the client portal. To complete one, open the deal, click the key date's name on the **Overview** timeline, then click **Complete**. See [Why a key date won't mark complete](./key-date-wont-complete.md) if it has open tasks.
+
+Dates that start a contract or listing, such as **Contract Date**, **Effective Date**, **Acceptance Date**, **Binding Agreement Date** and **Listing Date**, are never marked overdue.
+
+## Is the Listing Date the same as the Effective Date? {#listing-date-or-effective-date}
+
+No. They are separate fields on the deal's **Edit** page. **Listing Date** is for the listing. **Effective Date** is the day a purchase contract became binding. See [Anchor Dates](./anchor-dates.md) for which date your deadlines count from.
 ## How this relates to the calendar
 
 The Calendar view is best for seeing dates on a calendar grid. The Key Dates list is best for scanning urgency, overdue items, and transaction links in one table.
@@ -5781,6 +5867,9 @@ Above the calendar, **Color by** has two buttons: **Agent** and **Type**. **Agen
 
 The legend at the top shows the type colors. A custom event you gave its own color keeps that color in either mode.
 
+## Can I filter the calendar?
+
+The Calendar page has no filters. Use [**Color by**](#color-by) to tell deals or entry types apart. To see only overdue dates, or this week's or this month's, use the [Key Dates list](./key-dates.md#filtering).
 ## What an entry says {#entry-titles}
 
 A closing, key date, or task entry is titled with the name, the client's last name, and the street, joined with hyphens:
@@ -8990,7 +9079,27 @@ Open the task, then click **Delete task** at the bottom of the task panel. You c
 - Deleting a task that has subtasks deletes its subtasks too. The confirmation says how many.
 - Tasks due after the deleted one lose their due date. The confirmation says how many.
 
-The Playbook editor changes one task at a time. To change the phase or the assigned role on many tasks at once, ask the Playbook assistant instead; see [Change many tasks at once](./build-a-playbook-with-ai.md#change-many-tasks-at-once).
+## How do I edit several tasks at once? {#edit-tasks-in-bulk}
+
+1. Open your Playbook in the builder and go to its tasks.
+2. Tick the box on each task you want. In the flat task list, the box in the header selects all the tasks shown.
+3. In the bar at the bottom, use **Set phase...**, **Set role...** or **Set priority...**, or click **Delete**. **Clear** unticks everything.
+
+A read-only Playbook has no boxes; copy it to **My Playbooks** first. You can also ask the Playbook assistant; see [Change many tasks at once](./build-a-playbook-with-ai.md#change-many-tasks-at-once).
+
+## How do I change which deals a Playbook is for? {#change-deal-type}
+
+Open the Playbook in the builder and click **Edit template settings**. Change **Transaction Type**, **Property Category**, **State** or **Side**, then save the Playbook.
+
+That changes the Playbook, not a deal. To change one deal, open it and click **Edit**, change **Type**, **Side**, **Property Type** or **New construction**, and save. To swap the Playbook already on the deal, see [Wrong Playbook on a deal?](#wrong-playbook-on-a-deal).
+
+## Can I print or export a Playbook?
+
+Yes, as a CSV file that you can open and print from a spreadsheet: in the builder, click **Export** in the **Key Dates** panel. It includes key dates and tasks. See [Print or export a Playbook's key dates and tasks](./timeline-templates.md#print-or-export-a-playbooks-key-dates-and-tasks).
+
+## If I change a Playbook, what happens to my deals? {#playbook-changes-and-deals}
+
+Nothing on a deal changes until you sync it. A deal that is behind its Playbook shows **to sync** on the Playbook chip in its **Overview** header. Click the chip to see what would change. See ["N to sync"](./timeline-templates.md#n-to-sync-when-a-deal-is-behind-its-playbook).
 
 ## Applying a Playbook to a deal
 
@@ -10302,6 +10411,25 @@ Smart fields are grouped by category:
 
 Each field card shows the label, syntax, description, and example when available. For the complete list, see the [Full field reference](#full-field-reference) below.
 
+## Which field shows whose name? {#which-name-field}
+
+| You want | Use |
+| --- | --- |
+| Your own name, or whoever is sending the email (a transaction coordinator signing off, for example) | `{{my_name}}` or `{{agent_name}}`. Both are the sender, even though `agent_name` sounds like the deal's agent |
+| The agent on your side of this deal | `{{deal_agent_name}}`: the buyer's agent on a buyer-side deal, the listing agent on a seller-side or listing deal |
+| A specific side's agent | `{{buyer_agent_name}}` or `{{listing_agent_name}}` |
+
+For a line like "I'm the coordinator working with ...", use `{{deal_agent_name}}`. On a dual deal, or one with no side set, it is the buyer's agent, or the listing agent if there is no buyer's agent.
+
+## Is there a field for the Effective Date or the deposit dates? {#effective-and-deposit-date-fields}
+
+Yes for these:
+
+- **Effective Date:** `{{effective_date}}`
+- **Earnest money (first deposit) due:** `{{deposit_due_date}}`. `{{em_due_date}}` shows the same date.
+
+For an additional deposit, `{{additional_deposit}}` is the **amount**, not the date. For its due date, search the picker for the key date's name under **Milestones** (see [Milestone date fields](#milestone-date-fields)).
+
 ## Smart Field Groups
 
 Click **View Groups** to see pre-built field groups. Groups copy several related fields at once as a formatted block.
@@ -10574,6 +10702,7 @@ A map link builds from the **address on file** (street, city, state, ZIP) for th
 | Financing Deadline | `{{financing_deadline}}` |
 | Appraisal Deadline | `{{appraisal_deadline}}` |
 | Deposit Due Date | `{{deposit_due_date}}` |
+| Effective Date | `{{effective_date}}` |
 | Option Period End | `{{option_period_end}}` |
 | P&S Deadline | `{{purchase_sale_deadline}}` |
 | Final Walkthrough | `{{final_walkthrough}}` |
@@ -10894,7 +11023,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 
 ## Change many tasks at once {#change-many-tasks-at-once}
 
-The regular Playbook editor changes one task at a time. The assistant can change many in one step. Ask for what you want, for example "set the phase to Under Contract on every inspection task" or "assign all the lender tasks to the Lender role". It changes every task you named in one step and shows the result in the draft for you to review before anything is created or saved. The same works for a task's priority and who it is assigned to.
+In the regular Playbook editor you can tick several tasks and set their phase, role or priority, or delete them; see [Edit several tasks at once](./transaction-playbooks.md#edit-tasks-in-bulk). The assistant can also change many in one step. Ask for what you want, for example "set the phase to Under Contract on every inspection task" or "assign all the lender tasks to the Lender role". It changes every task you named in one step and shows the result in the draft for you to review before anything is created or saved. The same works for a task's priority and who it is assigned to.
 
 To remove tasks you don't need, click **Remove** on a task in the draft, or ask the assistant to remove them.
 
@@ -19355,6 +19484,16 @@ By default the earnest money amount stays off client links. To show it on one de
 ### Ask Sofia to change it
 
 You can ask Sofia to show or hide the earnest money amount on a deal. She prepares the change and shows you a card that says who will see the amount. Nothing changes until you approve the card, and you can undo the change from the card afterward. The same change is available through the ChatGPT or Claude connector: the `change_portal` tool takes the kind `earnest_money` (see the [tool catalog](../ai-access/tool-catalog.mdx#change_portal)).
+
+## Do custom fields show to clients? {#custom-fields-on-the-portal}
+
+No. Custom fields never show on a client link, and the other side's agent doesn't see them either. A field can show to agents on your side: in **Settings > Custom Fields**, edit the field and turn on **Show on agent portal**. Agents then see its value on the deal summary and property card. Only an owner or admin can change this.
+
+## What does the other side's agent see? {#other-side-agent}
+
+The other side's agent gets this deal's client view, without commissions or fees. To send it, add them to the deal's **Contacts** tab, then use **Send portal links** on the deal's **Portal** tab. **Not on your side** means their all-deals agent portal would be empty.
+
+They can see your client's email and phone unless you restrict them. See [Contact visibility and private details](#contact-visibility-and-private-details). To email a portal link, see [Sending the link](./sharing-portal-links.mdx#sending-the-link).
 
 ## Contact visibility and private details
 

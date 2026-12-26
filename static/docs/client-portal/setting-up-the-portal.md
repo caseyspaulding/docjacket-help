@@ -87,6 +87,16 @@ By default the earnest money amount stays off client links. To show it on one de
 
 You can ask Sofia to show or hide the earnest money amount on a deal. She prepares the change and shows you a card that says who will see the amount. Nothing changes until you approve the card, and you can undo the change from the card afterward. The same change is available through the ChatGPT or Claude connector: the `change_portal` tool takes the kind `earnest_money` (see the [tool catalog](../ai-access/tool-catalog.mdx#change_portal)).
 
+## Do custom fields show to clients? {#custom-fields-on-the-portal}
+
+No. Custom fields never show on a client link, and the other side's agent doesn't see them either. A field can show to agents on your side: in **Settings > Custom Fields**, edit the field and turn on **Show on agent portal**. Agents then see its value on the deal summary and property card. Only an owner or admin can change this.
+
+## What does the other side's agent see? {#other-side-agent}
+
+The other side's agent gets this deal's client view, without commissions or fees. To send it, add them to the deal's **Contacts** tab, then use **Send portal links** on the deal's **Portal** tab. **Not on your side** means their all-deals agent portal would be empty.
+
+They can see your client's email and phone unless you restrict them. See [Contact visibility and private details](#contact-visibility-and-private-details). To email a portal link, see [Sending the link](./sharing-portal-links.mdx#sending-the-link).
+
 ## Contact visibility and private details
 
 Open the transaction's **Contacts** tab and expand the contact. Use the eye button to hide that contact entirely from the portal, portal PDF, and newly generated Transaction Summaries. It does not remove the contact from your internal transaction.

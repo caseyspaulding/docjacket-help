@@ -74,6 +74,52 @@ None of these statuses emails the other party in the deal or checks anything off
 
 Team members on a read-only seat cannot change a status.
 
+## What do the icons on the Documents tab mean? {#row-icons}
+
+On a file's row in the **Files** list:
+
+- **Pencil** next to the name (**Rename**)
+- **Download** arrow at the right of the row
+- **...** (**More actions**): share link, rename, move to a section, set status, **Show on Agent & Client Portals**, delete and more
+
+The **Document Type**, **Section** and **Document Status** labels on a row are also buttons: click one to change it.
+
+Looking for something else?
+
+- **N/A**, the **#** revision counter with minus and plus, **+ sent** and **+ fully executed** are on **Documents Needed** rows. See [What each control on a row does](./audit-mode.mdx#row-controls).
+- The circles marked **C**, **A**, **L** and **T** are on the **Tasks** tab, not on documents. See [The Sent circles](../tasks/task-options.md#sent-circles).
+
+## Folders on the Documents tab {#folders}
+
+When a deal has folders (sections), the file list is grouped by folder. Files without a folder are listed under **Uncategorized**.
+
+### Do folders start open or closed? {#folders-open}
+
+Until you change it, only **Uncategorized** starts open. Click a folder's heading to open or close it, or open the **...** menu (**More document actions**) and choose **Expand all** or **Collapse all**. DocJacket remembers which folders you left open. Turn **Group by folder** off in the same menu to see one flat list.
+
+### How do I get documents into the right folder? {#file-into-folders}
+
+- **Automatically by type:** an admin goes to **Settings > Documents**, adds folders on the **Sections** tab with **Add Section**, then on the **Document Types** tab picks a section for each document type, such as your listing agreement and listing disclosures.
+- **One file:** click the label in the file's **Section** column, or choose **Move to section** from its **...** menu. **Auto (by type)** puts it back to following its document type.
+- **A folder for one deal only:** click the **New folder** icon in the folder list on the deal's **Documents** tab.
+
+## Merge PDFs into one file {#merge-pdfs}
+
+1. Open the deal's **Documents** tab, **Files** subtab.
+2. Tick two or more PDFs.
+3. In the bar above the list, click **...** (**More actions for selected documents**), then **Merge into one PDF**.
+4. Use the up and down arrows to set the order, check the **Name**, and click **Merge**.
+
+The merged PDF is added to the deal and the originals are kept. You can merge up to 25 files, 150 MB in total. Selected files that are not PDFs are left out. A damaged or password-protected PDF stops the merge, and the message names it.
+
+## How do I request a document from someone?
+
+On the document's **Documents Needed** row, choose the person in **Needed from**, email them, and click **+ sent** to record the date. See [Request a document so it tracks](./audit-mode.mdx#request-a-document-so-it-tracks).
+
+## I marked a row "Doesn't apply". Where did it go?
+
+Click **N/A** on a **Documents Needed** row that doesn't apply. The row stays on the deal, leaves the progress count, and moves to the **Doesn't apply** list at the bottom of the checklist. Click **Applies** there to bring it back.
+
 ## Required-document uploads
 
 If the file satisfies a required document, upload it from the **Documents Needed** checklist instead. That path links the uploaded file directly to the placeholder, updates the received count, and keeps the requirement history together.

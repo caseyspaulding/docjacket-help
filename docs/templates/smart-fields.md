@@ -41,6 +41,25 @@ Smart fields are grouped by category:
 
 Each field card shows the label, syntax, description, and example when available. For the complete list, see the [Full field reference](#full-field-reference) below.
 
+## Which field shows whose name? {#which-name-field}
+
+| You want | Use |
+| --- | --- |
+| Your own name, or whoever is sending the email (a transaction coordinator signing off, for example) | `{{my_name}}` or `{{agent_name}}`. Both are the sender, even though `agent_name` sounds like the deal's agent |
+| The agent on your side of this deal | `{{deal_agent_name}}`: the buyer's agent on a buyer-side deal, the listing agent on a seller-side or listing deal |
+| A specific side's agent | `{{buyer_agent_name}}` or `{{listing_agent_name}}` |
+
+For a line like "I'm the coordinator working with ...", use `{{deal_agent_name}}`. On a dual deal, or one with no side set, it is the buyer's agent, or the listing agent if there is no buyer's agent.
+
+## Is there a field for the Effective Date or the deposit dates? {#effective-and-deposit-date-fields}
+
+Yes for these:
+
+- **Effective Date:** `{{effective_date}}`
+- **Earnest money (first deposit) due:** `{{deposit_due_date}}`. `{{em_due_date}}` shows the same date.
+
+For an additional deposit, `{{additional_deposit}}` is the **amount**, not the date. For its due date, search the picker for the key date's name under **Milestones** (see [Milestone date fields](#milestone-date-fields)).
+
 ## Smart Field Groups
 
 Click **View Groups** to see pre-built field groups. Groups copy several related fields at once as a formatted block.
@@ -313,6 +332,7 @@ A map link builds from the **address on file** (street, city, state, ZIP) for th
 | Financing Deadline | `{{financing_deadline}}` |
 | Appraisal Deadline | `{{appraisal_deadline}}` |
 | Deposit Due Date | `{{deposit_due_date}}` |
+| Effective Date | `{{effective_date}}` |
 | Option Period End | `{{option_period_end}}` |
 | P&S Deadline | `{{purchase_sale_deadline}}` |
 | Final Walkthrough | `{{final_walkthrough}}` |

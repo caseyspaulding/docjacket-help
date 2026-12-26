@@ -51,7 +51,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 
 ## Change many tasks at once {#change-many-tasks-at-once}
 
-The regular Playbook editor changes one task at a time. The assistant can change many in one step. Ask for what you want, for example "set the phase to Under Contract on every inspection task" or "assign all the lender tasks to the Lender role". It changes every task you named in one step and shows the result in the draft for you to review before anything is created or saved. The same works for a task's priority and who it is assigned to.
+In the regular Playbook editor you can tick several tasks and set their phase, role or priority, or delete them; see [Edit several tasks at once](./transaction-playbooks.md#edit-tasks-in-bulk). The assistant can also change many in one step. Ask for what you want, for example "set the phase to Under Contract on every inspection task" or "assign all the lender tasks to the Lender role". It changes every task you named in one step and shows the result in the draft for you to review before anything is created or saved. The same works for a task's priority and who it is assigned to.
 
 To remove tasks you don't need, click **Remove** on a task in the draft, or ask the assistant to remove them.
 

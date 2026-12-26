@@ -16,15 +16,15 @@ Use portal visibility when someone should have ongoing access to a document from
 2. Go to **Documents**
 3. Stay on the **Files** subtab
 4. Find the document in **Documents Received**
-5. Use the eye icon in the row actions
+5. Open the file's **...** menu and choose **Show on Agent & Client Portals**
 
-The eye icon toggles whether the document appears on Agent and Client Portals. When you turn visibility on, DocJacket opens the **Portal Visibility** dialog so you can choose who can see it and whether downloads are allowed.
+When you turn visibility on, DocJacket opens the **Portal Visibility** dialog so you can choose who can see it and whether downloads are allowed.
 
 ## Are there visibility triggers?
 
 No. There is no automatic or scheduled visibility trigger that shows a document, task, or field on a portal at a set time or when something happens. Visibility is something you set:
 
-- **Documents**: per document with the eye icon, as described above.
+- **Documents**: per document from its **...** menu, as described above.
 - **Tasks**: per task with **Show on Portal**. See [Task options](../tasks/task-options.md).
 - **Custom fields**: a **Show when** rule can show or hide a custom field depending on the deal. See [Transaction Configuration](../settings/transaction-configuration.md#show-a-field-only-on-some-deals-show-when-rules).
 - **Playbook tasks**: tasks in a Playbook can be conditional, so they only appear on deals that match. See [Conditional tasks](../templates/timeline-templates.md#conditional-tasks).
@@ -36,7 +36,7 @@ The **Portal Visibility** panel lists the transaction's portal contacts, each wi
 - **Everyone with portal access**: leave every contact unchecked.
 - **Only some people**: check the contacts who should see it.
 
-Then click **Show on Portals** (or **Save** when the document is already visible). To hide the document from the portal entirely, turn its eye icon off.
+Then click **Show on Portals** (or **Save** when the document is already visible). For a file already on the portal, open this panel with **Restrict to specific portal contacts** (or **Edit portal contacts**) in its **...** menu. To hide the document from the portal entirely, choose **Hide from Agent & Client Portals** from its **...** menu.
 
 Contact restrictions use the transaction's portal contacts. If no contacts have portal access on the transaction, there may be no contact list to choose from yet.
 
