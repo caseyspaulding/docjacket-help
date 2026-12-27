@@ -62,6 +62,8 @@ jobs:
         run: npm run check-price-literals
       - name: Check the paid plan is called Pro
         run: npm run check-plan-name
+      - name: Test the page dates
+        run: npm run test-git-history
       - name: Test the plan-name check
         run: npm run test-plan-name
       - name: Test the Outlook reading copy
