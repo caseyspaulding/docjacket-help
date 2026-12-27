@@ -1,7 +1,7 @@
 ---
 sidebar_label: Reports page
 sidebar_position: 5
-description: What is on the sidebar Reports page - the Overview, Agents, Workflow, Payouts, and CMA tabs, the period picker, per-tab PDFs, and the Export deals CSV.
+description: What is on the sidebar Reports page - the Overview, Agents, Workflow, Payouts, Provider referrals, and CMA tabs, the period picker, per-tab PDFs, and the Export deals CSV.
 ---
 
 # The Reports page: what's included
@@ -12,15 +12,17 @@ The **Reports** page is DocJacket's organization-wide analytics: closed volume, 
 
 In the left sidebar, open **More** and click **Reports**. The page is titled "Reports" with the subtitle "Transaction analytics and performance metrics".
 
+If your role is [limited to the deals its members are on](../getting-started/understanding-roles.mdx#limit-a-role-to-the-deals-its-members-are-on), you do not see Reports.
+
 ## Period picker, PDF, and Export
 
 On every tab except CMA, the page header has:
 
 - A **period picker**: This Month, Last Month, This Quarter, Last Quarter, This Year, Last Year, or Custom Range (pick a From and To date).
-- **Export**, which opens the Export deals dialog (hidden on the Payouts tab). See [Export deals to CSV](#export-deals-to-csv).
-- A PDF button that downloads the current tab as a PDF. Its label changes with the tab: **Overview PDF**, **Agents PDF**, **Workflow PDF**, or **Payouts PDF**.
+- **Export**, which opens the Export deals dialog (hidden on the Payouts and Provider referrals tabs). See [Export deals to CSV](#export-deals-to-csv).
+- A PDF button that downloads the current tab as a PDF. Its label changes with the tab: **Overview PDF**, **Agents PDF**, **Workflow PDF**, or **Payouts PDF**. Provider referrals has no PDF; it has its own **Download CSV** button.
 
-## The five tabs
+## The six tabs
 
 ### Overview
 
@@ -47,9 +49,13 @@ Click an agent to see their deals: Address, Role, Status, Price, and Closing Dat
 
 Expected TC Income, Projected Payouts, and Outstanding TC Fees keep their own fixed time horizons and do not follow the period picker.
 
+### Provider referrals
+
+Deals where a provider on the deal's contacts is marked **Referred by us**, counted by the date it was marked. There is one row per provider, with Provider, Category, and Referred deals. Click a provider to see the deals. To mark one, open the deal's **Contacts** tab, expand a lender, title, or insurance contact, and click **Referred by us**.
+
 ### CMA
 
-The Create CMA wizard, built into the page. It is also available directly at `/reports/cma`. The period picker, Export, and PDF buttons are hidden on this tab.
+The Create CMA wizard, built into the page. It is also available directly at `/reports/cma`. The period picker, Export, and PDF buttons are hidden on this tab. See [Create a CMA](./create-a-cma.md).
 
 ## Export deals to CSV
 

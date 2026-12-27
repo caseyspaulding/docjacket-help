@@ -89,6 +89,12 @@ From the status view, you can resend a reminder or cancel a pending signer reque
 
 You can also ask Sofia, *"Who still has to sign?"* See [Who still has to sign?](../ai-features/ask-ai-assistant.mdx#who-has-signed).
 
+## Sending a document again
+
+A document goes out for signature once. While it has a request that is open or signed, DocJacket refuses to send it again, so signers don't get duplicate emails. To send it again, for example to add a signer, cancel the open requests first, then send. If someone has already signed, upload the revised copy as a new document and send that.
+
+If a signer's email did not go out, use **Resend** for that signer in the status view instead of sending the document again.
+
 ## What happens when a signer signs
 
 For a request sent from a document row, when a signer finishes DocJacket emails the person who sent the request. If that person is no longer an active user, the email goes to the deal's assigned user, then an Owner, then the oldest active user in your organization. There is one email each time a signer completes and one more when everyone has signed.
@@ -99,7 +105,12 @@ When the last signer finishes:
 - A **Download Signed PDF** button (a green check icon) appears on that row.
 - The signed PDF replaces the file on the same row, saved as a new version labelled **Signed copy**. The unsigned original stays in the document's version history.
 
-Signing does not check anything off by itself. It does not mark a **Documents Needed** row as received and it does not set **Fully executed**. If the document is already linked to a Documents Needed row, it stays linked and that row now holds the signed copy. If it was not linked, link it yourself from the row, or tick the row's received checkbox.
+Signing does not change **Documents Needed** by itself. When every signer has signed a document you sent from a deal, Sofia puts one card in your **Review queue** for you to approve or dismiss:
+
+- If the document is on a Documents Needed row, the card asks to mark that row **Fully executed**. Where Sofia drafts the executed copy to the lender, title and attorney, approving also prepares that draft. To undo the mark, click **Fully executed** on the row.
+- If it is on no row, and exactly one open row has the document's category, the card asks to attach it to that row. Approving marks the row received.
+
+There is no card when two rows could match or none does, or when a signer declined or was cancelled and the others signed without them. In those cases link the file from the row, or tick the row's received checkbox yourself. If you cancel a request and send the document again, the card comes when everyone on the new request has signed.
 
 ## Tips
 
