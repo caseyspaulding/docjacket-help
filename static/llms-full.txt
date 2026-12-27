@@ -18006,7 +18006,7 @@ You need the DocJacket address:
 https://mcp.docjacket.com/mcp
 ```
 
-xAI says connectors are available to all Grok users. On a **Grok Business or Enterprise** team, an admin adds the connector first; see [Grok Business and Enterprise](#business) below.
+xAI says connectors are available to all Grok users. On a **Grok Business or Enterprise** team, an admin adds the connector first; see [Grok Business and Enterprise](#business) below. Using the **Grok Bot** app? See [Grok Bot](#grok-bot).
 
 ## Quick start (Grok on the web)
 
@@ -18021,9 +18021,34 @@ xAI says connectors are available to all Grok users. On a **Grok Business or Ent
 
 Grok uses DocJacket on its own when your question is about your deals. You don't need to pick it first.
 
+## Grok Bot (desktop app) {#grok-bot}
+
+Grok Bot is a separate app from Grok on the web. Add DocJacket to it by its address:
+
+1. In the Grok Bot desktop app, open **Connect apps** from the sidebar.
+2. At the bottom, choose **Add a custom connector**.
+3. For **Name**, enter `DocJacket`. For **Type**, pick **Remote HTTPS**.
+4. For **Server URL**, enter `https://mcp.docjacket.com/mcp`. Then choose **Add plugin**.
+5. When Grok Bot asks you to **Authenticate** or **Authorize**, continue in your browser. Sign in to DocJacket if asked.
+6. Check the access listed and click **Allow**.
+
+DocJacket should now be under **Installed** in **Connect apps**. If it shows **Needs auth** or **Disconnected**, choose **Authenticate**.
+
+:::note Grok Bot shows up as "Cursor"
+Grok Bot signs in to DocJacket under the name **Cursor**. You see that name on the DocJacket screen where you click **Allow**, and in DocJacket's list of connected agents.
+:::
+
+Things to ask:
+
+- "Use DocJacket to tell me what needs my attention today."
+- "Use DocJacket to list my deadlines in the next 14 days."
+- "Use DocJacket to add a task to the Main St deal to call the lender tomorrow." Then, when it's done: "Mark that task complete."
+
 ## Making changes
 
 xAI's help pages don't say whether Grok asks you before it makes a change in a connected app, such as moving a task.
+
+For **Grok Bot**, xAI says most actions run on their own, and the Bot shows an approval card when one needs your OK. To be asked every time, add an **Ask first** rule under **Custom rules** in Grok Bot's **Settings**, **General**.
 
 Emails follow DocJacket's own rule either way: [your AI shows you every email first](/docs/ai-access/use-from-your-assistant#emails-are-always-shown-to-you-first).
 
@@ -18042,7 +18067,7 @@ The admin can change or take away the connector later with **Configure** or **Re
 
 ## Remove DocJacket from Grok
 
-To cut Grok's access, an Owner or Admin can revoke the connection in DocJacket. See [See or remove a connection](/docs/ai-access/use-from-your-assistant#see-or-remove-a-connection).
+To cut Grok's access, an Owner or Admin can revoke the connection in DocJacket. See [See or remove a connection](/docs/ai-access/use-from-your-assistant#see-or-remove-a-connection). Grok Bot is listed there as **Cursor**. If you also use the Cursor app, it has the same name, so check the **Connected** and **Last used** dates before you revoke one.
 
 ## Troubleshooting
 
