@@ -7137,7 +7137,7 @@ Go to **Front Door** from the app sidebar to manage the page.
 - **Theme** — Brand colors and visual styling
 - **Closings** — Closed deals you choose to feature
 - **Listings** — Active listings you choose to feature
-- **Custom domain** — Point your own domain at Front Door on eligible plans
+- **Custom domain** — Point your own domain at Front Door, on every plan
 
 ## Publishing
 
@@ -7460,7 +7460,7 @@ The page includes a live preview so you can see how changes affect the public Fr
 
 Go to **Front Door > Domain** to connect your own domain, such as `www.yourbrand.com`.
 
-Custom domains are available on paid plans. If your organization is on the free tier, DocJacket shows an upgrade prompt before the domain setup form.
+Custom domains are included on every plan, Free too. An Owner or Admin sets them up.
 
 ## DNS setup
 
@@ -7482,6 +7482,8 @@ Domain statuses include:
 - **Failed** — Verification failed; review the failure message and DNS records
 
 Use **Check status** after adding DNS records. DocJacket also keeps checking while the domain is waiting or verifying.
+
+An Owner or Admin can also ask Sofia, *"Why doesn't my domain work?"* See [Questions about your website domain](../ai-features/ask-ai-assistant.mdx#website-domain).
 
 You can remove a custom domain if traffic should stop resolving to your Front Door.
 
@@ -11879,6 +11881,12 @@ On a deal, Sofia can look up the deal's internal notes, email, text messages, sc
 
 AI apps you connect to DocJacket can read the same parts of a deal. See [AI Access](../ai-access/index.mdx).
 
+### Questions about your website domain {#website-domain}
+
+If you are an Owner or Admin, ask *"Why doesn't my domain work?"* Sofia reads the domain saved in **Front Door > Domain** and tells you its status, what it points to now, and the exact DNS record to set. You set that record at the company where your domain's DNS is managed. If she can't check what the domain points to, she says so and still gives you the record.
+
+She looks up only your organization's own domain, and she changes nothing. The status she reads can be up to an hour old, so click **Check status** on the page after you change the record. See [Branding and Domains](../front-door/branding-and-domains.md#custom-domain).
+
 ### Questions about your earlier chats {#earlier-chats}
 
 Sofia can look up what you told her in an earlier chat in the app. Ask, for example, *"Like I explained last week, how do I want the intro emails?"* She says which day you wrote it. She sees what you wrote, not her own answers, and only your own chats, never a teammate's. She leaves out old dates and amounts, and reads the deal again for those.
@@ -13954,7 +13962,7 @@ Return a composite snapshot of intake progress for a transaction, for re-orienti
 
 ### `get_integrations`
 
-Get whether the signed-in person's own Gmail or Outlook is connected and working: for each connection the provider, its state, since when and which address, and what to do if it needs reconnecting. For questions such as is my email connected or why are my emails not sending. It takes no arguments, reads only the caller's own connections and changes nothing.
+Get whether the signed-in person's own Gmail or Outlook is connected and working: for each connection the provider, its state, since when and which address, and what to do if it needs reconnecting. Also the organization's own website domain, for an Owner or Admin: its status, what it points to now and the DNS record to set. For questions such as is my email connected, why are my emails not sending or why doesn't my domain work. It takes no arguments and changes nothing.
 
 *Requires `read`.*
 
@@ -13962,6 +13970,11 @@ Get whether the signed-in person's own Gmail or Outlook is connected and working
 
 - Only the signed-in person's own connections are listed, never a colleague's, and no token or expiry is returned.
 - state 'error' means the connection exists but does not work (expired, sending permission lost, or made in another organization); the person must reconnect it in Settings > Integrations, Sofia cannot.
+- default_for_sending marks the mailbox deal emails go out from, the same as the Default for sending badge in Settings > Integrations.
+- custom_domain is the organization's own website domain, for an Owner or Admin only; anyone else gets state 'owner_or_admin_only'. No other domain can be looked up.
+- The stored domain status can be up to an hour old. Check status on Front Door > Domain checks at once; this tool cannot. Say that the domain works only when state is 'live'.
+- page_message is the text on Front Door > Domain, so 'this page', 'shown here' and 'Check status' in it mean that page. points_to_now is null when it is not known (note says why) or was not looked up (a live or blocked domain).
+- records_to_set is the record DocJacket needs. When page_message says to leave the DNS as it is, or that it may already lead to us, say that and do not tell the person to change it.
 
 **Pairs with** [`get_organization_summary`](#get_organization_summary)
 
@@ -22487,7 +22500,7 @@ The free plan is a great way to try DocJacket before committing. It includes:
 - Email automation, templates, and Playbook templates
 - AI Access: connect Claude, ChatGPT, Codex and other AI assistants (included with every plan; on Free, your organization gets 50 AI tool calls a month, while paid plans have no monthly limit; see [Connect your AI](../ai-access/use-from-your-assistant.mdx#free-plan-limit))
 
-Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
+Upgrade to a paid plan for unlimited active transactions and AI extractions, plus SMS messaging. A custom domain is included on every plan.
 
 ### What happens at your third deal
 
@@ -22604,7 +22617,7 @@ Upgrade when you're ready to:
 
 - Run **unlimited active transactions** (the free plan allows 3 deals in total, counted over the life of your account)
 - Get higher **AI contract extraction** limits
-- Turn on **SMS messaging** and a **custom domain**
+- Turn on **SMS messaging**
 
 ## How to upgrade
 
