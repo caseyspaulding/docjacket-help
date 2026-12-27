@@ -90,6 +90,12 @@ After a Signature Request is sent, the Documents tab shows signature status on t
 
 From the status view, you can resend a reminder or cancel a pending signer request when allowed.
 
+## Sending a document again
+
+A document goes out for signature once. While it has a request that is open or signed, DocJacket refuses to send it again, so signers don't get duplicate emails. To send it again, for example to add a signer, cancel the open requests first, then send. If someone has already signed, upload the revised copy as a new document and send that.
+
+If a signer's email did not go out, use **Resend** for that signer in the status view instead of sending the document again.
+
 ## What happens when a signer signs
 
 For a request sent from a document row, when a signer finishes DocJacket emails the person who sent the request. If that person is no longer an active user, the email goes to the deal's assigned user, then an Owner, then the oldest active user in your organization. There is one email each time a signer completes and one more when everyone has signed.
