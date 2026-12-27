@@ -9853,7 +9853,25 @@ Use an online form when you need consistent answers from someone outside your te
 - Showing or access instructions
 - Client questionnaire responses
 - Front Door submit-file intake
+- Offer terms an agent sends you (see [Collecting offer terms](#collecting-offer-terms))
 - Missing information requests on an active transaction
+
+## Collecting offer terms {#collecting-offer-terms}
+
+If you prepare offers for agents, a form can collect the terms so you don't have to ask for them one message at a time.
+
+1. Create a form with the purpose **Create Transaction**.
+2. Add one question for each term, in the order you type them into the offer, for example the property address, offer price, buyer names, closing date, earnest money, due diligence days and special stipulations. To ask lender questions only when it isn't a cash deal, use conditional display.
+3. Create a share link and send it to your agents.
+
+When an agent submits, the answers wait in the Inbox under **Form submissions**. For a form you create here, no deal is made until you choose to. Open the submission to work through it:
+
+- **Copy** — each answered question has a copy button that copies the answer as you see it. After you copy one, its button shows a check until you copy another, so you can find your place when you come back from the other window.
+- **Address** — shown on one line, so you copy it once.
+- **Not answered** — a question the agent left blank stays in its place, marked **Not answered**. A question the form hid because of another answer isn't listed.
+- **Files** — an uploaded file, such as a pre-approval letter, is a link that opens it.
+
+Once the offer is signed, open the same submission and click **Create transaction**, or **Attach to existing** if the deal is already there.
 
 ## How forms fit with transactions
 
