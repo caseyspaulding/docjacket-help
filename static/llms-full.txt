@@ -10890,6 +10890,8 @@ The buttons at the top of the page:
 Type into **Message the assistant** and click **Send**, or click **Draft everything** to have the assistant fill in every step for you to review.
 
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
+- **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
+- **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
 - **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
@@ -11647,7 +11649,7 @@ A few things to know when you add another team member:
 - **If a teammate doesn't see SMS in their Settings menu,** an owner or admin can turn on **Advanced settings and Emails/Alerts** for that person's role in **Settings → Roles**. Owners and Admins always have it.
 - **Replies count toward your organization's monthly SMS allotment**, the same as your own.
 
-Each person only gets answers when they text from their own linked number. A text from a number that isn't linked gets no answer.
+Each person only gets answers when they text from their own linked number. A number that was never linked gets no answer. If your own number was linked before and isn't now, see [I texted STOP and want to come back](#i-texted-stop-and-want-to-come-back).
 
 ## What you can ask
 
@@ -11720,17 +11722,19 @@ Text **`weekly report`** (or *recap* / *summary*) any time for an instant rundow
 ## Troubleshooting
 
 - **No reply?** Make sure you're texting the number shown on the **Text the assistant** card (not your business number), and that your mobile is still linked in **Settings → SMS**.
-- **Still no reply?** A number that isn't linked gets no answer, and no message says so. Check that the **Text the assistant** card says your mobile is linked. If it doesn't, link it there.
+- **Still no reply?** A number that was never linked gets no answer, and no message says so. Check that the **Text the assistant** card says your mobile is linked. If it doesn't, link it there.
 - **"Your workspace has not turned on changes by Sofia."** Sofia can still answer questions by text, but changes by Sofia are off for your organization, so she can't prepare any.
 - **"To have me prepare changes by text, link your phone again..."** Your phone was linked more than 90 days ago. You still get answers, but to have changes prepared, go to **Settings → SMS**, choose **Unlink**, then add your number again.
 
 ### I texted STOP and want to come back
 
-STOP does two things: it stops the texts and it unlinks your phone. Texting START only undoes the first one.
+STOP does two things: it stops the texts and it unlinks your phone. Texting START only undoes the first one, so you link the phone again.
 
 1. From the same phone, text **START** to the assistant number.
 2. Go to **Settings → SMS**. In the **Text the assistant** card, enter your mobile number and choose **Send code**.
 3. Enter the 6-digit code. You can text questions again.
+
+If you text START or a question before you link again, Sofia can reply that this number isn't linked and to link it in **Settings → SMS**. She sends that reply no more than twice in 24 hours.
 
 If **Send code** says your number opted out of texts, text **START** first, then send the code again.
 
@@ -12091,6 +12095,14 @@ The assistant searches your Draft (turned-off) templates as well as your Active 
 
 Changing a Draft template's text keeps it a Draft. The assistant can't turn a template on; use the Active/Draft switch at the top of the template editor when you're ready.
 
+### Your saved templates in a Playbook {#saved-templates-in-playbooks}
+
+When you ask Sofia in chat to add an email to a Playbook, she checks your saved email templates before she writes a new one. She uses one that fits, and can ask you which you mean. For example:
+
+- *"In my Georgia buyer Playbook, email the buyer's agent 3 days before Due Diligence End. Ask if we're submitting an Amendment to Address Concerns, moving forward as-is, or terminating."*
+
+If you want a new email, say so or give her the wording.
+
 See [Email Templates](../templates/email-templates.md) for building templates by hand.
 
 ## Set up with Sofia {#set-up-with-the-assistant}
@@ -12152,6 +12164,15 @@ If you don't want the others, say *"leave the rest"*. She names them and asks wh
 
 She keeps no list while **Learn from my chats** is off, and deleting what she learned deletes the list too. See [What Sofia Remembers](./what-sofia-remembers.mdx).
 
+### One agent's TC fee or coordinator {#agent-fee-or-coordinator}
+
+You can ask for this in any chat. Name the agent, and the amount or the person. For example:
+
+- *"Set Dana Whitfield's default TC fee to $400"*
+- *"Morgan handles Dana's deals from now on"*
+
+Sofia shows the change on a card, and nothing is saved until you approve it. It changes that agent only, not your organization's default fee. Changing a fee takes an Owner or Admin. Changing a coordinator is also open to teammates allowed to edit Playbooks and settings.
+
 ### Who can use it
 
 Setup is for an owner or admin, or a teammate the owner has allowed to edit Playbooks and settings. A member whose account is limited to their own deals can't use it.
@@ -12199,6 +12220,7 @@ Undo never unsends an email or a calendar update that already went out.
 Some things stay with you, even if you ask and would approve:
 
 - **Billing and seats.** It never buys a seat or changes your plan. If an invite is blocked because you're at your team-member limit, it takes you to **Settings > Team Members**.
+- **Copying your private reminder note.** Sofia won't copy the wording of the note on your own **My Reminders** reminder into an email, signature or template. She asks what the message should say.
 - **Passwords and connections.** It doesn't connect your email account or handle sign-in details. It takes you to the page where you do it.
 - **Deleting your account without the owner's approval.** Sofia can start your workspace's deletion after you type the workspace name, and only the workspace owner can approve it. See [Delete your account and data](../settings/delete-your-account-and-data.md).
 - **Changing what clients see on the portal without your approval.** Sofia can prepare a change to what shows on a deal's client portal, including the earnest money amount, and shows you a card first that says who will see it. Nothing changes until you approve the card. See [Showing the earnest money amount](../client-portal/setting-up-the-portal.mdx#showing-the-earnest-money-amount).

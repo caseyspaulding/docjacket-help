@@ -40,7 +40,7 @@ A few things to know when you add another team member:
 - **If a teammate doesn't see SMS in their Settings menu,** an owner or admin can turn on **Advanced settings and Emails/Alerts** for that person's role in **Settings → Roles**. Owners and Admins always have it.
 - **Replies count toward your organization's monthly SMS allotment**, the same as your own.
 
-Each person only gets answers when they text from their own linked number. A text from a number that isn't linked gets no answer.
+Each person only gets answers when they text from their own linked number. A number that was never linked gets no answer. If your own number was linked before and isn't now, see [I texted STOP and want to come back](#i-texted-stop-and-want-to-come-back).
 
 ## What you can ask
 
@@ -113,16 +113,18 @@ Text **`weekly report`** (or *recap* / *summary*) any time for an instant rundow
 ## Troubleshooting
 
 - **No reply?** Make sure you're texting the number shown on the **Text the assistant** card (not your business number), and that your mobile is still linked in **Settings → SMS**.
-- **Still no reply?** A number that isn't linked gets no answer, and no message says so. Check that the **Text the assistant** card says your mobile is linked. If it doesn't, link it there.
+- **Still no reply?** A number that was never linked gets no answer, and no message says so. Check that the **Text the assistant** card says your mobile is linked. If it doesn't, link it there.
 - **"Your workspace has not turned on changes by Sofia."** Sofia can still answer questions by text, but changes by Sofia are off for your organization, so she can't prepare any.
 - **"To have me prepare changes by text, link your phone again..."** Your phone was linked more than 90 days ago. You still get answers, but to have changes prepared, go to **Settings → SMS**, choose **Unlink**, then add your number again.
 
 ### I texted STOP and want to come back
 
-STOP does two things: it stops the texts and it unlinks your phone. Texting START only undoes the first one.
+STOP does two things: it stops the texts and it unlinks your phone. Texting START only undoes the first one, so you link the phone again.
 
 1. From the same phone, text **START** to the assistant number.
 2. Go to **Settings → SMS**. In the **Text the assistant** card, enter your mobile number and choose **Send code**.
 3. Enter the 6-digit code. You can text questions again.
+
+If you text START or a question before you link again, Sofia can reply that this number isn't linked and to link it in **Settings → SMS**. She sends that reply no more than twice in 24 hours.
 
 If **Send code** says your number opted out of texts, text **START** first, then send the code again.
