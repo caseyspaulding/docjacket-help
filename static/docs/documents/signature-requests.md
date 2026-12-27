@@ -102,7 +102,7 @@ When the last signer finishes:
 
 Signing does not change **Documents Needed** by itself. When every signer has signed a document you sent from a deal, Sofia puts one card in your **Review queue** for you to approve or dismiss:
 
-- If the document is on a Documents Needed row, the card asks to mark that row **Fully executed**. Where Sofia drafts the executed copy to the lender, title and attorney, approving also prepares that draft.
+- If the document is on a Documents Needed row, the card asks to mark that row **Fully executed**. Where Sofia drafts the executed copy to the lender, title and attorney, approving also prepares that draft. To undo the mark, click **Fully executed** on the row.
 - If it is on no row, and exactly one open row has the document's category, the card asks to attach it to that row. Approving marks the row received.
 
 There is no card when two rows could match or none does, or when a signer declined or was cancelled and the others signed without them. In those cases link the file from the row, or tick the row's received checkbox yourself. If you cancel a request and send the document again, the card comes when everyone on the new request has signed.
