@@ -4395,6 +4395,18 @@ Before you send, you can place the signature, initials, date, and text boxes whe
 
 Each box belongs to the signer chosen when you placed it, and each signer gets only the boxes placed for their number. **Suggest fields** (when it shows) adds signature, initials, and date boxes where the PDF has blanks. Nothing is saved until you click **Save**.
 
+### Suggest fields with several signers
+
+On a document in a deal, add your signers with their roles (for example **Buyer**, **Seller**, or **Listing Agent**) before you click **Suggest fields**. DocJacket matches the labels printed on the form to those roles, for up to six signers, so each buyer, seller, and agent gets their own boxes. Two signers with the same role are filled in list order: the first **Buyer** in your list gets the first buyer's lines.
+
+- A box for someone who is not in your signer list is left out, and the message says which. Add that signer, then suggest fields again.
+- A box whose label names nobody goes to the first signer. A date beside a signature line goes to that line's signer.
+- A line that names two people (for example "Seller or Seller's Broker") is left out. Place that box by hand.
+- Agent and broker are separate roles, as are escrow agent and title company. When nobody in your list has the role printed on a line, a signer with the similar role gets it, unless they already sign another line.
+- If no signer has a role, boxes go by signer number.
+
+Check every box before you send. On a contact's file or a File Library file there are two signers: the signer and a countersigner.
+
 For a document-level request, signer roles are simple labels. They do not need to match approved-form template roles.
 
 ## Can I send a signature request for a contact instead of a deal?
@@ -4531,6 +4543,24 @@ In the template editor, place fields on the PDF:
 Click a field to edit its role, label, binding, requirement status, or placement. Use zoom and page controls when working with long forms.
 
 When DocJacket can read the blank PDF, it may propose field mappings automatically. Large or multi-page forms can take a minute or two before proposed fields appear. You can still place or adjust fields manually.
+
+## Boxes for new values
+
+Forms such as amendments, addenda and counter offers often ask for a value that is about to change. These boxes have their own smart fields, so they are not filled with what the deal holds today:
+
+- **Dates:** new contract date, effective date, closing date, inspection deadline, appraisal deadline, financing deadline, earnest money due date and possession date
+- **Price:** new purchase price
+- **Names:** new buyer name, buyer 2 name, seller name and seller 2 name
+
+When DocJacket proposes field mappings, check that each "new" or "changed to" box is mapped to the matching new-value field, not to the current one.
+
+On the **Send for signature** page, these boxes are filled from the deal's open change sheet: the plain list of old and new values that [Sofia](../ai-features/ask-ai-assistant.mdx), your AI assistant, can prepare when you tell her what was agreed. Before you send:
+
+- Check each value. You can change it or clear it, and what you leave in the box is what goes on the form.
+- A value that is still in question on the change sheet stays blank for you to fill in.
+- With no open change sheet, the boxes are blank. A sheet that already matches a signed copy is no longer open.
+
+**Bulk send** does not fill these boxes from a change sheet. It tells you which boxes would go out blank before you send.
 
 ## Review draft fields
 
