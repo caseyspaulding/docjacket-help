@@ -56,7 +56,7 @@ If a price you typed is the same as the calculated one, DocJacket treats it as c
 
 ## Check the rationale
 
-The rationale is drafted when you upload the report. It is not rewritten when you change the comparables or the price. If you save or download after such a change, DocJacket reminds you to check it. Edit it in your own words.
+The rationale is drafted when you upload the report. It is not rewritten when you change the comparables or the price. So after you remove or change a comparable, or change the price, **read the rationale again** before you send the PDF: it can still quote the old price or number of comparables. Edit it in your own words. If you save or download after such a change, DocJacket reminds you to check it.
 
 Add the seller's name under **Prepared for** if you want it on the PDF.
 
