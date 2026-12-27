@@ -3368,7 +3368,7 @@ Before you open any one deal, open **Tasks** in the left sidebar. It lists every
 
 ![The Tasks page with Overdue, Due Today, This Week and Completed counts at the top and two overdue tasks first in the list](/img/transactions/tasks-across-deals.jpg)
 
-Work down the list. When a task is done, tick the circle at the start of its row: it leaves your list and the deal moves forward. Type an address in the search box to see one deal's tasks. See [Tasks](../tasks/index.mdx).
+Work down the list. When a task is done, tick the circle at the start of its row: it leaves your list and the deal moves forward. When a task has an email to send, its row has a **Review & send** button, so you can send it without opening the deal first; with more than one email, the button opens the task on its deal. Type an address in the search box to see one deal's tasks. See [Tasks](../tasks/index.mdx).
 
 Then check the **Review queue** icon in the top bar. A number on it means emails or other actions are waiting for your OK. See [Review Queue](../operations/pending-review.md).
 
@@ -5606,6 +5606,8 @@ When you generate a closing timeline from a Playbook template, each key date rul
 
 The **anchor date** is usually the date the contract became binding. Which name that date goes by depends on your state — see [Which date your deadlines count from](#which-date-your-deadlines-count-from) below. It can also be another of the dates in the **Anchor Date** dropdown, such as Listing Date, Closing Date or Possession Date. That dropdown is a fixed list: a date that isn't in it, such as a lease commencement date, can't be an anchor. To make a task follow a date like that, see [Follow a date that isn't an anchor](#follow-a-date-that-isnt-an-anchor).
 
+When you use a DocJacket starter Playbook, its **loan date** and **appraisal date** are never later than Closing. If the starter counts 30 days for the loan and the deal closes in 20, the loan date is the Closing date, and it moves when Closing moves. A number of days you set yourself, a date you type, and a date or number of days from the contract are kept as they are, even after Closing.
+
 ## Setting the anchor date
 
 When you generate a timeline, DocJacket uses the transaction dates already entered on the deal. The Generate Timeline dialog shows the available anchor dates before you apply the template, including dates that are not set yet.
@@ -7135,7 +7137,7 @@ Go to **Front Door** from the app sidebar to manage the page.
 - **Theme** — Brand colors and visual styling
 - **Closings** — Closed deals you choose to feature
 - **Listings** — Active listings you choose to feature
-- **Custom domain** — Point your own domain at Front Door on eligible plans
+- **Custom domain** — Point your own domain at Front Door, on every plan
 
 ## Publishing
 
@@ -7458,7 +7460,7 @@ The page includes a live preview so you can see how changes affect the public Fr
 
 Go to **Front Door > Domain** to connect your own domain, such as `www.yourbrand.com`.
 
-Custom domains are available on paid plans. If your organization is on the free tier, DocJacket shows an upgrade prompt before the domain setup form.
+Custom domains are included on every plan, Free too. An Owner or Admin sets them up.
 
 ## DNS setup
 
@@ -7480,6 +7482,8 @@ Domain statuses include:
 - **Failed** — Verification failed; review the failure message and DNS records
 
 Use **Check status** after adding DNS records. DocJacket also keeps checking while the domain is waiting or verifying.
+
+An Owner or Admin can also ask Sofia, *"Why doesn't my domain work?"* See [Questions about your website domain](../ai-features/ask-ai-assistant.mdx#website-domain).
 
 You can remove a custom domain if traffic should stop resolving to your Front Door.
 
@@ -11877,6 +11881,12 @@ On a deal, Sofia can look up the deal's internal notes, email, text messages, sc
 
 AI apps you connect to DocJacket can read the same parts of a deal. See [AI Access](../ai-access/index.mdx).
 
+### Questions about your website domain {#website-domain}
+
+If you are an Owner or Admin, ask *"Why doesn't my domain work?"* Sofia reads the domain saved in **Front Door > Domain** and tells you its status, what it points to now, and the exact DNS record to set. You set that record at the company where your domain's DNS is managed. If she can't check what the domain points to, she says so and still gives you the record.
+
+She looks up only your organization's own domain, and she changes nothing. The status she reads can be up to an hour old, so click **Check status** on the page after you change the record. See [Branding and Domains](../front-door/branding-and-domains.md#custom-domain).
+
 ### Questions about your earlier chats {#earlier-chats}
 
 Sofia can look up what you told her in an earlier chat in the app. Ask, for example, *"Like I explained last week, how do I want the intro emails?"* She says which day you wrote it. She sees what you wrote, not her own answers, and only your own chats, never a teammate's. She leaves out old dates and amounts, and reads the deal again for those.
@@ -13952,7 +13962,7 @@ Return a composite snapshot of intake progress for a transaction, for re-orienti
 
 ### `get_integrations`
 
-Get whether the signed-in person's own Gmail or Outlook is connected and working: for each connection the provider, its state, since when and which address, and what to do if it needs reconnecting. For questions such as is my email connected or why are my emails not sending. It takes no arguments, reads only the caller's own connections and changes nothing.
+Get whether the signed-in person's own Gmail or Outlook is connected and working: for each connection the provider, its state, since when and which address, and what to do if it needs reconnecting. Also the organization's own website domain, for an Owner or Admin: its status, what it points to now and the DNS record to set. For questions such as is my email connected, why are my emails not sending or why doesn't my domain work. It takes no arguments and changes nothing.
 
 *Requires `read`.*
 
@@ -13960,6 +13970,11 @@ Get whether the signed-in person's own Gmail or Outlook is connected and working
 
 - Only the signed-in person's own connections are listed, never a colleague's, and no token or expiry is returned.
 - state 'error' means the connection exists but does not work (expired, sending permission lost, or made in another organization); the person must reconnect it in Settings > Integrations, Sofia cannot.
+- default_for_sending marks the mailbox deal emails go out from, the same as the Default for sending badge in Settings > Integrations.
+- custom_domain is the organization's own website domain, for an Owner or Admin only; anyone else gets state 'owner_or_admin_only'. No other domain can be looked up.
+- The stored domain status can be up to an hour old. Check status on Front Door > Domain checks at once; this tool cannot. Say that the domain works only when state is 'live'.
+- page_message is the text on Front Door > Domain, so 'this page', 'shown here' and 'Check status' in it mean that page. points_to_now is null when it is not known (note says why) or was not looked up (a live or blocked domain).
+- records_to_set is the record DocJacket needs. When page_message says to leave the DNS as it is, or that it may already lead to us, say that and do not tell the person to change it.
 
 **Pairs with** [`get_organization_summary`](#get_organization_summary)
 
@@ -19693,6 +19708,8 @@ An **Agent Briefing** is an automatic digest that keeps an agent on top of their
 
 That's it — the briefing sends itself from then on, always reflecting the current task list.
 
+If your organization requires a connected mailbox and none is connected, the card says so and nothing goes out.
+
 ## What the agent receives
 
 - An **email** listing their overdue tasks and tasks due in the next 7 days, grouped by deal, with a link to their agent portal. It sends **from your connected Gmail or Outlook**, so it looks like it came from you and replies come back to you.
@@ -20571,7 +20588,8 @@ For the full wording, see the Connected Outlook mailbox reading section of the [
 
 ## What is kept and who sees it
 
-- Mail that replies to a deal thread DocJacket started, or is addressed to the deal's DocJacket address, is filed on that deal as deal email. Your team can see it. Its attachments are fetched and held for a person to file; nothing files itself.
+- Mail that replies to a deal thread DocJacket started, is addressed to the deal's DocJacket address, or names one of your deals' addresses in its subject or first lines (when it names only one) is filed on that deal as deal email. Your team can see it. Its attachments are fetched and held for a person to file; nothing files itself.
+- An address in an email files it only on an active deal you are on, and never on a listing. If two deals share the address, or the email is a reply about a different deal, it is not filed.
 - Mail that matches no deal is seen only by Sofia and is never shown to your team.
 - Mail that has not been filed is deleted 30 days after it arrived. It is deleted at once when you turn reading off or disconnect the mailbox.
 - Mail a person files on a deal becomes part of that deal's email and is kept like other deal email.
@@ -20643,7 +20661,7 @@ What Sofia reads:
 
 - Your **Inbox**, starting with mail from the last 30 days, then new mail as it arrives. Your **Sent** folder is read only to match replies. Other folders are not read.
 - Zoho has no push notifications, so DocJacket checks for new mail about every 15 minutes. A message can take up to about 15 minutes to show up on the deal.
-- Mail that replies to an email DocJacket sent from your Zoho address, or is addressed to the deal's DocJacket address, is filed on that deal, and your team can see it.
+- Mail that replies to an email DocJacket sent from your Zoho address, is addressed to the deal's DocJacket address, or names one of your deals' addresses in its subject or first lines (when it names only one) is filed on that deal, and your team can see it.
 - Attachments on that mail are held for you to file (see [Zoho and sender confirmation](#zoho-and-sender-confirmation)).
 - Mail that is not about a deal is seen only by Sofia, never shown to your team, and deleted after 30 days, or at once when you turn reading off or disconnect the mailbox.
 - Reading never moves, changes or deletes anything in your mailbox.
@@ -20800,7 +20818,7 @@ Click **Send to Client** to send a Transaction Summary with the selected report 
 
 The deal's contacts who get updates start ticked, and you can untick any of them. When **Internal Notes** or **Commission Details** is in the report, nobody starts ticked, and the dialog names those sections. Everyone you pick gets the same report, so pick only people who may read them.
 
-If Gmail or Outlook is connected, the report email sends from your connected mailbox. Otherwise, DocJacket sends it and BCCs you.
+If Gmail or Outlook is connected, the report email sends from your connected mailbox. If none is connected and your organization does not require a connected mailbox, DocJacket sends it and BCCs you.
 
 To send a client their deal status by email instead of a portal link, use **Send to Client**. The email has a **Download** button for the Transaction Summary PDF, and that link expires after 7 days. The PDF is not attached to the email. To send the file itself, click **Generate PDF**, then attach it in the deal's email composer with **Attach > Upload from computer**. For portal links, see [Sharing Portal Links](/docs/client-portal/sharing-portal-links#send-the-portal-as-an-email-instead-of-a-link).
 
@@ -20815,6 +20833,8 @@ Use **Schedule Delivery** to send recurring Transaction Summaries. A schedule in
 - Recipients from transaction contacts or typed email addresses
 
 Every scheduled report goes to everyone on the schedule, with the sections that the schedule or its template has. Leave **Internal Notes** and **Commission Details** out of a schedule that goes to a client.
+
+If your organization requires a connected mailbox and none is connected, the schedule says **On hold** and nothing goes out.
 
 You can pause, resume, edit, or delete the schedule from the Delivery Schedule card.
 
@@ -22480,7 +22500,7 @@ The free plan is a great way to try DocJacket before committing. It includes:
 - Email automation, templates, and Playbook templates
 - AI Access: connect Claude, ChatGPT, Codex and other AI assistants (included with every plan; on Free, your organization gets 50 AI tool calls a month, while paid plans have no monthly limit; see [Connect your AI](../ai-access/use-from-your-assistant.mdx#free-plan-limit))
 
-Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
+Upgrade to a paid plan for unlimited active transactions and AI extractions, plus SMS messaging. A custom domain is included on every plan.
 
 ### What happens at your third deal
 
@@ -22597,7 +22617,7 @@ Upgrade when you're ready to:
 
 - Run **unlimited active transactions** (the free plan allows 3 deals in total, counted over the life of your account)
 - Get higher **AI contract extraction** limits
-- Turn on **SMS messaging** and a **custom domain**
+- Turn on **SMS messaging**
 
 ## How to upgrade
 

@@ -56,7 +56,7 @@ What Sofia reads:
 
 - Your **Inbox**, starting with mail from the last 30 days, then new mail as it arrives. Your **Sent** folder is read only to match replies. Other folders are not read.
 - Zoho has no push notifications, so DocJacket checks for new mail about every 15 minutes. A message can take up to about 15 minutes to show up on the deal.
-- Mail that replies to an email DocJacket sent from your Zoho address, or is addressed to the deal's DocJacket address, is filed on that deal, and your team can see it.
+- Mail that replies to an email DocJacket sent from your Zoho address, is addressed to the deal's DocJacket address, or names one of your deals' addresses in its subject or first lines (when it names only one) is filed on that deal, and your team can see it.
 - Attachments on that mail are held for you to file (see [Zoho and sender confirmation](#zoho-and-sender-confirmation)).
 - Mail that is not about a deal is seen only by Sofia, never shown to your team, and deleted after 30 days, or at once when you turn reading off or disconnect the mailbox.
 - Reading never moves, changes or deletes anything in your mailbox.
