@@ -49,7 +49,7 @@ Expected TC Income, Projected Payouts, and Outstanding TC Fees keep their own fi
 
 ### CMA
 
-The Create CMA wizard, built into the page. It is also available directly at `/reports/cma`. The period picker, Export, and PDF buttons are hidden on this tab.
+The Create CMA wizard, built into the page. It is also available directly at `/reports/cma`. The period picker, Export, and PDF buttons are hidden on this tab. See [Create a CMA](./create-a-cma.md).
 
 ## Export deals to CSV
 
