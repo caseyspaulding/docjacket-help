@@ -100,7 +100,12 @@ When the last signer finishes:
 - A **Download Signed PDF** button (a green check icon) appears on that row.
 - The signed PDF replaces the file on the same row, saved as a new version labelled **Signed copy**. The unsigned original stays in the document's version history.
 
-Signing does not check anything off by itself. It does not mark a **Documents Needed** row as received and it does not set **Fully executed**. If the document is already linked to a Documents Needed row, it stays linked and that row now holds the signed copy. If it was not linked, link it yourself from the row, or tick the row's received checkbox.
+Signing does not change **Documents Needed** by itself. When every signer has signed a document you sent from a deal, Sofia puts one card in your **Review queue** for you to approve or dismiss:
+
+- If the document is on a Documents Needed row, the card asks to mark that row **Fully executed**. Where Sofia drafts the executed copy to the lender, title and attorney, approving also prepares that draft.
+- If it is on no row, and exactly one open row has the document's category, the card asks to attach it to that row. Approving marks the row received.
+
+There is no card when two rows could match or none does, or when a signer declined or was cancelled. Cancelled requests stay on the document, so one that was cancelled and sent again gets no card either. In those cases link the file from the row, or tick the row's received checkbox yourself.
 
 ## Tips
 
