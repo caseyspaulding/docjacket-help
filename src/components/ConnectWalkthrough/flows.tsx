@@ -2,6 +2,7 @@
 // words it (docs/ai-access/*.mdx); keep them in step when a page changes. Deals are invented
 // DEMO deals; no real customer data, and no token is ever drawn (keys show as dots).
 import React from 'react';
+import {linkPhone, textQuestions} from './textFlows';
 import type {Flow, Step} from './types';
 import {
   ChatAnswer,
@@ -1081,7 +1082,7 @@ const grok: Flow = {
   ],
 };
 
-export const FLOWS = {claude, chatgpt, codex, 'claude-code': claudeCode, 'gemini-cli': geminiCli, gemini: geminiApp, grok} satisfies Record<
+export const FLOWS = {claude, chatgpt, codex, 'claude-code': claudeCode, 'gemini-cli': geminiCli, gemini: geminiApp, grok, 'text-questions': textQuestions, 'link-phone': linkPhone} satisfies Record<
   string,
   Flow
 >;
