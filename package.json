@@ -19,6 +19,7 @@
     "check-archive-claims": "node scripts/check-archive-claims.mjs",
     "check-price-literals": "node scripts/check-price-literals.mjs",
     "check-plan-name": "node scripts/check-plan-name.mjs",
+    "test-git-history": "node --test scripts/git-history.test.mjs",
     "test-plan-name": "node --test scripts/check-plan-name.test.mjs",
     "test-outlook-copy": "node --test scripts/outlook-mail-read-copy.test.mjs",
     "test-calendar-invites-copy": "node --test scripts/calendar-invites-outlook-copy.test.mjs",

@@ -1,7 +1,7 @@
 ---
 sidebar_label: Slash Commands
 sidebar_position: 7.5
-description: Ten pre-built slash commands for Cowork and Claude Code — morning-briefing, whats-next, email-triage, contract intake, and more.
+description: Ten ready-made commands in the DocJacket plugin for Claude — morning-briefing, whats-next, email-triage, contract intake, and more.
 ---
 
 <head>
@@ -15,7 +15,7 @@ description: Ten pre-built slash commands for Cowork and Claude Code — morning
       "name": "What slash commands does the DocJacket plugin add to Claude?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ten commands: /docjacket:morning-briefing, /docjacket:whats-next, /docjacket:daily-triage, /docjacket:email-triage, /docjacket:doc-check, /docjacket:weekly-report, /docjacket:share-portal, /docjacket:check-submissions, /docjacket:send-template, and /docjacket:intake-contract. They work in Cowork and Claude Code. Each one wraps a pre-built workflow that chains the right DocJacket MCP tools so you don't have to spell out the multi-step prompt."
+        "text": "Ten commands: /docjacket:morning-briefing, /docjacket:whats-next, /docjacket:daily-triage, /docjacket:email-triage, /docjacket:doc-check, /docjacket:weekly-report, /docjacket:share-portal, /docjacket:check-submissions, /docjacket:send-template, and /docjacket:intake-contract. You type them in Cowork and Claude Code. In Claude chat you ask for the same thing in plain English. Each one wraps a pre-built workflow that chains the right DocJacket MCP tools so you don't have to spell out the multi-step prompt."
       }
     },
     {
@@ -23,7 +23,7 @@ description: Ten pre-built slash commands for Cowork and Claude Code — morning
       "name": "Do slash commands work in Claude.ai or Claude Desktop?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not directly. Claude.ai and Claude Desktop don't have a slash-command surface for plugins yet. They get the same tools and the same skills the plugin ships, but you invoke the workflows by asking in plain English — for example, 'do a morning briefing' or 'what's due this week?' The assistant follows the same recipes."
+        "text": "Yes, once you add the DocJacket plugin. In chat, Claude loads each command as a skill and uses it when it fits what you ask, for example 'do a morning briefing' or 'what's due this week?' In Cowork and Claude Code you can also type the command itself, such as /docjacket:morning-briefing."
       }
     },
     {
@@ -45,14 +45,14 @@ description: Ten pre-built slash commands for Cowork and Claude Code — morning
 These AI slash commands are a developer/power-user feature and are sometimes loosely called "playbooks." They are **not** [Transaction Playbooks](../templates/transaction-playbooks.md) — the reusable deal setups (formerly called checklists) under **Templates** that most people mean by "playbooks" in DocJacket.
 :::
 
-The DocJacket plugin (version 0.9.0) ships ten pre-built slash commands. Each one is a pre-written workflow that chains the right DocJacket MCP tools. Current read-first commands work with a read token; commands that send messages, create transactions, or update records require draft or action scopes to be enabled for your account.
+The [DocJacket plugin](/docs/ai-access/claude#quick-start) has ten pre-built slash commands. Each one is a pre-written workflow that chains the right DocJacket MCP tools. Current read-first commands work with a read token; commands that send messages, create transactions, or update records require draft or action scopes to be enabled for your account.
 
-The commands work in:
+You can type the commands in:
 
 - **Cowork** — Anthropic's collaboration surface. Slash commands appear in the `/` menu.
 - **Claude Code** — Anthropic's CLI. Run `/docjacket:` and tab-complete.
 
-In **Claude.ai** and **Claude Desktop**, slash commands aren't a plugin surface (yet), but the same workflows run via plain-English prompts ("do a morning briefing", "what's due this week"). The assistant follows the same recipes.
+In **Claude.ai** and **Claude Desktop** chat, Claude loads the commands as skills. Ask in plain English ("do a morning briefing", "what's due this week") and Claude follows the same recipe.
 
 Each command chains DocJacket MCP tools — see the [full tool catalog](/docs/ai-access/tool-catalog) for what each one does.
 
@@ -187,5 +187,5 @@ If you write a command worth sharing back, open a PR against the upstream repo �
 ## Read more
 
 - **[Contract Intake](/docs/ai-access/contract-intake)** — full reference for the `/docjacket:intake-contract` workflow
-- **[Connect Claude](/docs/ai-access/claude)** / **[Connect Codex / ChatGPT](/docs/ai-access/codex)** — install the connector if you haven't
+- **[Connect Claude](/docs/ai-access/claude)** / **[Connect Codex / ChatGPT](/docs/ai-access/codex)** — add DocJacket if you haven't
 - **[AI Access overview](/docs/ai-access)** — section index

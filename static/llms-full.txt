@@ -4395,6 +4395,18 @@ Before you send, you can place the signature, initials, date, and text boxes whe
 
 Each box belongs to the signer chosen when you placed it, and each signer gets only the boxes placed for their number. **Suggest fields** (when it shows) adds signature, initials, and date boxes where the PDF has blanks. Nothing is saved until you click **Save**.
 
+### Suggest fields with several signers
+
+On a document in a deal, add your signers with their roles (for example **Buyer**, **Seller**, or **Listing Agent**) before you click **Suggest fields**. DocJacket matches the labels printed on the form to those roles, for up to six signers, so each buyer, seller, and agent gets their own boxes. Two signers with the same role are filled in list order: the first **Buyer** in your list gets the first buyer's lines.
+
+- A box for someone who is not in your signer list is left out, and the message says which. Add that signer, then suggest fields again.
+- A box whose label names nobody goes to the first signer. A date beside a signature line goes to that line's signer.
+- A line that names two people (for example "Seller or Seller's Broker") is left out. Place that box by hand.
+- Agent and broker are separate roles, as are escrow agent and title company. When nobody in your list has the role printed on a line, a signer with the similar role gets it, unless they already sign another line.
+- If no signer has a role, boxes go by signer number.
+
+Check every box before you send. On a contact's file or a File Library file there are two signers: the signer and a countersigner.
+
 For a document-level request, signer roles are simple labels. They do not need to match approved-form template roles.
 
 ## Can I send a signature request for a contact instead of a deal?
@@ -4432,6 +4444,14 @@ After a Signature Request is sent, the Documents tab shows signature status on t
 
 From the status view, you can resend a reminder or cancel a pending signer request when allowed.
 
+You can also ask Sofia, *"Who still has to sign?"* See [Who still has to sign?](../ai-features/ask-ai-assistant.mdx#who-has-signed).
+
+## Sending a document again
+
+A document goes out for signature once. While it has a request that is open or signed, DocJacket refuses to send it again, so signers don't get duplicate emails. To send it again, for example to add a signer, cancel the open requests first, then send. If someone has already signed, upload the revised copy as a new document and send that.
+
+If a signer's email did not go out, use **Resend** for that signer in the status view instead of sending the document again.
+
 ## What happens when a signer signs
 
 For a request sent from a document row, when a signer finishes DocJacket emails the person who sent the request. If that person is no longer an active user, the email goes to the deal's assigned user, then an Owner, then the oldest active user in your organization. There is one email each time a signer completes and one more when everyone has signed.
@@ -4442,7 +4462,12 @@ When the last signer finishes:
 - A **Download Signed PDF** button (a green check icon) appears on that row.
 - The signed PDF replaces the file on the same row, saved as a new version labelled **Signed copy**. The unsigned original stays in the document's version history.
 
-Signing does not check anything off by itself. It does not mark a **Documents Needed** row as received and it does not set **Fully executed**. If the document is already linked to a Documents Needed row, it stays linked and that row now holds the signed copy. If it was not linked, link it yourself from the row, or tick the row's received checkbox.
+Signing does not change **Documents Needed** by itself. When every signer has signed a document you sent from a deal, Sofia puts one card in your **Review queue** for you to approve or dismiss:
+
+- If the document is on a Documents Needed row, the card asks to mark that row **Fully executed**. Where Sofia drafts the executed copy to the lender, title and attorney, approving also prepares that draft. To undo the mark, click **Fully executed** on the row.
+- If it is on no row, and exactly one open row has the document's category, the card asks to attach it to that row. Approving marks the row received.
+
+There is no card when two rows could match or none does, or when a signer declined or was cancelled and the others signed without them. In those cases link the file from the row, or tick the row's received checkbox yourself. If you cancel a request and send the document again, the card comes when everyone on the new request has signed.
 
 ## Tips
 
@@ -4518,6 +4543,24 @@ In the template editor, place fields on the PDF:
 Click a field to edit its role, label, binding, requirement status, or placement. Use zoom and page controls when working with long forms.
 
 When DocJacket can read the blank PDF, it may propose field mappings automatically. Large or multi-page forms can take a minute or two before proposed fields appear. You can still place or adjust fields manually.
+
+## Boxes for new values
+
+Forms such as amendments, addenda and counter offers often ask for a value that is about to change. These boxes have their own smart fields, so they are not filled with what the deal holds today:
+
+- **Dates:** new contract date, effective date, closing date, inspection deadline, appraisal deadline, financing deadline, earnest money due date and possession date
+- **Price:** new purchase price
+- **Names:** new buyer name, buyer 2 name, seller name and seller 2 name
+
+When DocJacket proposes field mappings, check that each "new" or "changed to" box is mapped to the matching new-value field, not to the current one.
+
+On the **Send for signature** page, these boxes are filled from the deal's open change sheet: the plain list of old and new values that [Sofia](../ai-features/ask-ai-assistant.mdx), your AI assistant, can prepare when you tell her what was agreed. Before you send:
+
+- Check each value. You can change it or clear it, and what you leave in the box is what goes on the form.
+- A value that is still in question on the change sheet stays blank for you to fill in.
+- With no open change sheet, the boxes are blank. A sheet that already matches a signed copy is no longer open.
+
+**Bulk send** does not fill these boxes from a change sheet. It tells you which boxes would go out blank before you send.
 
 ## Review draft fields
 
@@ -9847,7 +9890,25 @@ Use an online form when you need consistent answers from someone outside your te
 - Showing or access instructions
 - Client questionnaire responses
 - Front Door submit-file intake
+- Offer terms an agent sends you (see [Collecting offer terms](#collecting-offer-terms))
 - Missing information requests on an active transaction
+
+## Collecting offer terms {#collecting-offer-terms}
+
+If you prepare offers for agents, a form can collect the terms so you don't have to ask for them one message at a time.
+
+1. Create a form with the purpose **Create Transaction**.
+2. Add one question for each term, in the order you type them into the offer, for example the property address, offer price, buyer names, closing date, earnest money, due diligence days and special stipulations. To ask lender questions only when it isn't a cash deal, use conditional display.
+3. Create a share link and send it to your agents.
+
+When an agent submits, the answers wait in the Inbox under **Form submissions**. For a form you create here, no deal is made until you choose to. Open the submission to work through it:
+
+- **Copy** — each answered question has a copy button that copies the answer as you see it. After you copy one, its button shows a check until you copy another, so you can find your place when you come back from the other window.
+- **Address** — shown on one line, so you copy it once.
+- **Not answered** — a question the agent left blank stays in its place, marked **Not answered**. A question the form hid because of another answer isn't listed.
+- **Files** — an uploaded file, such as a pre-approval letter, is a link that opens it.
+
+Once the offer is signed, open the same submission and click **Create transaction**, or **Attach to existing** if the deal is already there.
 
 ## How forms fit with transactions
 
@@ -11951,6 +12012,17 @@ Sofia can look up what you told her in an earlier chat in the app. Ask, for exam
 
 This is separate from [what she remembers](./what-sofia-remembers.mdx): it works with **Learn from my chats** off too. It doesn't work by text message or in the setup assistant.
 
+### Who still has to sign? {#who-has-signed}
+
+On a deal, ask Sofia about the documents you sent for signature from DocJacket. For example:
+
+- *"Who still has to sign on this deal?"*
+- *"Remind them."*
+
+She lists each document and each signer: who signed, who opened it, who has not opened it, and who is waiting for their turn in an in-order request, with the dates. She also says when a signing email bounced or was not sent, a link expired or a signer declined. She never shows a signing link, and she can't see envelopes sent from other e-signature platforms.
+
+When you ask her to remind a signer, she puts the reminder on a card. **Nothing is emailed until you approve the card.** She won't prepare a reminder for someone who has signed or declined, is waiting for their turn, or has an expired link. If anyone has declined a packet, she won't prepare a reminder for anyone else in it. This is separate from the one reminder DocJacket emails on its own after 3 days. See [Signature Requests](../documents/signature-requests.mdx).
+
 ## Building, publishing and sharing an Online Form {#online-forms}
 
 Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This is about Sofia; it doesn't read form submissions. For example:
@@ -12603,7 +12675,7 @@ The assistant calls into DocJacket, gets a grounded answer from your real book o
 
 ## How it's different from "just another integration"
 
-- **Paste-URL-and-go.** No API keys, no per-user credentials to manage. You paste `https://mcp.docjacket.com/mcp` into the assistant's connector settings, complete a one-time consent screen, and you're done.
+- **Quick to connect.** No API keys to manage. In Claude, you add the DocJacket plugin. In most other assistants, you paste `https://mcp.docjacket.com/mcp` into the connector settings. Then you sign in and click **Allow**.
 - **Per-user consent.** Each user on your DocJacket account authorizes their own assistant. There's no shared admin token that exposes everyone's data.
 - **Revocable from settings.** **DocJacket → Settings → API & AI Access** lists every assistant you've connected. Revoke any of them with one click — the next request from that client returns "unauthorized."
 - **Audited.** Every tool call goes through DocJacket's audit log: which user, which assistant, which tool, what arguments, what result. You can see exactly what an assistant has been doing on your behalf.
@@ -12629,13 +12701,13 @@ An email sent from the `actions` tier goes out only from your own connected Gmai
 
 Start with **[Connect your AI](/docs/ai-access/use-from-your-assistant)**: which AI to pick, how to connect in three steps, and how to disconnect. Then the longer guides:
 
-- [Connect Claude](/docs/ai-access/claude) — Claude on the web, Claude Desktop, Claude Code
+- [Connect Claude](/docs/ai-access/claude) — add the DocJacket plugin in Claude on the web, Claude Desktop or Claude Code
 - [Connect Codex / ChatGPT](/docs/ai-access/codex) — Codex and ChatGPT connectors
-- [Connect Cowork](/docs/ai-access/cowork) — Claude's workspace for longer tasks, plus the optional DocJacket plugin
+- [Connect Cowork](/docs/ai-access/cowork) — Claude's workspace for longer tasks, and what each plugin skill does
 - [Connect Gemini](/docs/ai-access/gemini) — the Gemini app, plus the Gemini CLI for developers
 - [Connect Grok](/docs/ai-access/grok) — Grok on the web, and Grok Business or Enterprise teams
 
-Each guide walks you through the connector setup and the OAuth consent flow.
+Each guide walks you through connecting and choosing your access.
 
 ## Featured workflow
 
@@ -12643,7 +12715,7 @@ Each guide walks you through the connector setup and the OAuth consent flow.
 
 ## Learn more
 
-- [Slash Commands](/docs/ai-access/slash-commands) — the pre-built `/docjacket:` commands the plugin adds to Cowork + Claude Code
+- [Slash Commands](/docs/ai-access/slash-commands) — the ready-made `/docjacket:` commands in the plugin
 - [Tool Catalog](/docs/ai-access/tool-catalog) — the live `mcp_catalog` inventory of every tool with description, scope, and example call
 - [Permissions & Scopes](/docs/ai-access/permissions) — what `read`, `draft`, and `actions` cover
 - [How the OAuth flow works](/docs/ai-access/oauth) — Discovery, Dynamic Client Registration, consent, scopes, token rotation, revocation
@@ -12667,7 +12739,7 @@ Use the one you already pay for. They all connect to the same DocJacket account.
 
 | AI | Plan needed | Can make changes? | Setup |
 |---|---|---|---|
-| **[Claude](/docs/ai-access/claude)** (web, Claude Desktop, [Cowork](/docs/ai-access/cowork)) | Any Claude plan. The Free plan allows one custom connector. On Team or Enterprise, an owner adds connectors. | Yes | Paste the address, sign in |
+| **[Claude](/docs/ai-access/claude)** (web, Claude Desktop, [Cowork](/docs/ai-access/cowork)) | Any Claude plan in chat. Cowork needs a paid plan. On Team or Enterprise, an owner adds the DocJacket connector first. | Yes | Add the DocJacket plugin, sign in |
 | **[ChatGPT](/docs/ai-access/codex)** | ChatGPT Business, Enterprise or Edu for a full connection; Pro for read-only | Business, Enterprise and Edu: yes. Pro: no, read only. | Add a custom MCP server in Plugins, sign in |
 | **[Codex](/docs/ai-access/codex)** | A ChatGPT plan that includes Codex | Yes | Install the DocJacket plugin, sign in |
 | **[Gemini](/docs/ai-access/gemini)** (Gemini app) | No paid plan needed. A personal Google account, 18 or over, in the US. Not yet for work or school accounts. | Yes. Gemini asks you to confirm each change. | Add a custom app in Connected Apps, sign in |
@@ -12691,7 +12763,9 @@ What it can do depends on the access you give it. See [The consent screen](#the-
 
 ## Connect in 3 steps
 
-You need the DocJacket address:
+Using Claude? You don't need an address. Go to [Connect Claude](#connect-claude).
+
+For other AI apps, you need the DocJacket address:
 
 ```
 https://mcp.docjacket.com/mcp
@@ -12707,13 +12781,13 @@ Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/
 
 ### Connect Claude
 
-1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab.
-2. Click **Add** at the top right, then **Add custom connector**.
-3. Type a name, such as DocJacket, paste the address above, and add the connector.
-4. Sign in to DocJacket if asked.
-5. On the DocJacket screen, choose the access you want and click **Allow**.
+1. In Claude, open **Plugins** in the left sidebar. If you see **Customize** instead, open that, then **Plugins**.
+2. Search for **DocJacket**. This link takes you there: [DocJacket in Claude's plugins](https://claude.ai/plugins?q=docjacket).
+3. Open **DocJacket** and click **Add**.
+4. If Claude doesn't ask you to connect right away, look under **Connectors** on the plugin's page and connect DocJacket there.
+5. Sign in to DocJacket if asked. Then choose the access you want and click **Allow**.
 
-On a Claude Team or Enterprise plan, an owner of your Claude organization may need to add the connector before you can connect to it. The connector also works in Claude Desktop and Cowork.
+On a Claude Team or Enterprise plan, an owner of your Claude organization may need to add the connector before you can connect to it. The plugin also works in Claude Desktop, Cowork and Claude Code. Can't add plugins? See [Other ways to connect](/docs/ai-access/claude#other-ways-to-connect).
 
 ### Connect ChatGPT
 
@@ -12870,16 +12944,6 @@ Write to <a href="mailto:support@docjacket.com">support@docjacket.com</a>. Inclu
 
 # Connect Claude
 
-<div style={{position: 'relative', paddingBottom: '62.5%', height: 0, margin: '1.5rem 0', borderRadius: '8px', overflow: 'hidden'}}>
-  <iframe
-    src="https://www.loom.com/embed/5731759ff555447c9b627b4a9c31dae4?hideEmbedTopBar=true"
-    title="Connect Claude to DocJacket — 30-second walkthrough"
-    frameBorder="0"
-    allowFullScreen
-    style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%'}}
-  />
-</div>
-
 DocJacket works with every Claude surface:
 
 - **Claude.ai** — the web app sidebar
@@ -12887,20 +12951,28 @@ DocJacket works with every Claude surface:
 - **Claude Code** — Anthropic's CLI for developers
 - **Cowork** — Anthropic's collaboration surface for teams
 
-The same DocJacket MCP server backs all four. A connector you add in Claude also shows up in Claude Desktop and Cowork. Claude Code connects through the DocJacket plugin.
+The easiest way to connect is the **DocJacket plugin**. You add it once to your Claude account. There is no address to paste.
 
 New to this? Start with [Connect your AI](/docs/ai-access/use-from-your-assistant).
 
-## Quick start (Claude on the web)
+## Quick start: add the DocJacket plugin {#quick-start}
 
-1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab.
-2. Click **Add** at the top right, then **Add custom connector**.
-3. Type a name, such as DocJacket, paste `https://mcp.docjacket.com/mcp`, and add the connector.
-4. Sign in to DocJacket if asked.
-5. On the DocJacket screen, choose the access you want and click **Allow**: read only, update your data, or act on your behalf. DocJacket enforces the level you pick, so a read-only connection cannot make changes, whatever the assistant tries.
-6. Start a new chat. DocJacket's tools are loaded for the access you chose.
+1. In Claude, open **Plugins** in the left sidebar. If you see **Customize** instead, open that, then **Plugins**.
+2. Search for **DocJacket**. This link takes you there: [DocJacket in Claude's plugins](https://claude.ai/plugins?q=docjacket).
+3. Open **DocJacket** and click **Add**.
+4. If Claude doesn't ask you to connect right away, look under **Connectors** on the plugin's page and connect DocJacket there.
+5. Sign in to DocJacket if asked. Then choose the access you want and click **Allow**.
+6. Start a new chat and ask, "What needs my attention today?"
 
-Plan notes: Claude's Free plan allows one custom connector. On a Claude Team or Enterprise plan, an owner of your Claude organization adds connectors. The same connector also works in Claude Desktop and Cowork.
+You can choose read only, update your data, or act on your behalf. DocJacket enforces the level you pick, so a read-only connection cannot make changes, whatever the assistant tries.
+
+Which Claude plan you need:
+
+- **In chat:** any plan, including Free.
+- **In Cowork:** a paid Claude plan.
+- **Team or Enterprise:** an owner of your Claude organization adds the DocJacket connector first. Then each person connects with their own DocJacket login. If you can't find DocJacket in the list, ask the owner whether your organization allows plugins from Claude's directory.
+
+Can't use plugins? See [Other ways to connect](#other-ways-to-connect).
 
 ## Try it
 
@@ -12934,13 +13006,13 @@ An email sent from the `actions` tier goes out only from your own connected Gmai
 
 You don't need to remember tool names; Claude picks the right tool from your question. To see the inventory *your* connection can reach, ask Claude to use `mcp_catalog`.
 
-## The DocJacket plugin (optional): skills and slash commands
+## What the plugin adds {#the-docjacket-plugin}
 
-The DocJacket plugin (version 0.9.0) adds fourteen skills, ten `/docjacket:` slash commands and a read-only Status Reporter. It works in Cowork and Claude Code. The plugin is optional; the connector above is all you need to use DocJacket.
+The plugin connects Claude to DocJacket and teaches it how a transaction coordinator works. It has fourteen skills, ten commands and a read-only Status Reporter.
 
-**Skills** (Claude picks the right one from what you ask): `daily-triage`, `email-triage`, `contract-intake`, `document-filing`, `closing-prep`, `follow-up-drafting`, `deal-updates`, `contact-management`, `playbook-builder`, `workspace-setup`, `compliance-filing`, `execution-workflow`, `tc-context` and `dj-cli`. What each one does: [Connect Cowork](/docs/ai-access/cowork#skills).
+**Skills** (Claude picks the right one from what you ask): `daily-triage`, `email-triage`, `contract-intake`, `email-intake`, `document-filing`, `closing-prep`, `follow-up-drafting`, `deal-updates`, `contact-management`, `playbook-builder`, `workspace-setup`, `compliance-filing`, `execution-workflow` and `tc-context`. What each one does: [Connect Cowork](/docs/ai-access/cowork#skills).
 
-**Slash commands** (typed explicitly):
+**Commands:** in chat, just ask for what you want, such as "Give me my morning briefing." In Cowork and Claude Code you can also type the command:
 
 ```
 /docjacket:morning-briefing      /docjacket:whats-next
@@ -12950,13 +13022,15 @@ The DocJacket plugin (version 0.9.0) adds fourteen skills, ten `/docjacket:` sla
 /docjacket:intake-contract       /docjacket:check-submissions
 ```
 
-**Status Reporter:** mention `@status-reporter` for a weekly briefing across your active deals.
+**Status Reporter** (Cowork and Claude Code): mention `@status-reporter` for a weekly briefing across your active deals.
 
 To use the plugin in Cowork, see [Connect Cowork](/docs/ai-access/cowork).
 
 ## Claude Code: install the plugin
 
-In Claude Code (the CLI), run:
+If you added the plugin in Claude and use the same account in Claude Code, it is there the next time you start a session. You don't need to install it again.
+
+To install it from the command line instead, run:
 
 ```
 /plugin marketplace add docjacket-inc/claude-plugin
@@ -12967,7 +13041,28 @@ On the first tool call, your browser opens the DocJacket sign-in and consent scr
 
 ## Claude Desktop
 
-Claude Desktop (the Mac / Windows app) uses the custom connectors from your Claude account. If you added DocJacket in Claude on the web, it is already there. If not, add it the same way, from **Customize**, then **Connectors**, and complete the DocJacket sign-in.
+Claude Desktop (the Mac / Windows app) uses the plugins and connectors from your Claude account. If you added DocJacket in Claude on the web, it is already there. If not, add it the same way from **Plugins**.
+
+## Other ways to connect
+
+Use a **custom connector** if you can't add plugins. It gives Claude the same DocJacket tools, without the plugin's skills and commands.
+
+1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab. If you see **Plugins** instead, open that.
+2. Click **Add** at the top right, then **Add custom connector**.
+3. Paste `https://mcp.docjacket.com/mcp`. If Claude asks for a name, type DocJacket. Then add the connector.
+4. Sign in to DocJacket if asked, choose your access and click **Allow**.
+
+Claude's Free plan allows one custom connector. On a Claude Team or Enterprise plan, an owner of your Claude organization adds connectors.
+
+<div style={{position: 'relative', paddingBottom: '62.5%', height: 0, margin: '1.5rem 0', borderRadius: '8px', overflow: 'hidden'}}>
+  <iframe
+    src="https://www.loom.com/embed/5731759ff555447c9b627b4a9c31dae4?hideEmbedTopBar=true"
+    title="Connect Claude to DocJacket with a custom connector, a 30-second walkthrough"
+    frameBorder="0"
+    allowFullScreen
+    style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%'}}
+  />
+</div>
 
 ## Permissions, audit, and revocation
 
@@ -12986,6 +13081,8 @@ Inside DocJacket:
 
 **"Authorization with the MCP server failed"** — Disconnect the connector and re-add it. This clears any stale state on Claude's side. If it still fails, send the reference ID Claude shows on the error screen to <a href="mailto:support@docjacket.com">support@docjacket.com</a>.
 
+**The plugin is added but Claude can't see your deals** — Open DocJacket on Claude's **Plugins** page and look under **Connectors**. If it says **Not connected** or **Not added**, connect it there.
+
 **Tools don't appear after connecting** — Refresh the Claude page or restart Claude Desktop. The tool list is cached client-side and sometimes needs a manual refresh.
 
 **"Token is invalid, expired, or revoked"** — Your token has been revoked (from DocJacket → Settings → API & AI Access) or your assistant has been disconnected for more than 90 days. Re-consent to reconnect.
@@ -12995,7 +13092,7 @@ Inside DocJacket:
 ## Read more
 
 - [Contract Intake](/docs/ai-access/contract-intake) — external PDF intake when action tools are enabled; otherwise use the in-app Upload Documents wizard
-- [Slash Commands](/docs/ai-access/slash-commands) — full reference for the `/docjacket:` commands the plugin adds to Cowork + Claude Code
+- [Slash Commands](/docs/ai-access/slash-commands) — what each `/docjacket:` command in the plugin does
 - [Tool Catalog (`mcp_catalog`)](/docs/ai-access/tool-catalog) — the self-discovery tool that returns DocJacket's live inventory
 - [How the OAuth flow works](/docs/ai-access/oauth) — the underlying protocol
 - [AI Access overview](/docs/ai-access) — section index
@@ -13084,7 +13181,7 @@ The Codex plugin (version 0.9.0) ships fourteen workflow skills the assistant pi
 
 `daily-triage` · `email-triage` · `contract-intake` · `document-filing` · `closing-prep` · `follow-up-drafting` · `deal-updates` · `contact-management` · `playbook-builder` · `workspace-setup` · `compliance-filing` · `execution-workflow` · `tc-context` · `dj-cli`
 
-What each one does: [Connect Cowork](/docs/ai-access/cowork#skills) (the Claude and Codex plugins share the same skills).
+What each one does: [Connect Cowork](/docs/ai-access/cowork#skills) (the Claude and Codex plugins share these skills). The Codex plugin also has `dj-cli`, the DocJacket command-line tool, for technical users.
 
 Each is a recipe the assistant follows when you ask the corresponding question. Example invocations:
 
@@ -13141,33 +13238,25 @@ DocJacket adds new tools from time to time. ChatGPT keeps the list of DocJacket 
 
 # Connect Cowork
 
-[Cowork](https://www.anthropic.com/cowork) is Claude's workspace for longer tasks. DocJacket works in Cowork the same way it works in Claude: you add DocJacket as a custom connector and sign in.
+[Cowork](https://www.anthropic.com/cowork) is Claude's workspace for longer tasks. You add the DocJacket plugin and sign in. It gives Cowork your deals, deadlines and documents, plus ready-made skills and `/docjacket:` slash commands.
 
-There are two parts. Only the first is required.
+## Add the DocJacket plugin {#add-the-docjacket-plugin}
 
-1. **Add the DocJacket connector.** This gives Cowork your deals, deadlines and documents.
-2. **Add the DocJacket plugin (optional).** This adds ready-made skills and `/docjacket:` slash commands.
+Already added DocJacket in Claude with the same account? It is in Cowork too. Skip to [Check it works](#check-it-works).
 
-## Step 1: Add the DocJacket connector
-
-Custom connectors work in Claude, Cowork and Claude Desktop. If you already connected DocJacket in Claude, skip to [Check it works](#check-it-works).
-
-You need the DocJacket address:
-
-```
-https://mcp.docjacket.com/mcp
-```
-
-1. In your Claude settings, add a custom connector. In Claude on the web, click **Customize** in the left sidebar, open **Connectors**, click **Add**, then **Add custom connector**.
-2. Type a name, such as DocJacket, and paste the address above.
-3. Sign in to DocJacket if asked.
-4. On the DocJacket screen, choose the access you want and click **Allow**.
+1. In Claude, open **Plugins** in the left sidebar. If you see **Customize** instead, open that, then **Plugins**.
+2. Search for **DocJacket**. This link takes you there: [DocJacket in Claude's plugins](https://claude.ai/plugins?q=docjacket).
+3. Open **DocJacket** and click **Add**.
+4. If Claude doesn't ask you to connect right away, look under **Connectors** on the plugin's page and connect DocJacket there.
+5. Sign in to DocJacket if asked. Then choose the access you want and click **Allow**.
+6. Start a new Cowork task.
 
 Things to know:
 
-- **Claude Free** allows one custom connector.
-- **Claude Team or Enterprise:** an owner of your Claude organization adds the connector. Then each person connects with their own DocJacket login.
+- Finding the plugin in Cowork needs a **paid Claude plan**.
+- **Claude Team or Enterprise:** an owner of your Claude organization adds the DocJacket connector. Then each person connects with their own DocJacket login.
 - Not sure which access to pick? See [The consent screen](/docs/ai-access/use-from-your-assistant#the-consent-screen).
+- Can't add plugins? Use a [custom connector](/docs/ai-access/claude#other-ways-to-connect) instead.
 
 ## Check it works
 
@@ -13177,17 +13266,11 @@ Open a Cowork task and type:
 
 Cowork should come back with a list of your deals that need attention, most overdue first.
 
-## Step 2: Add the DocJacket plugin (optional)
+## What you get
 
-The plugin teaches Cowork how a transaction coordinator works. It does not change what DocJacket lets the AI see or do. That is still set by the access you chose in Step 1.
+The plugin teaches Cowork how a transaction coordinator works. It does not change what DocJacket lets the AI see or do. That is set by the access you chose when you clicked **Allow**.
 
-The plugin is published on GitHub as `docjacket-inc/claude-plugin`. In Cowork, add a plugin and point it at that repository. On a Claude Team or Enterprise plan, an owner may need to add it for your organization.
-
-The plugin signs in with the same DocJacket connection. You don't paste a token.
-
-### What you get
-
-Version 0.9.0 includes:
+It includes:
 
 - **Fourteen skills.** Cowork picks the right one from what you ask.
 - **Ten slash commands.** Type `/docjacket:` to see them.
@@ -13200,6 +13283,7 @@ Version 0.9.0 includes:
 | `daily-triage` | "What needs attention today?" |
 | `email-triage` | Matching email threads to your active deals |
 | `contract-intake` | Getting a signed contract into DocJacket and setting up the deal |
+| `email-intake` | Starting a deal by emailing the contract PDF to your new-deal address, when Cowork can use your email |
 | `document-filing` | Working out what a document is and which deal it belongs to |
 | `closing-prep` | Checking a deal before closing |
 | `follow-up-drafting` | Drafting a chase email with the deal's details filled in |
@@ -13210,7 +13294,6 @@ Version 0.9.0 includes:
 | `compliance-filing` | Sending a deal's documents to your compliance system and checking signatures |
 | `execution-workflow` | Showing you each change and email before it happens |
 | `tc-context` | Real estate terms and safety rules, used in every conversation |
-| `dj-cli` | The DocJacket command-line tool, for technical users |
 
 ### Slash commands
 
@@ -13242,7 +13325,7 @@ Each person's Cowork connection shows up in DocJacket like any other AI connecti
 
 ## Troubleshooting
 
-**DocJacket doesn't show up in Cowork.** Check that the DocJacket connector is added and connected in your Claude settings. The plugin alone is not enough; it needs the connector.
+**DocJacket doesn't show up in Cowork.** Open DocJacket on Claude's **Plugins** page and look under **Connectors**. If it says **Not connected** or **Not added**, connect it there, then start a new task.
 
 **"Authorization failed".** Disconnect the DocJacket connector and connect it again. If it still fails, send the reference ID on the error screen to <a href="mailto:support@docjacket.com">support@docjacket.com</a>.
 
@@ -17964,14 +18047,14 @@ To cut Grok's access, an Owner or Admin can revoke the connection in DocJacket. 
 These AI slash commands are a developer/power-user feature and are sometimes loosely called "playbooks." They are **not** [Transaction Playbooks](../templates/transaction-playbooks.md) — the reusable deal setups (formerly called checklists) under **Templates** that most people mean by "playbooks" in DocJacket.
 :::
 
-The DocJacket plugin (version 0.9.0) ships ten pre-built slash commands. Each one is a pre-written workflow that chains the right DocJacket MCP tools. Current read-first commands work with a read token; commands that send messages, create transactions, or update records require draft or action scopes to be enabled for your account.
+The [DocJacket plugin](/docs/ai-access/claude#quick-start) has ten pre-built slash commands. Each one is a pre-written workflow that chains the right DocJacket MCP tools. Current read-first commands work with a read token; commands that send messages, create transactions, or update records require draft or action scopes to be enabled for your account.
 
-The commands work in:
+You can type the commands in:
 
 - **Cowork** — Anthropic's collaboration surface. Slash commands appear in the `/` menu.
 - **Claude Code** — Anthropic's CLI. Run `/docjacket:` and tab-complete.
 
-In **Claude.ai** and **Claude Desktop**, slash commands aren't a plugin surface (yet), but the same workflows run via plain-English prompts ("do a morning briefing", "what's due this week"). The assistant follows the same recipes.
+In **Claude.ai** and **Claude Desktop** chat, Claude loads the commands as skills. Ask in plain English ("do a morning briefing", "what's due this week") and Claude follows the same recipe.
 
 Each command chains DocJacket MCP tools — see the [full tool catalog](/docs/ai-access/tool-catalog) for what each one does.
 
@@ -18106,7 +18189,7 @@ If you write a command worth sharing back, open a PR against the upstream repo �
 ## Read more
 
 - **[Contract Intake](/docs/ai-access/contract-intake)** — full reference for the `/docjacket:intake-contract` workflow
-- **[Connect Claude](/docs/ai-access/claude)** / **[Connect Codex / ChatGPT](/docs/ai-access/codex)** — install the connector if you haven't
+- **[Connect Claude](/docs/ai-access/claude)** / **[Connect Codex / ChatGPT](/docs/ai-access/codex)** — add DocJacket if you haven't
 - **[AI Access overview](/docs/ai-access)** — section index
 
 ---
@@ -20798,6 +20881,7 @@ The **Pipeline** page is a separate sidebar page. It is documented here because 
 ## In this section
 
 - [The Reports page](./reports-page.md) — What the Overview, Agents, Workflow, Payouts, and CMA tabs show, and how to export deals to CSV
+- [Create a CMA](./create-a-cma.md) — Turn a comps report PDF into a branded pricing report
 - [Transaction Reports](./transaction-reports.mdx) — Generate, send, and schedule transaction-level reports
 - [Pipeline View](./pipeline-view.mdx) — Use the Pipeline page for transaction, task, and buyer-offer boards
 
@@ -21074,15 +21158,17 @@ The **Reports** page is DocJacket's organization-wide analytics: closed volume, 
 
 In the left sidebar, open **More** and click **Reports**. The page is titled "Reports" with the subtitle "Transaction analytics and performance metrics".
 
+If your role is [limited to the deals its members are on](../getting-started/understanding-roles.mdx#limit-a-role-to-the-deals-its-members-are-on), you do not see Reports.
+
 ## Period picker, PDF, and Export
 
 On every tab except CMA, the page header has:
 
 - A **period picker**: This Month, Last Month, This Quarter, Last Quarter, This Year, Last Year, or Custom Range (pick a From and To date).
-- **Export**, which opens the Export deals dialog (hidden on the Payouts tab). See [Export deals to CSV](#export-deals-to-csv).
-- A PDF button that downloads the current tab as a PDF. Its label changes with the tab: **Overview PDF**, **Agents PDF**, **Workflow PDF**, or **Payouts PDF**.
+- **Export**, which opens the Export deals dialog (hidden on the Payouts and Provider referrals tabs). See [Export deals to CSV](#export-deals-to-csv).
+- A PDF button that downloads the current tab as a PDF. Its label changes with the tab: **Overview PDF**, **Agents PDF**, **Workflow PDF**, or **Payouts PDF**. Provider referrals has no PDF; it has its own **Download CSV** button.
 
-## The five tabs
+## The six tabs
 
 ### Overview
 
@@ -21109,9 +21195,13 @@ Click an agent to see their deals: Address, Role, Status, Price, and Closing Dat
 
 Expected TC Income, Projected Payouts, and Outstanding TC Fees keep their own fixed time horizons and do not follow the period picker.
 
+### Provider referrals
+
+Deals where a provider on the deal's contacts is marked **Referred by us**, counted by the date it was marked. There is one row per provider, with Provider, Category, and Referred deals. Click a provider to see the deals. To mark one, open the deal's **Contacts** tab, expand a lender, title, or insurance contact, and click **Referred by us**.
+
 ### CMA
 
-The Create CMA wizard, built into the page. It is also available directly at `/reports/cma`. The period picker, Export, and PDF buttons are hidden on this tab.
+The Create CMA wizard, built into the page. It is also available directly at `/reports/cma`. The period picker, Export, and PDF buttons are hidden on this tab. See [Create a CMA](./create-a-cma.md).
 
 ## Export deals to CSV
 
@@ -21131,6 +21221,75 @@ The TC fee columns depend on who exports. Owners and admins get the TC fee colum
 ## One deal's reports
 
 For a single deal's Transaction Summary, Commission Statement, Print Checklist, or file record, use the deal's own **Reports** tab. See [Transaction Reports](./transaction-reports.mdx).
+
+---
+
+<!-- Canonical: https://help.docjacket.com/docs/reports/create-a-cma -->
+<!-- Source: docs/reports/create-a-cma.md -->
+
+# Create a CMA
+
+A **CMA** (comparative market analysis) is a pricing report an agent shows a seller before listing. DocJacket reads the comparable sales from a report you already have, calculates a suggested list price, drafts a pricing rationale you can edit, and makes a PDF with your logo and colors.
+
+A CMA from DocJacket is an estimate for discussion and marketing. **It is not an appraisal** or a guarantee of value, and the PDF says so.
+
+## What you need
+
+A **comps report saved as a PDF**, up to 25 MB. Export it from RPR, your MLS, or Cloud CMA.
+
+DocJacket has no MLS feed. It uses only the comparables in the file you upload, plus any you add or change yourself. A flyer, a contract, or a how-to document will not work.
+
+## Make the CMA
+
+1. In the left sidebar, open **More** and click **Reports**.
+2. Click the **CMA** tab.
+3. Drop your PDF on the upload box, or click **Choose PDF**.
+4. Wait while DocJacket reads the report.
+
+The review screen shows the suggested price, the subject property, the comparable sales, and the pricing rationale. Check what was read against your report before you use it. If you see a warning at the top, the file may not have been a comps report, or rows may be missing a price or square footage.
+
+## How the price is calculated
+
+DocJacket takes the price per square foot of the comparables and applies the middle value (the median) to the subject property's square footage. **Low** and **High** come from the lowest and highest price per square foot. Prices are rounded to the nearest $1,000.
+
+- When at least two comparables are sold, only sold comparables are used. Otherwise active and pending listings are included, and the result is marked as directional.
+- A comparable without a price or square footage is left out.
+- Without the subject property's square footage there is no dollar price.
+- DocJacket does not adjust for bedrooms, bathrooms, lot, or condition. Use your own judgment and type the price you want.
+
+## Edit the comparables
+
+- Change a comparable's address, status, price, or square feet in the table.
+- Click **Add comp** to add one, or the trash icon to remove one.
+- Change the subject property's details above the table.
+
+The suggested price, low, high, and the count of comparables used update as you edit.
+
+## Set your own price
+
+Type over **Suggested list price**, **Low**, or **High**. A price you type stays when you change comparables; the prices you did not type keep updating. To go back to the calculated price, clear the field and click elsewhere.
+
+If a price you typed is the same as the calculated one, DocJacket treats it as calculated after you save and reopen the CMA.
+
+## Check the rationale
+
+The rationale is drafted when you upload the report. It is not rewritten when you change the comparables or the price. So after you remove or change a comparable, or change the price, **read the rationale again** before you send the PDF: it can still quote the old price or number of comparables. Edit it in your own words. If you save or download after such a change, DocJacket reminds you to check it.
+
+Add the seller's name under **Prepared for** if you want it on the PDF.
+
+## Save and reopen
+
+Click **Save**. Your saved CMAs are listed under the upload box; click **Open** to continue one, then **Update** to save your changes. To get back to the list, click **Start over** (save first).
+
+View-only seats can upload, open, and download, but cannot save or delete.
+
+## Download the PDF
+
+Click **Download PDF**. The file shows the price, low, and high on your screen, the subject property, every comparable in your table, and the rationale.
+
+## Related
+
+- [The Reports page](./reports-page.md)
 
 ---
 
