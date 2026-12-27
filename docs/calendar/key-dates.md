@@ -34,6 +34,15 @@ Use the filters at the top of the page to narrow the list by:
 - This week
 - This month
 
+## Why does a key date still show as overdue? {#why-still-overdue}
+
+A date passing doesn't close it. It stays **Overdue** until someone marks it complete, both in DocJacket and on the client portal. To complete one, open the deal, click the key date's name on the **Overview** timeline, then click **Complete**. See [Why a key date won't mark complete](./key-date-wont-complete.md) if it has open tasks.
+
+Dates that start a contract or listing, such as **Contract Date**, **Effective Date**, **Acceptance Date**, **Binding Agreement Date** and **Listing Date**, are never marked overdue.
+
+## Is the Listing Date the same as the Effective Date? {#listing-date-or-effective-date}
+
+No. They are separate fields on the deal's **Edit** page. **Listing Date** is for the listing. **Effective Date** is the day a purchase contract became binding. See [Anchor Dates](./anchor-dates.md) for which date your deadlines count from.
 ## How this relates to the calendar
 
 The Calendar view is best for seeing dates on a calendar grid. The Key Dates list is best for scanning urgency, overdue items, and transaction links in one table.

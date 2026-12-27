@@ -57,6 +57,23 @@ To label a buyer-side or listing-side coordinator separately, add custom roles i
 
 Your team role (Owner, Admin, and so on) is separate from deal roles and doesn't appear on deals.
 
+## How do I put the same coordinator on every deal? {#same-coordinator-on-every-deal}
+
+For **new** deals, go to **Settings > Default Contacts**. Under **Add a default contact**, pick the coordinator in **Contact**, choose **Transaction Coordinator** in **Role on the transaction**, and click **Add default contact**. Keep **Add default contacts to new transactions** turned on. Changing these needs an Owner or Admin, unless your owner has allowed team members to edit settings.
+
+This does not add anyone to deals you already have. On those, add the coordinator from each deal's **Contacts** tab.
+
+To give an agent's deals to a teammate instead, see [Set each agent's coordinator](./add-your-client-agents.mdx).
+
+## Why is someone on my deal who shouldn't be? {#extra-people-on-a-deal}
+
+Besides being added by hand or from the contract, a person can come in automatically:
+
+- another contact on the deal has them on its [**Auto-add to deals**](./linking-contacts.md) card, or
+- they are listed in **Settings > Default Contacts**.
+
+Remove them from the deal (see [Removing someone](#removing-someone-from-a-transaction-and-putting-them-back)), then change that card or default so it doesn't happen on the next deal.
+
 ## Why roles matter
 
 Roles do more than label contacts:

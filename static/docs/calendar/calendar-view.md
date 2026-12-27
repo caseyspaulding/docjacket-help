@@ -35,6 +35,9 @@ Above the calendar, **Color by** has two buttons: **Agent** and **Type**. **Agen
 
 The legend at the top shows the type colors. A custom event you gave its own color keeps that color in either mode.
 
+## Can I filter the calendar?
+
+The Calendar page has no filters. Use [**Color by**](#color-by) to tell deals or entry types apart. To see only overdue dates, or this week's or this month's, use the [Key Dates list](./key-dates.md#filtering).
 ## What an entry says {#entry-titles}
 
 A closing, key date, or task entry is titled with the name, the client's last name, and the street, joined with hyphens:

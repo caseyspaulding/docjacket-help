@@ -67,7 +67,27 @@ Open the task, then click **Delete task** at the bottom of the task panel. You c
 - Deleting a task that has subtasks deletes its subtasks too. The confirmation says how many.
 - Tasks due after the deleted one lose their due date. The confirmation says how many.
 
-The Playbook editor changes one task at a time. To change the phase or the assigned role on many tasks at once, ask the Playbook assistant instead; see [Change many tasks at once](./build-a-playbook-with-ai.md#change-many-tasks-at-once).
+## How do I edit several tasks at once? {#edit-tasks-in-bulk}
+
+1. Open your Playbook in the builder and go to its tasks.
+2. Tick the box on each task you want. In the flat task list, the box in the header selects all the tasks shown.
+3. In the bar at the bottom, use **Set phase...**, **Set role...** or **Set priority...**, or click **Delete**. **Clear** unticks everything.
+
+A read-only Playbook has no boxes; copy it to **My Playbooks** first. You can also ask the Playbook assistant; see [Change many tasks at once](./build-a-playbook-with-ai.md#change-many-tasks-at-once).
+
+## How do I change which deals a Playbook is for? {#change-deal-type}
+
+Open the Playbook in the builder and click **Edit template settings**. Change **Transaction Type**, **Property Category**, **State** or **Side**, then save the Playbook.
+
+That changes the Playbook, not a deal. To change one deal, open it and click **Edit**, change **Type**, **Side**, **Property Type** or **New construction**, and save. To swap the Playbook already on the deal, see [Wrong Playbook on a deal?](#wrong-playbook-on-a-deal).
+
+## Can I print or export a Playbook?
+
+Yes, as a CSV file that you can open and print from a spreadsheet: in the builder, click **Export** in the **Key Dates** panel. It includes key dates and tasks. See [Print or export a Playbook's key dates and tasks](./timeline-templates.md#print-or-export-a-playbooks-key-dates-and-tasks).
+
+## If I change a Playbook, what happens to my deals? {#playbook-changes-and-deals}
+
+Nothing on a deal changes until you sync it. A deal that is behind its Playbook shows **to sync** on the Playbook chip in its **Overview** header. Click the chip to see what would change. See ["N to sync"](./timeline-templates.md#n-to-sync-when-a-deal-is-behind-its-playbook).
 
 ## Applying a Playbook to a deal
 

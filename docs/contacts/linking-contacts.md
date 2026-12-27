@@ -13,7 +13,7 @@ DocJacket has three ways to link contacts to each other. Which one you want depe
 | Automatically add an escrow officer's assistant (or a lender's processor) to every deal the officer joins | **Auto-add to deals** (companions) |
 | Record that two people are connected, such as an assistant and the officer they work for, or a spouse | **Connections** (relationships) |
 | Link a person to their title company, escrow company, lender, or brokerage | **Organization** |
-| Show that two agents are on the same team | **Connections** (Colleague), a shared **Organization**, or a **Contact Group** |
+| Put an agent in a team or brokerage, or show that two agents are on the same team | **Brokerages & teams**, **Connections** (Colleague), a shared **Organization**, or a **Contact Group** |
 
 All three are on the contact's detail page. Open **Contacts**, click the person, and look for the cards and fields below.
 
@@ -63,13 +63,18 @@ Company records live under **Contacts → Organizations**. Linking people to one
 
 Linking a person to an organization does not, by itself, add anyone to a deal. To have an assistant follow a specific officer onto deals, use **Auto-add to deals** on the officer.
 
-## Show that two agents are on the same team
+## How do I link an agent to their team and brokerage? {#link-agent-to-team}
 
-DocJacket doesn't have a separate Team record for contacts. To show that two agents work together, use one of these:
+1. Go to **Settings > Advanced > Brokerages & teams** and add the brokerage. To add a team, choose its brokerage in **Part of brokerage**.
+2. Open the team (or brokerage), go to the **Agents** tab, click **Add agent**, pick the contact and click **Add**.
+
+An agent belongs to one brokerage or team, so adding them to a team under a brokerage is enough. The **Agents** tab is for Owners and Admins, and shows once you have two or more active brokerages or teams, or it already has agents. See [Brokerages & teams](../settings/offices.md#adding-an-agent).
+
+## Other ways to show that two agents work together
 
 - **Connections, labelled Colleague.** Open one agent, click **+** on the **Connections** card, pick the other agent, and choose **Colleague**. The link shows on both agents' cards. This records a pair.
-- **The same Organization.** Create an organization named for the team or brokerage under **Contacts > Organizations**, then set it in the **Organization** field on each agent. This groups everyone at one company.
-- **A Contact Group.** Add both agents to a group under **Contacts > Groups**, for example one named for the team. This gives you a reusable list you can pick when you send to the whole team. See [Contact Groups](./contact-groups.md).
+- **The same Organization.** Set the same company in the **Organization** field on each agent.
+- **A Contact Group.** Add both agents to a group under **Contacts > Groups**. This gives you a reusable list you can pick when you send to the whole team. See [Contact Groups](./contact-groups.md).
 
 None of these add anyone to a deal. To have one person follow another onto deals, use **Auto-add to deals**.
 

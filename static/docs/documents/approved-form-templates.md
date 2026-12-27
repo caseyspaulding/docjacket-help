@@ -71,6 +71,14 @@ In the template editor, place fields on the PDF:
 
 Click a field to edit its role, label, binding, requirement status, or placement. Use zoom and page controls when working with long forms.
 
+### How do I move, resize or delete a field? {#move-or-delete-a-field}
+
+While the template is a draft, drag a field to move it and drag its corner to resize it. To delete one, click it, then click the trash icon (**Delete field**) under **Field properties**, or press **Delete** on your keyboard. Then click **Save Draft**. On a published template, click **Create new draft to edit** first.
+
+### Can a text box or checkbox go without a signer? {#text-box-without-a-signer}
+
+Yes. Text and checkbox fields can stay on **No signer (sender fills in)** under **Signer role**: you fill them in before sending. Signature, initials and date of signing fields need a signer role.
+
 When DocJacket can read the blank PDF, it may propose field mappings automatically. Large or multi-page forms can take a minute or two before proposed fields appear. You can still place or adjust fields manually.
 
 ## Review draft fields
@@ -89,6 +97,12 @@ Autofill fields need a smart-field binding, and signer fields need a signer role
 Click **Save Draft** while mapping fields. Drafts do not send.
 
 Click **Publish** when the template is ready. The draft must be saved before publishing. In Review mode, every page with fields must be reviewed or skipped before publishing.
+
+### What do I do after placing the fields? {#after-placing-fields}
+
+1. Click **Save Draft**.
+2. Click **Publish**. It stays unavailable while there are unsaved changes.
+3. To send it, open the deal, click **Documents**, open **Forms & signatures** and start a packet. See [Start a packet](./esignature-form-packets.md#start-a-packet).
 
 Published versions are locked so Signature Requests already in flight continue to render against a stable form layout.
 
