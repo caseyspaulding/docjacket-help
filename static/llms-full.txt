@@ -1449,6 +1449,8 @@ Review the extracted fields, source citations, confidence, warnings, and any cha
 - **Create Listing**
 - **Update Transaction**
 
+To leave a date off the deal, empty its box. A note under the box says the date won't be saved. When you review a packet of several documents, you can also click **Skip this date**. If you're updating a deal that already has the date, the deal keeps its own date. See [Leave a date off the deal](../ai-features/contract-extraction.mdx#leave-a-date-off).
+
 Nothing is final until you complete the review and save step.
 
 ![Extraction review screen showing notes, confidence, review-required status, apply options, and the final create or update action](/img/ai-extraction/extraction-review-controls.png)
@@ -11010,6 +11012,8 @@ After the Playbook is created, the subtasks work like any others. See [Subtasks]
 
 You can also set up Playbooks without opening the builder first. On any deal, open **Ask Sofia** and ask her to set up your Playbooks from how you work. Sofia asks one question at a time: the states you work in, the sides you work (buyer, seller or both), the kinds of deals you handle, and any brokerage that needs its own Playbook. She then shows which of your deals would get a Playbook today, offers DocJacket's starters for each kind of deal with none, and puts one Playbook on each card. Nothing is created until you approve the card.
 
+Before you approve, check **Day counts** on the card. It lists how each key date is counted, such as "3 business days after Contract Date". A number that is the Key Date Library's own is marked "(from the key date library)". Check the numbers against your contract, and tell Sofia if one is wrong.
+
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
     src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
@@ -11535,6 +11539,17 @@ The progress screen shows extraction steps, elapsed time, confidence when comple
 The review screen is the approval gate. Depending on the destination, the final action is **Create Transaction**, **Create Listing**, or **Update Transaction**. Existing-transaction updates show a changed-field comparison so you can choose which extracted values should overwrite current transaction data.
 
 ![Extraction review screen showing extraction notes, confidence, review-required status, destination, apply options, and final Create Transaction action](/img/ai-extraction/extraction-review-controls.png)
+
+### Leave a date off the deal {#leave-a-date-off}
+
+If you don't want a date from the contract on the deal, empty its box before you save. This works when you review one contract and when you review a packet of several documents. A note under the box says what will happen:
+
+- **New deal or listing:** "This date won't be saved on the deal."
+- **Packet, updating a deal:** "The date in this document won't be saved. If the deal already has this date, it stays."
+
+On the packet review, most dates also have a **Skip this date** button, which does the same thing. Click **Use this date** to bring the date back.
+
+**If the deal already has the date, it stays.** Emptying or skipping a date only keeps the contract's date from being saved. It doesn't clear the date on the deal. When you update a deal from one contract, the comparison marks the date "you emptied this" and leaves it unticked. Tick it only if you want the contract's date after all.
 
 If you leave after extraction finishes but before clicking the final save action, the upload can appear in **Pending Uploads**, the topbar **Review queue**, and **AI Extractions** as awaiting save.
 
@@ -12215,7 +12230,9 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **It can change your deal field options:** the choices in a deal's Type, Side, Financing Type and Property Type pickers. For example, ask *"Add Auction as a transaction type"*. She can add, hide and show options, and choose which one new deals start on. If deals already use an option, she changes the name the picker shows and those deals keep what they have. DocJacket's own options can't be renamed: hide one and add your own. You approve each change on a card, and you can undo it for 7 days.
-- **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
+- **It can change your contingency types.** She can add, rename, hide and show them. The card says what changes on your deals, and hiding a type keeps the statuses already set.
+- **It can change the order of your lists:** deal statuses, Waiting On options, document sections, contingency types, transaction types, sides, financing types, financing programs and property types. She can also set whether a deal status has a Pipeline column or counts as still on the market.
+- **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control. If you connect your email this way, you come back to Sofia's conversation after you sign in. She says "Email connection is done." and names the next step. Press **Continue** to go on.
 - **It shows the next step.** Once a card is approved, a line under Sofia's newest answer names what comes next, such as **Next: Email signature**, with a **Continue** button. If the step isn't done, the line says **Still open:** and the step's name. There is no line while a card or question is waiting for you.
 
 ### Your email signature {#setup-signature}
@@ -12420,6 +12437,7 @@ She also keeps a list of the Playbooks and email templates you asked her to make
 - One-off requests and questions, apart from the list above
 - Deal data that has its own field in DocJacket (dates, prices and so on)
 - Who gets a message, when it is sent, and requirements
+- An answer you choose on one of her question cards, unless the answer itself asks her to remember it
 - Anything she read from an email, a document, a web page or a tool
 - Passwords, card, bank or ID numbers, codes, email addresses and phone numbers
 - A client's personal information or protected characteristics
@@ -12429,6 +12447,8 @@ She also keeps a list of the Playbooks and email templates you asked her to make
 ## What a memory can never do
 
 A memory never gives Sofia a new permission and never skips an approval. It never changes who receives a message, when it is sent, or a date. Anything that needs your approval still waits for it.
+
+Fees, settings, dates and contacts come from your account, not from a memory. Sofia is told to look them up there, even when she remembers something about them.
 
 ## See, edit, delete or turn it off
 
@@ -17903,6 +17923,8 @@ DocJacket's MCP server groups its tools into three **scope tiers**, and supports
 | **`draft`** | Low-risk writes to your own records — `create_tasks`, `complete_task`, `set_task_outcome` (complete, skip or reopen up to 25 tasks), `update_task`, `update_key_date`, `manage_key_date`, `manage_note` (internal notes and comments), `apply_checklist` and `apply_playbook` (adding only), `log_activity`, `save_status_summary`. **Nothing in this tier deletes anything.** The only thing it removes is a note or comment you wrote, which is archived and can be brought back. It can't clear a key date or replace a deal's checklist. **Tools in this tier can't write or send an email themselves.** When an assistant connected with draft access, and not actions access, marks a task done, the emails that would follow wait in your Review queue for a person to approve. Moving a date can still make an already-scheduled email go out sooner. | DocJacket marks these as write tools; the assistant asks first if its approval setting for the tool is on |
 | **`actions`** | Side-effecting work — sending email (`send_client_update`, `send_document_request`, `send_agent_followup`, `send_email_to_agent`), changing a deal's own details (`update_deal`), changing who is on a deal (`manage_deal_contact`), deleting tasks (`delete_tasks`; DocJacket keeps a copy for 7 days, and `undo_task_deletion` puts them back), restoring an archived deal (`restore_deal`), archiving contact roles and document categories, removing a webhook subscription, and disclosure packages that expose documents outside the org. **A connected assistant never deletes a file, a deal, a contact or your account.** It archives instead, and you can bring back what it archived. | DocJacket marks these as write tools; the assistant asks first if its approval setting for the tool is on |
 
+**Archived deals.** On an archived deal, a connected assistant or an API key can't add, change or send anything. It can still read the deal, take away disclosure access, cancel a scheduled email and discard a waiting one. To make changes, restore the deal first with **Restore transaction** on the deal's page. An assistant with `actions` access can also restore it where that is turned on. See [Restoring an Archived Transaction](../transactions/restoring-an-archived-transaction.mdx).
+
 The draft tier is the useful middle setting: an assistant can keep your tasks and deadlines current without being able to write or send an email of its own. **[Browse every tool →](/docs/ai-access/tool-catalog)** to see exactly what sits in each tier.
 
 ## The conversation is the approval gate
@@ -17975,7 +17997,7 @@ There's no propagation delay. Revocation lands on the next request.
 
 ## What an assistant can set up
 
-When the setup assistant is turned on for your organization and the person who connected it is allowed to edit organization settings, a connected assistant can change some of your organization's setup: your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles, your document categories, and your email templates. A Primary State or fee change made this way takes effect right away and can be undone for 7 days. Archiving a role or category hides it and never deletes it; deals that already use it keep it.
+When the setup assistant is turned on for your organization and the person who connected it is allowed to edit organization settings, a connected assistant can change some of your organization's setup: your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles, your document categories, your contingency types, the order of your lists, whether a deal status has a Pipeline column, and your email templates. A Primary State or fee change made this way takes effect right away and can be undone for 7 days. Archiving a role or category hides it and never deletes it; deals that already use it keep it.
 
 ## What an assistant cannot do
 

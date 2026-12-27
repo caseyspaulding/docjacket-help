@@ -72,6 +72,8 @@ Review the extracted fields, source citations, confidence, warnings, and any cha
 - **Create Listing**
 - **Update Transaction**
 
+To leave a date off the deal, empty its box. A note under the box says the date won't be saved. When you review a packet of several documents, you can also click **Skip this date**. If you're updating a deal that already has the date, the deal keeps its own date. See [Leave a date off the deal](../ai-features/contract-extraction.mdx#leave-a-date-off).
+
 Nothing is final until you complete the review and save step.
 
 ![Extraction review screen showing notes, confidence, review-required status, apply options, and the final create or update action](/img/ai-extraction/extraction-review-controls.png)
