@@ -73,6 +73,17 @@ The review screen is the approval gate. Depending on the destination, the final 
 
 ![Extraction review screen showing extraction notes, confidence, review-required status, destination, apply options, and final Create Transaction action](/img/ai-extraction/extraction-review-controls.png)
 
+### Leave a date off the deal {#leave-a-date-off}
+
+If you don't want a date from the contract on the deal, empty its box before you save. This works when you review one contract and when you review a packet of several documents. A note under the box says what will happen:
+
+- **New deal or listing:** "This date won't be saved on the deal."
+- **Packet, updating a deal:** "The date in this document won't be saved. If the deal already has this date, it stays."
+
+On the packet review, most dates also have a **Skip this date** button, which does the same thing. Click **Use this date** to bring the date back.
+
+**If the deal already has the date, it stays.** Emptying or skipping a date only keeps the contract's date from being saved. It doesn't clear the date on the deal. When you update a deal from one contract, the comparison marks the date "you emptied this" and leaves it unticked. Tick it only if you want the contract's date after all.
+
 If you leave after extraction finishes but before clicking the final save action, the upload can appear in **Pending Uploads**, the topbar **Review queue**, and **AI Extractions** as awaiting save.
 
 ## Already have a transaction?

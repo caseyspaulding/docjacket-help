@@ -84,6 +84,8 @@ After the Playbook is created, the subtasks work like any others. See [Subtasks]
 
 You can also set up Playbooks without opening the builder first. On any deal, open **Ask Sofia** and ask her to set up your Playbooks from how you work. Sofia asks one question at a time: the states you work in, the sides you work (buyer, seller or both), the kinds of deals you handle, and any brokerage that needs its own Playbook. She then shows which of your deals would get a Playbook today, offers DocJacket's starters for each kind of deal with none, and puts one Playbook on each card. Nothing is created until you approve the card.
 
+Before you approve, check **Day counts** on the card. It lists how each key date is counted, such as "3 business days after Contract Date". A number that is the Key Date Library's own is marked "(from the key date library)". Check the numbers against your contract, and tell Sofia if one is wrong.
+
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
     src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
