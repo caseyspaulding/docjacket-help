@@ -18307,6 +18307,7 @@ Validation errors add a `fields` object. Common codes:
 | 403 | `insufficient_scope` | Your key lacks the scope this operation needs |
 | 404 | `not_found` | Missing **or** belongs to another organization (see below) |
 | 409 | `conflict` | State conflict — e.g. completing an already-resolved task |
+| 409 | `transaction_archived` | The deal is archived, so nothing was written: adding key dates, logging an activity or changing the deal's notes |
 | 422 | `validation_error` | Bad input; see `message` and `fields` |
 | 429 | `rate_limited` | Too many requests — see [Rate limits](#rate-limits) |
 
