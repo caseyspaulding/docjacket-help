@@ -21,7 +21,7 @@ const sentAt = (ask: string) => typedEnd(ask, TYPE_AT, TYPE_MS) + 1000;
 const replyAt = (ask: string) => sentAt(ask) + 1700;
 
 /** One text typed and sent, and the reply. */
-const Thread = ({t, ask, reply}: {t: number; ask: string; reply: string}) => {
+const Thread = ({t, ask, reply}: {t: number; ask: string; reply: React.ReactNode}) => {
   const sent = sentAt(ask);
   const replied = replyAt(ask);
   return (
@@ -51,7 +51,7 @@ const Thread = ({t, ask, reply}: {t: number; ask: string; reply: string}) => {
   );
 };
 
-const textStep = (short: string, text: React.ReactNode, ask: string, reply: string, read = 5200): Step => ({
+export const textStep = (short: string, text: React.ReactNode, ask: string, reply: React.ReactNode, read = 5200): Step => ({
   short,
   text,
   url: CONTACT,
