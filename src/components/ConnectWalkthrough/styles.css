@@ -442,6 +442,30 @@
 .cw-linked { display: flex; gap: 0.5em; font-size: 0.85em; }
 .cw-linked svg { flex: none; width: 1.3em; height: 1.3em; color: #1f8a3b; }
 
+/* The approval card in DocJacket, on a phone */
+.cw-text__link { color: #0351ab; text-decoration: underline; word-break: break-all; }
+.cw-turns { display: grid; }
+.cw-turns > * { grid-area: 1 / 1; }
+.cw-sofia { height: 100%; overflow: hidden; background: #f9fafb; }
+.cw-sofia__in { display: flex; flex-direction: column; gap: 0.8em; padding: 0.9em 0.8em; transition: transform 600ms var(--cw-ease); }
+.cw-sofia__in.is-scrolled { transform: translateY(-5.5em); }
+.cw-sofia__head { display: flex; align-items: center; gap: 0.5em; font-size: 0.95em; font-weight: 600; }
+.cw-plan { display: flex; flex-direction: column; gap: 0.7em; padding: 0.9em 0.8em; background: #fff; border: 1px solid #b5dcfb; border-radius: 0.6em; }
+.cw-plan__head { font-size: 0.82em; font-weight: 600; line-height: 1.35; }
+.cw-plan__row { display: flex; flex-direction: column; gap: 0.4em; padding: 0.7em; border: 1px solid var(--cw-border-strong); border-radius: 0.45em; }
+.cw-plan__title { font-size: 0.85em; font-weight: 600; }
+.cw-plan__line { font-size: 0.78em; line-height: 1.4; }
+.cw-plan__label { color: var(--cw-muted); font-weight: 500; }
+.cw-plan__btns, .cw-plan__foot { display: flex; gap: 0.4em; }
+.cw-plan__done { display: flex; flex-direction: column; gap: 0.3em; }
+.cw-plan__state { display: flex; align-items: center; gap: 0.3em; padding-top: 0.3em; font-size: 0.78em; color: #454f5b; }
+.cw-plan__state--ok { color: #1a7431; font-weight: 600; }
+.cw-plan__state svg { width: 1.2em; height: 1.2em; }
+.cw-plan__edit { display: flex; flex-direction: column; gap: 0.35em; }
+.cw-plan__edit > .cw-plan__label { font-size: 0.78em; }
+.cw-mail { display: flex; flex-direction: column; gap: 0.35em; }
+.cw-mail__body { padding: 0.6em 0.7em; border-radius: 0.4em; background: #f4f6f8; font-size: 0.76em; line-height: 1.5; }
+
 /* ── Motion control ─────────────────────────────────────────────────────── */
 
 .cw.is-paused .cw-frame * { animation-play-state: paused !important; }
