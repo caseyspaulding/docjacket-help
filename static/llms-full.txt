@@ -4444,6 +4444,8 @@ After a Signature Request is sent, the Documents tab shows signature status on t
 
 From the status view, you can resend a reminder or cancel a pending signer request when allowed.
 
+You can also ask Sofia, *"Who still has to sign?"* See [Who still has to sign?](../ai-features/ask-ai-assistant.mdx#who-has-signed).
+
 ## Sending a document again
 
 A document goes out for signature once. While it has a request that is open or signed, DocJacket refuses to send it again, so signers don't get duplicate emails. To send it again, for example to add a signer, cancel the open requests first, then send. If someone has already signed, upload the revised copy as a new document and send that.
@@ -12009,6 +12011,17 @@ She looks up only your organization's own domain, and she changes nothing. The s
 Sofia can look up what you told her in an earlier chat in the app. Ask, for example, *"Like I explained last week, how do I want the intro emails?"* She says which day you wrote it. She sees what you wrote, not her own answers, and only your own chats, never a teammate's. She leaves out old dates and amounts, and reads the deal again for those.
 
 This is separate from [what she remembers](./what-sofia-remembers.mdx): it works with **Learn from my chats** off too. It doesn't work by text message or in the setup assistant.
+
+### Who still has to sign? {#who-has-signed}
+
+On a deal, ask Sofia about the documents you sent for signature from DocJacket. For example:
+
+- *"Who still has to sign on this deal?"*
+- *"Remind them."*
+
+She lists each document and each signer: who signed, who opened it, who has not opened it, and who is waiting for their turn in an in-order request, with the dates. She also says when a signing email bounced or was not sent, a link expired or a signer declined. She never shows a signing link, and she can't see envelopes sent from other e-signature platforms.
+
+When you ask her to remind a signer, she puts the reminder on a card. **Nothing is emailed until you approve the card.** She won't prepare a reminder for someone who has signed or declined, is waiting for their turn, or has an expired link. If anyone has declined a packet, she won't prepare a reminder for anyone else in it. This is separate from the one reminder DocJacket emails on its own after 3 days. See [Signature Requests](../documents/signature-requests.mdx).
 
 ## Building, publishing and sharing an Online Form {#online-forms}
 
