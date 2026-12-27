@@ -1321,6 +1321,10 @@ A rule that sends when a deal enters a status, or when a Playbook task is comple
 
 Every document attached to a draft must be on that draft's deal. If one is not, approving the draft is refused with "One of the attached documents is not on this deal. Remove it from the draft and approve again." Remove the document from the draft and approve again.
 
+### A deleted or unreadable document
+
+If an attached document was deleted or its file can't be opened when the email is about to be sent, nothing is sent: the email goes back to Review, where you can remove that document and approve again.
+
 ### New deals from email
 
 A contract forwarded to your new-deal address that DocJacket didn't create on its own, for example because the sender isn't on your team, arrives here as a card that says why. Pick **Buyer**, **Seller**, or **Not sure yet** to create the deal, or dismiss it. The same choice also comes to you in a pop-up. See [Start a Deal by Email](../transactions/start-a-deal-by-email.mdx).
