@@ -81,7 +81,7 @@ Effective Date and Acceptance Date never show **Missing anchor**, because nothin
 
 **Time** sits just under the due date. Use it when you know what time the appointment is actually scheduled for — the 2:00 PM final walkthrough, the 9:00 AM closing.
 
-It is blank until someone types it, on every date. DocJacket never guesses a time and never fills one in from the contract, because the appointment is usually scheduled after the contract is signed.
+It is blank unless someone types it, or the contract states a time for that deadline, such as "5 p.m." or "12 noon". DocJacket can fill in a stated time when it reads the contract. It never guesses one. Appointment times are usually set after the contract is signed, so you type those.
 
 Once a time is set, text reminders about that date say it:
 
