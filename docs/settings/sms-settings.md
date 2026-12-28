@@ -100,7 +100,7 @@ Resetting the shared wording at the top does **not** wipe the types you customiz
 
 ### Including the appointment time
 
-Appointment messages accept an `{{appointment_time}}` merge field, filled from the **Time (optional)** field on the key date. It's empty when nobody typed a time, so write the sentence to read sensibly either way, or use it only on the types your team always schedules.
+Appointment messages accept an `{{appointment_time}}` merge field, filled from the **Time** field on the key date. It's empty when nobody typed a time, so write the sentence to read sensibly either way, or use it only on the types your team always schedules.
 
 Key-date **reminders** already include the time on their own — you don't need to add anything for those. See [Key Dates & Financials](../transactions/key-dates-and-financials.mdx#adding-the-appointment-time).
 
@@ -120,6 +120,8 @@ The day before an inspection, final walk-through, closing, or appraisal, DocJack
 - **Off** — no text for that date type
 
 Organizations start with Confirm on all four types; changing a type affects only future texts.
+
+For inspections, the text follows the **Home Inspection** date when the deal has one with a day that isn't marked Waived or N/A. Otherwise it follows the **Inspection Deadline**. The **Inspection** setting covers both.
 
 The **Notify** text can read differently for each type — see [Different wording per appointment type](#different-wording-per-appointment-type).
 

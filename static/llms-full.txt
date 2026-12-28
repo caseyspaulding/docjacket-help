@@ -2300,6 +2300,7 @@ The closing timeline on the Overview shows your most important transaction dates
 - **Contract date** — When the contract was executed
 - **Closing date** — The target closing date
 - **Inspection deadline** — When inspections must be completed
+- **Home inspection** — The day the inspection is booked for
 - **Appraisal deadline** — When the appraisal is due
 - **Financing deadline** — When the buyer's financing must be secured
 - **Possession date** — When possession transfers
@@ -2358,13 +2359,15 @@ Effective Date and Acceptance Date never show **Missing anchor**, because nothin
 
 ### Adding the appointment time
 
-**Time (optional)** sits just under the due date. Use it when you know what time the appointment is actually scheduled for — the 2:00 PM inspection, the 9:00 AM closing.
+**Booked an inspection?** Put it on a **Home Inspection** key date, with its day, time, location and length. Click **Add** above the key dates, name it **Home Inspection** and pick **Home Inspection** as the **Key Date Type**. If the deal already has one, open that one and fill it in. Leave the **Inspection Deadline** as it is: that is the last day the contract gives you, and it doesn't move when you book.
+
+**Time** sits just under the due date. Use it when you know what time the appointment is actually scheduled for — the 2:00 PM final walkthrough, the 9:00 AM closing.
 
 It is blank until someone types it, on every date. DocJacket never guesses a time and never fills one in from the contract, because the appointment is usually scheduled after the contract is signed.
 
 Once a time is set, text reminders about that date say it:
 
-> Inspection Deadline for 123 Main St is due August 30, 2026 **at 2:00 PM.**
+> Home Inspection for 123 Main St is due August 27, 2026 **at 2:00 PM.**
 
 Leave it blank and the reminder reads exactly as it always has, naming only the day. Clear a time you no longer want with **Clear** next to the field, and the texts stop mentioning a time.
 
@@ -2389,7 +2392,7 @@ DocJacket treats a deal as Cash when it is marked cash or its **Financing type**
 
 On a Cash deal, DocJacket won't add **Appraisal Deadline**, **Financing Deadline**, **New Loan Terms Deadline** or **Loan Application Deadline** on its own: not from a contract upload, not from contract date rules, and not from a monday.com import. The extraction review lists each one as "Not added: this deal is recorded as Cash." If you fill in a loan or appraisal period yourself on the deal, the deadline it produces is still added.
 
-If you add one of these dates by hand (**Add Key Date**, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. An appraisal date you type when you create or duplicate a cash deal is kept too. A loan date typed there is left off. Dates already on the deal are never removed.
+If you add one of these dates by hand (**Add** above the key dates, or the deal edit page), you'll see "This deal is recorded as Cash." and the date saves normally. An appraisal date you type when you create or duplicate a cash deal is kept too. A loan date typed there is left off. Dates already on the deal are never removed.
 
 When you move a key date, DocJacket may show a cascade preview before saving. Review the affected tasks, downstream key dates, manually overridden dates, completed dates, and missing-rule items before applying the change. For why some dates recalculate automatically and others don't, see [Recalculating Deadlines](./recalculating-deadlines.mdx).
 
@@ -23013,7 +23016,7 @@ Resetting the shared wording at the top does **not** wipe the types you customiz
 
 ### Including the appointment time
 
-Appointment messages accept an `{{appointment_time}}` merge field, filled from the **Time (optional)** field on the key date. It's empty when nobody typed a time, so write the sentence to read sensibly either way, or use it only on the types your team always schedules.
+Appointment messages accept an `{{appointment_time}}` merge field, filled from the **Time** field on the key date. It's empty when nobody typed a time, so write the sentence to read sensibly either way, or use it only on the types your team always schedules.
 
 Key-date **reminders** already include the time on their own — you don't need to add anything for those. See [Key Dates & Financials](../transactions/key-dates-and-financials.mdx#adding-the-appointment-time).
 
@@ -23033,6 +23036,8 @@ The day before an inspection, final walk-through, closing, or appraisal, DocJack
 - **Off** — no text for that date type
 
 Organizations start with Confirm on all four types; changing a type affects only future texts.
+
+For inspections, the text follows the **Home Inspection** date when the deal has one with a day that isn't marked Waived or N/A. Otherwise it follows the **Inspection Deadline**. The **Inspection** setting covers both.
 
 The **Notify** text can read differently for each type — see [Different wording per appointment type](#different-wording-per-appointment-type).
 
