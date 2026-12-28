@@ -271,6 +271,7 @@ When an agent submits, the answers wait in the Inbox under **Form submissions**.
 - **Address** — shown on one line, so you copy it once.
 - **Not answered** — a question the agent left blank stays in its place, marked **Not answered**. A question the form hid because of another answer isn't listed.
 - **Files** — an uploaded file, such as a pre-approval letter, is a link that opens it.
+- **Deadlines** — if the form has questions that fill in a number of days, such as due diligence or financing days, a **Deadlines** card lists each one. Type the date you expect the contract to be binding and each gets an estimated date you can copy. Nothing is saved, so check the dates again once the contract is signed.
 
 Once the offer is signed, open the same submission and click **Create transaction**, or **Attach to existing** if the deal is already there.
 
