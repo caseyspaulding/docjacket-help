@@ -22839,12 +22839,13 @@ Upgrade to a paid plan for unlimited active transactions and AI extractions, plu
 
 ### What happens at your third deal
 
-The free plan counts every deal you've ever created, not just the open ones, and the count doesn't reset each month.
+The free plan counts every deal you've ever created, not just the open ones, and the count doesn't reset each month. Offers are the exception: a deal at an offer status uses none of your 3 deals until it goes under contract.
 
 - **Where to see your count:** the badge at the top of every page, and **Settings › Billing**. At 3 of 3, a banner appears.
 - **Your 3 deals keep working.** Keep running their tasks, emails and documents right through closing.
 - **Archiving or deleting a deal doesn't free a slot.** If a deal fell through, mark it **Cancelled** instead; that returns one slot.
 - **An addendum or counter for a deal you already have** needs no new slot. When you upload it, choose **Add to Existing Transaction**.
+- **Offers** (a status your workspace has set to the type **Offer**) don't count. Moving one to any open status, or straight to closed, uses one deal, and it stays counted if it goes back to an offer. If all your deals are used, it stays an offer until you upgrade. An offer that is turned down and marked **Cancelled** uses no deal and gives none back.
 - **Starting a fourth deal is paused** until you upgrade. Nothing you've already built is touched. **Upgrade to Pro** removes the limit, and your deals, documents and settings stay as they are.
 
 Not sure where you stand? Ask Sofia, your AI assistant. She checks your own account and explains the limit.
@@ -22992,7 +22993,7 @@ The price depends on your plan, and it can change, so this help center does not 
 
 Yes. The free plan lets you try DocJacket before you pay. It includes:
 
-- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now. Closing, archiving or deleting a deal does not free a slot. Marking one deal Cancelled returns one slot, once, for as long as that deal is not deleted or archived. Cancelling a second deal returns nothing. Upgrading to Pro removes the limit.
+- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now. Closing, archiving or deleting a deal does not free a slot. Marking one deal Cancelled returns one slot, once, for as long as that deal is not deleted or archived. Cancelling a second deal returns nothing. A deal at an offer status uses none of the 3 until it goes under contract (or moves to any other open or closed status); a cancelled offer uses no deal and returns none. Upgrading to Pro removes the limit.
 - **2 team members**, you included.
 - **30 AI contract extractions in total.**
 - Unlimited intake forms, and unlimited client and agent portals.
