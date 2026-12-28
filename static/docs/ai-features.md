@@ -22,7 +22,7 @@ These are the AI features inside DocJacket. They are separate from **[AI Access]
 - **Reviewing what the AI may do for your brokerage?** See [How DocJacket's AI is controlled](./ai-controls.mdx).
 :::
 
-This walkthrough asks Sofia to change a deal: each change goes on a card, nothing happens until you click **Approve all**, and a task she completed keeps an **Undo** button for 7 days. Texting the assistant answers questions and sends recaps, but can't change a deal.
+This walkthrough asks Sofia to change a deal: each change goes on a card, nothing happens until you click **Approve all**, and a task she completed keeps an **Undo** button for 7 days. You can also [text Sofia](./text-the-assistant.mdx) a question or a change; a change she prepares by text waits for your approval in DocJacket.
 
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe

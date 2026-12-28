@@ -20,7 +20,7 @@ The page includes a live preview so you can see how changes affect the public Fr
 
 Go to **Front Door > Domain** to connect your own domain, such as `www.yourbrand.com`.
 
-Custom domains are available on paid plans. If your organization is on the free tier, DocJacket shows an upgrade prompt before the domain setup form.
+Custom domains are included on every plan, Free too. An Owner or Admin sets them up.
 
 ## DNS setup
 
@@ -42,5 +42,7 @@ Domain statuses include:
 - **Failed** — Verification failed; review the failure message and DNS records
 
 Use **Check status** after adding DNS records. DocJacket also keeps checking while the domain is waiting or verifying.
+
+An Owner or Admin can also ask Sofia, *"Why doesn't my domain work?"* See [Questions about your website domain](../ai-features/ask-ai-assistant.mdx#website-domain).
 
 You can remove a custom domain if traffic should stop resolving to your Front Door.

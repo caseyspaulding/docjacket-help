@@ -1,4 +1,4 @@
-// Animated walkthrough of connecting an AI app to DocJacket, built the same way as the
+// Animated walkthroughs (connecting an AI app, texting Sofia), built the same way as the
 // marketing homepage's product replicas: every step is a pure function of t, one clock drives
 // it, it plays only on screen, and under prefers-reduced-motion each step shows its final state.
 // The frame is decorative (aria-hidden); the step buttons and the caption under it carry the
@@ -7,6 +7,7 @@ import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {useSceneClock} from './useSceneClock';
 import {FLOWS, type FlowKey} from './flows';
 import {FINAL} from './parts';
+import type {Flow} from './types';
 import './styles.css';
 
 interface Props {
@@ -16,7 +17,7 @@ interface Props {
 type Point = {x: number; y: number};
 
 export default function ConnectWalkthrough({flow}: Props): React.JSX.Element {
-  const {steps, caption, note} = FLOWS[flow];
+  const {steps, caption, note, layout = 'wide'}: Flow = FLOWS[flow];
   const durations = steps.map((s) => s.duration);
   const clock = useSceneClock<HTMLElement>(durations);
   const {ref, running, reducedMotion, userPaused, setUserPaused, goto} = clock;
@@ -26,7 +27,7 @@ export default function ConnectWalkthrough({flow}: Props): React.JSX.Element {
   const timeFor = (i: number) => (i === clock.scene ? activeT : i === clock.prev ? FINAL : 0);
   const progress = reducedMotion ? 1 : Math.min(1, clock.elapsed / step.duration);
   const url = typeof step.url === 'function' ? step.url(activeT) : step.url;
-  const kind = step.window ?? 'browser';
+  const kind = (typeof step.window === 'function' ? step.window(activeT) : step.window) ?? 'browser';
 
   // Pointer: measured from the elements each step marks with data-cw, so it lands on the real
   // layout at any size. Positions are re-read when the step changes and when the frame resizes.
@@ -71,7 +72,7 @@ export default function ConnectWalkthrough({flow}: Props): React.JSX.Element {
   return (
     <figure
       ref={ref}
-      className={`cw${running ? '' : ' is-paused'}${reducedMotion ? ' is-reduced' : ''}`}>
+      className={`cw cw--${layout}${running ? '' : ' is-paused'}${reducedMotion ? ' is-reduced' : ''}`}>
       <div className="cw-frame" aria-hidden="true">
         <div className={`cw-chrome cw-chrome--${kind}`}>
           <span className="cw-dots">
@@ -85,6 +86,11 @@ export default function ConnectWalkthrough({flow}: Props): React.JSX.Element {
                 <path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" strokeWidth="1.6" />
                 <rect x="3.5" y="7" width="9" height="7" rx="1.5" fill="currentColor" />
               </svg>
+              {url}
+            </span>
+          ) : kind === 'phone' ? (
+            <span className="cw-contact">
+              <span className="cw-contact__face" />
               {url}
             </span>
           ) : (
@@ -119,34 +125,36 @@ export default function ConnectWalkthrough({flow}: Props): React.JSX.Element {
 
       <figcaption className="cw-sr">{caption}</figcaption>
 
-      <div className="cw-controls">
-        <ol className="cw-steps">
-          {steps.map((s, i) => (
-            <li key={i}>
-              <button
-                type="button"
-                className={`cw-step${i === clock.scene ? ' is-active' : ''}`}
-                aria-pressed={i === clock.scene}
-                onClick={() => goto(i)}>
-                <span className="cw-step__n">{i + 1}</span>
-                <span className="cw-step__label">{s.short}</span>
-                <span
-                  className="cw-step__progress"
-                  aria-hidden="true"
-                  style={{transform: `scaleX(${i === clock.scene ? progress : 0})`}}
-                />
-              </button>
-            </li>
-          ))}
-        </ol>
-        <button type="button" className="cw-pause" onClick={() => setUserPaused((p) => !p)}>
-          {userPaused ? 'Play' : 'Pause'}
-        </button>
+      <div className="cw-below">
+        <div className="cw-controls">
+          <ol className="cw-steps">
+            {steps.map((s, i) => (
+              <li key={i}>
+                <button
+                  type="button"
+                  className={`cw-step${i === clock.scene ? ' is-active' : ''}`}
+                  aria-pressed={i === clock.scene}
+                  onClick={() => goto(i)}>
+                  <span className="cw-step__n">{i + 1}</span>
+                  <span className="cw-step__label">{s.short}</span>
+                  <span
+                    className="cw-step__progress"
+                    aria-hidden="true"
+                    style={{transform: `scaleX(${i === clock.scene ? progress : 0})`}}
+                  />
+                </button>
+              </li>
+            ))}
+          </ol>
+          <button type="button" className="cw-pause" onClick={() => setUserPaused((p) => !p)}>
+            {userPaused ? 'Play' : 'Pause'}
+          </button>
+        </div>
+        <p className="cw-caption">
+          <strong>Step {clock.scene + 1}.</strong> {step.text}
+        </p>
+        <p className="cw-note">{note}</p>
       </div>
-      <p className="cw-caption">
-        <strong>Step {clock.scene + 1}.</strong> {step.text}
-      </p>
-      <p className="cw-note">{note}</p>
     </figure>
   );
 }

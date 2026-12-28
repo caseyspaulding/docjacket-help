@@ -2,6 +2,10 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import unescapeImageAlt from './src/remark/unescape-image-alt.mjs';
+import {ensureFullGitHistory} from './scripts/git-history.mjs';
+
+// Without full history every page would claim it changed today, so show no dates instead.
+const hasPageDates = ensureFullGitHistory();
 
 const config: Config = {
   title: 'DocJacket Help Center',
@@ -71,7 +75,7 @@ const config: Config = {
           remarkPlugins: [unescapeImageAlt],
           // Populates metadata.lastUpdatedAt (used for dateModified in the
           // per-doc TechArticle JSON-LD emitted by src/theme/DocItem/Layout).
-          showLastUpdateTime: true,
+          showLastUpdateTime: hasPageDates,
           // "Edit this page" link target. Also signals to LLMs/crawlers
           // that the docs are open-source and quoteable — every page links
           // back to canonical markdown on GitHub.
@@ -79,6 +83,8 @@ const config: Config = {
             'https://github.com/docjacket-inc/help/edit/main/',
         },
         blog: false,
+        // <lastmod> tells Google which articles changed.
+        sitemap: {lastmod: hasPageDates ? 'date' : null},
         theme: {
           customCss: './src/css/custom.css',
         },

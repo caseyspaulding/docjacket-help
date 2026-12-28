@@ -88,6 +88,19 @@ When the deal already has its own fees, the dialog also shows **Suggested from t
 
 A statement you generate yourself from the Reports menu downloads to your computer and is not saved to the deal's Documents. To send it to the title company or anyone else, download it, then attach it in the deal's email composer with **Attach > Upload from computer**.
 
+Or [have Sofia email it](#sofia-emails-the-statement).
+
+#### Have Sofia email the commission statement {#sofia-emails-the-statement}
+
+Ask *"Email the commission statement to the title rep"*. Sofia puts the email on a card with the statement attached as a PDF, the subject, the full message and every fee line. Open the PDF from the card to check it. Nothing is sent, filed or saved until you approve.
+
+- **Who it can go to:** the title rep, the closing attorney or the other agent on the deal. She won't prepare it for a buyer, seller or other client of the deal, and she can't copy you on it.
+- **When you approve:** the email is sent with the PDF attached, and the PDF is filed in the deal's **Documents**. It is not shown on a client portal. If your role can't approve emails, or the statement goes to the other side's agent, the email waits in **Review** first.
+- **Suggested fees:** a fee that comes from the deal and isn't on the statement yet is marked as new, and approving saves it to the deal's fee lines. Say *"leave the suggested fees off"* to make the statement without them.
+- **If a figure changes** after the card is made, approving sends nothing. Ask her to prepare it again.
+- **If you ask for different wording,** you get a second card and the first one stays. Approve only one of them, and dismiss the other.
+- **It can't be scheduled,** because the figures could change before it goes.
+
 ## Ask Sofia for the report
 
 Ask Sofia, or an assistant you connected to DocJacket, for a deal's Transaction Summary, and you get a link to the PDF. It emails nothing.
@@ -100,7 +113,7 @@ Click **Send to Client** to send a Transaction Summary with the selected report 
 
 The deal's contacts who get updates start ticked, and you can untick any of them. When **Internal Notes** or **Commission Details** is in the report, nobody starts ticked, and the dialog names those sections. Everyone you pick gets the same report, so pick only people who may read them.
 
-If Gmail or Outlook is connected, the report email sends from your connected mailbox. Otherwise, DocJacket sends it and BCCs you.
+If Gmail or Outlook is connected, the report email sends from your connected mailbox. If none is connected and your organization does not require a connected mailbox, DocJacket sends it and BCCs you.
 
 To send a client their deal status by email instead of a portal link, use **Send to Client**. The email has a **Download** button for the Transaction Summary PDF, and that link expires after 7 days. The PDF is not attached to the email. To send the file itself, click **Generate PDF**, then attach it in the deal's email composer with **Attach > Upload from computer**. For portal links, see [Sharing Portal Links](/docs/client-portal/sharing-portal-links#send-the-portal-as-an-email-instead-of-a-link).
 
@@ -115,5 +128,7 @@ Use **Schedule Delivery** to send recurring Transaction Summaries. A schedule in
 - Recipients from transaction contacts or typed email addresses
 
 Every scheduled report goes to everyone on the schedule, with the sections that the schedule or its template has. Leave **Internal Notes** and **Commission Details** out of a schedule that goes to a client.
+
+If your organization requires a connected mailbox and none is connected, the schedule says **On hold** and nothing goes out.
 
 You can pause, resume, edit, or delete the schedule from the Delivery Schedule card.

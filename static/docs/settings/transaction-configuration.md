@@ -106,11 +106,12 @@ If you can't change organization settings, the page is view-only. A workspace ow
 
 Use **Settings > Custom Fields** to capture transaction-specific data that is not part of the standard transaction form.
 
-The page has three tabs:
+The page's tabs include:
 
 - **Smart Fields** — Custom fields you can fill on transactions and reference in templates with merge codes like `{{final_walkthrough_date}}`
 - **AI Extraction** — Custom fields the AI should try to extract from uploaded contracts
 - **Field Display** — Profiles that control which built-in transaction fields appear in transaction views and what order they use
+- **Key Dates** — [Key Date Fields](#key-date-fields) profiles, which control the key-date fields on the transaction form
 
 Smart Fields support text, text area, number, currency, date, date and time, dropdown, email, phone, and URL field types. A custom field can be required, inactive, shown as a column in the transactions list, and configured with help text, placeholder text, a default value, or dropdown options.
 
@@ -150,6 +151,41 @@ Edit the field and tick **Show on agent portal** to let agents see its value on 
 Custom fields belong to **transactions** only. Each value is saved on a deal, so there's no way to add a custom field to a **contact** (a client, agent, or vendor). A smart field used as a contact detail would have to be re-entered on every deal.
 
 **Tracking a client's birthday?** You don't need a custom field for that. Contacts have a built-in **Birthday** field (and a **Home Anniversary** field). Fill them in on the **New Contact** form, or add or change them later on the contact's page under **Overview › Details**. **Birthday** is also a column you can include when you import contacts. Upcoming birthdays and home anniversaries show on the **Contacts > Follow-ups** tab, soonest first.
+
+## Key Date Fields
+
+Go to **Settings > Custom Fields** (in the **Transactions** group of the Settings menu) and open the **Key Dates** tab. A profile here sets which key-date fields appear when you add or edit a transaction, and in what order.
+
+A deal uses the profile marked **Set as default profile** for its transaction type and side. A more specific default wins over one set to **All Types** and **Any Side**. A profile that isn't a default is not used.
+
+Changing these profiles takes a workspace owner or admin. An owner can also turn on **Allow team members to edit Playbooks and settings** under **Settings > Organization**. Read-only team members can't make changes.
+
+### Hide the Time Reference Date on Oklahoma deals {#hide-time-reference-date}
+
+If you don't want to see the Time Reference Date:
+
+1. Open the **Key Dates** tab.
+2. Edit the default profile that covers your Oklahoma deals. If you have none, click **Add Profile**, enter a name and tick **Set as default profile**.
+3. Tick **Don't show the Time Reference Date on Oklahoma deals**.
+4. Click **Save** (or **Create** for a new profile).
+
+If you have more than one default profile, tick it in each one your Oklahoma deals use.
+
+The setting applies to deals you already have and to new ones. It hides the date; it doesn't delete it. DocJacket still counts inspection, appraisal and financing deadlines from it, so they stay on the same days.
+
+It leaves the date out of, among other places:
+
+- The deal's key dates and the in-app calendar
+- The client portal, the portal calendar feed and the one-page portal PDF
+- Your calendar feed, and Google or Outlook calendar sync. An event already synced is removed
+- The key date report and calendar invites
+- **Mark earlier steps done**
+
+**You may still see it** where another deadline says it counts from the Time Reference Date, when you ask Sofia or a connected assistant, and in data exports. Invites and emails already sent are not taken back.
+
+**A date you added or changed still shows.** So does a date with a note, place or time. If you add the Time Reference Date yourself, you see it again.
+
+**To show it again,** untick the box and save. The date comes back, and so does its synced calendar event.
 
 ## Contingencies
 

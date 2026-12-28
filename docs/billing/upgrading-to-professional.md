@@ -16,7 +16,7 @@ Upgrade when you're ready to:
 
 - Run **unlimited active transactions** (the free plan allows 3 deals in total, counted over the life of your account)
 - Get higher **AI contract extraction** limits
-- Turn on **SMS messaging** and a **custom domain**
+- Turn on **SMS messaging**
 
 ## How to upgrade
 
