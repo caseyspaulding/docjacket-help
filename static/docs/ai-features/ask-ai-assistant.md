@@ -424,7 +424,7 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
   - **Another state, or no state with a clear majority:** Sofia asks which state you work in most. Type it in the chat, such as *"Virginia"* or *"VA"*, and the change appears on the same kind of card. If your answer isn't one clear state, she asks once more. You can also ask her to open the page, or skip the step for now.
   - It never offers a state taken from a single address, contract, Playbook or client agent.
 - **With no deals yet, it focuses on your first contract.** You can upload it, or email it to your new-deal intake address.
-- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, your email templates, and your own [email signature](#setup-signature). It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
+- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, any of [your organization's lists](#setup-lists), your email templates, and your own [email signature](#setup-signature). It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **It can change your deal field options:** the choices in a deal's Type, Side, Financing Type and Property Type pickers. For example, ask *"Add Auction as a transaction type"*. She can add, hide and show options, and choose which one new deals start on. If deals already use an option, she changes the name the picker shows and those deals keep what they have. DocJacket's own options can't be renamed: hide one and add your own. You approve each change on a card, and you can undo it for 7 days.
@@ -432,6 +432,22 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 - **It can change the order of your lists:** deal statuses, Waiting On options, document sections, contingency types, transaction types, sides, financing types, financing programs and property types. She can also set whether a deal status has a Pipeline column or counts as still on the market.
 - **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control. If you connect your email this way, you come back to Sofia's conversation after you sign in. She says "Email connection is done." and names the next step. Press **Continue** to go on.
 - **It shows the next step.** Once a card is approved, a line under Sofia's newest answer names what comes next, such as **Next: Email signature**, with a **Continue** button. If the step isn't done, the line says **Still open:** and the step's name. There is no line while a card or question is waiting for you.
+
+### Your organization's lists {#setup-lists}
+
+In setup or in any chat, ask Sofia to add or change an item in one of these lists:
+
+- Contact roles, contact fields and custom fields
+- Deal statuses, and key date statuses and their order
+- The deal status new tasks start in for each Playbook phase
+- Waiting On options
+- Contingency types
+- Transaction types, sides, financing types, financing programs and property types
+- Document categories and document sections
+- Vendor categories
+- Brokerages and teams
+
+For example, ask *"Add Waiting on HOA documents to the Waiting On list, under Closing"*. Sofia shows the change on a card, and nothing is saved until you approve it.
 
 ### Your email signature {#setup-signature}
 
