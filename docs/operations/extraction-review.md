@@ -72,6 +72,8 @@ Review the extracted fields, source citations, confidence, warnings, and any cha
 - **Create Listing**
 - **Update Transaction**
 
+To leave a date off the deal, empty its box. A note under the box says the date won't be saved. When you review a packet of several documents, you can also click **Skip this date**. If you're updating a deal that already has the date, the deal keeps its own date. See [Leave a date off the deal](../ai-features/contract-extraction.mdx#leave-a-date-off).
+
 Nothing is final until you complete the review and save step.
 
 ![Extraction review screen showing notes, confidence, review-required status, apply options, and the final create or update action](/img/ai-extraction/extraction-review-controls.png)
@@ -125,7 +127,20 @@ Depending on the extraction, merged review can:
 - Show source document chips and citations
 - Let you choose which eligible extracted dates should be added to the transaction timeline
 
-The final button still does the real save: **Create Transaction**, **Create Listing**, or **Update Transaction**.
+The final button still does the real save: **Create deal**, **Create listing**, or **Update Transaction**.
+
+This 73-second video shows a merged review of a contract and its addendum: settle the date they disagree on, then create the deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/mhbe1St58TM?rel=0"
+    title="Review and approve a new deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Is there a flag button on the review screen?
 

@@ -51,6 +51,7 @@ Use categories to keep report templates organized and to make scheduling choices
 Transaction Summary templates can include these sections:
 
 - **Property Details** — Address, county, MLS number, transaction type, and side
+- **Contract Details** — Purchase price, earnest money and who holds it, financing, who pays title, and county
 - **Key Dates** — Key date status indicators and closing timeline context
 - **Parties & Contacts** — Buyers, sellers, agents, title, lender, and related contacts
 - **Tasks** — Progress, upcoming tasks, and recently completed tasks
@@ -58,9 +59,9 @@ Transaction Summary templates can include these sections:
 - **Documents Needed** — Outstanding required documents with due dates and blocking flags
 - **HOA Information** — HOA contact information and dues
 - **Utilities Information** — The deal's utility providers (electric, gas, water, sewer, trash, internet), with provider name, phone, and account number. Enter them in the **Utility Providers** card on the transaction's **Overview** tab. The section is left out of the report when no providers are entered. See [Tracking utility providers](../transactions/transaction-overview.mdx#tracking-utility-providers).
-- **Internal Notes** — Team-only notes from the transaction
+- **Internal Notes** — Team-only. The notes on the deal's **Notes** tab and in the Notes field on its **Overview**
 - **Custom Notes** — Notes typed at generation or send time
-- **Commission Details** — Sales price, commission breakdown, credits, referral fee, and cooperating commission
+- **Commission Details** — Team-only. Which price the commission is based on, who pays it, the listing and selling splits, the broker fee, and any referral fee, cooperating agent commission or listing fee allocation
 
 Each section pulls live data from the transaction when the report is generated.
 
@@ -70,11 +71,11 @@ The **Tasks** section honors each task's **Show on Transaction Summaries** eye: 
 
 Be careful with note sections:
 
-- **Internal Notes** pulls from the transaction's internal Notes field. Leave it off client-facing templates unless those notes are meant to be shared.
+- **Internal Notes** prints the notes your team wrote on the deal. Leave it off client-facing templates.
 - **Custom Notes** is text typed when generating or sending the report. Use it for a one-time cover message or explanation.
 
-:::warning Keep Internal Notes off client reports
-The **Internal Notes** section pulls your team-only notes straight into the report. Leave it off any template you send to clients — keep a separate client-safe template and an internal one. Use **Custom Notes** when you want a one-off message on a client report.
+:::warning Keep team-only sections off client reports
+**Internal Notes** and **Commission Details** are for your team. On a deal's **Reports** tab they start unticked, but a template that includes one ticks it, and a schedule with that template sends it. Leave both off any template you use for clients: keep one template for clients and one for your team. Use **Custom Notes** for a message to the client. A link that Sofia or a connected assistant makes leaves both sections out until you say yes.
 :::
 
 ## Using a Transaction Summary template
@@ -114,7 +115,7 @@ On the template list, you can also duplicate templates. Duplicating is useful wh
 ## Tips
 
 - Keep client-facing templates focused on useful status: key dates, tasks, documents, and next steps.
-- Leave **Internal Notes** off public or client-facing templates.
+- Leave **Internal Notes** and **Commission Details** off client-facing templates.
 - Include **Documents Needed** when your team wants missing-document status visible in reports.
 - Use **Custom Notes** for one-off context instead of editing the reusable template.
 - Duplicate system templates before customizing them.

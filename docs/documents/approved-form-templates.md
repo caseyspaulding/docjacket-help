@@ -70,6 +70,26 @@ Click a field to edit its role, label, binding, requirement status, or placement
 
 When DocJacket can read the blank PDF, it may propose field mappings automatically. Large or multi-page forms can take a minute or two before proposed fields appear. You can still place or adjust fields manually.
 
+## Boxes for new values
+
+Forms such as amendments, addenda and counter offers often ask for a value that is about to change. These boxes have their own smart fields, so they are not filled with what the deal holds today:
+
+- **Dates:** new contract date, effective date, closing date, inspection deadline, appraisal deadline, financing deadline, earnest money due date and possession date
+- **Price:** new purchase price
+- **Names:** new buyer name, buyer 2 name, seller name and seller 2 name
+
+When DocJacket proposes field mappings, check that each "new" or "changed to" box is mapped to the matching new-value field, not to the current one.
+
+On the **Send for signature** page, these boxes are filled from the deal's open change sheet: the plain list of old and new values that [Sofia](../ai-features/ask-ai-assistant.mdx), your AI assistant, can prepare when you tell her what was agreed. Before you send:
+
+- Check each value. You can change it or clear it, and what you leave in the box is what goes on the form.
+- A value that is still in question on the change sheet stays blank for you to fill in.
+- With no open change sheet, the boxes are blank. A sheet that already matches a signed copy is no longer open.
+
+You can also ask Sofia to [fill one of your forms](../ai-features/ask-ai-assistant.mdx#filling-your-own-form) from the chat.
+
+**Bulk send** does not fill these boxes from a change sheet. It tells you which boxes would go out blank before you send.
+
 ## Review draft fields
 
 Draft templates include tools for checking field readiness before publishing:

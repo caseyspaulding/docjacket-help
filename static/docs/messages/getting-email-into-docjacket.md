@@ -37,6 +37,19 @@ Then:
 
 See [DocDrop](../documents/docdrop.mdx) for more.
 
+This 46-second video forwards files to a deal's own address and shows them land in its **Documents**, ready to review.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/z5aUvVx12YY?rel=0"
+    title="Email documents into a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Option 2: Forward a single email to the deal
 
 If a reply or document landed only in your Gmail, **forward that one email to the deal's DocDrop address**. Because you are the sender, the message is filed on that transaction and its attachments normally go straight to Documents. If your email provider doesn't pass sender authentication, the files are held like any other (see [Where attachments go](#where-attachments-go)). This is the quickest fix for an email you can already see belongs to a specific deal.

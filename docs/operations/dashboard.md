@@ -21,6 +21,15 @@ New users see a guided first step before the operational widgets fill in:
 - A collapsed walkthrough video
 - Review quick facts about the account
 
+### The setup card
+
+In your first 14 days, one setup card shows on the dashboard, under the upload choices or, once you have a deal, at the top of the main column. It offers the choices that are open for your account:
+
+- **Set up with Sofia** opens her panel and starts a guided setup.
+- **Start from my checklist and emails** opens the Playbook builder with the upload window, so you can upload what you use today.
+
+Press **Not now** and the card returns after 2 days. After the third time it stays away. The card goes once your required setup steps are done. It is shown to people who may change your account's settings.
+
 After your workspace has activity, the dashboard shifts into daily operations mode.
 
 ## Daily sections

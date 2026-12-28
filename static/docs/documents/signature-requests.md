@@ -53,6 +53,18 @@ Before you send, you can place the signature, initials, date, and text boxes whe
 
 Each box belongs to the signer chosen when you placed it, and each signer gets only the boxes placed for their number. **Suggest fields** (when it shows) adds signature, initials, and date boxes where the PDF has blanks. Nothing is saved until you click **Save**.
 
+### Suggest fields with several signers
+
+On a document in a deal, add your signers with their roles (for example **Buyer**, **Seller**, or **Listing Agent**) before you click **Suggest fields**. DocJacket matches the labels printed on the form to those roles, for up to six signers, so each buyer, seller, and agent gets their own boxes. Two signers with the same role are filled in list order: the first **Buyer** in your list gets the first buyer's lines.
+
+- A box for someone who is not in your signer list is left out, and the message says which. Add that signer, then suggest fields again.
+- A box whose label names nobody goes to the first signer. A date beside a signature line goes to that line's signer.
+- A line that names two people (for example "Seller or Seller's Broker") is left out. Place that box by hand.
+- Agent and broker are separate roles, as are escrow agent and title company. When nobody in your list has the role printed on a line, a signer with the similar role gets it, unless they already sign another line.
+- If no signer has a role, boxes go by signer number.
+
+Check every box before you send. On a contact's file or a File Library file there are two signers: the signer and a countersigner.
+
 For a document-level request, signer roles are simple labels. They do not need to match approved-form template roles.
 
 ## Can I send a signature request for a contact instead of a deal?
@@ -90,6 +102,14 @@ After a Signature Request is sent, the Documents tab shows signature status on t
 
 From the status view, you can resend a reminder or cancel a pending signer request when allowed.
 
+You can also ask Sofia, *"Who still has to sign?"* See [Who still has to sign?](../ai-features/ask-ai-assistant.mdx#who-has-signed).
+
+## Sending a document again
+
+A document goes out for signature once. While it has a request that is open or signed, DocJacket refuses to send it again, so signers don't get duplicate emails. To send it again, for example to add a signer, cancel the open requests first, then send. If someone has already signed, upload the revised copy as a new document and send that.
+
+If a signer's email did not go out, use **Resend** for that signer in the status view instead of sending the document again.
+
 ## What happens when a signer signs
 
 For a request sent from a document row, when a signer finishes DocJacket emails the person who sent the request. If that person is no longer an active user, the email goes to the deal's assigned user, then an Owner, then the oldest active user in your organization. There is one email each time a signer completes and one more when everyone has signed.
@@ -100,7 +120,12 @@ When the last signer finishes:
 - A **Download Signed PDF** button (a green check icon) appears on that row.
 - The signed PDF replaces the file on the same row, saved as a new version labelled **Signed copy**. The unsigned original stays in the document's version history.
 
-Signing does not check anything off by itself. It does not mark a **Documents Needed** row as received and it does not set **Fully executed**. If the document is already linked to a Documents Needed row, it stays linked and that row now holds the signed copy. If it was not linked, link it yourself from the row, or tick the row's received checkbox.
+Signing does not change **Documents Needed** by itself. When every signer has signed a document you sent from a deal, Sofia puts one card in your **Review queue** for you to approve or dismiss:
+
+- If the document is on a Documents Needed row, the card asks to mark that row **Fully executed**. Where Sofia drafts the executed copy to the lender, title and attorney, approving also prepares that draft. To undo the mark, click **Fully executed** on the row.
+- If it is on no row, and exactly one open row has the document's category, the card asks to attach it to that row. Approving marks the row received.
+
+There is no card when two rows could match or none does, or when a signer declined or was cancelled and the others signed without them. In those cases link the file from the row, or tick the row's received checkbox yourself. If you cancel a request and send the document again, the card comes when everyone on the new request has signed.
 
 ## Tips
 

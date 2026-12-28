@@ -2,7 +2,7 @@
 title: AI Access
 sidebar_label: Overview
 sidebar_position: 1
-description: Connect your DocJacket transactions, deadlines, contingencies, and contacts to Claude, ChatGPT, Codex, and other AI assistants — paste-URL-and-go via OAuth 2.1.
+description: Connect your DocJacket transactions, deadlines, contingencies, and contacts to Claude, ChatGPT, Codex, and other AI assistants. Add the DocJacket plugin or paste one address, then sign in.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/ai-access -->
@@ -10,7 +10,7 @@ description: Connect your DocJacket transactions, deadlines, contingencies, and 
 
 # AI Access
 
-AI Access lets you bring DocJacket into Claude, ChatGPT, Codex, Gemini, and any other AI assistant that speaks the Model Context Protocol (MCP). Instead of switching tabs to triage your pipeline, you ask the assistant directly:
+AI Access lets you bring DocJacket into Claude, ChatGPT, Codex, Gemini, Grok, and any other AI assistant that speaks the Model Context Protocol (MCP). Instead of switching tabs to triage your pipeline, you ask the assistant directly:
 
 > "What needs my attention today?"
 > "Which deals are missing inspection reports?"
@@ -21,7 +21,7 @@ The assistant calls into DocJacket, gets a grounded answer from your real book o
 
 ## How it's different from "just another integration"
 
-- **Paste-URL-and-go.** No API keys, no per-user credentials to manage. You paste `https://mcp.docjacket.com/mcp` into the assistant's connector settings, complete a one-time consent screen, and you're done.
+- **Quick to connect.** No API keys to manage. In Claude, you add the DocJacket plugin. In most other assistants, you paste `https://mcp.docjacket.com/mcp` into the connector settings. Then you sign in and click **Allow**.
 - **Per-user consent.** Each user on your DocJacket account authorizes their own assistant. There's no shared admin token that exposes everyone's data.
 - **Revocable from settings.** **DocJacket → Settings → API & AI Access** lists every assistant you've connected. Revoke any of them with one click — the next request from that client returns "unauthorized."
 - **Audited.** Every tool call goes through DocJacket's audit log: which user, which assistant, which tool, what arguments, what result. You can see exactly what an assistant has been doing on your behalf.
@@ -47,13 +47,13 @@ An email sent from the `actions` tier goes out only from your own connected Gmai
 
 Start with **[Connect your AI](/docs/ai-access/use-from-your-assistant)**: which AI to pick, how to connect in three steps, and how to disconnect. Then the longer guides:
 
-- [Connect Claude](/docs/ai-access/claude) — Claude on the web, Claude Desktop, Claude Code
+- [Connect Claude](/docs/ai-access/claude) — add the DocJacket plugin in Claude on the web, Claude Desktop or Claude Code
 - [Connect Codex / ChatGPT](/docs/ai-access/codex) — Codex and ChatGPT connectors
-- [Connect Cowork](/docs/ai-access/cowork) — Claude's workspace for longer tasks, plus the optional DocJacket plugin
-- [Connect Gemini](/docs/ai-access/gemini) — Gemini app being verified; Gemini CLI for developers
-- [Connect Grok](/docs/ai-access/grok) — being verified
+- [Connect Cowork](/docs/ai-access/cowork) — Claude's workspace for longer tasks, and what each plugin skill does
+- [Connect Gemini](/docs/ai-access/gemini) — the Gemini app, plus the Gemini CLI for developers
+- [Connect Grok](/docs/ai-access/grok) — Grok on the web, and Grok Business or Enterprise teams
 
-Each guide walks you through the connector setup and the OAuth consent flow.
+Each guide walks you through connecting and choosing your access.
 
 ## Featured workflow
 
@@ -61,7 +61,7 @@ Each guide walks you through the connector setup and the OAuth consent flow.
 
 ## Learn more
 
-- [Slash Commands](/docs/ai-access/slash-commands) — the pre-built `/docjacket:` commands the plugin adds to Cowork + Claude Code
+- [Slash Commands](/docs/ai-access/slash-commands) — the ready-made `/docjacket:` commands in the plugin
 - [Tool Catalog](/docs/ai-access/tool-catalog) — the live `mcp_catalog` inventory of every tool with description, scope, and example call
 - [Permissions & Scopes](/docs/ai-access/permissions) — what `read`, `draft`, and `actions` cover
 - [How the OAuth flow works](/docs/ai-access/oauth) — Discovery, Dynamic Client Registration, consent, scopes, token rotation, revocation

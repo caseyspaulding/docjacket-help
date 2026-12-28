@@ -33,7 +33,7 @@ The page is titled **Build a Playbook**: "Answer a few questions and review the 
 
 The buttons at the top of the page:
 
-- **Leave** goes back to Playbooks. Your draft is kept, and you can pick it up later.
+- **Leave** goes back to Playbooks. Your draft and your conversation with the assistant are kept, and you can pick them up later. If you leave while the assistant is working, its reply is there when you come back.
 - **Start from…** replaces your draft with one based on another Playbook, either one of yours or a DocJacket starter.
 - **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. Pick the **State** and **Who is it for?**, then let it read them. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
 - **Start over** throws the current draft away and opens a blank one. DocJacket asks first: "Your current draft is thrown away and a blank one opens. Nothing has been created in your account yet."
@@ -43,9 +43,29 @@ The buttons at the top of the page:
 Type into **Message the assistant** and click **Send**, or click **Draft everything** to have the assistant fill in every step for you to review.
 
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
+- **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
+- **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
+- **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
+- **Ask for the task emails.** For example, *"Suggest the task emails."* She takes who gets each email from the task's name, such as "Send lender introduction email", and tells you who each one goes to. If she can't tell who an email is for, she asks **Who should get this email?** and doesn't draft it until you answer. An email she writes greets the person it goes to, uses the deal agent's name for the agent, and is signed with your name. Check the recipients on **Review**.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
+
+## Change many tasks at once {#change-many-tasks-at-once}
+
+The regular Playbook editor changes one task at a time. The assistant can change many in one step. Ask for what you want, for example "set the phase to Under Contract on every inspection task" or "assign all the lender tasks to the Lender role". It changes every task you named in one step and shows the result in the draft for you to review before anything is created or saved. The same works for a task's priority and who it is assigned to.
+
+To remove tasks you don't need, click **Remove** on a task in the draft, or ask the assistant to remove them.
+
+## Split one Playbook into two {#split-a-playbook}
+
+DocJacket has no single "split" button. You make two Playbooks from one:
+
+1. Go to **Templates → Playbooks → My Playbooks** and click **Duplicate** on the Playbook (on a DocJacket Playbook, use **Copy to My Playbooks**).
+2. Open the first Playbook, click **Improve with Sofia**, remove the tasks that belong in the other Playbook, and save the changes.
+3. Open the copy the same way and remove the tasks that belong in the first one.
+
+Or build the second Playbook from scratch: click **New Playbook → ✦ Create with AI**, then ask the assistant to copy the tasks or phases you want from the first Playbook. It tells you what it copied and what it skipped. The first Playbook is left as it is until you remove its tasks.
 
 ## Subtasks in the builder
 
@@ -63,6 +83,23 @@ If a task has a group of small checks under it, ask for them as subtasks. For ex
 
 After the Playbook is created, the subtasks work like any others. See [Subtasks](../tasks/subtasks.mdx#adding-subtasks-to-a-task-in-a-playbook).
 
+## Tell Sofia how you work {#tell-sofia-how-you-work}
+
+You can also set up Playbooks without opening the builder first. On any deal, open **Ask Sofia** and ask her to set up your Playbooks from how you work. Sofia asks one question at a time: the states you work in, the sides you work (buyer, seller or both), the kinds of deals you handle, and any brokerage that needs its own Playbook. She then shows which of your deals would get a Playbook today, offers DocJacket's starters for each kind of deal with none, and puts one Playbook on each card. Nothing is created until you approve the card.
+
+Before you approve, check **Day counts** on the card. It lists how each key date is counted, such as "3 business days after Contract Date". A number that is the Key Date Library's own is marked "(from the key date library)". Check the numbers against your contract, and tell Sofia if one is wrong.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
+    title="Tell Sofia how you work - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Review and create
 
 The **Review** step lists everything the draft will add. Untick any line you don't want. **Test it** shows the key dates worked out against a sample date so you can check the timing.
@@ -79,9 +116,9 @@ When a task's condition changes, Review lists it as **Condition: before → afte
 
 ## Drafts
 
-You have one open draft at a time. Leaving the builder keeps it, and **Create with AI** opens that draft again instead of starting a new one.
+You can have two drafts open at a time: one new Playbook, and one set of changes to a Playbook you already have (**Improve with Sofia**). Leaving the builder keeps both. **Create with AI** opens your new Playbook's draft again instead of starting another one.
 
-While a draft is open, the Playbooks page shows "You have a Playbook draft in progress. Nothing in it has been created yet." with three buttons:
+While a new Playbook's draft is open, the Playbooks page shows "You have a Playbook draft in progress. Nothing in it has been created yet." with three buttons:
 
 - **Continue your draft** reopens it.
 - **Dismiss** hides the notice. The draft is kept.

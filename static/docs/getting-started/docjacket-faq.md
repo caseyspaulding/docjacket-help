@@ -39,7 +39,7 @@ Not the ones the AI prepares. Dates, tasks and emails it prepares from a contrac
 
 ### Does DocJacket create deadlines automatically?
 
-Yes. When you upload a contract, DocJacket extracts the key dates (effective date, closing date, inspection period, financing contingency and so on) and prepares the timeline for you to approve. Dates that a Playbook sets relative to another date, such as five days before closing, recalculate when that date moves, while dates typed in by hand stay put. See [Key Dates](../calendar/key-dates.md) and [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
+Yes. When you upload a contract, DocJacket extracts the key dates (effective date, closing date, inspection period, financing contingency and so on) and prepares the timeline for you to approve. Dates that a Playbook sets relative to another date, such as five days before closing, recalculate when that date moves. So do the main deadlines a contract gives as a number of days, such as inspection within 10 days. Dates typed in by hand, and dates the contract states outright, stay put. See [Key Dates](../calendar/key-dates.md) and [Recalculating Deadlines](../transactions/recalculating-deadlines.mdx).
 
 ### Can I make reusable checklists?
 
@@ -81,7 +81,7 @@ Upload the new version of the PDF and map it. DocJacket doesn't depend on a buil
 
 ### Does DocJacket check a contract for missing signatures?
 
-Yes, on paid plans, and you start it by hand. Signature review reads a contract you choose and lists each signature, initials and date field as filled, blank or unclear.
+Yes, for the contract forms we have set up so far, on paid plans, where signature review is turned on. You start it by hand on a PDF, and it flags signature, initials and date lines that look blank. If it can't check a form yet, the document says so: check that file's signatures yourself.
 
 ### What documents can DocJacket read?
 

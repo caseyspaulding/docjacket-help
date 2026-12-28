@@ -16,6 +16,28 @@ There are two transaction-level places to work with portal links:
 - **Portal tab** — Send portal links, preview the portal, manage branding, review analytics, and manage link details.
 - **Contacts tab** — Manage each transaction contact's link from their contact card, including create, copy, regenerate, revoke, and send portal-link delivery options.
 
+## Send it on day one
+
+The best time to send the portal is the day the deal starts, while your client is most eager for news. From then on they can check dates, people and progress without emailing you for an update.
+
+1. Open the deal and go to the **Portal** tab. The **Preview** on the right shows exactly what your client sees; switch between **Mobile** and **Desktop** at the top.
+2. Click **Send portal links**. Each person gets their own link, by email, text or both.
+3. To include someone who isn't on the deal yet, like a lender, type their email address.
+4. Send. Visits and downloads then show in the counts at the top of the **Portal** tab, so you know they're looking.
+
+![A demo deal's Portal tab: link and visit counts at the top, This deal's portal links with the Send portal links button, the Agent portal list, and a mobile preview of the client portal](/img/client-portal/portal-tab-preview.jpg)
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmx2j6a6c04awry229fb0d2xa?embed_v=2"
+    title="Share the client portal on day one - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Creating a portal link
 
 Most of the time you don't need to create a link. **Send portal links** gives each person their own link and sends it. Create one yourself only when you want a link without sending it, an agent or vendor view, or a link that expires.

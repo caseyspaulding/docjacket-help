@@ -27,6 +27,19 @@ Read-only seats don't see **+ Add fee** or **Collect**.
 
 The deal's TC fee (the total of its fee lines) shows as **TC Fee** on that deal's agent portal. Clients never see it. See [Commissions and the TC fee](../client-portal/portal-for-agents.mdx#commissions-and-the-tc-fee).
 
+This 41-second video adds a fee to a deal, records a payment, and sets a default fee for every deal.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/OwwzEoZbyzg?rel=0"
+    title="Track your TC fee on a deal - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Record that the fee was paid
 
 1. On the fee's row, click **Collect**, then choose **Record a payment…**. (**Collect** shows only while the fee is not **Paid**.)

@@ -1,7 +1,7 @@
 ---
 sidebar_label: Plans & Pricing
 sidebar_position: 2
-description: DocJacket plans — what's included on the free and Pro plans, how many team members each includes (Pro includes up to 5 at no extra cost per person), why sharing a portal with an agent is free, and grandfathered early-bird pricing.
+description: DocJacket plans — what's included on the free and Pro plans, how many team members each includes (Pro includes up to 5 at no extra cost per person), why sharing a portal with an agent is free, and how long your rate is held.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/billing/plans-and-pricing -->
@@ -30,12 +30,37 @@ All paid plans include the full DocJacket feature set:
 The free plan is a great way to try DocJacket before committing. It includes:
 
 - **3 deals in total**, with AI contract extraction on them. Marking one deal Cancelled returns one slot; see [the free plan answer in the FAQ](./pricing-and-plans-faq.md#is-there-a-free-plan-and-what-does-it-include)
+- **30 AI contract extractions in total**, counted separately from deals
 - **Up to 2 team members**
 - Unlimited intake forms and unlimited client & agent portals
 - Email automation, templates, and Playbook templates
 - AI Access: connect Claude, ChatGPT, Codex and other AI assistants (included with every plan; on Free, your organization gets 50 AI tool calls a month, while paid plans have no monthly limit; see [Connect your AI](../ai-access/use-from-your-assistant.mdx#free-plan-limit))
 
-Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
+Upgrade to a paid plan for unlimited active transactions and AI extractions, plus SMS messaging. A custom domain is included on every plan.
+
+### What happens at your third deal
+
+The free plan counts every deal you've ever created, not just the open ones, and the count doesn't reset each month. Offers are the exception: a deal at an offer status uses none of your 3 deals until it goes under contract.
+
+- **Where to see your count:** the badge at the top of every page, and **Settings › Billing**. At 3 of 3, a banner appears.
+- **Your 3 deals keep working.** Keep running their tasks, emails and documents right through closing.
+- **Archiving or deleting a deal doesn't free a slot.** If a deal fell through, mark it **Cancelled** instead; that returns one slot.
+- **An addendum or counter for a deal you already have** needs no new slot. When you upload it, choose **Add to Existing Transaction**.
+- **Offers** (a status your workspace has set to the type **Offer**) don't count. Moving one to any open status, or straight to closed, uses one deal, and it stays counted if it goes back to an offer. If all your deals are used, it stays an offer until you upgrade. An offer that is turned down and marked **Cancelled** uses no deal and gives none back.
+- **Starting a fourth deal is paused** until you upgrade. Nothing you've already built is touched. **Upgrade to Pro** removes the limit, and your deals, documents and settings stay as they are.
+
+Not sure where you stand? Ask Sofia, your AI assistant. She checks your own account and explains the limit.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxgkwxr0005eu023pnap4lqf?embed_v=2"
+    title="Free plan: what your 3 deals mean - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 ## Team members
 
@@ -55,8 +80,8 @@ See [Understanding Roles](../getting-started/understanding-roles.mdx) for what e
 
 ## Current pricing
 
-Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options — including early-bird pricing while it's available.
+Visit [docjacket.com/pricing](https://www.docjacket.com/pricing) for current plan prices and options.
 
-## Early-bird pricing
+## Your rate
 
-If you signed up during the early-bird period, your locked-in rate stays the same for as long as you maintain your subscription. This rate is grandfathered and won't increase.
+Your rate stays the same for as long as your subscription stays active.

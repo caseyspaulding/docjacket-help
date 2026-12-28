@@ -10,11 +10,27 @@ description: Give your clients and agents a branded portal to track their real e
 
 # Client Portal
 
-See what your clients experience when they open their portal link
+This walkthrough opens a demo deal's client portal, then the agent portal, so you can see what each person gets.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxgni6dm00iepz22sptqdvsk?embed_v=2"
+    title="Client portal vs. agent portal - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
 
 The Client Portal gives your buyers, sellers, and agents a branded transaction overview — without requiring a DocJacket account. They can see key dates, shared documents, portal-visible tasks, transaction details, service providers, and status updates through a secure link you send them.
 
-Portal links are recipient-specific. A transaction can have separate buyer/seller, agent, and vendor links, and agents can also receive an agent hub link that shows all of their active transactions in one place.
+Portal links are recipient-specific. A transaction can have separate buyer/seller, agent, and vendor links.
+
+- **Client portal:** your buyer or seller sees one deal: its key dates, a short summary and the people on it.
+- **Agent portal:** each of your own agents gets one link that covers all of their deals with you, with **Active** and **All Deals** views and **My Tasks** across every deal. The other side's agent gets this deal's link instead.
+
+See [Agent portal](./portal-for-agents.mdx).
 
 It's a professional touch that keeps everyone informed and cuts down on "where are we?" calls and emails.
 

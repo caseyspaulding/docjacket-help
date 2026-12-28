@@ -551,7 +551,7 @@ Return a composite snapshot of intake progress for a transaction, for re-orienti
 
 ### `get_integrations`
 
-Get whether the signed-in person's own Gmail or Outlook is connected and working: for each connection the provider, its state, since when and which address, and what to do if it needs reconnecting. For questions such as is my email connected or why are my emails not sending. It takes no arguments, reads only the caller's own connections and changes nothing.
+Get whether the signed-in person's own Gmail or Outlook is connected and working: for each connection the provider, its state, since when and which address, and what to do if it needs reconnecting. Also the organization's own website domain, for an Owner or Admin: its status, what it points to now and the DNS record to set. For questions such as is my email connected, why are my emails not sending or why doesn't my domain work. It takes no arguments and changes nothing.
 
 *Requires `read`.*
 
@@ -559,6 +559,11 @@ Get whether the signed-in person's own Gmail or Outlook is connected and working
 
 - Only the signed-in person's own connections are listed, never a colleague's, and no token or expiry is returned.
 - state 'error' means the connection exists but does not work (expired, sending permission lost, or made in another organization); the person must reconnect it in Settings > Integrations, Sofia cannot.
+- default_for_sending marks the mailbox deal emails go out from, the same as the Default for sending badge in Settings > Integrations.
+- custom_domain is the organization's own website domain, for an Owner or Admin only; anyone else gets state 'owner_or_admin_only'. No other domain can be looked up.
+- The stored domain status can be up to an hour old. Check status on Front Door > Domain checks at once; this tool cannot. Say that the domain works only when state is 'live'.
+- page_message is the text on Front Door > Domain, so 'this page', 'shown here' and 'Check status' in it mean that page. points_to_now is null when it is not known (note says why) or was not looked up (a live or blocked domain).
+- records_to_set is the record DocJacket needs. When page_message says to leave the DNS as it is, or that it may already lead to us, say that and do not tell the person to change it.
 
 **Pairs with** [`get_organization_summary`](#get_organization_summary)
 

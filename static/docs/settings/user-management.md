@@ -37,6 +37,19 @@ Plenty of people you invite will have used DocJacket before — at a previous br
 
 If you invited someone and they aren't showing up on your Team Members page, check whether the invitation is still listed as pending. If it is, resend it and have them click the link in the email.
 
+This video shows how many seats you use, picks a role when you invite, and sets which roles see only the deals they're on (105 seconds).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/Or_LLgVEUFo?rel=0"
+    title="Team seats, roles and who sees which deals - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Roles and permissions
 
 Each team member has one role, and the role decides what they can do. DocJacket has seven built-in roles: **Owner**, **Admin**, **Broker**, **Transaction Coordinator**, **Agent**, **Assistant**, and **Viewer**. What each role can do is set by DocJacket. You can't create new roles or pick permissions for a role. To give someone different access, [change their role](#changing-a-members-role). For what each role is for, see [Understanding Roles](../getting-started/understanding-roles.mdx).

@@ -24,6 +24,19 @@ Sofia is an AI, not a person, and she says so if you ask. She never signs an ema
 
 One rule holds for all of it: **Sofia prepares, you approve.** Nothing is saved until you press the form's own button, approve the change on a card, or, for [Online Forms](#online-forms), say yes to the preview in the chat.
 
+This 4-minute video shows Sofia answering a product question and a question about a deal, then preparing a change on a card that you approve, check with **Show me**, and undo.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/U1QhVaeb16k?rel=0"
+    title="Meet Sofia, the AI assistant inside DocJacket - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## It opens forms already filled in {#forms-filled-in}
 
 Ask for something you would normally type into a form, and the assistant opens that form with the details filled in. For example:
@@ -60,11 +73,30 @@ If the form already has something typed in it, or is still saving, the assistant
 - **A view-only seat** can't open a filled-in form. The assistant tells you so.
 - **A form that can't open at all.** If the form never appears, the line under the answer reads "The form did not open, so nothing was filled in." Nothing was changed, so ask again.
 
+## Filling your own form {#filling-your-own-form}
+
+Sofia can fill a form your organization has published under **Templates > PDF Forms**, such as your amendment, addendum, counter offer or listing agreement. Open the deal and ask, for example:
+
+- *"Fill our amendment for this deal."*
+- *"Fill our listing agreement for this deal."*
+- *"Fill out our form for this deal."* When more than one published form has [boxes for new values](../documents/approved-form-templates.md#boxes-for-new-values), she asks which one you mean.
+
+She fills the form from the deal. Boxes for new values are filled from the deal's open change sheet, which she can make when you tell her what was agreed. Her answer covers:
+
+- What she filled, and where each value came from
+- Values to check, such as ones read from an uploaded document that nobody has confirmed
+- Blank boxes, including checkboxes, which are yours to complete
+- Changes and terms on the change sheet that no box on the form takes
+
+She gives you a link to the deal's **Send for signature** page with that form filled in. Check every box there, type what is missing, and send it yourself. DocJacket does not place those changes and terms on the form: type one into a blank text box if one fits, or use another form or add a box to the template. Asking Sofia to fill a form saves and sends nothing.
+
+A deal needs a brokerage or team chosen first. Members limited to their own deals can't use signing forms.
+
 ## It prepares changes for you to approve {#approve-changes}
 
 When you ask for a change, the assistant puts it on a card under its answer. For example, it can prepare:
 
-- Adding, renaming, rescheduling or reassigning tasks
+- Adding tasks with due dates, repeats and other details (see [below](#adding-tasks)), and renaming, rescheduling or reassigning them
 - Completing, skipping or reopening tasks (see [below](#task-outcomes))
 - Moving a key date, or marking it done, waived or not applicable
 - Adding a key date, changing its details, resetting or recalculating dates, and more (see [Key dates](#key-dates))
@@ -83,6 +115,20 @@ The card's heading reads **Ready to do — nothing happens until you approve**. 
 - When a change can be undone, its row shows **Undo** after you approve it. For example, taking someone off a deal can be undone for 7 days.
 
 If your seat is view-only, the card says *"Your seat is view-only, so this can't be applied."*
+
+### Adding tasks {#adding-tasks}
+
+Tell Sofia what the task is and anything else you want on it. For example:
+
+- *"Add a task to order the payoff, 10 days before closing."*
+- *"Add a weekly task to check in with the lender every Friday."*
+- *"Add Order the final walkthrough to the Closing group, waiting on Order title."*
+
+She can set the due date or a rule that counts from one of the deal's dates, a weekly repeat, the task it depends on, the stage, the Playbook group, the key date flag, a condition note, estimated and actual hours, and instructions. The card lists each one before you approve, and shows only the start of long text. She does not put a contact or a role in **Assigned to**, and the card does not set **Show on Portal** or **Notify on Complete**. Set these on the task after you approve.
+
+- **A task with a rule moves with its date.** The card shows the rule and the day it gives now. If Closing Date isn't set yet, the task gets its date when you set it. If the deal has no key date by the name you use, Sofia asks what to do.
+- **A new task goes last** in the Playbook group you name. If you don't name one, it goes under **Other tasks**. The card shows the group, so check it before you approve.
+- **Some things don't go together.** A task has a date or a rule, not both. A repeating task can't use a rule, and a subtask can't repeat or have its own group. The card shows what will be saved, so check it before you approve. If a name could mean more than one group, she asks which one.
 
 ### Completing, skipping or reopening tasks {#task-outcomes}
 
@@ -156,6 +202,10 @@ When the assistant prepares a task deletion, the subtasks of those tasks are del
 
 Undo is only on the card. The **Delete** button on a deal's **Tasks** tab has no undo.
 
+### Asking what needs your attention {#needs-attention}
+
+Ask **What needs my attention this week?** and Sofia lists what is coming up across your deals, with the time you set on each key date. When a closing or a walkthrough has no time set, she says so.
+
 ### Asking about a task {#ask-about-a-task}
 
 Open a task on a deal's **Tasks** tab and click **Ask Sofia** in the task's drawer. Hover text on the button reads "Ask Sofia about this task. Nothing changes until you approve it." Sofia opens with this in the message box: *Help me get this task done: "[the task name]". Tell me what it needs, and propose anything you can do for me to approve.* Nothing is sent until you press **Send**. View-only seats see the button too, because asking changes nothing.
@@ -170,15 +220,40 @@ The email sends only from **your own** connected Gmail or Outlook mailbox. It ne
 
 After you approve, the card says "Queued to send from your connected mailbox", not "Sent", because the email can still fail in your mailbox. If your organization reviews emails first, the card says **In your Review Queue** instead. Whoever approves it there needs their own connected mailbox; if they have none, the email is not sent and the approval fails with the same message.
 
+Sofia can also email the deal's commission statement to the title rep, the closing attorney or the other agent. Ask *"Email the commission statement to the title rep"*. See [Have Sofia email the commission statement](../reports/transaction-reports.md#sofia-emails-the-statement).
+
 ### Questions about a deal's notes, email and texts {#deal-reads}
 
 On a deal, Sofia can look up the deal's internal notes, email, text messages, scheduled sends, consistency checks, change history, key-date history, agreements, and TC fees and invoices. Use it for questions like *"What did the lender say in the last email?"* It only reads. It doesn't mark an email as read or change anything on the deal, and it never shows payment links. It reads the deals you can see; if your role is limited to your own deals, that means the deals you are on.
 
 AI apps you connect to DocJacket can read the same parts of a deal. See [AI Access](../ai-access/index.mdx).
 
+### Questions about your website domain {#website-domain}
+
+If you are an Owner or Admin, ask *"Why doesn't my domain work?"* Sofia reads the domain saved in **Front Door > Domain** and tells you its status, what it points to now, and the exact DNS record to set. You set that record at the company where your domain's DNS is managed. If she can't check what the domain points to, she says so and still gives you the record.
+
+She looks up only your organization's own domain, and she changes nothing. The status she reads can be up to an hour old, so click **Check status** on the page after you change the record. See [Branding and Domains](../front-door/branding-and-domains.md#custom-domain).
+
+### Questions about your earlier chats {#earlier-chats}
+
+Sofia can look up what you told her in an earlier chat in the app. Ask, for example, *"Like I explained last week, how do I want the intro emails?"* She says which day you wrote it. She sees what you wrote, not her own answers, and only your own chats, never a teammate's. She leaves out old dates and amounts, and reads the deal again for those.
+
+This is separate from [what she remembers](./what-sofia-remembers.mdx): it works with **Learn from my chats** off too. It doesn't work by text message or in the setup assistant.
+
+### Who still has to sign? {#who-has-signed}
+
+On a deal, ask Sofia about the documents you sent for signature from DocJacket. For example:
+
+- *"Who still has to sign on this deal?"*
+- *"Remind them."*
+
+She lists each document and each signer: who signed, who opened it, who has not opened it, and who is waiting for their turn in an in-order request, with the dates. She also says when a signing email bounced or was not sent, a link expired or a signer declined. She never shows a signing link, and she can't see envelopes sent from other e-signature platforms.
+
+When you ask her to remind a signer, she puts the reminder on a card. **Nothing is emailed until you approve the card.** She won't prepare a reminder for someone who has signed or declined, is waiting for their turn, or has an expired link. If anyone has declined a packet, she won't prepare a reminder for anyone else in it. This is separate from the one reminder DocJacket emails on its own after 3 days. See [Signature Requests](../documents/signature-requests.mdx).
+
 ## Building, publishing and sharing an Online Form {#online-forms}
 
-Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This is about Sofia; it doesn't read form submissions. For example:
+Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This section is about Sofia building forms. She can also read what was sent: on the deal, ask *"What did the agent send on the form for this deal?"* Her answer says which answers were emptied or changed in review. For example:
 
 - *"Build a buyer intake form: name, email, phone, price range, and whether they're pre-approved. Each submission should start a new deal."*
 - *"Copy the Seller Intake starter form and add a question about occupancy."*
@@ -320,6 +395,14 @@ The assistant searches your Draft (turned-off) templates as well as your Active 
 
 Changing a Draft template's text keeps it a Draft. The assistant can't turn a template on; use the Active/Draft switch at the top of the template editor when you're ready.
 
+### Your saved templates in a Playbook {#saved-templates-in-playbooks}
+
+When you ask Sofia in chat to add an email to a Playbook, she checks your saved email templates before she writes a new one. She uses one that fits, and can ask you which you mean. For example:
+
+- *"In my Georgia buyer Playbook, email the buyer's agent 3 days before Due Diligence End. Ask if we're submitting an Amendment to Address Concerns, moving forward as-is, or terminating."*
+
+If you want a new email, say so or give her the wording.
+
 See [Email Templates](../templates/email-templates.md) for building templates by hand.
 
 ## Set up with Sofia {#set-up-with-the-assistant}
@@ -330,7 +413,7 @@ The setup assistant helps you get your organization set up, one step at a time, 
 
 - **From an answer.** Ask Sofia for setup help, such as *"Help me get set up"* or *"Set my default TC fee to $350"*. The answer carries a **Set up with Sofia** button just above it. Press it and the setup assistant picks up your request in the same conversation.
 - **From Settings > Organization.** Click **Set up with Sofia** at the top of the page.
-- **From your dashboard.** While required setup steps are still open, your dashboard may show a card offering to set DocJacket up with Sofia. Click **Start**.
+- **From your dashboard.** In your first 14 days, while required setup steps are still open, your dashboard shows a card called **Set up DocJacket**. Click **Set up with Sofia**. After that, the card offering Sofia may still show on a dashboard that has deals; click **Start**.
 
 While it is running, the Sofia panel's header shows **Setup assistant**.
 
@@ -338,13 +421,59 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 
 - **It starts with your Primary State.** If your organization doesn't have one yet, the setup assistant asks which state you mainly work in.
   - **When most of your deals are in one state**, it offers that state as a button with the number of deals, such as **Florida (431 deals)**, beside **Another state**. It does this when at least 80% of your deals that have a state are in that one state. Pick the state and the change appears on a card marked "nothing happens until you approve". Approve it, and use **Undo** on the card if you change your mind.
-  - **Another state, or no state with a clear majority**, takes you to **Settings > Organization** with the **Primary State** dropdown highlighted. Choose your state there and click **Save Primary State**.
+  - **Another state, or no state with a clear majority:** Sofia asks which state you work in most. Type it in the chat, such as *"Virginia"* or *"VA"*, and the change appears on the same kind of card. If your answer isn't one clear state, she asks once more. You can also ask her to open the page, or skip the step for now.
   - It never offers a state taken from a single address, contract, Playbook or client agent.
 - **With no deals yet, it focuses on your first contract.** You can upload it, or email it to your new-deal intake address.
-- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, and your email templates. It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
+- **It can prepare these changes:** your Primary State, your default TC fee, a client agent's fee or coordinator, your contact roles and document categories, your email templates, and your own [email signature](#setup-signature). It never makes up a fee: it proposes your default TC fee only when you state the amount, and a client agent's fee only when you state it or your deals suggest one.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
-- **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
+- **It can change your deal field options:** the choices in a deal's Type, Side, Financing Type and Property Type pickers. For example, ask *"Add Auction as a transaction type"*. She can add, hide and show options, and choose which one new deals start on. If deals already use an option, she changes the name the picker shows and those deals keep what they have. DocJacket's own options can't be renamed: hide one and add your own. You approve each change on a card, and you can undo it for 7 days.
+- **It can change your contingency types.** She can add, rename, hide and show them. The card says what changes on your deals, and hiding a type keeps the statuses already set.
+- **It can change the order of your lists:** deal statuses, Waiting On options, document sections, contingency types, transaction types, sides, financing types, financing programs and property types. She can also set whether a deal status has a Pipeline column or counts as still on the market.
+- **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control. If you connect your email this way, you come back to Sofia's conversation after you sign in. She says "Email connection is done." and names the next step. Press **Continue** to go on.
+- **It shows the next step.** Once a card is approved, a line under Sofia's newest answer names what comes next, such as **Next: Email signature**, with a **Continue** button. If the step isn't done, the line says **Still open:** and the step's name. There is no line while a card or question is waiting for you.
+
+### Your email signature {#setup-signature}
+
+Ask the setup assistant, for example, *"Set up my email signature with my name and phone number"*. Sofia uses only what you type and what is on your profile, and asks once for anything missing. The card shows how the signature will look, and nothing is saved until you approve it.
+
+She can also change a signature you have, make it your default, or use it on the deals of agents you name. When a change takes a signature away from an agent, the card says so. If an agent already has another of your signatures, she tells you. Add a logo or photo yourself in **Templates > Email Signatures**. See [Email Signatures](../templates/email-signatures.md).
+
+### Coming from another system {#coming-from-another-system}
+
+If you're moving to DocJacket from another system, tell the setup assistant where you're coming from. It asks one thing at a time. Your old checklist goes to the Playbook builder's **Start from my checklist and emails**, where it becomes a draft that keeps your own task names, and nothing is created until you press **Create Playbook**. Your old emails and summary sheet columns go on one card in the Sofia panel for you to approve.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://app.supademo.com/embed/cmxvzc4xq0798q70jegexfp0d?embed_v=2"
+    title="Coming from another system - walkthrough"
+    allow="fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
+### A Playbook you left half built {#unfinished-playbook}
+
+When you come back to a Playbook you left half built, ask *"Where did we leave off with my Playbook?"* in any chat or in setup. Sofia names the draft and asks whether to go on with it. With two drafts open, she asks which one. This is for people who can edit your organization's Playbooks and settings. She doesn't mention a draft with nothing added to it, or one you haven't worked on in more than 30 days. See [Drafts](../templates/build-a-playbook-with-ai.md#drafts).
+
+### What is left of what you asked for {#asked-for}
+
+Ask for several Playbooks or email templates at once, such as *"I need buyer and seller Playbooks for Virginia, Maryland and DC"*, and Sofia keeps a list of them. When you come back and say *"Help me get set up"*, or ask *"What is left of the Playbooks I asked for?"*, she names the ones still to make and offers the next one.
+
+If you don't want the others, say *"leave the rest"*. She names them and asks whether to stop offering them. Only a plain *"yes"* to that question takes them off the list. Any other answer changes nothing.
+
+She keeps no list while **Learn from my chats** is off, and deleting what she learned deletes the list too. See [What Sofia Remembers](./what-sofia-remembers.mdx).
+
+### One agent's TC fee or coordinator {#agent-fee-or-coordinator}
+
+You can ask for this in any chat. Name the agent, and the amount or the person. For example:
+
+- *"Set Dana Whitfield's default TC fee to $400"*
+- *"Morgan handles Dana's deals from now on"*
+
+Sofia shows the change on a card, and nothing is saved until you approve it. It changes that agent only, not your organization's default fee. Changing a fee takes an Owner or Admin. Changing a coordinator is also open to teammates allowed to edit Playbooks and settings.
 
 ### Who can use it
 
@@ -393,6 +522,7 @@ Undo never unsends an email or a calendar update that already went out.
 Some things stay with you, even if you ask and would approve:
 
 - **Billing and seats.** It never buys a seat or changes your plan. If an invite is blocked because you're at your team-member limit, it takes you to **Settings > Team Members**.
+- **Copying your private reminder note.** Sofia won't copy the wording of the note on your own **My Reminders** reminder into an email, signature or template. She asks what the message should say.
 - **Passwords and connections.** It doesn't connect your email account or handle sign-in details. It takes you to the page where you do it.
 - **Deleting your account without the owner's approval.** Sofia can start your workspace's deletion after you type the workspace name, and only the workspace owner can approve it. See [Delete your account and data](../settings/delete-your-account-and-data.md).
 - **Changing what clients see on the portal without your approval.** Sofia can prepare a change to what shows on a deal's client portal, including the earnest money amount, and shows you a card first that says who will see it. Nothing changes until you approve the card. See [Showing the earnest money amount](../client-portal/setting-up-the-portal.mdx#showing-the-earnest-money-amount).
@@ -401,6 +531,7 @@ Some things stay with you, even if you ask and would approve:
 ## Related
 
 - [AI Features overview](./index.mdx)
+- [What Sofia Remembers](./what-sofia-remembers.mdx)
 - [Text the Assistant (SMS)](./text-the-assistant.mdx)
 - [Restoring an Archived Transaction](../transactions/restoring-an-archived-transaction.mdx)
 - [Send a Deal to Your Compliance System](../documents/send-to-compliance.mdx)

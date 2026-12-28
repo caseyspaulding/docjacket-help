@@ -34,6 +34,19 @@ The organization-wide **Tasks** page is for daily work across all transactions. 
 - Show selected tasks on the client portal
 - Track subtasks and team comments in the drawer
 
+This 42-second video shows the daily routine on the **Tasks** page: clear what's overdue and keep key dates moving.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/6Dzx2zobCTU?rel=0"
+    title="Run your day: check off key dates and tasks - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Print a task list
 
 To print a transaction's tasks, or save them as a PDF:

@@ -32,7 +32,7 @@ Splitting one closing into two transactions means maintaining documents, contact
 
 ## One thing to do manually
 
-Applying a Playbook doesn't automatically stack two Playbooks for a Dual deal — it picks a single default. So **apply your buyer-side Playbook and your seller-side Playbook yourself** so both sets of tasks and deadlines land on the transaction. See [Playbooks](../templates/timeline-templates.md).
+Applying a Playbook doesn't automatically stack two Playbooks for a Dual deal — it picks a single default. When a both-sides deal has no both-sides checklist, DocJacket offers the state's Seller and Buyer checklists in the **Apply Playbook** window and on the new-deal screen; nothing is picked for you and the deal stays both sides. So **apply your buyer-side Playbook and your seller-side Playbook yourself** so both sets of tasks and deadlines land on the transaction. See [Playbooks](../templates/timeline-templates.md).
 
 ## When two transactions make sense
 

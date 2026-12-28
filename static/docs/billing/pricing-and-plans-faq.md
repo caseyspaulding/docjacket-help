@@ -19,7 +19,7 @@ The price depends on your plan, and it can change, so this help center does not 
 
 Yes. The free plan lets you try DocJacket before you pay. It includes:
 
-- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now. Closing, archiving or deleting a deal does not free a slot. Marking one deal Cancelled returns one slot, once, for as long as that deal is not deleted or archived. Cancelling a second deal returns nothing. Upgrading to Pro removes the limit.
+- **3 deals in total.** The limit counts every deal you have ever created on the free plan, not the deals open right now. Closing, archiving or deleting a deal does not free a slot. Marking one deal Cancelled returns one slot, once, for as long as that deal is not deleted or archived. Cancelling a second deal returns nothing. A deal at an offer status uses none of the 3 until it goes under contract (or moves to any other open or closed status); a cancelled offer uses no deal and returns none. Upgrading to Pro removes the limit.
 - **2 team members**, you included.
 - **30 AI contract extractions in total.**
 - Unlimited intake forms, and unlimited client and agent portals.
@@ -81,11 +81,11 @@ No. You sign up with Google or Microsoft and start on the free plan. Payment det
 
 ## Is there a plan for a brokerage whose agents run their own deals?
 
-Yes. DocJacket has a Brokerage plan for brokerages where each agent coordinates their own deals. It is priced by how many new transaction files the brokerage opens each month, not by team member, and it includes unlimited users and agents. It is not offered at checkout: Casey, DocJacket's founder, sets it up for you. To ask for it, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
+There is no separate brokerage plan. Brokerages use the Free plan or Pro, like everyone else. Pro includes up to 5 users, and each user after the 5th is the same monthly price as Pro. Agents and clients who only use a portal are free. If you are planning a larger rollout, use **Send to support** in the Sofia panel (see [Contacting Support](../getting-started/contacting-support.md)).
 
 ## Will my price go up?
 
-Your rate is held for as long as your subscription stays active. See [Early-bird pricing](./plans-and-pricing.md#early-bird-pricing).
+Your rate is held for as long as your subscription stays active.
 
 ## Can I get a refund?
 

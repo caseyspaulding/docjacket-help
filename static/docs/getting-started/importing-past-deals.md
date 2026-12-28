@@ -15,6 +15,19 @@ Use **Import past deals** to bring in deals that closed before you started with 
 
 Only an **Owner or Admin** can import past deals. Go to **Settings**, open the **Transactions** group, and click **Import past deals**.
 
+This 60-second video shows collected and expected TC income in **Reports**, then imports past deals so your year-to-date numbers are complete.
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/O2FKybtB4yk?rel=0"
+    title="See your TC income and import past deals - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Before you start
 
 - Only **Closed** and **Cancelled** deals can be imported. An active deal is refused with a note to create it the normal way so its checklist applies. A closed deal's closing date can't be in the future.

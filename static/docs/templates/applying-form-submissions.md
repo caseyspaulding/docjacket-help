@@ -11,6 +11,19 @@ description: Review an online form submission and map its answers onto a transac
 
 Online Forms collect structured answers. Once someone submits a form, you **review** the submission and **map** its values onto a transaction, so you don't re-key anything by hand.
 
+This narrated video shows the whole path on demo data: build the intake form, map its fields, the agent fills it in, and you review the submission and create the file (8 minutes).
+
+<div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/F9sHZoaCLlw?rel=0"
+    title="Open a New File from the Agent's Form Without Retyping - video"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowFullScreen
+    loading="lazy"
+    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
+  />
+</div>
+
 ## Where submissions show up
 
 - **Forms sent from a deal** (Update Transaction / Additive forms) — submissions appear on that transaction's **Forms** tab.
@@ -58,7 +71,7 @@ Day-count auto-calculation happens when you map the number field to a **Periods 
 
 A common question: *can I approve an intake form now and upload the contract later, and will contract dates override form dates?* Yes, you can approve without the contract. Which date wins once the contract arrives depends on how the contract reaches the deal.
 
-**Approve without the contract.** An intake submission in the **Inbox** shows **Looks like a new deal** with **Create transaction**, **Attach to existing**, **Review & edit** and **Dismiss**. Creating the transaction from it does not require a contract, so you can approve the form now and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in.
+**Approve without the contract.** An intake submission in the **Inbox** shows **Looks like a new deal** with **Create transaction**, **Attach to existing**, **Review & edit** and **Dismiss**. Creating the transaction from it does not require a contract, so you can approve the form now and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in. In **Review & edit**, an answer you empty stays empty on the new deal.
 
 **Upload the contract later: which date wins.** When the contract is ready, open the deal's **Documents** tab, choose **Extract Data**, upload the contract, then open **Review Results**. The **Changes Detected** table lists each field with its **Current Value** and **New Value**, and every change starts ticked. Only the changes you leave ticked are applied when you choose **Update Transaction**. Then:
 
