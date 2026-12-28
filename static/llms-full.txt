@@ -5117,6 +5117,14 @@ Open a contact to manage their full profile. From the detail page you can:
 
 Most common edits happen directly on the detail page. Use **Edit all fields** when you need the fuller form for fields that still live there.
 
+## Change a phone number on a deal {#phone-on-a-deal}
+
+When you change someone's phone number on a deal's **Edit** form and it is still the same person, the number also changes on their contact and on their other deals. This covers buyers, sellers, agents, the lender and title contacts. A representative's number, or a third buyer's or seller's, also changes on their contact. After you save, a **Contact phone** notice says what changed.
+
+- **Texting consent.** If they had agreed to texts at the old number, that consent is turned off, and the notice says so.
+- **An earlier number.** If their contact's main number was one the deal never showed, it is kept as a second number.
+- **This deal only.** The contact stays as it is if you also name a different person in the same save, clear the phone box, or are changing a company or trust party. It also stays if the number isn't complete, if you typed two different numbers for one person, or if you are a team leader who can view the contact but not change it. A change on the **Listing** tab changes the deal only.
+
 ## SMS consent and readiness
 
 Phone numbers can be marked with SMS consent from the contact detail page. Consent is tracked per phone number, not just per contact, so a contact with multiple phone rows can have one consented mobile number and one non-consented office number.
@@ -5324,7 +5332,7 @@ A newer 55-second video shows the same job on today's deal page: add a contact, 
 To take a person off a transaction, expand their card on the **Contacts** tab and click the trash icon. DocJacket asks you to confirm, then:
 
 - They stop getting that transaction's emails and texts.
-- Their own portal link for that transaction stops working.
+- Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
 ### Can I undo removing a contact?
@@ -8536,6 +8544,8 @@ Entering the days in the Playbook changes new deals only. On a deal that already
 
 A zero-day task lands on exactly the key date's day, even when **Count using** is **Business days**. If that day is a weekend or holiday, the task stays there unless you set **Weekend / holiday handling** to **Use next business day** or **Use previous business day**. When the key date moves on a deal, the task's due date moves with it (unless someone pinned the task's date by hand).
 
+Some key dates and tasks that come from a state Playbook have one more weekend rule, **Next day the statute counts**. It is offered only on a key date or task already saved with it, and it stays when you change something else and save.
+
 ## Repeating tasks
 
 A Playbook task can recur: every week, or every 2 weeks, on the day you choose. This is how you build a weekly compliance check, a "Friday update to the client" email task, or any other every-Monday / every-Friday routine into every deal.
@@ -10981,6 +10991,9 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
 - **Ask for the task emails.** For example, *"Suggest the task emails."* She takes who gets each email from the task's name, such as "Send lender introduction email", and tells you who each one goes to. If she can't tell who an email is for, she asks **Who should get this email?** and doesn't draft it until you answer. An email she writes greets the person it goes to, uses the deal agent's name for the agent, and is signed with your name. Check the recipients on **Review**.
+- **Emails to your team.** An email for your team or a teammate, such as one copied from another Playbook, shows **Your team** or the number of teammates as who gets it, and you aren't asked for a recipient.
+- **When a team-only email stops being team-only.** If you add a role or an email address to a copied team-only email, the builder tells you it is no longer team-only. An email already saved in your Playbook as team-only stays that way, and the builder says who won't get it.
+- **Who was left off a copy.** If copying an email leaves someone off, the warning names the task and stays on that email.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
 
 ## Change many tasks at once {#change-many-tasks-at-once}
@@ -11546,6 +11559,14 @@ The progress screen shows extraction steps, elapsed time, confidence when comple
 The review screen is the approval gate. Depending on the destination, the final action is **Create Transaction**, **Create Listing**, or **Update Transaction**. Existing-transaction updates show a changed-field comparison so you can choose which extracted values should overwrite current transaction data.
 
 ![Extraction review screen showing extraction notes, confidence, review-required status, destination, apply options, and final Create Transaction action](/img/ai-extraction/extraction-review-controls.png)
+
+### Deadlines when you update a deal {#deadlines-on-update}
+
+When you update a deal from one contract, the review shows the day-count deadlines the deal will get. They are counted from the dates the deal will hold, and counted again when you tick or untick a start date or the closing date. A line under a deadline can say **Counted from this deal's own dates, not the document's.** or **Counted again after your change.** with the earlier date. If the count fails, click **Retry**; nothing can be saved until it works.
+
+A date that your **Key Date Fields** profile [stops contracts from adding](../settings/transaction-configuration.md#key-date-fields) is not offered as a change.
+
+This does not apply to the review of a packet of several documents.
 
 ### Leave a date off the deal {#leave-a-date-off}
 

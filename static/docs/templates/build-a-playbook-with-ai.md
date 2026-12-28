@@ -49,6 +49,9 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
 - **Ask for the task emails.** For example, *"Suggest the task emails."* She takes who gets each email from the task's name, such as "Send lender introduction email", and tells you who each one goes to. If she can't tell who an email is for, she asks **Who should get this email?** and doesn't draft it until you answer. An email she writes greets the person it goes to, uses the deal agent's name for the agent, and is signed with your name. Check the recipients on **Review**.
+- **Emails to your team.** An email for your team or a teammate, such as one copied from another Playbook, shows **Your team** or the number of teammates as who gets it, and you aren't asked for a recipient.
+- **When a team-only email stops being team-only.** If you add a role or an email address to a copied team-only email, the builder tells you it is no longer team-only. An email already saved in your Playbook as team-only stays that way, and the builder says who won't get it.
+- **Who was left off a copy.** If copying an email leaves someone off, the warning names the task and stays on that email.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
 
 ## Change many tasks at once {#change-many-tasks-at-once}
