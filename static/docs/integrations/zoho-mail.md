@@ -23,6 +23,15 @@ Once connected, DocJacket sends from your Zoho Mail address wherever it sends tr
 
 Each message DocJacket sends also appears in your Zoho **Sent** folder.
 
+### Emails with many files
+
+Zoho limits how much can be sent from one mailbox in a minute, and each attached file counts.
+
+- When a scheduled email does not fit, it stays scheduled and goes out by itself, usually within a minute or two. If there is no room for an hour, it fails and you get a notification.
+- When an email you send by hand does not fit, nothing is sent and the message asks you to try again in a minute.
+- When buyers and sellers get separate copies, the later copies can wait for room, so sending can take a little over a minute. If some people still did not get their copy, DocJacket says so. Send the email again and it goes only to them.
+- One email can carry at most 24 files. With more, remove some files or send them in two emails.
+
 ## Connect Zoho Mail
 
 1. Go to **Settings > Integrations**.

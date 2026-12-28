@@ -9926,6 +9926,7 @@ When an agent submits, the answers wait in the Inbox under **Form submissions**.
 - **Address** — shown on one line, so you copy it once.
 - **Not answered** — a question the agent left blank stays in its place, marked **Not answered**. A question the form hid because of another answer isn't listed.
 - **Files** — an uploaded file, such as a pre-approval letter, is a link that opens it.
+- **Deadlines** — if the form has questions that fill in a number of days, such as due diligence or financing days, a **Deadlines** card lists each one. Type the date you expect the contract to be binding and each gets an estimated date you can copy. Nothing is saved, so check the dates again once the contract is signed.
 
 Once the offer is signed, open the same submission and click **Create transaction**, or **Attach to existing** if the deal is already there.
 
@@ -10050,7 +10051,7 @@ Day-count auto-calculation happens when you map the number field to a **Periods 
 
 A common question: *can I approve an intake form now and upload the contract later, and will contract dates override form dates?* Yes, you can approve without the contract. Which date wins once the contract arrives depends on how the contract reaches the deal.
 
-**Approve without the contract.** An intake submission in the **Inbox** shows **Looks like a new deal** with **Create transaction**, **Attach to existing**, **Review & edit** and **Dismiss**. Creating the transaction from it does not require a contract, so you can approve the form now and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in. In **Review & edit**, an answer you empty stays empty on the new deal.
+**Approve without the contract.** An intake submission in the **Inbox** shows **Looks like a new deal** with **Create transaction**, **Attach to existing**, **Review & edit** and **Dismiss**. Creating the transaction from it does not require a contract, so you can approve the form now and upload the contract later. The dates you mapped from the form (a **Date** field mapped to Inspection, Closing, and so on) are saved on the deal as dates a person typed in. In **Review & edit**, an answer you empty stays empty on the new deal. The changes you make there are kept whether you create a transaction or attach the form to an existing one.
 
 **Upload the contract later: which date wins.** When the contract is ready, open the deal's **Documents** tab, choose **Extract Data**, upload the contract, then open **Review Results**. The **Changes Detected** table lists each field with its **Current Value** and **New Value**, and every change starts ticked. Only the changes you leave ticked are applied when you choose **Update Transaction**. Then:
 
@@ -20880,6 +20881,15 @@ Once connected, DocJacket sends from your Zoho Mail address wherever it sends tr
 - Sent-message history stored with the transaction in DocJacket
 
 Each message DocJacket sends also appears in your Zoho **Sent** folder.
+
+### Emails with many files
+
+Zoho limits how much can be sent from one mailbox in a minute, and each attached file counts.
+
+- When a scheduled email does not fit, it stays scheduled and goes out by itself, usually within a minute or two. If there is no room for an hour, it fails and you get a notification.
+- When an email you send by hand does not fit, nothing is sent and the message asks you to try again in a minute.
+- When buyers and sellers get separate copies, the later copies can wait for room, so sending can take a little over a minute. If some people still did not get their copy, DocJacket says so. Send the email again and it goes only to them.
+- One email can carry at most 24 files. With more, remove some files or send them in two emails.
 
 ## Connect Zoho Mail
 
