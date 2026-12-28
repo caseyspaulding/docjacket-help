@@ -220,6 +220,8 @@ The email sends only from **your own** connected Gmail or Outlook mailbox. It ne
 
 After you approve, the card says "Queued to send from your connected mailbox", not "Sent", because the email can still fail in your mailbox. If your organization reviews emails first, the card says **In your Review Queue** instead. Whoever approves it there needs their own connected mailbox; if they have none, the email is not sent and the approval fails with the same message.
 
+Sofia can also email the deal's commission statement to the title rep, the closing attorney or the other agent. Ask *"Email the commission statement to the title rep"*. See [Have Sofia email the commission statement](../reports/transaction-reports.mdx#sofia-emails-the-statement).
+
 ### Questions about a deal's notes, email and texts {#deal-reads}
 
 On a deal, Sofia can look up the deal's internal notes, email, text messages, scheduled sends, consistency checks, change history, key-date history, agreements, and TC fees and invoices. Use it for questions like *"What did the lender say in the last email?"* It only reads. It doesn't mark an email as read or change anything on the deal, and it never shows payment links. It reads the deals you can see; if your role is limited to your own deals, that means the deals you are on.
