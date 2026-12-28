@@ -12055,7 +12055,7 @@ When you ask her to remind a signer, she puts the reminder on a card. **Nothing 
 
 ## Building, publishing and sharing an Online Form {#online-forms}
 
-Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This is about Sofia; it doesn't read form submissions. For example:
+Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This section is about Sofia building forms. She can also read what was sent: on the deal, ask *"What did the agent send on the form for this deal?"* Her answer says which answers were emptied or changed in review. For example:
 
 - *"Build a buyer intake form: name, email, phone, price range, and whether they're pre-approved. Each submission should start a new deal."*
 - *"Copy the Seller Intake starter form and add a question about occupancy."*
