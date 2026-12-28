@@ -236,6 +236,8 @@ Entering the days in the Playbook changes new deals only. On a deal that already
 
 A zero-day task lands on exactly the key date's day, even when **Count using** is **Business days**. If that day is a weekend or holiday, the task stays there unless you set **Weekend / holiday handling** to **Use next business day** or **Use previous business day**. When the key date moves on a deal, the task's due date moves with it (unless someone pinned the task's date by hand).
 
+Some key dates and tasks that come from a state Playbook have one more weekend rule, **Next day the statute counts**. It is offered only on a key date or task already saved with it, and it stays when you change something else and save.
+
 ## Repeating tasks
 
 A Playbook task can recur: every week, or every 2 weeks, on the day you choose. This is how you build a weekly compliance check, a "Friday update to the client" email task, or any other every-Monday / every-Friday routine into every deal.

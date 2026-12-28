@@ -133,7 +133,7 @@ A newer 55-second video shows the same job on today's deal page: add a contact, 
 To take a person off a transaction, expand their card on the **Contacts** tab and click the trash icon. DocJacket asks you to confirm, then:
 
 - They stop getting that transaction's emails and texts.
-- Their own portal link for that transaction stops working.
+- Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
 ### Can I undo removing a contact?

@@ -73,6 +73,14 @@ The review screen is the approval gate. Depending on the destination, the final 
 
 ![Extraction review screen showing extraction notes, confidence, review-required status, destination, apply options, and final Create Transaction action](/img/ai-extraction/extraction-review-controls.png)
 
+### Deadlines when you update a deal {#deadlines-on-update}
+
+When you update a deal from one contract, the review shows the day-count deadlines the deal will get. They are counted from the dates the deal will hold, and counted again when you tick or untick a start date or the closing date. A line under a deadline can say **Counted from this deal's own dates, not the document's.** or **Counted again after your change.** with the earlier date. If the count fails, click **Retry**; nothing can be saved until it works.
+
+A date that your **Key Date Fields** profile [stops contracts from adding](../settings/transaction-configuration.md#key-date-fields) is not offered as a change.
+
+This does not apply to the review of a packet of several documents.
+
 ### Leave a date off the deal {#leave-a-date-off}
 
 If you don't want a date from the contract on the deal, empty its box before you save. This works when you review one contract and when you review a packet of several documents. A note under the box says what will happen:

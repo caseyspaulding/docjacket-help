@@ -143,6 +143,14 @@ Open a contact to manage their full profile. From the detail page you can:
 
 Most common edits happen directly on the detail page. Use **Edit all fields** when you need the fuller form for fields that still live there.
 
+## Change a phone number on a deal {#phone-on-a-deal}
+
+When you change someone's phone number on a deal's **Edit** form and it is still the same person, the number also changes on their contact and on their other deals. This covers buyers, sellers, agents, the lender and title contacts. A representative's number, or a third buyer's or seller's, also changes on their contact. After you save, a **Contact phone** notice says what changed.
+
+- **Texting consent.** If they had agreed to texts at the old number, that consent is turned off, and the notice says so.
+- **An earlier number.** If their contact's main number was one the deal never showed, it is kept as a second number.
+- **This deal only.** The contact stays as it is if you also name a different person in the same save, clear the phone box, or are changing a company or trust party. It also stays if the number isn't complete, if you typed two different numbers for one person, or if you are a team leader who can view the contact but not change it. A change on the **Listing** tab changes the deal only.
+
 ## SMS consent and readiness
 
 Phone numbers can be marked with SMS consent from the contact detail page. Consent is tracked per phone number, not just per contact, so a contact with multiple phone rows can have one consented mobile number and one non-consented office number.
