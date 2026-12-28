@@ -12339,6 +12339,7 @@ After you approve a card, most changes show **Undo** on the card for 7 days.
 | Reopening tasks that were skipped | Yes, for 7 days. It skips them again. |
 | Reopening tasks that were completed | No. To close one again, complete it, which runs the completion steps again. The card says so. |
 | Deleting tasks | Yes, for 7 days. See [Deleting tasks](#deleting-tasks). |
+| Changing or removing a task's due date, or its rule | Yes, for 7 days. It also puts back the tasks that moved with it and the reminders and emails not yet sent. Sent emails and texts stay sent. It puts nothing back if one of those tasks was changed or deleted since, or if a reminder or email it would put back was changed since or is waiting in Review. It tells you which one, and you set the date yourself. Ask: "Move the inspection task to Friday." |
 | Adding, editing, pinning, removing or bringing back a note | Yes, for 7 days. |
 | Adding key dates | Yes, for 7 days. Undo marks them not applicable; they aren't deleted. |
 | Creating, publishing or sharing an online form | No Undo button on a card, because there is no card. Switch the share link off, or delete a draft that was never published and has no submissions. See [Undoing it](#undoing-it). |
