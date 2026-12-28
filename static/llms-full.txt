@@ -2580,7 +2580,8 @@ New organizations start with a broader status set than just Active and Closed. C
 | **New Lead**, **Pre Market Listing**, **Listing Set Up**, **MLS Active** | Listing and lead stages your team may use before or during active listing work. Each is still a deal, so it uses a deal slot and triggers deal automations. To track a prospect who has no contract yet, add a contact with the **Lead** type instead (see [Track a lead before there's a contract](../contacts/track-a-lead-before-theres-a-contract.md)) |
 | **Obtaining Pre Approval**, **Submitting Offer** | Buyer-side stages before a full transaction is underway |
 | **Transaction In Process**, **CTC Received**, **Closing Care** | Open transaction stages as the deal moves toward closing |
-| **Impediment**, **Communication Stopped**, **On Hold** | Open statuses for blocked or paused work |
+| **Impediment**, **Communication Stopped** | Open statuses for blocked work |
+| **On Hold** | An open status for a postponed deal. Its reminders and automatic emails pause, and its work leaves your overdue lists (see [When a closing is postponed](#when-a-closing-is-postponed-and-you-have-no-new-dates)) |
 | **Closed** | A terminal status for transactions that closed successfully |
 | **Cancelled** | A terminal status for transactions that fell through or should stop active workflow |
 
@@ -2620,13 +2621,19 @@ You can change a transaction's status in a few ways:
 
 ### When a closing is postponed and you have no new dates
 
-1. Click the status chip at the top of the deal and choose **On Hold**. On Hold is a label: reminders and scheduled emails keep going until you do step 2.
-2. Open each pending key date that no longer applies and set its status to **N/A**. Leave **Also skip the linked tasks?** checked. This stops that date's reminders and scheduled emails, and the emails scheduled from the tasks it skips.
-3. Check the deal for tasks still open and emails still scheduled, and skip or cancel any you don't want.
+1. Click the status chip at the top of the deal and choose **On Hold**. The deal's reminders, scheduled emails and texts, task emails and Sofia's follow-ups stop going out. Nothing is deleted, and you can still send an email or text yourself.
+2. When you have new dates, change the status back, then type the new dates. The tasks, reminders and emails that count from them move to the new day.
 
-When you have new dates, open each key date and click **Restore**. Its skipped tasks reopen. Then type the new date: the tasks and reminders that count from it move to the new day. Scheduled emails that were cancelled don't come back, so add those again. Change the status back last.
+While a deal is On Hold:
 
-Don't clear the date instead: a key date with no date keeps its reminders on the old day. Don't archive or cancel the deal either: restoring it doesn't bring back its tasks, dates or scheduled emails.
+- Its tasks and dates leave the lists on your dashboard, the overdue and due lists on the **Tasks** page, the **Deadlines** page, your morning brief and your deadline alerts.
+- They stay on the deal itself, on the calendar, and in the **All** and **Pending** task lists.
+
+Anything that came due while the deal was On Hold is not sent afterwards. If you chose On Hold by mistake and change the status back within 15 minutes, nothing is lost.
+
+If you set a key date to **N/A** while the deal was postponed, open it and click **Restore** before you type the new date. The tasks that were skipped with it reopen. Scheduled emails that were cancelled don't come back, so add those again.
+
+Don't clear a date instead: a key date with no date keeps its reminders on the old day. Don't archive or cancel the deal either: restoring it doesn't bring back its tasks, dates or scheduled emails.
 
 ## Custom statuses
 
