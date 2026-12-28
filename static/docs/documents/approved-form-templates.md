@@ -89,6 +89,8 @@ On the **Send for signature** page, these boxes are filled from the deal's open 
 - A value that is still in question on the change sheet stays blank for you to fill in.
 - With no open change sheet, the boxes are blank. A sheet that already matches a signed copy is no longer open.
 
+You can also ask Sofia to [fill one of your forms](../ai-features/ask-ai-assistant.mdx#filling-your-own-form) from the chat.
+
 **Bulk send** does not fill these boxes from a change sheet. It tells you which boxes would go out blank before you send.
 
 ## Review draft fields
