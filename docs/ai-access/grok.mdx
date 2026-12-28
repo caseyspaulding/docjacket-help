@@ -75,6 +75,19 @@ Things to ask:
 - "Use DocJacket to list my deadlines in the next 14 days."
 - "Use DocJacket to add a task to the Main St deal to call the lender tomorrow." Then, when it's done: "Mark that task complete."
 
+### Get a list every Monday and Friday {#grok-bot-routine}
+
+Grok Bot can ask DocJacket the same thing on a schedule. It calls this a **routine**. To get your upcoming closings and missing documents twice a week, send your Bot this message:
+
+> "Every Monday and Friday at 8am, use DocJacket to list my deals closing in the next 7 days, and which deals are missing required documents. Don't change anything in DocJacket."
+
+The Bot creates the routine and posts each list in the same chat. It may run up to 15 minutes before or after the time you asked for.
+
+- **Check it.** Click the Bot's name at the top of the chat. Under **Routines**, open the new one to see when it runs next.
+- **Change or stop it.** Use the switch to pause it, **Edit** to change it, or **Delete** to remove it.
+- **Missing documents** come from each deal's [Documents Needed](/docs/documents/audit-mode) list. A deal with no list shows nothing missing, so check that your deals have one.
+- **On the Free plan**, this can use up your month. Each run makes several AI tool calls, and may add one or more for each deal with missing documents. Two runs a week can go past the 50 calls a month the Free plan includes. See [Free plan limit](/docs/ai-access/use-from-your-assistant#free-plan-limit).
+
 ## Making changes
 
 xAI's help pages don't say whether Grok asks you before it makes a change in a connected app, such as moving a task.
