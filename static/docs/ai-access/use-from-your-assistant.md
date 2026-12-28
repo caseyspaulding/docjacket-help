@@ -158,6 +158,18 @@ Your AI never sends an email on its first try.
 
 If you say no, nothing is sent. Your AI should not tell you an email was sent before step 2 or 3 is done.
 
+## Copying people on an email
+
+On a client update, an agent follow-up or a document request, you can ask your AI to copy (Cc) people. For example:
+
+> Email the buyer on 123 Main Street a short weekly update. Copy the listing agent and me. Show me the email before it goes.
+
+- **Who can be copied:** contacts on the deal (up to 10) and yourself.
+- **You see the copies first.** The preview shows who is copied, before you say yes.
+- **Nobody without an email address, or marked do not email, is copied.** Your AI tells you why, and does not prepare the email with that person on it.
+- **A bounced address, or one marked as spam,** is left off, and your AI names the person.
+- **You can't ask for a Bcc or give a typed address.** To copy someone, add them to the deal as a contact first.
+
 ## Emails send from your own mailbox {#own-mailbox}
 
 Before your AI can send an email, connect your Gmail or Outlook account in DocJacket under **Settings > Integrations**. Every email your AI writes (client updates, agent follow-ups, emails to agents, document requests, held emails it releases, and documents sent to your compliance system) goes out only from the connected mailbox of the person who says yes. It never goes from DocJacket's email service or from the account owner's mailbox, whatever your organization's **Only send transaction email from a connected mailbox** setting says.

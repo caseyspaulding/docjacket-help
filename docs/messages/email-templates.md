@@ -86,6 +86,14 @@ If a party isn't on the deal yet, its contact block simply renders nothing — s
 
 If a valid smart field does not have data on the transaction, DocJacket can show a missing-variable warning. Update the transaction data or edit the email before sending.
 
+Sometimes the deal has the date under another field. The notice then names that field and its day. You see this in the email composer, the task email window, and the template editor's preview with a deal. It covers:
+
+- **Effective, Acceptance, Binding Agreement and Contract Date.** For example, on a New Jersey deal, Effective Date is empty and the notice shows the Binding Agreement Date (end of attorney review).
+- **A time field,** such as a deadline's time, when the deal has the day but no time.
+- **A number-of-days field,** when the deal has the deadline date.
+
+Nothing is put into your email for you.
+
 If a placeholder is not recognized, Review & send still sends the email with that field left out and shows a banner. See [A merge field isn't recognized](../tasks/email-automation.mdx#a-merge-field-isnt-recognized).
 
 ## Tips

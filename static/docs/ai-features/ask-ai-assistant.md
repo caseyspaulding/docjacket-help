@@ -99,6 +99,7 @@ When you ask for a change, the assistant puts it on a card under its answer. For
 - Adding tasks with due dates, repeats and other details (see [below](#adding-tasks)), and renaming, rescheduling or reassigning them
 - Completing, skipping or reopening tasks (see [below](#task-outcomes))
 - Moving a key date, or marking it done, waived or not applicable
+- Moving a one-time reminder to another date (see [below](#move-a-reminder))
 - Adding a key date, changing its details, resetting or recalculating dates, and more (see [Key dates](#key-dates))
 - Adding, editing, pinning or removing an internal note (see [Internal notes](#internal-notes))
 - Adding someone to a deal, taking them off, or moving them to another role
@@ -153,6 +154,12 @@ If some of the tasks changed after the card was made, the ones that changed are 
 The assistant can see a deal's completed and skipped tasks as well as its open ones, so you can ask about a task that's already closed, or ask to reopen one.
 
 For what Undo does on these cards, see [Undo and what can't be undone](#undo).
+
+### Moving a reminder {#move-a-reminder}
+
+Ask, for example, *"Move my reminder about the walkthrough prep to January 14."* A reminder you set for a picked date moves to the new date. You don't get a second one. If the reminder goes to anyone but you, the card names the old and new date, and nothing changes until you approve. If it goes only to you, she saves it straight away.
+
+A reminder that counts from a key date or a task's due date has no date of its own. She can change how many days before that date it goes (up to 90), but can't set it later than that date.
 
 ### Internal notes {#internal-notes}
 
@@ -214,7 +221,9 @@ Open a task on a deal's **Tasks** tab and click **Ask Sofia** in the task's draw
 
 ### Emailing an update to someone on the deal {#client-update-email}
 
-Ask Sofia to email the buyer, seller or co-agent where the deal stands, and it puts the email on a card. The card shows who it goes to (a contact already on the deal), the subject, the full message, any files from the deal's Documents attached to it (listed by name), and when it sends.
+Ask Sofia to email the buyer, seller or co-agent where the deal stands, and it puts the email on a card. The card shows who it goes to (a contact already on the deal), who is copied, the subject, the full message, any files from the deal's Documents attached to it (listed by name), and when it sends.
+
+You can ask her to copy (Cc) contacts on the deal, or you. You can't ask her for a Bcc, and she can't copy a typed address.
 
 The email sends only from **your own** connected Gmail or Outlook mailbox. It never goes from DocJacket's email service or from the account owner's mailbox, whatever your organization's **Only send transaction email from a connected mailbox** setting says. Connect a mailbox under **Settings > Integrations** first. With no connected mailbox, approving the card sends nothing: "Connect your Gmail or Outlook account to send this email. Nothing was sent."
 
