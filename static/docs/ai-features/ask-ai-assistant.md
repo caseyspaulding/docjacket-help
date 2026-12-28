@@ -73,6 +73,25 @@ If the form already has something typed in it, or is still saving, the assistant
 - **A view-only seat** can't open a filled-in form. The assistant tells you so.
 - **A form that can't open at all.** If the form never appears, the line under the answer reads "The form did not open, so nothing was filled in." Nothing was changed, so ask again.
 
+## Filling your own form {#filling-your-own-form}
+
+Sofia can fill a form your organization has published under **Templates > PDF Forms**, such as your amendment, addendum, counter offer or listing agreement. Open the deal and ask, for example:
+
+- *"Fill our amendment for this deal."*
+- *"Fill our listing agreement for this deal."*
+- *"Fill out our form for this deal."* When more than one published form has [boxes for new values](../documents/approved-form-templates.md#boxes-for-new-values), she asks which one you mean.
+
+She fills the form from the deal. Boxes for new values are filled from the deal's open change sheet, which she can make when you tell her what was agreed. Her answer covers:
+
+- What she filled, and where each value came from
+- Values to check, such as ones read from an uploaded document that nobody has confirmed
+- Blank boxes, including checkboxes, which are yours to complete
+- Changes and terms on the change sheet that no box on the form takes
+
+She gives you a link to the deal's **Send for signature** page with that form filled in. Check every box there, type what is missing, and send it yourself. Asking Sofia to fill a form saves and sends nothing.
+
+A deal needs a brokerage or team chosen first. Members limited to their own deals can't use signing forms.
+
 ## It prepares changes for you to approve {#approve-changes}
 
 When you ask for a change, the assistant puts it on a card under its answer. For example, it can prepare:
