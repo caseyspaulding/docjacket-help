@@ -20,7 +20,7 @@ Use the one you already pay for. They all connect to the same DocJacket account.
 
 | AI | Plan needed | Can make changes? | Setup |
 |---|---|---|---|
-| **[Claude](/docs/ai-access/claude)** (web, Claude Desktop, [Cowork](/docs/ai-access/cowork)) | Any Claude plan. The Free plan allows one custom connector. On Team or Enterprise, an owner adds connectors. | Yes | Paste the address, sign in |
+| **[Claude](/docs/ai-access/claude)** (web, Claude Desktop, [Cowork](/docs/ai-access/cowork)) | Any Claude plan in chat. Cowork needs a paid plan. On Team or Enterprise, an owner adds the DocJacket connector first. | Yes | Add the DocJacket plugin, sign in |
 | **[ChatGPT](/docs/ai-access/codex)** | ChatGPT Business, Enterprise or Edu for a full connection; Pro for read-only | Business, Enterprise and Edu: yes. Pro: no, read only. | Add a custom MCP server in Plugins, sign in |
 | **[Codex](/docs/ai-access/codex)** | A ChatGPT plan that includes Codex | Yes | Install the DocJacket plugin, sign in |
 | **[Gemini](/docs/ai-access/gemini)** (Gemini app) | No paid plan needed. A personal Google account, 18 or over, in the US. Not yet for work or school accounts. | Yes. Gemini asks you to confirm each change. | Add a custom app in Connected Apps, sign in |
@@ -44,7 +44,9 @@ What it can do depends on the access you give it. See [The consent screen](#the-
 
 ## Connect in 3 steps
 
-You need the DocJacket address:
+Using Claude? You don't need an address. Go to [Connect Claude](#connect-claude).
+
+For other AI apps, you need the DocJacket address:
 
 ```
 https://mcp.docjacket.com/mcp
@@ -60,13 +62,13 @@ Longer guides: [Connect Claude](/docs/ai-access/claude), [Connect Cowork](/docs/
 
 ### Connect Claude
 
-1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab.
-2. Click **Add** at the top right, then **Add custom connector**.
-3. Type a name, such as DocJacket, paste the address above, and add the connector.
-4. Sign in to DocJacket if asked.
-5. On the DocJacket screen, choose the access you want and click **Allow**.
+1. In Claude, open **Plugins** in the left sidebar. If you see **Customize** instead, open that, then **Plugins**.
+2. Search for **DocJacket**. This link takes you there: [DocJacket in Claude's plugins](https://claude.ai/plugins?q=docjacket).
+3. Open **DocJacket** and click **Add**.
+4. If Claude doesn't ask you to connect right away, look under **Connectors** on the plugin's page and connect DocJacket there.
+5. Sign in to DocJacket if asked. Then choose the access you want and click **Allow**.
 
-On a Claude Team or Enterprise plan, an owner of your Claude organization may need to add the connector before you can connect to it. The connector also works in Claude Desktop and Cowork.
+On a Claude Team or Enterprise plan, an owner of your Claude organization may need to add the connector before you can connect to it. The plugin also works in Claude Desktop, Cowork and Claude Code. Can't add plugins? See [Other ways to connect](/docs/ai-access/claude#other-ways-to-connect).
 
 ### Connect ChatGPT
 

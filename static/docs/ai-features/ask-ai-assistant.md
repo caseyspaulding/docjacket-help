@@ -219,6 +219,17 @@ Sofia can look up what you told her in an earlier chat in the app. Ask, for exam
 
 This is separate from [what she remembers](./what-sofia-remembers.mdx): it works with **Learn from my chats** off too. It doesn't work by text message or in the setup assistant.
 
+### Who still has to sign? {#who-has-signed}
+
+On a deal, ask Sofia about the documents you sent for signature from DocJacket. For example:
+
+- *"Who still has to sign on this deal?"*
+- *"Remind them."*
+
+She lists each document and each signer: who signed, who opened it, who has not opened it, and who is waiting for their turn in an in-order request, with the dates. She also says when a signing email bounced or was not sent, a link expired or a signer declined. She never shows a signing link, and she can't see envelopes sent from other e-signature platforms.
+
+When you ask her to remind a signer, she puts the reminder on a card. **Nothing is emailed until you approve the card.** She won't prepare a reminder for someone who has signed or declined, is waiting for their turn, or has an expired link. If anyone has declined a packet, she won't prepare a reminder for anyone else in it. This is separate from the one reminder DocJacket emails on its own after 3 days. See [Signature Requests](../documents/signature-requests.mdx).
+
 ## Building, publishing and sharing an Online Form {#online-forms}
 
 Ask Sofia to build an [Online Form](../templates/online-forms.md) and it can do the work in the chat. This is about Sofia; it doesn't read form submissions. For example:
@@ -396,7 +407,9 @@ While it is running, the Sofia panel's header shows **Setup assistant**.
 - **It doesn't ask whether someone is your client agent.** Once you have a real deal, its first card proposes you as coordinator for the client agent with the most deals, plus a fee only when your deals suggest one. Approve it to say yes, or Dismiss it if that person isn't one of your agents.
 - **Archiving a contact role or document category hides it; it never deletes it.** Deals that already use it keep it. DocJacket's own roles can't be changed; the assistant offers your own copy instead.
 - **It can change your deal field options:** the choices in a deal's Type, Side, Financing Type and Property Type pickers. For example, ask *"Add Auction as a transaction type"*. She can add, hide and show options, and choose which one new deals start on. If deals already use an option, she changes the name the picker shows and those deals keep what they have. DocJacket's own options can't be renamed: hide one and add your own. You approve each change on a card, and you can undo it for 7 days.
-- **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control.
+- **It can change your contingency types.** She can add, rename, hide and show them. The card says what changes on your deals, and hiding a type keeps the statuses already set.
+- **It can change the order of your lists:** deal statuses, Waiting On options, document sections, contingency types, transaction types, sides, financing types, financing programs and property types. She can also set whether a deal status has a Pipeline column or counts as still on the market.
+- **For things it can't change itself**, such as connecting your email account or your email safety settings, it takes you to the right page and points at the control. If you connect your email this way, you come back to Sofia's conversation after you sign in. She says "Email connection is done." and names the next step. Press **Continue** to go on.
 - **It shows the next step.** Once a card is approved, a line under Sofia's newest answer names what comes next, such as **Next: Email signature**, with a **Continue** button. If the step isn't done, the line says **Still open:** and the step's name. There is no line while a card or question is waiting for you.
 
 ### Your email signature {#setup-signature}
