@@ -103,7 +103,7 @@ Resetting the shared wording at the top does **not** wipe the types you customiz
 
 ### Including the appointment time
 
-Appointment messages accept an `{{appointment_time}}` merge field, filled from the **Time (optional)** field on the key date. It's empty when nobody typed a time, so write the sentence to read sensibly either way, or use it only on the types your team always schedules.
+Appointment messages accept an `{{appointment_time}}` merge field, filled from the **Time** field on the key date. It's empty when nobody typed a time, so write the sentence to read sensibly either way, or use it only on the types your team always schedules.
 
 Key-date **reminders** already include the time on their own — you don't need to add anything for those. See [Key Dates & Financials](../transactions/key-dates-and-financials.mdx#adding-the-appointment-time).
 
