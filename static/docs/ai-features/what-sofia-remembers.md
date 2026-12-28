@@ -23,6 +23,7 @@ She also keeps a list of the Playbooks and email templates you asked her to make
 - One-off requests and questions, apart from the list above
 - Deal data that has its own field in DocJacket (dates, prices and so on)
 - Who gets a message, when it is sent, and requirements
+- An answer you choose on one of her question cards, unless the answer itself asks her to remember it
 - Anything she read from an email, a document, a web page or a tool
 - Passwords, card, bank or ID numbers, codes, email addresses and phone numbers
 - A client's personal information or protected characteristics
@@ -32,6 +33,8 @@ She also keeps a list of the Playbooks and email templates you asked her to make
 ## What a memory can never do
 
 A memory never gives Sofia a new permission and never skips an approval. It never changes who receives a message, when it is sent, or a date. Anything that needs your approval still waits for it.
+
+Fees, settings, dates and contacts come from your account, not from a memory. Sofia is told to look them up there, even when she remembers something about them.
 
 ## See, edit, delete or turn it off
 

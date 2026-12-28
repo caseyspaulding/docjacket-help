@@ -2,6 +2,8 @@
 // words it (docs/ai-access/*.mdx); keep them in step when a page changes. Deals are invented
 // DEMO deals; no real customer data, and no token is ever drawn (keys show as dots).
 import React from 'react';
+import {textAddTask, textDraftEmail, textMoveDate} from './textChangeFlows';
+import {linkPhone, textQuestions} from './textFlows';
 import type {Flow, Step} from './types';
 import {
   ChatAnswer,
@@ -69,66 +71,107 @@ const answerLines = (at: number): TermLine[] => [
 
 const CLAUDE = {name: 'Claude', initial: 'C', tone: '#D97757', returnTo: 'claude.ai'};
 
-const ClaudeCustomize = ({t, tabAt, addAt}: {t: number; tabAt: number; addAt?: number}) => (
+/** Claude's Plugins page: the search box, then DocJacket in the results. */
+const ClaudePlugins = ({t, typeAt, openAt}: {t: number; typeAt: number; openAt: number}) => {
+  const found = t >= typeAt + 900;
+  return (
+    <div className="cw-page">
+      <div className="cw-page__head">
+        <span className="cw-h">Plugins</span>
+      </div>
+      <span className={`cw-input${on(t >= typeAt - 200 && !found, 'is-focus')}`} data-cw="search">
+        <Typed text="DocJacket" t={t} start={typeAt} ms={70} />
+      </span>
+      <div className="cw-rows">
+        {found ? (
+          <div className={`cw-row${on(t >= openAt, 'is-hover')}`} data-cw="docjacket">
+            <span className="cw-row__icon" />
+            <span className="cw-row__text">
+              <span className="cw-field__label">DocJacket</span>
+              <Sk w={12} />
+            </span>
+          </div>
+        ) : (
+          [6, 4.5, 5.5].map((w, i) => (
+            <div key={i} className="cw-row">
+              <span className="cw-row__icon" />
+              <span className="cw-row__text">
+                <Sk w={w} dark />
+                <Sk w={w + 4} />
+              </span>
+            </div>
+          ))
+        )}
+      </div>
+    </div>
+  );
+};
+
+/** The DocJacket plugin's own page: Add, then its connector. */
+const ClaudePluginPage = ({t, addAt, connectAt}: {t: number; addAt: number; connectAt?: number}) => (
   <div className="cw-page">
     <div className="cw-page__head">
-      <span className="cw-h">Customize</span>
-      {addAt !== undefined && (
-        <span className={`cw-btn cw-btn--dark${on(t >= addAt && t < addAt + 350, 'is-pressed')}`} data-cw="add">
-          + Add
+      <span className="cw-h">DocJacket</span>
+      {t < addAt + 500 ? (
+        <span className={`cw-btn cw-btn--dark${on(t >= addAt, 'is-pressed')}`} data-cw="add">
+          Add
         </span>
+      ) : (
+        <span className="cw-btn">Added</span>
       )}
     </div>
-    <div className="cw-tabs">
-      <span className="cw-tab">
-        <Sk w={3} />
-      </span>
-      <span className={`cw-tab${on(t >= tabAt)}`} data-cw="tab-connectors">
-        Connectors
-      </span>
-      <span className="cw-tab">
-        <Sk w={2.5} />
-      </span>
+    <div className="cw-rows">
+      <Sk w={16} />
+      <Sk w={13} />
     </div>
-    <div className={`cw-rows cw-fade${on(t >= tabAt + 150)}`}>
-      {[6, 4.5, 5.5].map((w, i) => (
-        <div key={i} className="cw-row">
-          <span className="cw-row__icon" />
-          <span className="cw-row__text">
-            <Sk w={w} dark />
-            <Sk w={w + 4} />
+    <div className="cw-page__head cw-page__head--sub">
+      <span className="cw-field__label">Connectors</span>
+    </div>
+    <div className="cw-rows">
+      <div className="cw-row">
+        <span className="cw-row__icon" />
+        <span className="cw-row__text">
+          <span className="cw-field__label">DocJacket</span>
+        </span>
+        {connectAt !== undefined && (
+          <span
+            className={`cw-btn cw-btn--dark${on(t >= connectAt && t < connectAt + 350, 'is-pressed')}`}
+            data-cw="connect"
+            style={{marginLeft: 'auto'}}>
+            Connect
           </span>
-        </div>
-      ))}
+        )}
+      </div>
     </div>
   </div>
 );
 
-const ClaudeShell = ({t, customizeOn, children}: {t: number; customizeOn: boolean; children: React.ReactNode}) => (
+const ClaudeShell = ({pluginsOn, children}: {pluginsOn: boolean; children: React.ReactNode}) => (
   <div className="cw-app">
-    <ChatSide items={[{w: 3.5}, {w: 4.5}, {w: 4}, {label: 'Customize', cw: 'customize', on: customizeOn}]} />
+    <ChatSide items={[{w: 3.5}, {w: 4.5}, {w: 4}, {label: 'Plugins', cw: 'plugins', on: pluginsOn}]} />
     <div className="cw-main">{children}</div>
   </div>
 );
 
 const claude: Flow = {
   caption:
-    'An animated walkthrough of connecting Claude on the web to DocJacket: open Customize and the Connectors tab, add a custom connector with the DocJacket address, sign in to DocJacket, click Allow, and ask Claude what needs your attention today.',
+    'An animated walkthrough of connecting Claude on the web to DocJacket: open Plugins, search for DocJacket, add the plugin, connect it, sign in to DocJacket, click Allow, and ask Claude what needs your attention today.',
   note: "A simplified drawing. Claude's own screens may look a little different; grey bars stand for text we don't spell out.",
   steps: [
     {
-      short: 'Open Connectors',
+      short: 'Open Plugins',
       text: (
         <>
-          In Claude, click <b>Customize</b> in the left sidebar, then open the <b>Connectors</b> tab.
+          In Claude, open <b>Plugins</b> in the left sidebar. If you see <b>Customize</b> instead, open that, then{' '}
+          <b>Plugins</b>.
         </>
       ),
       url: 'claude.ai',
-      duration: 4800,
-      cursor: [...click(400, 'customize'), ...click(2200, 'tab-connectors')],
+      duration: 3600,
+      cursor: click(500, 'plugins'),
       render: (t) => (
-        <ClaudeShell t={t} customizeOn={t >= 1100}>
-          <div className={`cw-layer cw-fade${on(t < 1200)}`}>
+        <ClaudeShell pluginsOn={t >= 1200}>
+          <div className={`cw-layer cw-fade${on(t < 1300)}`}>
             <div className="cw-empty">
               <Sk w={10} dark />
               <div className="cw-composer cw-composer--idle">
@@ -136,73 +179,42 @@ const claude: Flow = {
               </div>
             </div>
           </div>
-          <div className={`cw-layer cw-fade${on(t >= 1200)}`}>
-            <ClaudeCustomize t={t} tabAt={2900} />
+          <div className={`cw-layer cw-fade${on(t >= 1300)}`}>
+            <ClaudePlugins t={-1} typeAt={1e9} openAt={1e9} />
           </div>
         </ClaudeShell>
       ),
     },
     {
-      short: 'Add custom connector',
+      short: 'Find DocJacket',
       text: (
         <>
-          Click <b>Add</b> at the top right, then <b>Add custom connector</b>.
+          Search for <b>DocJacket</b> and open it.
         </>
       ),
-      url: 'claude.ai',
-      duration: 4200,
-      cursor: [...click(300, 'add'), ...click(1700, 'add-custom')],
+      url: 'claude.ai/plugins',
+      duration: 4800,
+      cursor: [...click(200, 'search'), ...click(2700, 'docjacket')],
       render: (t) => (
-        <ClaudeShell t={t} customizeOn>
-          <ClaudeCustomize t={t} tabAt={-1} addAt={1000} />
-          <div className={`cw-menu cw-pop${on(t >= 1050)}`}>
-            <span className="cw-menu__item">
-              <Sk w={5} />
-            </span>
-            <span className={`cw-menu__item${on(t >= 2000 && t < 2700, 'is-hover')}`} data-cw="add-custom">
-              Add custom connector
-            </span>
-          </div>
+        <ClaudeShell pluginsOn>
+          <ClaudePlugins t={t} typeAt={1200} openAt={3400} />
         </ClaudeShell>
       ),
     },
     {
-      short: 'Name and address',
+      short: 'Add and connect',
       text: (
         <>
-          Type a name, such as DocJacket, paste {code(MCP_URL)}, and add the connector.
+          Click <b>Add</b>. If Claude doesn&apos;t ask you to connect right away, connect DocJacket under{' '}
+          <b>Connectors</b>.
         </>
       ),
-      url: 'claude.ai',
-      duration: 5400,
-      cursor: [...click(0, 'f-name'), ...click(1500, 'f-url'), ...click(3400, 'dialog-add')],
+      url: 'claude.ai/plugins',
+      duration: 5000,
+      cursor: [...click(300, 'add'), ...click(2600, 'connect')],
       render: (t) => (
-        <ClaudeShell t={t} customizeOn>
-          <ClaudeCustomize t={t} tabAt={-1} addAt={-1} />
-          <div className="cw-overlay is-on" />
-          <div className="cw-dialog">
-            <span className="cw-dialog__title">Add custom connector</span>
-            <span className="cw-field">
-              <span className="cw-field__label">Name</span>
-              <span className={`cw-input${on(t >= 700 && t < 2200, 'is-focus')}`} data-cw="f-name">
-                <Typed text="DocJacket" t={t} start={900} ms={55} />
-              </span>
-            </span>
-            <span className="cw-field">
-              <span className="cw-field__label">URL</span>
-              <span className={`cw-input${on(t >= 2200 && t < 4100, 'is-focus')}`} data-cw="f-url">
-                <Typed text={MCP_URL} t={t} start={2300} ms={35} />
-              </span>
-            </span>
-            <span className="cw-dialog__actions">
-              <span className="cw-btn">
-                <Sk w={2.5} />
-              </span>
-              <span className={`cw-btn cw-btn--dark${on(t >= 4100 && t < 4450, 'is-pressed')}`} data-cw="dialog-add">
-                Add
-              </span>
-            </span>
-          </div>
+        <ClaudeShell pluginsOn>
+          <ClaudePluginPage t={t} addAt={1000} connectAt={3300} />
         </ClaudeShell>
       ),
     },
@@ -229,15 +241,15 @@ const claude: Flow = {
     },
     {
       short: 'Start a new chat',
-      text: "Start a new chat. DocJacket's tools are loaded for the access you chose.",
+      text: 'Start a new chat and ask, "What needs my attention today?"',
       url: 'claude.ai/new',
       duration: 7200,
       cursor: click(1900, 'send'),
       render: (t) => (
-        <ClaudeShell t={t} customizeOn={false}>
+        <ClaudeShell pluginsOn={false}>
           <ChatAnswer
             t={t}
-            question="What needs my attention today across DocJacket?"
+            question="What needs my attention today?"
             typeAt={300}
             sentAt={2600}
             answerAt={3800}
@@ -1081,7 +1093,7 @@ const grok: Flow = {
   ],
 };
 
-export const FLOWS = {claude, chatgpt, codex, 'claude-code': claudeCode, 'gemini-cli': geminiCli, gemini: geminiApp, grok} satisfies Record<
+export const FLOWS = {claude, chatgpt, codex, 'claude-code': claudeCode, 'gemini-cli': geminiCli, gemini: geminiApp, grok, 'text-questions': textQuestions, 'link-phone': linkPhone, 'text-move-date': textMoveDate, 'text-draft-email': textDraftEmail, 'text-add-task': textAddTask} satisfies Record<
   string,
   Flow
 >;

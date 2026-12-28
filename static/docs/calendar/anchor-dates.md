@@ -21,6 +21,8 @@ When you generate a closing timeline from a Playbook template, each key date rul
 
 The **anchor date** is usually the date the contract became binding. Which name that date goes by depends on your state — see [Which date your deadlines count from](#which-date-your-deadlines-count-from) below. It can also be another of the dates in the **Anchor Date** dropdown, such as Listing Date, Closing Date or Possession Date. That dropdown is a fixed list: a date that isn't in it, such as a lease commencement date, can't be an anchor. To make a task follow a date like that, see [Follow a date that isn't an anchor](#follow-a-date-that-isnt-an-anchor).
 
+When you use a DocJacket starter Playbook, its **loan date** and **appraisal date** are never later than Closing. If the starter counts 30 days for the loan and the deal closes in 20, the loan date is the Closing date, and it moves when Closing moves. A number of days you set yourself, a date you type, and a date or number of days from the contract are kept as they are, even after Closing.
+
 ## Setting the anchor date
 
 When you generate a timeline, DocJacket uses the transaction dates already entered on the deal. The Generate Timeline dialog shows the available anchor dates before you apply the template, including dates that are not set yet.

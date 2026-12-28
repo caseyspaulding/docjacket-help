@@ -36,16 +36,17 @@ The free plan is a great way to try DocJacket before committing. It includes:
 - Email automation, templates, and Playbook templates
 - AI Access: connect Claude, ChatGPT, Codex and other AI assistants (included with every plan; on Free, your organization gets 50 AI tool calls a month, while paid plans have no monthly limit; see [Connect your AI](../ai-access/use-from-your-assistant.mdx#free-plan-limit))
 
-Upgrade to a paid plan for unlimited active transactions and AI extractions, SMS messaging, and a custom domain.
+Upgrade to a paid plan for unlimited active transactions and AI extractions, plus SMS messaging. A custom domain is included on every plan.
 
 ### What happens at your third deal
 
-The free plan counts every deal you've ever created, not just the open ones, and the count doesn't reset each month.
+The free plan counts every deal you've ever created, not just the open ones, and the count doesn't reset each month. Offers are the exception: a deal at an offer status uses none of your 3 deals until it goes under contract.
 
 - **Where to see your count:** the badge at the top of every page, and **Settings › Billing**. At 3 of 3, a banner appears.
 - **Your 3 deals keep working.** Keep running their tasks, emails and documents right through closing.
 - **Archiving or deleting a deal doesn't free a slot.** If a deal fell through, mark it **Cancelled** instead; that returns one slot.
 - **An addendum or counter for a deal you already have** needs no new slot. When you upload it, choose **Add to Existing Transaction**.
+- **Offers** (a status your workspace has set to the type **Offer**) don't count. Moving one to any open status, or straight to closed, uses one deal, and it stays counted if it goes back to an offer. If all your deals are used, it stays an offer until you upgrade. An offer that is turned down and marked **Cancelled** uses no deal and gives none back.
 - **Starting a fourth deal is paused** until you upgrade. Nothing you've already built is touched. **Upgrade to Pro** removes the limit, and your deals, documents and settings stay as they are.
 
 Not sure where you stand? Ask Sofia, your AI assistant. She checks your own account and explains the limit.

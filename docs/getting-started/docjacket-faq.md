@@ -78,7 +78,7 @@ Upload the new version of the PDF and map it. DocJacket doesn't depend on a buil
 
 ### Does DocJacket check a contract for missing signatures?
 
-Yes, on paid plans, and you start it by hand. Signature review reads a contract you choose and lists each signature, initials and date field as filled, blank or unclear.
+Yes, for the contract forms we have set up so far, on paid plans, where signature review is turned on. You start it by hand on a PDF, and it flags signature, initials and date lines that look blank. If it can't check a form yet, the document says so: check that file's signatures yourself.
 
 ### What documents can DocJacket read?
 
