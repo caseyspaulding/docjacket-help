@@ -22,6 +22,8 @@ An **Agent Briefing** is an automatic digest that keeps an agent on top of their
 
 That's it — the briefing sends itself from then on, always reflecting the current task list.
 
+If your organization requires a connected mailbox and none is connected, the card says so and nothing goes out.
+
 ## What the agent receives
 
 - An **email** listing their overdue tasks and tasks due in the next 7 days, grouped by deal, with a link to their agent portal. It sends **from your connected Gmail or Outlook**, so it looks like it came from you and replies come back to you.

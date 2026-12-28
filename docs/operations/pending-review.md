@@ -44,6 +44,17 @@ Depending on the draft, you may be able to:
 
 This tab is the review-first safety step for automation output. Click a card to open the detail view. Nothing sends from here until you approve, send, skip, or dismiss the item.
 
+### Attached files
+
+An email card says what goes out with the email before you approve it. Under the recipient it shows **Attached:** and the name of each file, as the recipient will receive it. With two or more files it also shows how many.
+
+An amber line under it means the list needs a look:
+
+- **1 attached file is missing** (or **2 attached files are missing**): the file was deleted or moved off the deal. Open the email to check what is left before you approve.
+- **Couldn't list the attached files**: open the email to see them.
+
+An assistant connected to DocJacket is shown the same file names and the same missing count before it asks you to approve.
+
 ### Portal links ready
 
 A new deal with a client or one of your agents who has not been sent a portal link gets a **Portal links ready** card. It lists who would get a link and which one. Untick anyone, then click **Send portal links**, or click **Dismiss**. This card has its own buttons and is left out of **Approve All**, so it only sends when you choose who gets a link. See [Sharing Portal Links](../client-portal/sharing-portal-links.mdx#the-portal-links-ready-card).
@@ -55,6 +66,10 @@ A rule that sends when a deal enters a status, or when a Playbook task is comple
 ### Attachments from another deal
 
 Every document attached to a draft must be on that draft's deal. If one is not, approving the draft is refused with "One of the attached documents is not on this deal. Remove it from the draft and approve again." Remove the document from the draft and approve again.
+
+### A deleted or unreadable document
+
+If an attached document was deleted or its file can't be opened when the email is about to be sent, nothing is sent: the email goes back to Review, where you can remove that document and approve again.
 
 ### New deals from email
 

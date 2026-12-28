@@ -40,9 +40,12 @@ The buttons at the top of the page:
 Type into **Message the assistant** and click **Send**, or click **Draft everything** to have the assistant fill in every step for you to review.
 
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
+- **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
+- **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
 - **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
 - **It tells you what a Playbook can't hold.** If you ask for something a Playbook doesn't store, such as a PDF or a flyer, the assistant says so first and carries on with the rest of the step.
+- **Ask for the task emails.** For example, *"Suggest the task emails."* She takes who gets each email from the task's name, such as "Send lender introduction email", and tells you who each one goes to. If she can't tell who an email is for, she asks **Who should get this email?** and doesn't draft it until you answer. An email she writes greets the person it goes to, uses the deal agent's name for the agent, and is signed with your name. Check the recipients on **Review**.
 - **Report templates aren't used for task emails.** Templates in your **Reports** category are left out when the assistant picks an email for a task.
 
 ## Change many tasks at once {#change-many-tasks-at-once}
@@ -81,6 +84,8 @@ After the Playbook is created, the subtasks work like any others. See [Subtasks]
 
 You can also set up Playbooks without opening the builder first. On any deal, open **Ask Sofia** and ask her to set up your Playbooks from how you work. Sofia asks one question at a time: the states you work in, the sides you work (buyer, seller or both), the kinds of deals you handle, and any brokerage that needs its own Playbook. She then shows which of your deals would get a Playbook today, offers DocJacket's starters for each kind of deal with none, and puts one Playbook on each card. Nothing is created until you approve the card.
 
+Before you approve, check **Day counts** on the card. It lists how each key date is counted, such as "3 business days after Contract Date". A number that is the Key Date Library's own is marked "(from the key date library)". Check the numbers against your contract, and tell Sofia if one is wrong.
+
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
     src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
@@ -108,9 +113,9 @@ When a task's condition changes, Review lists it as **Condition: before → afte
 
 ## Drafts
 
-You have one open draft at a time. Leaving the builder keeps it, and **Create with AI** opens that draft again instead of starting a new one.
+You can have two drafts open at a time: one new Playbook, and one set of changes to a Playbook you already have (**Improve with Sofia**). Leaving the builder keeps both. **Create with AI** opens your new Playbook's draft again instead of starting another one.
 
-While a draft is open, the Playbooks page shows "You have a Playbook draft in progress. Nothing in it has been created yet." with three buttons:
+While a new Playbook's draft is open, the Playbooks page shows "You have a Playbook draft in progress. Nothing in it has been created yet." with three buttons:
 
 - **Continue your draft** reopens it.
 - **Dismiss** hides the notice. The draft is kept.

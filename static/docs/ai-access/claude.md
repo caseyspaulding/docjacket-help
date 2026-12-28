@@ -1,23 +1,13 @@
 ---
 sidebar_label: Connect Claude
 sidebar_position: 3
-description: Connect DocJacket to Claude.ai, Claude Desktop, Claude Code, or Cowork using the official Claude plugin. Paste-URL-and-go via OAuth 2.1.
+description: Connect DocJacket to Claude by adding the DocJacket plugin. Find it in Claude's plugins, click Add, sign in and click Allow. Works in Claude on the web, Claude Desktop, Cowork and Claude Code.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/ai-access/claude -->
 <!-- Source: docs/ai-access/claude.mdx -->
 
 # Connect Claude
-
-<div style={{position: 'relative', paddingBottom: '62.5%', height: 0, margin: '1.5rem 0', borderRadius: '8px', overflow: 'hidden'}}>
-  <iframe
-    src="https://www.loom.com/embed/5731759ff555447c9b627b4a9c31dae4?hideEmbedTopBar=true"
-    title="Connect Claude to DocJacket — 30-second walkthrough"
-    frameBorder="0"
-    allowFullScreen
-    style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%'}}
-  />
-</div>
 
 DocJacket works with every Claude surface:
 
@@ -26,20 +16,28 @@ DocJacket works with every Claude surface:
 - **Claude Code** — Anthropic's CLI for developers
 - **Cowork** — Anthropic's collaboration surface for teams
 
-The same DocJacket MCP server backs all four. A connector you add in Claude also shows up in Claude Desktop and Cowork. Claude Code connects through the DocJacket plugin.
+The easiest way to connect is the **DocJacket plugin**. You add it once to your Claude account. There is no address to paste.
 
 New to this? Start with [Connect your AI](/docs/ai-access/use-from-your-assistant).
 
-## Quick start (Claude on the web)
+## Quick start: add the DocJacket plugin {#quick-start}
 
-1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab.
-2. Click **Add** at the top right, then **Add custom connector**.
-3. Type a name, such as DocJacket, paste `https://mcp.docjacket.com/mcp`, and add the connector.
-4. Sign in to DocJacket if asked.
-5. On the DocJacket screen, choose the access you want and click **Allow**: read only, update your data, or act on your behalf. DocJacket enforces the level you pick, so a read-only connection cannot make changes, whatever the assistant tries.
-6. Start a new chat. DocJacket's tools are loaded for the access you chose.
+1. In Claude, open **Plugins** in the left sidebar. If you see **Customize** instead, open that, then **Plugins**.
+2. Search for **DocJacket**. This link takes you there: [DocJacket in Claude's plugins](https://claude.ai/plugins?q=docjacket).
+3. Open **DocJacket** and click **Add**.
+4. If Claude doesn't ask you to connect right away, look under **Connectors** on the plugin's page and connect DocJacket there.
+5. Sign in to DocJacket if asked. Then choose the access you want and click **Allow**.
+6. Start a new chat and ask, "What needs my attention today?"
 
-Plan notes: Claude's Free plan allows one custom connector. On a Claude Team or Enterprise plan, an owner of your Claude organization adds connectors. The same connector also works in Claude Desktop and Cowork.
+You can choose read only, update your data, or act on your behalf. DocJacket enforces the level you pick, so a read-only connection cannot make changes, whatever the assistant tries.
+
+Which Claude plan you need:
+
+- **In chat:** any plan, including Free.
+- **In Cowork:** a paid Claude plan.
+- **Team or Enterprise:** an owner of your Claude organization adds the DocJacket connector first. Then each person connects with their own DocJacket login. If you can't find DocJacket in the list, ask the owner whether your organization allows plugins from Claude's directory.
+
+Can't use plugins? See [Other ways to connect](#other-ways-to-connect).
 
 ## Try it
 
@@ -73,13 +71,13 @@ An email sent from the `actions` tier goes out only from your own connected Gmai
 
 You don't need to remember tool names; Claude picks the right tool from your question. To see the inventory *your* connection can reach, ask Claude to use `mcp_catalog`.
 
-## The DocJacket plugin (optional): skills and slash commands
+## What the plugin adds {#the-docjacket-plugin}
 
-The DocJacket plugin (version 0.9.0) adds fourteen skills, ten `/docjacket:` slash commands and a read-only Status Reporter. It works in Cowork and Claude Code. The plugin is optional; the connector above is all you need to use DocJacket.
+The plugin connects Claude to DocJacket and teaches it how a transaction coordinator works. It has fourteen skills, ten commands and a read-only Status Reporter.
 
-**Skills** (Claude picks the right one from what you ask): `daily-triage`, `email-triage`, `contract-intake`, `document-filing`, `closing-prep`, `follow-up-drafting`, `deal-updates`, `contact-management`, `playbook-builder`, `workspace-setup`, `compliance-filing`, `execution-workflow`, `tc-context` and `dj-cli`. What each one does: [Connect Cowork](/docs/ai-access/cowork#skills).
+**Skills** (Claude picks the right one from what you ask): `daily-triage`, `email-triage`, `contract-intake`, `email-intake`, `document-filing`, `closing-prep`, `follow-up-drafting`, `deal-updates`, `contact-management`, `playbook-builder`, `workspace-setup`, `compliance-filing`, `execution-workflow` and `tc-context`. What each one does: [Connect Cowork](/docs/ai-access/cowork#skills).
 
-**Slash commands** (typed explicitly):
+**Commands:** in chat, just ask for what you want, such as "Give me my morning briefing." In Cowork and Claude Code you can also type the command:
 
 ```
 /docjacket:morning-briefing      /docjacket:whats-next
@@ -89,13 +87,15 @@ The DocJacket plugin (version 0.9.0) adds fourteen skills, ten `/docjacket:` sla
 /docjacket:intake-contract       /docjacket:check-submissions
 ```
 
-**Status Reporter:** mention `@status-reporter` for a weekly briefing across your active deals.
+**Status Reporter** (Cowork and Claude Code): mention `@status-reporter` for a weekly briefing across your active deals.
 
 To use the plugin in Cowork, see [Connect Cowork](/docs/ai-access/cowork).
 
 ## Claude Code: install the plugin
 
-In Claude Code (the CLI), run:
+If you added the plugin in Claude and use the same account in Claude Code, it is there the next time you start a session. You don't need to install it again.
+
+To install it from the command line instead, run:
 
 ```
 /plugin marketplace add docjacket-inc/claude-plugin
@@ -106,7 +106,28 @@ On the first tool call, your browser opens the DocJacket sign-in and consent scr
 
 ## Claude Desktop
 
-Claude Desktop (the Mac / Windows app) uses the custom connectors from your Claude account. If you added DocJacket in Claude on the web, it is already there. If not, add it the same way, from **Customize**, then **Connectors**, and complete the DocJacket sign-in.
+Claude Desktop (the Mac / Windows app) uses the plugins and connectors from your Claude account. If you added DocJacket in Claude on the web, it is already there. If not, add it the same way from **Plugins**.
+
+## Other ways to connect
+
+Use a **custom connector** if you can't add plugins. It gives Claude the same DocJacket tools, without the plugin's skills and commands.
+
+1. In Claude, click **Customize** in the left sidebar, then open the **Connectors** tab. If you see **Plugins** instead, open that.
+2. Click **Add** at the top right, then **Add custom connector**.
+3. Paste `https://mcp.docjacket.com/mcp`. If Claude asks for a name, type DocJacket. Then add the connector.
+4. Sign in to DocJacket if asked, choose your access and click **Allow**.
+
+Claude's Free plan allows one custom connector. On a Claude Team or Enterprise plan, an owner of your Claude organization adds connectors.
+
+<div style={{position: 'relative', paddingBottom: '62.5%', height: 0, margin: '1.5rem 0', borderRadius: '8px', overflow: 'hidden'}}>
+  <iframe
+    src="https://www.loom.com/embed/5731759ff555447c9b627b4a9c31dae4?hideEmbedTopBar=true"
+    title="Connect Claude to DocJacket with a custom connector, a 30-second walkthrough"
+    frameBorder="0"
+    allowFullScreen
+    style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%'}}
+  />
+</div>
 
 ## Permissions, audit, and revocation
 
@@ -125,6 +146,8 @@ Inside DocJacket:
 
 **"Authorization with the MCP server failed"** — Disconnect the connector and re-add it. This clears any stale state on Claude's side. If it still fails, send the reference ID Claude shows on the error screen to <a href="mailto:support@docjacket.com">support@docjacket.com</a>.
 
+**The plugin is added but Claude can't see your deals** — Open DocJacket on Claude's **Plugins** page and look under **Connectors**. If it says **Not connected** or **Not added**, connect it there.
+
 **Tools don't appear after connecting** — Refresh the Claude page or restart Claude Desktop. The tool list is cached client-side and sometimes needs a manual refresh.
 
 **"Token is invalid, expired, or revoked"** — Your token has been revoked (from DocJacket → Settings → API & AI Access) or your assistant has been disconnected for more than 90 days. Re-consent to reconnect.
@@ -134,7 +157,7 @@ Inside DocJacket:
 ## Read more
 
 - [Contract Intake](/docs/ai-access/contract-intake) — external PDF intake when action tools are enabled; otherwise use the in-app Upload Documents wizard
-- [Slash Commands](/docs/ai-access/slash-commands) — full reference for the `/docjacket:` commands the plugin adds to Cowork + Claude Code
+- [Slash Commands](/docs/ai-access/slash-commands) — what each `/docjacket:` command in the plugin does
 - [Tool Catalog (`mcp_catalog`)](/docs/ai-access/tool-catalog) — the self-discovery tool that returns DocJacket's live inventory
 - [How the OAuth flow works](/docs/ai-access/oauth) — the underlying protocol
 - [AI Access overview](/docs/ai-access) — section index

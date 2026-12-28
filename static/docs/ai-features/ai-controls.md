@@ -50,10 +50,10 @@ A team member connects them under **Settings → API & AI access → AI**:
 
 ## By text message
 
-Texting the assistant is for questions only (see [Text the Assistant](./text-the-assistant.mdx)). By text it never includes:
+A team member can text Sofia a question or ask her for a change (see [Text the Assistant](./text-the-assistant.mdx)). She prepares the change and texts a link to review it. Nothing is saved or sent until they approve it in DocJacket while signed in, and replying YES approves nothing. By text she never includes:
 
 - money amounts, such as price, commission, fees or earnest money;
-- links of any kind;
+- links, except the one to review what she prepared;
 - notes, document text or email text;
 - your clients' phone numbers and email addresses.
 

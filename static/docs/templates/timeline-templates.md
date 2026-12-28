@@ -614,7 +614,7 @@ from the contract, are preserved either way.
 :::tip
 Leave **Replace** unticked when you're layering a second workflow onto a deal.
 
-If you applied the wrong Playbook, don't apply the right one beside it. Open the deal's **Tasks** tab, click the **...** menu on the wrong Playbook's header, and choose **Change Playbook…**. Pick the Playbook to use instead and click **Continue**. DocJacket lists what it will remove and add, and nothing changes until you click **Change Playbook**. Tasks with finished work stay under **Other tasks**. Key dates stay with their dates.
+If you applied the wrong Playbook, don't apply the right one beside it. Open the deal's **Tasks** tab, click the **...** menu on the wrong Playbook's header, and choose **Change Playbook…**. Pick the Playbook to use instead and click **Continue**. DocJacket lists what it will remove and add, and nothing changes until you click **Change Playbook**. Tasks with finished work stay under **Other tasks**. Key dates a Playbook worked out may change day or name; days you entered by hand on open key dates never change.
 
 To take a Playbook off with nothing in its place, choose **Remove Playbook** from the same menu.
 

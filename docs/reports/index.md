@@ -18,5 +18,6 @@ The **Pipeline** page is a separate sidebar page. It is documented here because 
 ## In this section
 
 - [The Reports page](./reports-page.md) — What the Overview, Agents, Workflow, Payouts, and CMA tabs show, and how to export deals to CSV
+- [Create a CMA](./create-a-cma.md) — Turn a comps report PDF into a branded pricing report
 - [Transaction Reports](./transaction-reports.mdx) — Generate, send, and schedule transaction-level reports
 - [Pipeline View](./pipeline-view.mdx) — Use the Pipeline page for transaction, task, and buyer-offer boards
