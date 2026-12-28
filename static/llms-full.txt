@@ -12055,7 +12055,7 @@ Ask Sofia to email the buyer, seller or co-agent where the deal stands, and it p
 
 The email sends only from **your own** connected Gmail or Outlook mailbox. It never goes from DocJacket's email service or from the account owner's mailbox, whatever your organization's **Only send transaction email from a connected mailbox** setting says. Connect a mailbox under **Settings > Integrations** first. With no connected mailbox, approving the card sends nothing: "Connect your Gmail or Outlook account to send this email. Nothing was sent."
 
-After you approve, the card says "Queued to send from your connected mailbox", not "Sent", because the email can still fail in your mailbox. If your organization reviews emails first, the card says **In your Review Queue** instead. Whoever approves it there needs their own connected mailbox; if they have none, the email is not sent and the approval fails with the same message.
+After you approve, the card says "Queued to send from your connected mailbox", not "Sent", because the email can still fail in your mailbox. Approving the card is the review, also when your organization reviews automatic emails first. The card says **In your Review Queue** instead when your role can't approve emails, or when a check found something for a person to look at. Whoever approves it there needs their own connected mailbox; if they have none, the email is not sent and the approval fails with the same message.
 
 Sofia can also email the deal's commission statement to the title rep, the closing attorney or the other agent. Ask *"Email the commission statement to the title rep"*. See [Have Sofia email the commission statement](../reports/transaction-reports.mdx#sofia-emails-the-statement).
 
