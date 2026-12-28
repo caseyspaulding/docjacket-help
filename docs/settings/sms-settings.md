@@ -121,6 +121,8 @@ The day before an inspection, final walk-through, closing, or appraisal, DocJack
 
 Organizations start with Confirm on all four types; changing a type affects only future texts.
 
+For inspections, the text follows the **Home Inspection** date when the deal has one with a day that isn't marked Waived or N/A. Otherwise it follows the **Inspection Deadline**. The **Inspection** setting covers both.
+
 The **Notify** text can read differently for each type — see [Different wording per appointment type](#different-wording-per-appointment-type).
 
 ## Releasing a number

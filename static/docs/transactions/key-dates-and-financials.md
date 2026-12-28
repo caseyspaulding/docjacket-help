@@ -18,6 +18,7 @@ The closing timeline on the Overview shows your most important transaction dates
 - **Contract date** — When the contract was executed
 - **Closing date** — The target closing date
 - **Inspection deadline** — When inspections must be completed
+- **Home inspection** — The day the inspection is booked for
 - **Appraisal deadline** — When the appraisal is due
 - **Financing deadline** — When the buyer's financing must be secured
 - **Possession date** — When possession transfers
@@ -76,13 +77,15 @@ Effective Date and Acceptance Date never show **Missing anchor**, because nothin
 
 ### Adding the appointment time
 
-**Time (optional)** sits just under the due date. Use it when you know what time the appointment is actually scheduled for — the 2:00 PM inspection, the 9:00 AM closing.
+**Booked an inspection?** Put it on a **Home Inspection** key date, with its day, time, location and length. Click **Add Key Date**, name it **Home Inspection** and pick **Home Inspection** as the **Key Date Type**. If the deal already has one, open that one and fill it in. Leave the **Inspection Deadline** as it is: that is the last day the contract gives you, and it doesn't move when you book.
+
+**Time** sits just under the due date. Use it when you know what time the appointment is actually scheduled for — the 2:00 PM final walkthrough, the 9:00 AM closing.
 
 It is blank until someone types it, on every date. DocJacket never guesses a time and never fills one in from the contract, because the appointment is usually scheduled after the contract is signed.
 
 Once a time is set, text reminders about that date say it:
 
-> Inspection Deadline for 123 Main St is due August 30, 2026 **at 2:00 PM.**
+> Home Inspection for 123 Main St is due August 27, 2026 **at 2:00 PM.**
 
 Leave it blank and the reminder reads exactly as it always has, naming only the day. Clear a time you no longer want with **Clear** next to the field, and the texts stop mentioning a time.
 
