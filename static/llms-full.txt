@@ -11913,7 +11913,7 @@ She fills the form from the deal. Boxes for new values are filled from the deal'
 - Blank boxes, including checkboxes, which are yours to complete
 - Changes and terms on the change sheet that no box on the form takes
 
-She gives you a link to the deal's **Send for signature** page with that form filled in. Check every box there, type what is missing, and send it yourself. A change or term with no box has no place on that form: use another form, or add a box to the template. Asking Sofia to fill a form saves and sends nothing.
+She gives you a link to the deal's **Send for signature** page with that form filled in. Check every box there, type what is missing, and send it yourself. DocJacket does not place those changes and terms on the form: type one into a blank text box if one fits, or use another form or add a box to the template. Asking Sofia to fill a form saves and sends nothing.
 
 A deal needs a brokerage or team chosen first. Members limited to their own deals can't use signing forms.
 
