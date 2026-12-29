@@ -55,6 +55,7 @@ What follows the change:
 - **Computed key dates** anchored to it shift by their rule
 - **Task due dates** that were anchored to it (from a Playbook) move too
 - DocJacket may show a **cascade preview** first, so you can review the affected dates and tasks before saving
+- When you move the closing date, the preview also lists dates in the week before closing that have no rule, under **These won't move. Should they?** Tick the ones to move with closing. If a date came from the contract, check the amendment or extension first
 
 A changed key date's own **reminders** and **scheduled emails** move with it only when the change is made on the deal edit form, on the Listing tab, by approving a counter-offer or an [Amendment changes](./amendments-and-counter-offers.mdx) card, or by Undo. The other ways a date can change above move computed key dates and Playbook task due dates, not that date's reminders and scheduled emails.
 

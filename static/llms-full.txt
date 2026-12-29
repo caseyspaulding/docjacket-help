@@ -1774,6 +1774,8 @@ When you build an email template, set the recipients as **roles** — Buyer, Sel
 
 So "Intro to Listing Agent" always goes to *this deal's* listing agent — no lookups, no copy-paste, no wrong-recipient mistakes.
 
+If nobody on the deal holds a role, a task email goes to the people in related roles, if there are any. For example, one addressed to Lender goes to the Loan Officer. An email to **Transaction Coordinator** never goes to the other side's coordinator (**Coop TC**) this way. To reach them, address **Coop TC**.
+
 Example wiring from real templates:
 
 | Email | To (roles) | CC (roles) |
@@ -2996,6 +2998,7 @@ What follows the change:
 - **Computed key dates** anchored to it shift by their rule
 - **Task due dates** that were anchored to it (from a Playbook) move too
 - DocJacket may show a **cascade preview** first, so you can review the affected dates and tasks before saving
+- When you move the closing date, the preview also lists dates in the week before closing that have no rule, under **These won't move. Should they?** Tick the ones to move with closing. If a date came from the contract, check the amendment or extension first
 
 A changed key date's own **reminders** and **scheduled emails** move with it only when the change is made on the deal edit form, on the Listing tab, by approving a counter-offer or an [Amendment changes](./amendments-and-counter-offers.mdx) card, or by Undo. The other ways a date can change above move computed key dates and Playbook task due dates, not that date's reminders and scheduled emails.
 
@@ -5397,7 +5400,7 @@ If the deal's own boxes name the person you remove, such as **Buyer** or **Listi
 
 ### Does clearing the loan officer or title contact on the deal remove them?
 
-Yes, if the company box for that role is empty too. When you empty the box and save, that person comes off the deal, and emails and reminders for that role stop going to them. People you added on the **Contacts** tab stay.
+Yes, if the company box for that role is empty too. When you empty the box and save, that person comes off the deal, and emails and reminders for that role stop going to them. People you added on the **Contacts** tab, or whose role you changed there, stay.
 
 ### Can the assistant remove or move someone for me?
 
@@ -5417,9 +5420,10 @@ On a contact's card on the **Contacts** tab, use the **Role** dropdown to move t
 
 ### Replacing a buyer or seller {#replace-buyer-or-seller}
 
-When you replace a buyer or seller on **Edit**, scheduled emails and reminders that are still waiting and are typed to the old person's own email address move to the new person's address. A **Person taken off the deal** notice names them.
+When you replace a buyer or seller on **Edit**, scheduled emails, reminders, task emails and status reports that are still waiting and are typed to the old person's own email address move to the new person's address. An approved task email that moves needs your approval again. A **Person taken off the deal** notice names them.
 
 - With no email for the new person, they stay where they are, and the notice says so.
+- Messages that stay, such as one you wrote to send later, are listed so you can check them.
 - Nothing moves if someone who stays on the deal uses that address, or if you only correct a name.
 - Putting the old person back doesn't move them back.
 
@@ -11726,6 +11730,8 @@ On a packet, you can also turn dates off under **Add to timeline?**:
 
 - **Packet, updating a deal:** a date you turn off isn't saved. If the deal already has it, the deal's own date stays.
 - **New deal from a packet:** a date you turn off isn't saved on the deal. If you turn them all off, DocJacket asks you first and then saves none of them.
+
+**A closing given only as a number of days.** If DocJacket can't add a Closing Date from it, it says so and why, and keeps a pinned note on the deal. Set the date on **Key Dates**, then unpin the note.
 
 **Playbooks use their own days for a date you leave off.** When you empty a date, untick it or turn it off, a Playbook you add later uses its own number of days for that date instead of the contract's.
 

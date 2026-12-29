@@ -95,6 +95,8 @@ On a packet, you can also turn dates off under **Add to timeline?**:
 - **Packet, updating a deal:** a date you turn off isn't saved. If the deal already has it, the deal's own date stays.
 - **New deal from a packet:** a date you turn off isn't saved on the deal. If you turn them all off, DocJacket asks you first and then saves none of them.
 
+**A closing given only as a number of days.** If DocJacket can't add a Closing Date from it, it says so and why, and keeps a pinned note on the deal. Set the date on **Key Dates**, then unpin the note.
+
 **Playbooks use their own days for a date you leave off.** When you empty a date, untick it or turn it off, a Playbook you add later uses its own number of days for that date instead of the contract's.
 
 **If the deal already has the date, it stays.** Emptying or skipping a date only keeps the contract's date from being saved. It doesn't clear the date on the deal. When you update a deal from one contract, the comparison marks the date "you emptied this" and leaves it unticked. Tick it only if you want the contract's date after all.
