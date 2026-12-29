@@ -8997,7 +8997,7 @@ Use **Review automations** to see every automation rule in the Playbook, grouped
 
 The Playbook builder includes tools for faster setup:
 
-- **AI Key Date Generator** — Describe the transaction workflow and review proposed key dates before applying them.
+- **AI Key Date Generator** — Describe the transaction workflow and review proposed key dates before applying them. A date that uses your library's timing is marked **In library**, and if a different timing was suggested, it is shown underneath.
 - **AI Task Generator** — Generate proposed tasks linked to the key dates in the Playbook.
 - **Import Tasks from CSV** — Bulk-import tasks from a spreadsheet.
 - **Export** — Download the Playbook's key dates and tasks as a CSV file. See [Print or export a Playbook's key dates and tasks](#print-or-export-a-playbooks-key-dates-and-tasks).
@@ -9372,6 +9372,8 @@ On **My Key Dates**, use **Import CSV** when you need to add multiple key dates 
 ### Key dates you create inside a Playbook
 
 A key date you make with **Create New** in a Playbook's **Add Key Date** drawer is also saved to **My Key Dates**, so it appears on this page and can be added to other Playbooks. The Playbook's own drawer has the same two tabs (**My Key Dates** and **DocJacket Key Dates**), a search box, and a state dropdown that starts as **All states**. Its link **Manage the Key Date Library** opens this page. The new key date is saved under the Playbook's state, or under **General** when the Playbook has no state.
+
+Key dates saved before December 29, 2026 now show their state too, when every Playbook that uses the date is for that one state. They are no longer suggested for other states.
 
 ## Creating a key date rule
 
@@ -11205,7 +11207,7 @@ The buttons at the top of the page:
 
 - **Leave** goes back to Playbooks. Your draft and your conversation with the assistant are kept, and you can pick them up later. If you leave while the assistant is working, its reply is there when you come back.
 - **Start from…** replaces your draft with one based on another Playbook, either one of yours or a DocJacket starter.
-- **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. A scanned PDF works too: Sofia reads up to 20 scanned pages and tells you to check the names and numbers. Pick the **State** and **Who is it for?**, then let it read them. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. While DocJacket is reading your checklist, the window stays open until it finishes, so you see your draft or why it could not be read. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
+- **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, Word (.docx), .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. A scanned PDF works too: Sofia reads up to 20 scanned pages and tells you to check the names and numbers. Pick the **State** and **Who is it for?**, then let it read them. If your checklist has separate lists for different kinds of deal, the window asks which one to build first. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. While DocJacket is reading your checklist, the window stays open until it finishes, so you see your draft or why it could not be read. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
 - **Start over** throws the current draft away and opens a blank one. DocJacket asks first: "Your current draft is thrown away and a blank one opens. Nothing has been created in your account yet."
 
 ## Working with the Playbook assistant
@@ -11268,7 +11270,9 @@ You can also set up Playbooks without opening the builder first. On any deal, op
 
 Before you approve, check **Day counts** on the card. It lists how each key date is counted, such as "3 business days after Contract Date". A number that is the Key Date Library's own is marked "(from the key date library)". Check the numbers against your contract, and tell Sofia if one is wrong.
 
-When a date Sofia suggests has the same name as one in your **Key Date Library**, and that date's state and side fit the Playbook, your library's rule is used. Her reply tells you where her suggestion was different. If your library has two rules under one name, the rule saved for the Playbook's own state is used first, then the one for its side, then the one most of your active Playbooks use, and Sofia tells you about the other rule.
+When a date Sofia suggests has the same name as one in your **Key Date Library**, and that date's state and side fit the Playbook, your library's rule is used. Her reply tells you where her suggestion was different. If your library has two rules under one name, a rule that matches her suggestion is used first, then the one saved for the Playbook's own state, then the one for its side, then the one most of your active Playbooks use, and Sofia tells you about the other rule.
+
+When Sofia adds a saved key date to the draft, it shows the name the Playbook will be saved with. If you renamed a DocJacket key date in your library, that is your own name for it.
 
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
@@ -12335,6 +12339,8 @@ Ask **What needs my attention this week?** and Sofia lists what is coming up acr
 
 You can also ask which tasks are due on a day or between two dates, for example *"Which tasks are due Friday across all my deals?"*. She lists them across your deals in date order. With a deal open, say that you mean all your deals.
 
+When you ask what key dates or tasks fall in some days, Sofia is also told how many of the other kind are due then, so she can mention both. Across all your deals, key dates on closed deals and deals **On Hold** are not counted. Ask about one of those deals to see its dates.
+
 ### Asking about a task {#ask-about-a-task}
 
 Open a task on a deal's **Tasks** tab and click **Ask Sofia** in the task's drawer. Hover text on the button reads "Ask Sofia about this task. Nothing changes until you approve it." Sofia opens with this in the message box: *Help me get this task done: "[the task name]". Tell me what it needs, and propose anything you can do for me to approve.* Nothing is sent until you press **Send**. View-only seats see the button too, because asking changes nothing.
@@ -12356,6 +12362,8 @@ Sofia can also email the deal's commission statement to the title rep, the closi
 ### Questions about a deal's notes, email and texts {#deal-reads}
 
 If a buyer or seller is typed on the deal under one name and saved as a contact under another, Sofia treats them as one person and knows both names, for example *Ann Jones, on the deal as Ann Smith*. You can ask about them by either name. Where DocJacket can't be sure they are the same person, both names stay.
+
+You can ask who added someone to a deal. If a buyer, seller or agent was typed on the deal or imported, Sofia says who added them is not recorded.
 
 On a deal, Sofia can look up the deal's internal notes, email, text messages, scheduled sends, consistency checks, change history, key-date history, agreements, and TC fees and invoices. Use it for questions like *"What did the lender say in the last email?"* It only reads. It doesn't mark an email as read or change anything on the deal, and it never shows payment links. It reads the deals you can see; if your role is limited to your own deals, that means the deals you are on.
 
@@ -18661,6 +18669,8 @@ Each row shows:
 - The outcome (success / error)
 - Latency in milliseconds
 - A timestamp
+
+When an assistant changes several key dates in one call, the log shows when a date in the batch was refused. An assistant can name a key date type as `inspection_deadline` or `closing_date`.
 
 Filter by client to see what one AI surface has been doing. Filter by tool to spot unusual activity. The log is per-organization and immutable.
 
