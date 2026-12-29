@@ -93,7 +93,7 @@ A two-minute check here saves fixing emails and dates later. Look at these first
 - **Contract date, effective date and closing date.** Most deadlines count from these, so one wrong date moves every task after it.
 - **Blank dates.** Only dates found on the contract are filled in. A blank date is normal when the contract doesn't have it; add the ones you know.
 
-When it looks right, click **Create deal**. DocJacket then suggests the Playbook for your state and side. Click **Apply this checklist**, or choose another. You can change anything on the deal later.
+When it looks right, click **Create deal**. DocJacket then suggests the Playbook for your state and side. Click **Apply this checklist**, or choose another. If the Playbook can't be added, or DocJacket can't confirm that it was, it says so and lets you try again. You can change anything on the deal later.
 
 ## Fix a field after the deal is created
 

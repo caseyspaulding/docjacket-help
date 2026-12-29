@@ -76,6 +76,8 @@ Here is how it works:
 2. Open the link. If you're signed out, sign in and you land on the same card.
 3. Check the card, then choose **Approve all**, **Edit** or **Dismiss**.
 
+If what she prepared has a note to check, or can't be approved yet, her text also says **There is a note to read before you approve.**
+
 **Nothing changes and nothing is sent until you approve it in DocJacket.** Replying YES doesn't approve anything. Sofia texts the link again instead. This is true for every change you ask for by text, even kinds you let her do without asking in the app.
 
 If she can't find the deal you name, she says so and prepares nothing.

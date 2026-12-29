@@ -65,7 +65,7 @@ The setup is different:
 
 - Uploaded document requests are started from a document row action.
 - Office-approved form packets are started from the transaction **Documents > Forms & signatures** subtab.
-- Form packets require the transaction to have an office, at least one published template for that office, and designated broker information on the office's **Branding** tab.
+- Form packets need an office for the deal and at least one published template for that office. If you have only one active office, DocJacket uses it when the deal has none. Without a designated broker on the office's **Branding** tab, the PDFs have no broker footer.
 
 ## Related docs
 

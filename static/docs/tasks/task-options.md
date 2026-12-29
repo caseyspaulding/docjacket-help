@@ -106,6 +106,8 @@ The scheduled-date preview helps you check the timing. Past send times are skipp
 
 **Example:** For "Order home warranty," choose **7 days before** and click **Add reminder**. Then choose **2 days before** and click **Add reminder** again. With both rows visible, click **Save my reminders**. You now have two personal reminders; your teammates' settings are unchanged.
 
+On a [repeating task](./creating-tasks.mdx#repeating-tasks-recurring-weekly-tasks), your reminders carry over: when the next occurrence is created, it reminds you the same way for its own due date. A reminder you took off stays off.
+
 ## Remind someone about a task
 
 My Reminders only notify you. To remind **someone else** — like the agent who owes a signature or a resolution — use **Remind someone** in the task drawer. It opens the same reminder composer used on key dates:
@@ -114,7 +116,7 @@ My Reminders only notify you. To remind **someone else** — like the agent who 
 - Choose email, text message, or both, with a preview of the text before you save
 - Choose how many days before the due date it goes out
 
-Reminders to contacts respect texting consent and opt-outs, and the task still needs a due date first.
+Reminders to contacts respect texting consent and opt-outs, and the task still needs a due date first. On a repeating task they belong to that one occurrence, so set them again on the next one.
 
 **Example:** "Close out the listing in the MLS" is due the day after closing — remind yourself by text, and remind the agent three days ahead by email.
 
