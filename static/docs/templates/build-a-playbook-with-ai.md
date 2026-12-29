@@ -43,6 +43,7 @@ The buttons at the top of the page:
 Type into **Message the assistant** and click **Send**, or click **Draft everything** to have the assistant fill in every step for you to review.
 
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
+- **Two inspection dates are kept apart.** If the checklist for a new Playbook has "Inspection Date" beside a separate inspection deadline, such as "Inspection Contingency Date", "Inspection Date" is saved as the Home Inspection date (the day of the visit) and the other as the Inspection Deadline. A date in your Key Date Library that is for the other side is not attached.
 - **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
 - **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.

@@ -76,6 +76,8 @@ Before sending, review:
 
 After sending, the Signature Request is immutable. Sent packets cannot be edited or added to because the audit trail and signed PDF must remain stable. If required fields are still missing at send time, DocJacket warns you before allowing a send-anyway decision.
 
+DocJacket says the request was **sent** only after the signers whose turn it is have been emailed. If it says the emails are not confirmed, or that it can't tell whether the request was sent, look under **Forms & signatures** before you send it again. A signer shown as **Pending** has not been emailed yet. If the request is refused, DocJacket says it was **not sent**.
+
 ## Track packets
 
 The transaction Documents tab includes a **Forms & signatures** subtab that lists packets for the transaction.
