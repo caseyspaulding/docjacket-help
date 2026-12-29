@@ -45,7 +45,7 @@ On **My Key Dates**, use **Import CSV** when you need to add multiple key dates 
 
 ### Key dates you create inside a Playbook
 
-A key date you make with **Create New** in a Playbook's **Add Key Date** drawer is also saved to **My Key Dates**, so it appears on this page and can be added to other Playbooks. The Playbook's own drawer has the same two tabs (**My Key Dates** and **DocJacket Key Dates**), a search box, and a state dropdown that starts as **All states**. Its link **Manage the Key Date Library** opens this page.
+A key date you make with **Create New** in a Playbook's **Add Key Date** drawer is also saved to **My Key Dates**, so it appears on this page and can be added to other Playbooks. The Playbook's own drawer has the same two tabs (**My Key Dates** and **DocJacket Key Dates**), a search box, and a state dropdown that starts as **All states**. Its link **Manage the Key Date Library** opens this page. The new key date is saved under the Playbook's state, or under **General** when the Playbook has no state.
 
 ## Creating a key date rule
 
