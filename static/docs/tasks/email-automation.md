@@ -106,9 +106,9 @@ Every linked email has a **When this fires** setting that controls what happens 
 Choose **Just notify me in-app** when the date is only a heads-up for *you* — "the inspection deadline is coming up" — and you don't want a draft email to clear off your queue every time. Coordinators who review their whole pipeline each morning often prefer this for deadline milestones.
 
 :::info Notify mode only affects the date — completing the task still prepares your email
-This is the part worth remembering. **"Just notify me in-app" changes what happens on the email's date. It does not change what happens when you complete the task.** Check the task off and the email is still prepared for your Review queue, ready to send — even if the notification already went out that morning.
+This is the part worth remembering. **"Just notify me in-app" changes what happens on the email's date. It does not change what happens when you complete the task.** Check the task off and the email still goes out, even if the notification already went out that morning. It waits for your review. If it is set to send automatically and your organization doesn't review automatic emails, it is sent right away. See [Review before sending](#review-before-sending).
 
-So a task like "Title commitment received" can quietly notify you when the date passes, and still give you the email to send the moment you actually complete it.
+So a task like "Title commitment received" can quietly notify you when the date passes, and still make the email the moment you actually complete it.
 :::
 
 ### Where to set it
@@ -123,7 +123,7 @@ You can set the delivery mode in two places:
 In the **Task emails** section, each linked email shows what has already happened to it:
 
 - **Sent {'{date}'}** — the email was prepared and sent.
-- **Notified in-app {'{date}'} — not sent** — this was a notify-mode email. You got the in-app heads-up on its date; **no email was sent**. You can still send it yourself with **Review & send**, and completing the task will prepare it too.
+- **Notified in-app {'{date}'} — not sent** — this was a notify-mode email. You got the in-app heads-up on its date; **no email was sent**. You can still send it yourself with **Review & send**, and completing the task will still make it too.
 - **Drafted {'{date}'} — waiting for your review, not sent** — the draft is in your Review queue. Use **Open review queue** to go to it.
 - **Skipped — its send date had already passed when this task was added. Not sent.** — the email's date was already behind you when the task was created, for example when a Playbook is applied to a deal that is already under way.
 - **Skipped — its send date had already passed when the key date it counts from was calculated. Not sent.** — see below.
@@ -284,7 +284,7 @@ Review-required emails appear in the topbar **Review queue** under **Ready for R
 ## Tips
 
 - Use **Require review before sending** for client-facing or high-risk emails.
-- Use **Just notify me in-app** for date-based deadline heads-ups you don't want to clear off your queue — you'll still get the email when you complete the task.
+- Use **Just notify me in-app** for date-based deadline heads-ups you don't want to clear off your queue — completing the task still makes the email.
 - Use **Draft email for review** for anything that should actually reach a client or agent on its date.
 - Set the delivery mode on the **Playbook template** so new deals inherit it, rather than fixing each deal one at a time.
 - Set **Recipients by Role** on the email template once, instead of setting recipients on every task that uses it.

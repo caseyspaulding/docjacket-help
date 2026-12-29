@@ -307,7 +307,7 @@ When you open a transaction, you'll see a tabbed layout:
 - **Texts** — SMS and group-text conversations with the deal's contacts
 - **Portal** — Client and agent portal controls
 - **Forms** — Online form links and submissions
-- **Activity** — Recent activity for the deal
+- **Activity** — Recent activity for the deal, including who completed or skipped each task
 - **Reports** — Transaction reports and report scheduling
 - **Calculators** — Transaction calculators, including the Seller Net Sheet. See [Deal calculators](../transactions/deal-calculators.mdx).
 
@@ -5379,7 +5379,7 @@ The deal's **shared portal link** is a different link: it keeps working for anyo
 
 ### Can I undo removing a contact?
 
-Yes, for 7 days. Right after you remove someone, the confirmation message has an **Undo** link. If you miss it, scroll to the bottom of the **Contacts** tab, open **Removed in the last 7 days**, and click **Restore** next to their name. The list shows who removed them and when.
+Yes, for 7 days. Right after you remove someone, the confirmation message has an **Undo** link. Pressing it shows the person again at once, even if you have switched tabs. If you miss it, scroll to the bottom of the **Contacts** tab, open **Removed in the last 7 days**, and click **Restore** next to their name. The list shows who removed them and when.
 
 When you put someone back:
 
@@ -5940,6 +5940,8 @@ If Google Calendar is not connected, the page shows **Connect Google**, which ta
 
 DocJacket treats DocJacket as the source of truth for transaction dates. Update dates and tasks in DocJacket, then sync those changes out to Google Calendar. This is not a general two-way import of all external calendar events.
 
+If Google Calendar is slow to answer when a deadline is first added and you then change the date, your calendar gets the current date on a following sync, or at once when you click **Sync to Google**.
+
 Task due dates sync only when task calendar sync is enabled in **Settings > Calendar**. A transaction can also be hidden from Google Calendar from its Overview calendar-sync card.
 
 ## Tips
@@ -5997,6 +5999,8 @@ When an invite doesn't go out, DocJacket says why instead of "Calendar invite se
 - **Not sent: Google Calendar did not create the event.** (or **Outlook Calendar**)
 - **Not sent: this date was not found on this deal.**
 - **Not confirmed: Google Calendar returned an error for this date. Send it again.** (or **Outlook Calendar**)
+- **Not confirmed: reconnect Google Calendar in Settings > Integrations, then send it again.** (or **Outlook Calendar**) Your calendar did not accept your sign-in. Reconnect it, then send the unconfirmed dates again.
+- **Not confirmed: Google Calendar did not answer. Send it again in a few minutes.** (or **Outlook Calendar**) Wait a few minutes, then send those dates again.
 
 If you send several dates and your calendar returns an error for one, the others are still sent.
 
@@ -6371,7 +6375,7 @@ From a transaction's **Tasks** tab:
 
 DocJacket adds the Playbook's tasks and keeps them grouped under the Playbook name. If the Playbook includes due-date rules, those dates are calculated from the transaction's existing key dates.
 
-If a Playbook task isn't on the deal, click **Missing a task?** on the **Tasks** tab to see why. For a missing subtask whose task is on the deal, **Add to this deal** adds it under that task. If it can't be added that way, there is no button and the window says why.
+If a Playbook task isn't on the deal, click **Missing a task?** on the **Tasks** tab to see why. For a missing subtask whose task is on the deal in that Playbook's group, **Add to this deal** adds it under that task. If it can't be added that way, there is no button and the window says why. A subtask whose task is not in the Playbook's group is listed under **Subtasks that can't be added here**. Open it to see which task it belongs to.
 
 The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, use **Generate Timeline** on the transaction Overview.
 
@@ -6703,9 +6707,9 @@ Every linked email has a **When this fires** setting that controls what happens 
 Choose **Just notify me in-app** when the date is only a heads-up for *you* — "the inspection deadline is coming up" — and you don't want a draft email to clear off your queue every time. Coordinators who review their whole pipeline each morning often prefer this for deadline milestones.
 
 :::info Notify mode only affects the date — completing the task still prepares your email
-This is the part worth remembering. **"Just notify me in-app" changes what happens on the email's date. It does not change what happens when you complete the task.** Check the task off and the email is still prepared for your Review queue, ready to send — even if the notification already went out that morning.
+This is the part worth remembering. **"Just notify me in-app" changes what happens on the email's date. It does not change what happens when you complete the task.** Check the task off and the email still goes out, even if the notification already went out that morning. It waits for your review. If it is set to send automatically and your organization doesn't review automatic emails, it is sent right away. See [Review before sending](#review-before-sending).
 
-So a task like "Title commitment received" can quietly notify you when the date passes, and still give you the email to send the moment you actually complete it.
+So a task like "Title commitment received" can quietly notify you when the date passes, and still make the email the moment you actually complete it.
 :::
 
 ### Where to set it
@@ -6720,7 +6724,7 @@ You can set the delivery mode in two places:
 In the **Task emails** section, each linked email shows what has already happened to it:
 
 - **Sent {'{date}'}** — the email was prepared and sent.
-- **Notified in-app {'{date}'} — not sent** — this was a notify-mode email. You got the in-app heads-up on its date; **no email was sent**. You can still send it yourself with **Review & send**, and completing the task will prepare it too.
+- **Notified in-app {'{date}'} — not sent** — this was a notify-mode email. You got the in-app heads-up on its date; **no email was sent**. You can still send it yourself with **Review & send**, and completing the task will still make it too.
 - **Drafted {'{date}'} — waiting for your review, not sent** — the draft is in your Review queue. Use **Open review queue** to go to it.
 - **Skipped — its send date had already passed when this task was added. Not sent.** — the email's date was already behind you when the task was created, for example when a Playbook is applied to a deal that is already under way.
 - **Skipped — its send date had already passed when the key date it counts from was calculated. Not sent.** — see below.
@@ -6881,7 +6885,7 @@ Review-required emails appear in the topbar **Review queue** under **Ready for R
 ## Tips
 
 - Use **Require review before sending** for client-facing or high-risk emails.
-- Use **Just notify me in-app** for date-based deadline heads-ups you don't want to clear off your queue — you'll still get the email when you complete the task.
+- Use **Just notify me in-app** for date-based deadline heads-ups you don't want to clear off your queue — completing the task still makes the email.
 - Use **Draft email for review** for anything that should actually reach a client or agent on its date.
 - Set the delivery mode on the **Playbook template** so new deals inherit it, rather than fixing each deal one at a time.
 - Set **Recipients by Role** on the email template once, instead of setting recipients on every task that uses it.
@@ -6909,7 +6913,7 @@ An email set to **Just notify me in-app** doesn't prepare a draft when its date 
 **What to do:**
 
 - To send it now, use **Review & send** on that email. Notify-mode emails keep that button, because a notification isn't an email.
-- Completing the task also prepares it for review, even if the notification already went out.
+- Completing the task still makes the email, even if the notification already went out. It waits for your review. If the email is set to send automatically and your organization doesn't review automatic emails, it is sent right away.
 - If this email should always produce a draft on its date, change **When this fires** to **Draft email for review**. Change it on the [Playbook template](./task-templates.mdx) so future deals inherit it, not just this deal.
 
 See [Delivery mode](./email-automation.mdx#delivery-mode) for the full explanation.
@@ -10288,6 +10292,8 @@ You can also share an onboarding form from the **Share** step like any other Onl
 
 Once saved, the submission reads "These answers were saved to the contact card. No deal was created."
 
+If the answers can't be saved to the contact card, the form stays in your **Inbox** and a message tells you what to do. This also applies to a link sent to an agent.
+
 ## Related
 
 - [Online Forms](./online-forms.md): all form purposes and the form builder
@@ -11111,6 +11117,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **DocJacket's key dates for your state.** The assistant can find DocJacket's shared key dates for your Playbook's state. For example: *"Add the usual inspection deadline for Washington to this Playbook."* If there are none for that state, she says so.
 - **Two inspection dates are kept apart.** If the checklist for a new Playbook has "Inspection Date" beside a separate inspection deadline, such as "Inspection Contingency Date", "Inspection Date" is saved as the Home Inspection date (the day of the visit) and the other as the Inspection Deadline. A date in your Key Date Library that is for the other side is not attached.
 - **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
+- **Email templates after the checklist.** In chat, you can send Sofia your email templates after your checklist, pasted or as a file. She puts each one on the Playbook task that sends it, held for your review, without adding the checklist again.
 - **An email with its own send time.** If an imported email says when to send it, and that differs from the due date of its task, the task keeps the date from your checklist and the import notes tell you.
 - **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
@@ -11184,6 +11191,8 @@ After the Playbook is created, click **Open** and the Playbook's name to go to i
 **Improve with Sofia** opens the same steps, titled **Improve** and your Playbook's name. Every change is listed on **Review**, and nothing changes until you press **Save changes**. If deals already use the Playbook, Review tells you how many. Those deals keep the tasks, dates and emails they already have.
 
 When a task's condition changes, Review lists it as **Condition: before → after**, for example **Condition: none → Cash deal**. A task with no condition shows as `none`.
+
+You can change only the Playbook's default signature here and save it.
 
 ## Drafts
 
@@ -11444,7 +11453,7 @@ Click the pencil to open the builder, then **Edit template settings**:
 - **State** and **side** decide which new deals get this Playbook.
 - **Applies to** can limit it to certain agents.
 
-If two of your Playbooks match the same state and side equally, a new deal can't pick between them. Keep one default for each state and side, and archive copies you don't use.
+If two of your Playbooks match the same state and side equally, a new deal can't pick between them. Keep one default for each state and side, and archive copies you don't use. You're also warned about a tie when no state is set, and when two seller Playbooks with no transaction type both fit a seller sale.
 
 ## 3. Check the key dates
 
@@ -12212,6 +12221,8 @@ The **Delete** button on a deal's **Tasks** tab has its own **Undo**, on the mes
 ### Asking what needs your attention {#needs-attention}
 
 Ask **What needs my attention this week?** and Sofia lists what is coming up across your deals, with the time you set on each key date. When a closing or a walkthrough has no time set, she says so.
+
+You can also ask which tasks are due on a day or between two dates, for example *"Which tasks are due Friday across all my deals?"*. She lists them across your deals in date order. With a deal open, say that you mean all your deals.
 
 ### Asking about a task {#ask-about-a-task}
 
@@ -20107,6 +20118,10 @@ The branding panel uses your organization defaults unless you set a transaction-
 - **Banner text** — Adds a short colored message bar above the portal header.
 - **Reset** — Remove transaction overrides and return to organization defaults.
 
+## Default status note
+
+When **Show a default status note on every client portal** is on, the note appears at the top of the client portal on every deal that doesn't have its own note. To change the note yourself, go to **Settings › Organization**, **Client portal**. If you ask Sofia to change it, her card shows the whole new note before you approve it.
+
 ## Who shows as the agent or Transaction Coordinator
 
 Coordinators often ask "why am I showing up as the agent on the portal?" or "how do I show as Transaction Coordinator?" The title next to a team member on the portal's **Agents** card is set by the portal's branding settings and by who the deal's agent is. It is not set by the contact roles on the **Contacts** tab. (Adding yourself to a deal with the **Transaction Coordinator** contact role is covered in [Contact Roles](../contacts/contact-roles.md#show-yourself-as-the-tc-on-a-deal).)
@@ -20634,7 +20649,7 @@ Texts use your organization's SMS setup and safeguards. You don't need to create
 
 ### Who was already sent a link
 
-The send window shows **Sent** and the date next to each person who already has a link. When you open it again, it ticks only people who haven't been sent one, so a second click doesn't email everyone again. If everyone has a link, nothing is ticked. Tick anyone to send theirs again. They get the same link, not a new one.
+The send window shows **Sent** and the date next to each person who already has a link. When you open it again, it ticks only people who haven't been sent one, so a second click doesn't email everyone again. If everyone who can be emailed has a link, nothing is ticked. Tick anyone to send theirs again. They get the same link, not a new one.
 
 Until something on the deal has been sent, a line under the header reads "Not sent to anyone yet. Send it so your client can follow along."
 
@@ -21565,7 +21580,7 @@ Use **Custom Notes** for one-off report notes, such as a cover message or client
 The transaction Reports tab includes these file actions:
 
 - **Export file record** — exports the transaction's communication log and documents as one archive for your compliance file. See [File Record & Communication Log](/docs/reports/file-record).
-- **Generate PDF** — downloads the Transaction Summary PDF with the selected sections (file name `Transaction-Summary-yyyy-MM-dd.pdf`). When **Internal Notes** or **Commission Details** is in it, that section's title in the PDF ends with "(TEAM ONLY)".
+- **Generate PDF** — downloads the Transaction Summary PDF with the selected sections (file name `Transaction-Summary-yyyy-MM-dd.pdf`). When **Internal Notes** or **Commission Details** is in it, that section's title in the PDF ends with "(TEAM ONLY)". The PDF prints the sections in the order saved in the template you choose. In the standard layout it leaves out the Tasks or Documents box when there is nothing to put in it.
 - **Print Checklist** (under **More**) — prints the transaction's task list as a checklist PDF, with due dates and completed tasks checked off. The **Print** button on the transaction's **Tasks** tab opens the same PDF. See [Print a task list](/docs/tasks#print-a-task-list).
 - **Commission Statement** (under **More**) — downloads a commission statement PDF for the transaction. See [Commission statement](#commission-statement).
 
@@ -22723,6 +22738,8 @@ The current field groups are:
 
 Each option can have a stored value and an optional display label. You can add custom options, reorder them, hide options, set the default option for a field, and delete eligible non-system options.
 
+A list won't take a second choice that differs from another only in capitals, such as "lease" beside "Lease".
+
 System options are protected. You can hide or reorder them, but you cannot rename, edit, or delete them. A default option cannot be hidden until another option is set as the default.
 
 ## Waiting On Options
@@ -23512,6 +23529,10 @@ A Pro plan includes up to 5 team members, you included, with no extra charge per
 ## Updating payment info
 
 Click **Update Payment Method** on the billing page to change your credit card or payment details.
+
+## If a payment can't be confirmed
+
+When you click **Resume subscription** or switch to annual billing and the payment service gives no answer, the page says so. If it says the payment couldn't be confirmed, wait a minute, reload the page and check your plan before you try again. If it says it couldn't reach the payment service, that try charged nothing and you can try again.
 
 ## If a payment fails
 

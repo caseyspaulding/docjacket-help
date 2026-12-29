@@ -61,6 +61,8 @@ If Google Calendar is not connected, the page shows **Connect Google**, which ta
 
 DocJacket treats DocJacket as the source of truth for transaction dates. Update dates and tasks in DocJacket, then sync those changes out to Google Calendar. This is not a general two-way import of all external calendar events.
 
+If Google Calendar is slow to answer when a deadline is first added and you then change the date, your calendar gets the current date on a following sync, or at once when you click **Sync to Google**.
+
 Task due dates sync only when task calendar sync is enabled in **Settings > Calendar**. A transaction can also be hidden from Google Calendar from its Overview calendar-sync card.
 
 ## Tips

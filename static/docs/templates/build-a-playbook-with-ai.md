@@ -47,6 +47,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **DocJacket's key dates for your state.** The assistant can find DocJacket's shared key dates for your Playbook's state. For example: *"Add the usual inspection deadline for Washington to this Playbook."* If there are none for that state, she says so.
 - **Two inspection dates are kept apart.** If the checklist for a new Playbook has "Inspection Date" beside a separate inspection deadline, such as "Inspection Contingency Date", "Inspection Date" is saved as the Home Inspection date (the day of the visit) and the other as the Inspection Deadline. A date in your Key Date Library that is for the other side is not attached.
 - **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
+- **Email templates after the checklist.** In chat, you can send Sofia your email templates after your checklist, pasted or as a file. She puts each one on the Playbook task that sends it, held for your review, without adding the checklist again.
 - **An email with its own send time.** If an imported email says when to send it, and that differs from the due date of its task, the task keeps the date from your checklist and the import notes tell you.
 - **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
@@ -120,6 +121,8 @@ After the Playbook is created, click **Open** and the Playbook's name to go to i
 **Improve with Sofia** opens the same steps, titled **Improve** and your Playbook's name. Every change is listed on **Review**, and nothing changes until you press **Save changes**. If deals already use the Playbook, Review tells you how many. Those deals keep the tasks, dates and emails they already have.
 
 When a task's condition changes, Review lists it as **Condition: before → after**, for example **Condition: none → Cash deal**. A task with no condition shows as `none`.
+
+You can change only the Playbook's default signature here and save it.
 
 ## Drafts
 

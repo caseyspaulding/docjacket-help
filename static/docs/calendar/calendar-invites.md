@@ -54,6 +54,8 @@ When an invite doesn't go out, DocJacket says why instead of "Calendar invite se
 - **Not sent: Google Calendar did not create the event.** (or **Outlook Calendar**)
 - **Not sent: this date was not found on this deal.**
 - **Not confirmed: Google Calendar returned an error for this date. Send it again.** (or **Outlook Calendar**)
+- **Not confirmed: reconnect Google Calendar in Settings > Integrations, then send it again.** (or **Outlook Calendar**) Your calendar did not accept your sign-in. Reconnect it, then send the unconfirmed dates again.
+- **Not confirmed: Google Calendar did not answer. Send it again in a few minutes.** (or **Outlook Calendar**) Wait a few minutes, then send those dates again.
 
 If you send several dates and your calendar returns an error for one, the others are still sent.
 

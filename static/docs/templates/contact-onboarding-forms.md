@@ -95,6 +95,8 @@ You can also share an onboarding form from the **Share** step like any other Onl
 
 Once saved, the submission reads "These answers were saved to the contact card. No deal was created."
 
+If the answers can't be saved to the contact card, the form stays in your **Inbox** and a message tells you what to do. This also applies to a link sent to an agent.
+
 ## Related
 
 - [Online Forms](./online-forms.md): all form purposes and the form builder

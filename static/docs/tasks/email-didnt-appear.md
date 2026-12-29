@@ -22,7 +22,7 @@ An email set to **Just notify me in-app** doesn't prepare a draft when its date 
 **What to do:**
 
 - To send it now, use **Review & send** on that email. Notify-mode emails keep that button, because a notification isn't an email.
-- Completing the task also prepares it for review, even if the notification already went out.
+- Completing the task still makes the email, even if the notification already went out. It waits for your review. If the email is set to send automatically and your organization doesn't review automatic emails, it is sent right away.
 - If this email should always produce a draft on its date, change **When this fires** to **Draft email for review**. Change it on the [Playbook template](./task-templates.mdx) so future deals inherit it, not just this deal.
 
 See [Delivery mode](./email-automation.mdx#delivery-mode) for the full explanation.
