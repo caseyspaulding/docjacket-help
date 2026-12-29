@@ -95,6 +95,8 @@ You can also set up Playbooks without opening the builder first. On any deal, op
 
 Before you approve, check **Day counts** on the card. It lists how each key date is counted, such as "3 business days after Contract Date". A number that is the Key Date Library's own is marked "(from the key date library)". Check the numbers against your contract, and tell Sofia if one is wrong.
 
+When a date Sofia suggests has the same name as one in your **Key Date Library**, and that date's state and side fit the Playbook, your library's rule is used. Her reply tells you where her suggestion was different.
+
 <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', margin: '1.5rem 0' }}>
   <iframe
     src="https://app.supademo.com/embed/cmxvzryg607nmq70jzqj8as9r?embed_v=2"
