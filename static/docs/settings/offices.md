@@ -1,7 +1,7 @@
 ---
 sidebar_label: Brokerages & teams
 sidebar_position: 5
-description: Add brokerages and teams in DocJacket, give each its own members, agents, branding, states, and compliance defaults.
+description: Add brokerages and teams in DocJacket, give each its own members, agents, branding and states.
 ---
 
 <!-- Canonical: https://help.docjacket.com/docs/settings/offices -->
@@ -9,7 +9,7 @@ description: Add brokerages and teams in DocJacket, give each its own members, a
 
 # Brokerages & teams
 
-**Brokerages & teams** (the page used to be called Offices) is where you set up the brokerages and teams you work for. Each one has its own members, agents, branding, states, and signing defaults. A team sits under its brokerage, so you can run several brokerages, or a brokerage with teams, in one workspace.
+**Brokerages & teams** (the page used to be called Offices) is where you set up the brokerages and teams you work for. Each one has its own members, agents, branding and states. A team sits under its brokerage, so you can run several brokerages, or a brokerage with teams, in one workspace.
 
 :::note Can't find **Brokerages & teams**?
 **Brokerages & teams** is in the **Advanced** group of the Settings menu. Click **Advanced** to open it; the group starts collapsed. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**.
@@ -36,10 +36,10 @@ Click a card to open it. Its tabs are:
 
 - **Members** — Workspace users who have access to this brokerage or team.
 - **Branding** — Display name, logo, accent color, and broker of record.
-- **Defaults & compliance** — Signer defaults, reminder settings, broker-approval behavior, and compliance activity.
+- **Compliance** — Disclosures, flagged Signature Requests, retention and paper copy requests.
 - **Agents** — The agent contacts that belong to it. See [Adding an agent](#adding-an-agent).
 
-The header summarizes the member count and configured states. With unsaved **Branding** or **Defaults & compliance** edits, DocJacket asks before you switch tabs, open another page, or close or reload the browser tab. If a save is still running, the page waits for it before you leave.
+The header summarizes the member count and configured states. With unsaved **Branding** edits, DocJacket asks before you switch tabs, open another page, or close or reload the browser tab. If a save is still running, the page waits for it before you leave.
 
 ## Office forms
 
@@ -60,17 +60,6 @@ Use **Branding** to control the identity shown in signer emails and signing flow
 The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer.
 
 To remove the broker's name or license number, empty that box and click **Save**.
-
-## Defaults and compliance
-
-Use **Defaults & compliance** to set:
-
-- Completion CC recipients
-- Whether the designated broker must approve after all clients sign
-- Default Signature Request expiration
-- Default reminder cadence
-
-When broker approval is required, DocJacket adds the designated broker as the final signer on every Signature Request for that brokerage or team. Broker name and license still live on the **Branding** tab.
 
 ## Members
 
@@ -126,7 +115,7 @@ Use the **Manage States** button on a brokerage's or team's card to select the s
 
 ## Tips
 
-- Create separate brokerages or teams when branding, PDF forms, or compliance defaults differ.
+- Create separate brokerages or teams when branding or PDF forms differ.
 - Keep members current so requests and forms route correctly.
 - To have the broker footer on form packets, set the designated broker's name and license number first.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.
