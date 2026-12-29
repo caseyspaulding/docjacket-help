@@ -5645,16 +5645,15 @@ This flow applies one Playbook template at a time. It is the best path when you 
 
 When the template is applied, DocJacket creates the calculated key dates and any linked tasks for that transaction. If the transaction already has Playbook-generated items, the replacement option removes previously-applied template items while preserving manually added items and dates extracted from the contract.
 
-## Adding Playbook tasks from the Tasks tab
+## Adding a Playbook from the Tasks tab
 
-The transaction **Tasks** tab also has **Add Playbook**. That picker is task-focused:
+The transaction **Tasks** tab also has **Add Playbook**. It opens the same window as **Apply Playbook** and **Add another Playbook** in the Overview header, and it adds the same things: the Playbook's key dates, tasks, and documents.
 
-- You can select one or more Playbooks.
+- You add one Playbook at a time. To add another, click **Add Playbook** again.
+- In the preview, uncheck the key dates and tasks you don't want.
+- Key dates already on the deal keep their dates.
 - The created tasks stay grouped under the Playbook name.
 - Due dates calculate from the transaction's existing key dates when the Playbook has due-date rules.
-- Mismatched or milestone-only templates may still appear, but DocJacket creates only what the template contains.
-
-Use **Apply Playbook** or **Add another Playbook** in the Overview header for key-date-and-task timeline setup. Use **Add Playbook** from Tasks when you mainly want to add saved task workflows to an existing transaction.
 
 ## What's in a template
 
@@ -6259,7 +6258,7 @@ The organization-wide **Tasks** page is for daily work across all transactions. 
 ## Common actions
 
 - Quick-add a one-off task from a transaction
-- Use **Add Playbook** to add a saved task workflow
+- Use **Add Playbook** to add a Playbook's key dates and tasks
 - Generate suggested tasks for the transaction
 - Complete, skip, or reopen tasks
 - Assign tasks to team members
@@ -6381,14 +6380,15 @@ Use a Playbook when you want a repeatable set of tasks and date rules.
 From a transaction's **Tasks** tab:
 
 1. Click **Add Playbook**
-2. Select one or more Playbooks
-3. Apply the selected Playbook
+2. Pick a Playbook
+3. Review the preview, and uncheck the key dates and tasks you don't want
+4. Apply the Playbook
 
-DocJacket adds the Playbook's tasks and keeps them grouped under the Playbook name. If the Playbook includes due-date rules, those dates are calculated from the transaction's existing key dates.
+DocJacket adds the Playbook's key dates, tasks, and documents, and keeps the tasks grouped under the Playbook name. If the Playbook includes due-date rules, those dates are calculated from the transaction's existing key dates.
 
 If a Playbook task isn't on the deal, click **Missing a task?** on the **Tasks** tab to see why. For a missing subtask whose task is on the deal in that Playbook's group, **Add to this deal** adds it under that task. If it can't be added that way, there is no button and the window says why. A subtask whose task is not in the Playbook's group is listed under **Subtasks that can't be added here**. Open it to see which task it belongs to.
 
-The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, click **Apply Playbook** in the transaction's Overview header, or **Add another Playbook** if the deal has one.
+**Apply Playbook** in the transaction's Overview header (**Add another Playbook** if the deal has one) opens the same window. You can put several Playbooks on a deal, one at a time.
 
 See [Playbooks](./task-templates.mdx) for more.
 

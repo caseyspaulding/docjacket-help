@@ -79,14 +79,15 @@ Use a Playbook when you want a repeatable set of tasks and date rules.
 From a transaction's **Tasks** tab:
 
 1. Click **Add Playbook**
-2. Select one or more Playbooks
-3. Apply the selected Playbook
+2. Pick a Playbook
+3. Review the preview, and uncheck the key dates and tasks you don't want
+4. Apply the Playbook
 
-DocJacket adds the Playbook's tasks and keeps them grouped under the Playbook name. If the Playbook includes due-date rules, those dates are calculated from the transaction's existing key dates.
+DocJacket adds the Playbook's key dates, tasks, and documents, and keeps the tasks grouped under the Playbook name. If the Playbook includes due-date rules, those dates are calculated from the transaction's existing key dates.
 
 If a Playbook task isn't on the deal, click **Missing a task?** on the **Tasks** tab to see why. For a missing subtask whose task is on the deal in that Playbook's group, **Add to this deal** adds it under that task. If it can't be added that way, there is no button and the window says why. A subtask whose task is not in the Playbook's group is listed under **Subtasks that can't be added here**. Open it to see which task it belongs to.
 
-The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, click **Apply Playbook** in the transaction's Overview header, or **Add another Playbook** if the deal has one.
+**Apply Playbook** in the transaction's Overview header (**Add another Playbook** if the deal has one) opens the same window. You can put several Playbooks on a deal, one at a time.
 
 See [Playbooks](./task-templates.mdx) for more.
 
