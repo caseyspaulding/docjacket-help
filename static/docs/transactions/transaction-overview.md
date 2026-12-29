@@ -76,6 +76,8 @@ Recent emails related to this transaction. See unread counts and click through t
 ### Parties and Contacts
 The people involved in the deal. The overview can show buyers, sellers, agents, title company, lender, vendors, and additional contacts, with links into the full Contacts tab.
 
+Buyers and sellers in the **Client Information** card also have [**Marital status** and **Signing method** menus](../contacts/contact-roles.md#marital-status-and-signing-method).
+
 ### Utility Providers
 Who to call for utilities at the property. See [Tracking utility providers](#tracking-utility-providers) below.
 
