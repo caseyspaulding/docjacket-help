@@ -189,6 +189,8 @@ From the transaction **Portal** tab, you can see active and inactive links for t
 - **Send by email** — Open a portal-link email composer from the link detail drawer
 - **Review access details** — See last access time, last IP when available, calendar feed status, and revocation information
 
+While a person's portal access on a deal is off (they are set to Notify only), a portal link they were sent earlier does not open the deal. It works again when their access is turned back on. The deal's shared client link stays open.
+
 ![This deal's portal links with Send portal links, the shared client link with Copy and Preview, and More link options](/img/client-portal/portal-link-management.png)
 
 ## Tips

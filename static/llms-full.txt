@@ -7152,7 +7152,7 @@ Reminders to contacts respect texting consent and opt-outs, and the task still n
 
 ## Task emails
 
-Use **Task emails** to link an email template to the task. Linked task emails can be reviewed and sent from the task, and completion can prompt you to send or skip any pending linked emails. When a linked email is configured to require review, it appears in the topbar Review queue's **Ready for Review** tab before sending.
+Use **Task emails** to link an email template to the task. Linked task emails can be reviewed and sent from the task, and completion can prompt you to send or skip any pending linked emails. When a linked email is configured to require review, it appears in the topbar Review queue's **Ready for Review** tab before sending. When you complete tasks, the question tells you how many emails are sent now and how many wait in your Review queue until you approve them.
 
 When you open a task email to review and send it, the **To, CC, and BCC lines come prefilled** from the template's recipient roles, resolved to the actual people on this deal — and you can edit any of them before sending. If a CC line comes up blank, the drawer tells you why, role by role: usually the role isn't assigned on the deal, or the person in it has **no email address on file**. Add the contact to the role (or add their email) and reopen the email to see it fill in.
 
@@ -20789,6 +20789,8 @@ From the transaction **Portal** tab, you can see active and inactive links for t
 - **Preview** — Select a link to view the portal in the embedded mobile or desktop preview
 - **Send by email** — Open a portal-link email composer from the link detail drawer
 - **Review access details** — See last access time, last IP when available, calendar feed status, and revocation information
+
+While a person's portal access on a deal is off (they are set to Notify only), a portal link they were sent earlier does not open the deal. It works again when their access is turned back on. The deal's shared client link stays open.
 
 ![This deal's portal links with Send portal links, the shared client link with Copy and Preview, and More link options](/img/client-portal/portal-link-management.png)
 
