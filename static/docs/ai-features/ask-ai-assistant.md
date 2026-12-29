@@ -207,7 +207,7 @@ When the assistant prepares a task deletion, the subtasks of those tasks are del
 
 ![An approved task deletion card with Sofia, marked Done, with Show me and Undo buttons](/img/ai-features/ask-ai-task-deletion-undo.png)
 
-Undo is only on the card. The **Delete** button on a deal's **Tasks** tab has no undo.
+The **Delete** button on a deal's **Tasks** tab has its own **Undo**, on the message that appears right after you delete.
 
 ### Asking what needs your attention {#needs-attention}
 
