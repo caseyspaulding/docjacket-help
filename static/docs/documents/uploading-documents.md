@@ -80,6 +80,14 @@ If the file satisfies a required document, upload it from the **Documents Needed
 
 Required-document uploads can also provide the placeholder name to document naming rules. This is what lets a naming pattern use `{PlaceholderName}` for files uploaded from a specific requirement.
 
+## Check a file for missing signatures {#check-signatures}
+
+Where signature review is turned on (paid plans), a PDF row in **Documents Needed** has a **Review signatures** button. It checks the file for blank signature, initials and date lines. You start it yourself.
+
+It works for the contract forms we have set up so far. When DocJacket can already tell that it can't check a file, the row has no button. Open the row and it says **We can't check this form yet. Please check its signatures yourself.** You see this before you run anything, also for a file you never read with **Extract Data**. For a scan or an older file, DocJacket may only be able to tell after you click the button.
+
+You can also ask Sofia, for example *"Check the signatures on purchase-agreement.pdf."* If she can't check the file, she tells you why, such as a form we can't check yet or a file that is not a PDF.
+
 ## Does uploading a document check off Documents Needed?
 
 No. There is no setting that marks a Documents Needed row complete just because a file was uploaded. What happens depends on where you upload:

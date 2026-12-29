@@ -113,6 +113,8 @@ From this tab you can:
 - Create, copy, regenerate, or revoke a portal link for that transaction contact
 - Remove the contact from the transaction without deleting the contact from the directory
 
+If a contact's saved email isn't an email address, their card on the **Contacts** tab shows a warning icon. Open the card to see the value: it isn't an email address, so emails to this contact will skip it. Click **Open contact** and fix it on the contact.
+
 The same person can appear on multiple transactions with different roles. The transaction role and merge display name live on the transaction relationship, not on the global contact record.
 
 A newer 55-second video shows the same job on today's deal page: add a contact, give them a role, edit their details on the deal, and open their contact page.
@@ -136,7 +138,7 @@ To take a person off a transaction, expand their card on the **Contacts** tab an
 - Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
-The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia or a connected assistant gave you when you asked for the deal's portal link, even if nobody has opened it yet.
+The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia, a connected assistant or the API got, either when you asked for the deal's portal link or as part of the deal's details or a filled-in email, even if nobody has opened it yet.
 
 ### Can I undo removing a contact?
 
@@ -167,5 +169,13 @@ A transaction contact can also be marked **Primary**. Use this when one buyer, s
 ### Changing someone's role on a deal
 
 On a contact's card on the **Contacts** tab, use the **Role** dropdown to move them to another role on that deal. If they were the primary contact and the new role already has a primary, the existing primary stays primary and the person you moved comes in as not primary. The confirmation says so, for example "Alex is now Seller, not primary. Seller already had a primary." Mark them **Primary** afterward if you want to switch.
+
+### Moving someone between buyer and seller
+
+You can move a person between buyer and seller by changing the parties when you edit the deal or on the **Listing** tab, or by approving a card that moves them. What you shared with them by name stays with them: tasks and documents, who may see their email and phone, whether they are hidden from reports and the portal, and portal access you turned off.
+
+The exception is a file private to your side. It is not shared with them on the other side. When you save the deal, DocJacket names that file.
+
+Someone who replaces them on the deal gets none of this.
 
 The deal's **Activity** feed records these changes as **Removed Contact**, **Restored Contact**, and **Changed Contact Role**, each naming the person and role (for a role change, "name: old role → new role").

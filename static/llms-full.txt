@@ -3886,6 +3886,14 @@ If the file satisfies a required document, upload it from the **Documents Needed
 
 Required-document uploads can also provide the placeholder name to document naming rules. This is what lets a naming pattern use `{PlaceholderName}` for files uploaded from a specific requirement.
 
+## Check a file for missing signatures {#check-signatures}
+
+Where signature review is turned on (paid plans), a PDF row in **Documents Needed** has a **Review signatures** button. It checks the file for blank signature, initials and date lines. You start it yourself.
+
+It works for the contract forms we have set up so far. When DocJacket can already tell that it can't check a file, the row has no button. Open the row and it says **We can't check this form yet. Please check its signatures yourself.** You see this before you run anything, also for a file you never read with **Extract Data**. For a scan or an older file, DocJacket may only be able to tell after you click the button.
+
+You can also ask Sofia, for example *"Check the signatures on purchase-agreement.pdf."* If she can't check the file, she tells you why, such as a form we can't check yet or a file that is not a PDF.
+
 ## Does uploading a document check off Documents Needed?
 
 No. There is no setting that marks a Documents Needed row complete just because a file was uploaded. What happens depends on where you upload:
@@ -5321,6 +5329,8 @@ From this tab you can:
 - Create, copy, regenerate, or revoke a portal link for that transaction contact
 - Remove the contact from the transaction without deleting the contact from the directory
 
+If a contact's saved email isn't an email address, their card on the **Contacts** tab shows a warning icon. Open the card to see the value: it isn't an email address, so emails to this contact will skip it. Click **Open contact** and fix it on the contact.
+
 The same person can appear on multiple transactions with different roles. The transaction role and merge display name live on the transaction relationship, not on the global contact record.
 
 A newer 55-second video shows the same job on today's deal page: add a contact, give them a role, edit their details on the deal, and open their contact page.
@@ -5344,7 +5354,7 @@ To take a person off a transaction, expand their card on the **Contacts** tab an
 - Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
-The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia or a connected assistant gave you when you asked for the deal's portal link, even if nobody has opened it yet.
+The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia, a connected assistant or the API got, either when you asked for the deal's portal link or as part of the deal's details or a filled-in email, even if nobody has opened it yet.
 
 ### Can I undo removing a contact?
 
@@ -5375,6 +5385,14 @@ A transaction contact can also be marked **Primary**. Use this when one buyer, s
 ### Changing someone's role on a deal
 
 On a contact's card on the **Contacts** tab, use the **Role** dropdown to move them to another role on that deal. If they were the primary contact and the new role already has a primary, the existing primary stays primary and the person you moved comes in as not primary. The confirmation says so, for example "Alex is now Seller, not primary. Seller already had a primary." Mark them **Primary** afterward if you want to switch.
+
+### Moving someone between buyer and seller
+
+You can move a person between buyer and seller by changing the parties when you edit the deal or on the **Listing** tab, or by approving a card that moves them. What you shared with them by name stays with them: tasks and documents, who may see their email and phone, whether they are hidden from reports and the portal, and portal access you turned off.
+
+The exception is a file private to your side. It is not shared with them on the other side. When you save the deal, DocJacket names that file.
+
+Someone who replaces them on the deal gets none of this.
 
 The deal's **Activity** feed records these changes as **Removed Contact**, **Restored Contact**, and **Changed Contact Role**, each naming the person and role (for a role change, "name: old role → new role").
 
@@ -8012,6 +8030,19 @@ When you schedule from **Add scheduled email** on the deal's **Email > Scheduled
 - **This time is more than 2 days ago, so it can't be scheduled. Pick a later date or offset.** The email can't be saved until you choose a later time.
 
 You can't schedule a reply. **Schedule** is unavailable while you **Reply** or **Reply all**, so send the reply now, or compose a new message and schedule that.
+
+## Hours when Sofia sends your email {#sofia-send-hours}
+
+You can set the hours during which Sofia sends email for you. It is off until you turn it on.
+
+1. Go to **Settings > Profile > Sofia** and find **Sofia's emails**.
+2. Click **Change**, then check **Only send during set hours**.
+3. Set **Not before** and, if you want one, **Not after**. Leave **Not after** empty for no end time. You can also check **Weekdays only**.
+4. Click **Save**. The times are in your own time zone.
+
+An email of Sofia's that you approve outside your hours waits until they start. If the deal changes first, or is put on hold while the email waits, it comes back to Review. A follow-up that sends without review waits for the hours of the person who coordinates the deal.
+
+A time you name yourself is kept. Your own emails, template and Playbook emails and reminders you wrote are not held by this setting.
 
 ## Attachments
 
@@ -11016,6 +11047,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
 - **Two inspection dates are kept apart.** If the checklist for a new Playbook has "Inspection Date" beside a separate inspection deadline, such as "Inspection Contingency Date", "Inspection Date" is saved as the Home Inspection date (the day of the visit) and the other as the Inspection Deadline. A date in your Key Date Library that is for the other side is not attached.
 - **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
+- **An email with its own send time.** If an imported email says when to send it, and that differs from the due date of its task, the task keeps the date from your checklist and the import notes tell you.
 - **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
 - **You can edit while it works.** Your edits to the draft are kept. If the assistant changes the same task, key date, email or document list, your version stays on screen with a note: press **Retry** to save yours, or **Discard** to take the saved one. You can send the next message when it has finished.
