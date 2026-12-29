@@ -132,6 +132,40 @@ A newer 55-second video shows the same job on today's deal page: add a contact, 
   />
 </div>
 
+### Marital status and signing method
+
+Buyers and sellers on a deal have a **Marital status** menu and a **Signing method** menu.
+
+**Who has them.** Anyone in the **Buyer**, **Seller**, **Tenant** or **Landlord** role. Some older workspaces also have the menus on their own Buyer 2 and Spouse roles. Buyer's and Seller's Representatives (POA / Trustee), agents, lenders, title and roles you create do not have them.
+
+**Where they are.** On the **Contacts** tab, open the person's card. For the buyers and sellers shown in **Client Information**, the menus are also there, on the **Overview** tab. The choice saves as soon as you pick it. A dash means that nothing is chosen. When you add someone who already has a choice on another of your deals, DocJacket fills in the latest one, and you can change it on this deal. Someone with view-only access can read them and not change them.
+
+**Marital status choices:**
+
+- Single
+- Married
+- Married to co-party on this deal
+- Divorced
+- Widowed
+- Legally separated
+- Domestic partnership / civil union
+- Not applicable (entity or trust)
+
+**Signing method choices (options):**
+
+- In person at title/escrow
+- Mobile notary
+- Remote online notary (RON)
+- Mail-away
+- Power of attorney
+- Hybrid (e-sign + wet-ink notary)
+
+**In emails.** The merge fields `{{buyer_marital_status}}` and `{{buyer_signing_method}}` print the choice word for word. For the second buyer and the sellers, use `buyer2_`, `seller_` or `seller2_` in place of `buyer_`, for example `{{seller_signing_method}}`. No client portal, Transaction Summary or report shows these values.
+
+#### Can I add or change a choice?
+
+No. You can't add a signing method or marital status option, or rename or remove one. The lists are the same in every workspace, so that title companies read the same words.
+
 ## Removing someone from a transaction, and putting them back
 
 To take a person off a transaction, expand their card on the **Contacts** tab and click the trash icon. DocJacket asks you to confirm, then:
