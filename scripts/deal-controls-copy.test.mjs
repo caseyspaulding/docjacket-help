@@ -85,6 +85,13 @@ describe('DealControlsCopyTests', () => {
     assert.doesNotMatch(t, /Settings › File Library/);
   });
 
+  it('no page says that Add Playbook on the Tasks tab adds tasks only', async () => {
+    assert.deepEqual(await filesSaying(/task-focused|saved task workflow|Select one or more Playbooks/i), []);
+    for (const f of ['docs/calendar/timeline-templates.mdx', 'docs/tasks/creating-tasks.mdx']) {
+      assert.match(await readFile(f, 'utf8'), /opens the same window/, f);
+    }
+  });
+
   it('no page names the old contacts export or group review buttons', async () => {
     assert.deepEqual(await filesSaying(/Export Selected|Review Merged Results/), []);
   });
