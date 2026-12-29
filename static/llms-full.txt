@@ -4698,6 +4698,8 @@ Before sending, review:
 
 After sending, the Signature Request is immutable. Sent packets cannot be edited or added to because the audit trail and signed PDF must remain stable. If required fields are still missing at send time, DocJacket warns you before allowing a send-anyway decision.
 
+DocJacket says the request was **sent** only after the signers whose turn it is have been emailed. If it says the emails are not confirmed, or that it can't tell whether the request was sent, look under **Forms & signatures** before you send it again. A signer shown as **Pending** has not been emailed yet. If the request is refused, DocJacket says it was **not sent**.
+
 ## Track packets
 
 The transaction Documents tab includes a **Forms & signatures** subtab that lists packets for the transaction.
@@ -7980,6 +7982,8 @@ If someone has a contact record, their email has been added, and they are attach
 3. **Check the contact record has an email address.** A transaction contact without an email cannot be added as a recipient - open the transaction's **Contacts** tab, expand the person, and add one.
 4. **Type the address directly.** The search box accepts any email address as a fallback.
 
+If the deal has an agent's email address but the agent's contact has no email, the notice names your contact that has that address, or tells you to add it to the agent's contact.
+
 Template and automated emails resolve recipients by **role**, so a second buyer or second seller also auto-populates on those sends once they are on the transaction with the right role - see [Contact Roles](../contacts/contact-roles.md).
 
 ## Scheduling an email
@@ -11000,6 +11004,7 @@ The buttons at the top of the page:
 Type into **Message the assistant** and click **Send**, or click **Draft everything** to have the assistant fill in every step for you to review.
 
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
+- **Two inspection dates are kept apart.** If the checklist for a new Playbook has "Inspection Date" beside a separate inspection deadline, such as "Inspection Contingency Date", "Inspection Date" is saved as the Home Inspection date (the day of the visit) and the other as the Inspection Deadline. A date in your Key Date Library that is for the other side is not attached.
 - **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
 - **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
@@ -12080,7 +12085,7 @@ When the assistant prepares a task deletion, the subtasks of those tasks are del
 
 ![An approved task deletion card with Sofia, marked Done, with Show me and Undo buttons](/img/ai-features/ask-ai-task-deletion-undo.png)
 
-Undo is only on the card. The **Delete** button on a deal's **Tasks** tab has no undo.
+The **Delete** button on a deal's **Tasks** tab has its own **Undo**, on the message that appears right after you delete.
 
 ### Asking what needs your attention {#needs-attention}
 
@@ -12415,6 +12420,8 @@ After you approve a card, most changes show **Undo** on the card for 7 days.
 | Applying or dismissing suggested date changes | No. The card says so. |
 
 Undo never unsends an email or a calendar update that already went out.
+
+When **Undo** on a task list under **Review > Done** removes tasks, the message that appears has its own **Undo** button, which puts them back while the message is on screen.
 
 ## What the assistant won't do {#what-it-wont-do}
 
