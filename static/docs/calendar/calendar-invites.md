@@ -11,20 +11,29 @@ description: Send a Google or Outlook calendar invitation for a key date to the 
 
 Calendar invites let you send a real calendar invitation for a transaction's key dates to the people on the deal. They get an email invitation they can **Accept** or **Decline**, the event lands on their calendar, and it stays in sync: when a date moves the invite updates automatically. Completing a date does **not** cancel its invite. Marking it **Waived** or **N/A** asks whether to cancel it. Clearing the date or deleting the key date cancels it (see [Updates and cancellations](#updates-and-cancellations)).
 
-**You choose the recipients for each date separately.** Invites are not sent to everyone on the deal — you tick the people you want on that particular date. The closing invite can go to your agent and the opposing agent, while the inspection invite goes to a different group entirely. Nobody is invited to anything until you pick them.
+**You choose who is invited to each date.** Invites are not sent to everyone on the deal — you tick the people you want, on one date or on several at once. The closing invite can go to your agent and the opposing agent, while the inspection invite goes to a different group entirely. Nobody is invited to anything until you pick them.
 
 This is different from [Google Calendar sync](./calendar-view.mdx), which pushes *your own* deadlines to *your own* calendar. Calendar invites send an invitation to *other people*.
 
-## Send an invite
+## Invite people to several dates at once
 
-There is no "Calendar invites" button on the Key Dates list or at the top of a deal. The invite lives **inside each key date**: open the date's details panel and look for the **Calendar invite** section.
+1. Open the transaction's **Key Dates** tab and click **Calendar invites**.
+2. Under **Who gets invited**, tick the people.
+3. Under **Which dates**, tick the dates, or click **All upcoming dates**.
+4. Click **Send invites**. A list shows who gets which dates. Read it, then click **Send invites** again.
+
+Each person gets all the dates you ticked, and the panel then shows the result for each date. This only adds people: anyone already invited stays invited. If the list shows **Also gets the invite**, those people are saved on a date's invite and this send emails them too. To remove someone from an invite, use that date's own panel, described below. The button isn't shown on an archived deal or to a read-only seat.
+
+## Send an invite for one date
+
+Open the date's details panel and look for the **Calendar invite** section.
 
 1. Open the transaction and click a **key date** (for example, the closing date) to open its details panel.
 2. Expand the **Calendar invite** section.
 3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar or Outlook Calendar, so it goes straight onto it. With Google Calendar, you aren't emailed an invitation to your own event.
 4. Click **Send invite** and confirm. If you ticked only yourself, the toast says **Added to your Google Calendar.** (or **Added to your Outlook Calendar.**).
 
-Repeat on the next date and pick a different set of people. Each key date keeps its own invitation and its own list — changing one never touches another.
+Repeat on the next date and pick a different set of people. Each key date keeps its own invitation and its own list.
 
 If the date already has invites, the section opens automatically, shows who was invited and how they responded, and the button becomes **Update invite**.
 

@@ -546,6 +546,8 @@ DocJacket can:
 
 After applying, the transaction has real key dates and real tasks. Moving key dates can update linked task due dates according to their rules.
 
+A Playbook's key dates can be listed in any order. Each one is worked out as soon as you add the Playbook, including a date that counts from one listed below it. A date stays blank if the date it counts from has none. The preview in the apply window can still show such a date as blank or estimated.
+
 ### "N to sync": when a deal is behind its Playbook
 
 The Overview header shows a chip with the name of the Playbook the deal was set up from. When the chip turns amber and reads **· 10 to sync** (hover: "This deal is 10 item(s) behind the … playbook"), the Playbook has items the deal doesn't, or now says something differently. Nothing is broken, and nothing changes on the deal until you sync.
@@ -656,7 +658,7 @@ When a live deal has the key dates, tasks and automations you want to use again,
 **The whole deal**
 
 1. Open the deal and go to **Key Dates**.
-2. Click **Save as Template** in the toolbar.
+2. Click the **...** button (**Template actions**) in the toolbar, then **Save as Template**.
 3. Type a **Playbook Name** and click **Save Template**.
 4. Click **Open in Builder** to clean up names, sections, assignments and automations.
 

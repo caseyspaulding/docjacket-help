@@ -147,6 +147,8 @@ Most common edits happen directly on the detail page. Use **Edit all fields** wh
 
 When you change someone's phone number on a deal's **Edit** form and it is still the same person, the number also changes on their contact and on their other deals. This covers buyers, sellers, agents, the lender and title contacts. A representative's number, or a third buyer's or seller's, also changes on their contact. After you save, a **Contact phone** notice says what changed.
 
+The deal form also asks before you leave with an unsaved change to the Buyer's or Seller's Representative, or on a new deal where you have only ticked **Pre-open file**.
+
 - **Texting consent.** If they had agreed to texts at the old number, that consent is turned off, and the notice says so.
 - **An earlier number.** If their contact's main number was one the deal never showed, it is kept as a second number.
 - **This deal only.** The contact stays as it is if you also name a different person in the same save, clear the phone box, or are changing a company or trust party. It also stays if the number isn't complete, if you typed two different numbers for one person, or if you are a team leader who can view the contact but not change it. A change on the **Listing** tab changes the deal only.

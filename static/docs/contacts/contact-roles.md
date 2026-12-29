@@ -141,7 +141,7 @@ To take a person off a transaction, expand their card on the **Contacts** tab an
 - Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
-The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia, a connected assistant or the API got, either when you asked for the deal's portal link or as part of the deal's details or a filled-in email, even if nobody has opened it yet.
+The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia, a connected assistant or the API got, either when you asked for the deal's portal link or as part of the deal's details or a filled-in email, even if nobody has opened it yet. Emailing the link from DocJacket also counts as giving it out, whether you wrote the email, it was sent automatically or Sofia sent it.
 
 ### Can I undo removing a contact?
 

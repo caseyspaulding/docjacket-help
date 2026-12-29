@@ -73,6 +73,8 @@ You can:
 - Leave contact selection empty so all portal contacts can see it
 - Select specific portal contacts when only certain people should see it
 
+A task may be shared only with people who aren't listed, such as someone who no longer has portal access on the deal. **Visible to** then says **This is not shared with anyone listed here. Tick who should see it.** or **This is shared with chosen people only. None of them has portal access now.**
+
 **Example:** Show "Submit buyer's pre-approval letter" to the buyer-side portal contact, but keep internal compliance tasks hidden.
 
 A portal-visible task also appears in the agent's **My Tasks** list on their portal hub. If you have turned on **Let agents manage tasks from their portal**, agents can check these off themselves — they still cannot edit or delete them. See [Portal for Agents](../client-portal/portal-for-agents.mdx).

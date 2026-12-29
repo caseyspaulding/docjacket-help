@@ -88,6 +88,8 @@ It works for the contract forms we have set up so far. When DocJacket can alread
 
 You can also ask Sofia, for example *"Check the signatures on purchase-agreement.pdf."* If she can't check the file, she tells you why, such as a form we can't check yet or a file that is not a PDF.
 
+Where signature review is turned on, you can also ask Sofia which form a PDF on a deal is, for example *"Which form is purchase-agreement.pdf?"* She says what she can tell, such as the state, association, form number and revision, and how she knows it.
+
 ## Does uploading a document check off Documents Needed?
 
 No. There is no setting that marks a Documents Needed row complete just because a file was uploaded. What happens depends on where you upload:

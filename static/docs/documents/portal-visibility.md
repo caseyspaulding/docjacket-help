@@ -61,6 +61,8 @@ Portal-visible documents appear in the portal's **Documents** card, grouped by c
 
 Hidden documents, internal files, and documents restricted to other contacts do not appear to that portal viewer.
 
+A document may be shared only with people who aren't listed, such as someone who no longer has portal access on the deal. The **Portal Visibility** window then says **This is not shared with anyone listed here. Tick who should see it.** or **This is shared with chosen people only. None of them has portal access now.**
+
 ## Portal visibility vs. other sharing
 
 Portal visibility is not the same as these other document actions:
