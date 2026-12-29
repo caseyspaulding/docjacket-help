@@ -75,4 +75,4 @@ The setup is different:
 - [Signature Requests](./signature-requests.mdx) explains how to send a document for signature from a transaction.
 - [Approved Form Templates](./approved-form-templates.md) explains how to build reusable office forms.
 - [Form Packets](./esignature-form-packets.md) explains how to send approved forms for signature.
-- [Offices](../settings/offices.md) explains where office-approved forms and signer defaults are managed.
+- [Offices](../settings/offices.md) explains where office-approved forms and the broker of record are managed.

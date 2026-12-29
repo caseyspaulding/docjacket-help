@@ -37,7 +37,7 @@ DocJacket shows:
 
 A missing designated broker does not block sending. The PDFs then have no broker footer.
 
-The designated broker name and license are managed from **Offices > Branding**. Packet defaults such as completion CCs, broker approval, expiration, and reminders are managed from **Offices > Defaults & compliance**.
+The designated broker name and license are managed from **Offices > Branding**.
 
 ## Send the same forms to several deals
 
