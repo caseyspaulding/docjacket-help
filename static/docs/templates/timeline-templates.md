@@ -168,6 +168,10 @@ Tasks should reference the key date they depend on. For example, a task can be d
 
 To add a task, click **Add Task**, fill in the panel that opens on the right, and click **Add task** at the bottom of the panel — it is also in the panel's header strip. That button is what saves the task to the Playbook; while a new task is unsaved the panel shows a **Not added yet** badge. The page-level **Save** at the top also adds an open task before it saves the Playbook settings. Closing the panel with **×** or **Cancel** discards a new task (DocJacket asks first if you have typed anything).
 
+When there isn't room for both, for example with Sofia open beside the page, the panel slides in over the task list. Close it with **×** or **Escape** to get back to your place in the list.
+
+Two tasks can have the same name. Each is added to the deal with its own due date and emails.
+
 ### Subtasks
 
 A saved task can carry a list of subtasks: small checks that appear under the task on every deal it is added to. Open the task, find the **Subtasks** section, click **Add subtask**, type a name and press **Enter**. A subtask can have a due date rule, **Assign to role**, a condition, a priority and a description, but no phase, repeat, key date link, portal setting or emails. If the main task isn't added to a deal, its subtasks aren't either.
