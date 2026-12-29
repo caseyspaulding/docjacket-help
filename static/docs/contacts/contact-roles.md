@@ -162,6 +162,7 @@ Buyers and sellers on a deal have a **Marital status** menu and a **Signing meth
 - Mail-away
 - Power of attorney
 - Hybrid (e-sign + wet-ink notary)
+- E-sign only (no notary)
 
 **In emails.** The merge fields `{{buyer_marital_status}}` and `{{buyer_signing_method}}` print the choice word for word. For the second buyer and the sellers, use `buyer2_`, `seller_` or `seller2_` in place of `buyer_`, for example `{{seller_signing_method}}`. No client portal, Transaction Summary or report shows these values.
 
