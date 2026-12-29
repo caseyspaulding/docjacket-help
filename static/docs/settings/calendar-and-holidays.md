@@ -72,8 +72,10 @@ From **Settings > Holidays**, you can:
 - Import US federal holidays for the current year and the next two years
 - Add a custom holiday
 - Mark a holiday as recurring every year
-- Edit existing holidays
-- Delete holidays that no longer apply
+- Turn a holiday off and on
+- Edit or delete a holiday you added, from the **...** menu on its row
+
+Each holiday you added has an **Observed** switch. Turn it off if your office works that day: the row is dimmed and reads "we work this day", and deadlines can fall on it. For a holiday that repeats every year, the switch applies to every year. Turn it back on to count it as a holiday again.
 
 Add office closures and local holidays that should delay automated reminders or task schedules.
 

@@ -2657,6 +2657,8 @@ In settings, you can add statuses, choose an Open/Closed/Cancelled type, set a c
 
 Active non-offer statuses appear as columns in the main Pipeline view and as options in transaction status filters. Hidden statuses stop appearing in new status pickers, but historical transactions keep their saved status. Reminders that come due while a deal's status is hidden are not sent.
 
+If you ask a connected AI app, such as Claude or ChatGPT, to hide a status that live deals use, DocJacket first tells it what happens to those deals and does not hide the status until the app confirms.
+
 ---
 
 # Undo "Mark under contract" — turn a deal back into a listing
@@ -7828,6 +7830,8 @@ login you're using, you'll see the note described above and your own default is 
 ## If something fails after a send {#after-a-send}
 
 When an email or text has already gone out and something fails right afterwards, DocJacket still says it was sent. This covers approved client updates, deal emails and texts, portal invitations, signing reminders, disclosure links and team invitations.
+
+If Gmail or Outlook answers in a way that leaves it unclear whether an automatic email went out, DocJacket does not send it again by itself. Check your Sent folder, and send it again only if it is not there.
 
 If DocJacket can't confirm that a portal invitation went out, it says so. Check your Sent folder before you send it again.
 
@@ -22137,7 +22141,7 @@ Brand settings control the look of DocJacket surfaces that clients, agents, and 
 
 ### Can't find Brand, or where do I change the font?
 
-**Brand** is in the **Advanced** group of the Settings menu, not under General. Click **Advanced** to open the group; it starts collapsed, as do **Transactions** and **Emails & Alerts**. The fonts and colors you can change are on the Brand page itself: pick a preset or customize individual colors and fonts, then click **Save Brand**.
+**Brand** is in the **Advanced** group of the Settings menu, not under General. Click **Advanced** to open the group; it starts collapsed, as do **Transactions** and **Emails & Alerts**. When space is short, for example with Sofia open beside the page, the whole menu folds behind one **Settings menu** button above the page; press it first. The fonts and colors you can change are on the Brand page itself: pick a preset or customize individual colors and fonts, then click **Save Brand**.
 
 If you do not see an **Advanced** group at all, your role does not have access to it. Anyone who is not an Owner or Admin sees the Advanced group only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**. That also hides the other Advanced pages, such as Offices, Client Portal, Dashboard, Contacts, Referrals, Holidays, SMS, and Google Sheets.
 
@@ -22675,8 +22679,10 @@ From **Settings > Holidays**, you can:
 - Import US federal holidays for the current year and the next two years
 - Add a custom holiday
 - Mark a holiday as recurring every year
-- Edit existing holidays
-- Delete holidays that no longer apply
+- Turn a holiday off and on
+- Edit or delete a holiday you added, from the **...** menu on its row
+
+Each holiday you added has an **Observed** switch. Turn it off if your office works that day: the row is dimmed and reads "we work this day", and deadlines can fall on it. For a holiday that repeats every year, the switch applies to every year. Turn it back on to count it as a holiday again.
 
 Add office closures and local holidays that should delay automated reminders or task schedules.
 

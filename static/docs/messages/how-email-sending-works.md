@@ -126,6 +126,8 @@ login you're using, you'll see the note described above and your own default is 
 
 When an email or text has already gone out and something fails right afterwards, DocJacket still says it was sent. This covers approved client updates, deal emails and texts, portal invitations, signing reminders, disclosure links and team invitations.
 
+If Gmail or Outlook answers in a way that leaves it unclear whether an automatic email went out, DocJacket does not send it again by itself. Check your Sent folder, and send it again only if it is not there.
+
 If DocJacket can't confirm that a portal invitation went out, it says so. Check your Sent folder before you send it again.
 
 ## When the sender has left your organization
