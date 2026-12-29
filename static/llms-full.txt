@@ -2161,7 +2161,7 @@ The timeline has two views:
 - **Vertical checklist view** — A list of key dates with status, phase, governed Key Date Type, linked tasks, reminders, and drag handles for visual order.
 - **Pipeline view** — A horizontal visual timeline for scanning complete, upcoming, overdue, needs-date, and not-applicable items.
 
-Use **Add** to add a one-off key date. Use **Edit Template** when the transaction timeline came from a Playbook and you want to change the reusable template. Use **Save as Template** to turn the transaction's current key dates and tasks into a reusable Playbook.
+Use **Add** to add a one-off key date. The next two are under the **...** button (**Template actions**). Use **Edit Template** when the transaction timeline came from a Playbook and you want to change the reusable template. Use **Save as Template** to turn the transaction's current key dates and tasks into a reusable Playbook.
 
 ### Risk Insights
 When a transaction has a stored risk assessment, a risk chip appears in the transaction header. Click it to review the summary, risk factors, mitigations, recommendations, and to re-run the assessment.
@@ -3315,7 +3315,7 @@ Deletion is a separate, heavier action, and it lives away from the list on purpo
 
 ![Delete Transaction dialog explaining what deleting does and that an Owner or Admin can restore the deal from Recently deleted, with Cancel and Delete Transaction buttons](/img/transactions/delete-transaction-dialog.png)
 
-The confirmation reads: *"This deletes the transaction. It disappears from every list, including the Archived view. Its unsent scheduled emails, reminders and messages are cancelled and do not come back, and its client portal links stop working."* Underneath: *"An Owner or Admin can restore it from Recently deleted on the Transactions page. To take it off your list without deleting it, use Archive instead."* Its client portal and agent portal links stop working everywhere, including the portal message board, until the deal is restored.
+The confirmation reads: *"This deletes the transaction. It disappears from every list, including the Archived view. Its unsent scheduled emails, reminders and messages are cancelled and do not come back, and its client portal links stop working."* Underneath: *"An Owner or Admin can restore it from Recently deleted on the Transactions page. To take it off your list without deleting it, use Archive instead."* Its client portal and agent portal links stop working everywhere, including the portal message board, until the deal is restored. The deal's documents also leave the **Documents** page and the document lists that your AI assistant and connected apps read. They come back if you restore the deal.
 
 If someone who isn't an Owner or Admin reaches the delete anyway, it is refused with *"Only an Owner or Admin can permanently delete a transaction. You can archive it instead."*
 
@@ -3894,6 +3894,8 @@ It works for the contract forms we have set up so far. When DocJacket can alread
 
 You can also ask Sofia, for example *"Check the signatures on purchase-agreement.pdf."* If she can't check the file, she tells you why, such as a form we can't check yet or a file that is not a PDF.
 
+Where signature review is turned on, you can also ask Sofia which form a PDF on a deal is, for example *"Which form is purchase-agreement.pdf?"* She says what she can tell, such as the state, association, form number and revision, and how she knows it.
+
 ## Does uploading a document check off Documents Needed?
 
 No. There is no setting that marks a Documents Needed row complete just because a file was uploaded. What happens depends on where you upload:
@@ -4299,6 +4301,8 @@ Portal-visible documents appear in the portal's **Documents** card, grouped by c
 
 Hidden documents, internal files, and documents restricted to other contacts do not appear to that portal viewer.
 
+A document may be shared only with people who aren't listed, such as someone who no longer has portal access on the deal. The **Portal Visibility** window then says **This is not shared with anyone listed here. Tick who should see it.** or **This is shared with chosen people only. None of them has portal access now.**
+
 ## Portal visibility vs. other sharing
 
 Portal visibility is not the same as these other document actions:
@@ -4668,6 +4672,15 @@ DocJacket shows:
 If required office data is missing, sending can be blocked until the office setup is corrected. For example, a missing designated broker blocks sending until that office setting is fixed.
 
 The designated broker name and license are managed from **Offices > Branding**. Packet defaults such as completion CCs, broker approval, expiration, and reminders are managed from **Offices > Defaults & compliance**.
+
+## Send the same forms to several deals
+
+1. Go to **Templates > PDF Forms** and click **Bulk send**
+2. Choose the brokerage or team, the forms and the transactions
+3. Click **Preview resolution** to see which signers each deal fills in
+4. Click **Send to … of …**
+
+The result lists each deal. The ones marked **saved** are unticked and the preview is cleared, so pressing Send again doesn't send them twice. To send one again on purpose, tick it and preview again. **saved** doesn't confirm the emails went out: look under **Forms & signatures** on the deal's **Documents** tab to see who was emailed.
 
 ## Fill out fields
 
@@ -5138,6 +5151,8 @@ Most common edits happen directly on the detail page. Use **Edit all fields** wh
 
 When you change someone's phone number on a deal's **Edit** form and it is still the same person, the number also changes on their contact and on their other deals. This covers buyers, sellers, agents, the lender and title contacts. A representative's number, or a third buyer's or seller's, also changes on their contact. After you save, a **Contact phone** notice says what changed.
 
+The deal form also asks before you leave with an unsaved change to the Buyer's or Seller's Representative, or on a new deal where you have only ticked **Pre-open file**.
+
 - **Texting consent.** If they had agreed to texts at the old number, that consent is turned off, and the notice says so.
 - **An earlier number.** If their contact's main number was one the deal never showed, it is kept as a second number.
 - **This deal only.** The contact stays as it is if you also name a different person in the same save, clear the phone box, or are changing a company or trust party. It also stays if the number isn't complete, if you typed two different numbers for one person, or if you are a team leader who can view the contact but not change it. A change on the **Listing** tab changes the deal only.
@@ -5354,7 +5369,7 @@ To take a person off a transaction, expand their card on the **Contacts** tab an
 - Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
-The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia, a connected assistant or the API got, either when you asked for the deal's portal link or as part of the deal's details or a filled-in email, even if nobody has opened it yet.
+The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia, a connected assistant or the API got, either when you asked for the deal's portal link or as part of the deal's details or a filled-in email, even if nobody has opened it yet. Emailing the link from DocJacket also counts as giving it out, whether you wrote the email, it was sent automatically or Sofia sent it.
 
 ### Can I undo removing a contact?
 
@@ -5925,20 +5940,29 @@ Task due dates sync only when task calendar sync is enabled in **Settings > Cale
 
 Calendar invites let you send a real calendar invitation for a transaction's key dates to the people on the deal. They get an email invitation they can **Accept** or **Decline**, the event lands on their calendar, and it stays in sync: when a date moves the invite updates automatically. Completing a date does **not** cancel its invite. Marking it **Waived** or **N/A** asks whether to cancel it. Clearing the date or deleting the key date cancels it (see [Updates and cancellations](#updates-and-cancellations)).
 
-**You choose the recipients for each date separately.** Invites are not sent to everyone on the deal — you tick the people you want on that particular date. The closing invite can go to your agent and the opposing agent, while the inspection invite goes to a different group entirely. Nobody is invited to anything until you pick them.
+**You choose who is invited to each date.** Invites are not sent to everyone on the deal — you tick the people you want, on one date or on several at once. The closing invite can go to your agent and the opposing agent, while the inspection invite goes to a different group entirely. Nobody is invited to anything until you pick them.
 
 This is different from [Google Calendar sync](./calendar-view.mdx), which pushes *your own* deadlines to *your own* calendar. Calendar invites send an invitation to *other people*.
 
-## Send an invite
+## Invite people to several dates at once
 
-There is no "Calendar invites" button on the Key Dates list or at the top of a deal. The invite lives **inside each key date**: open the date's details panel and look for the **Calendar invite** section.
+1. Open the transaction's **Key Dates** tab and click **Calendar invites**.
+2. Under **Who gets invited**, tick the people.
+3. Under **Which dates**, tick the dates, or click **All upcoming dates**.
+4. Click **Send invites**. A list shows who gets which dates. Read it, then click **Send invites** again.
+
+Each person gets all the dates you ticked, and the panel then shows the result for each date. This only adds people: anyone already invited stays invited. If the list shows **Also gets the invite**, those people are saved on a date's invite and this send emails them too. To remove someone from an invite, use that date's own panel, described below. The button isn't shown on an archived deal or to a read-only seat.
+
+## Send an invite for one date
+
+Open the date's details panel and look for the **Calendar invite** section.
 
 1. Open the transaction and click a **key date** (for example, the closing date) to open its details panel.
 2. Expand the **Calendar invite** section.
 3. Tick the people to invite. You'll see everyone on the deal with their role, plus an **Also add me** row so you can put the date on your own calendar at the same time. If you are the deal's organizer, that row reads **Add to my calendar** instead. It is sent from your own Google Calendar or Outlook Calendar, so it goes straight onto it. With Google Calendar, you aren't emailed an invitation to your own event.
 4. Click **Send invite** and confirm. If you ticked only yourself, the toast says **Added to your Google Calendar.** (or **Added to your Outlook Calendar.**).
 
-Repeat on the next date and pick a different set of people. Each key date keeps its own invitation and its own list — changing one never touches another.
+Repeat on the next date and pick a different set of people. Each key date keeps its own invitation and its own list.
 
 If the date already has invites, the section opens automatically, shows who was invited and how they responded, and the button becomes **Update invite**.
 
@@ -6330,6 +6354,8 @@ From a transaction's **Tasks** tab:
 
 DocJacket adds the Playbook's tasks and keeps them grouped under the Playbook name. If the Playbook includes due-date rules, those dates are calculated from the transaction's existing key dates.
 
+If a Playbook task isn't on the deal, click **Missing a task?** on the **Tasks** tab to see why. For a missing subtask whose task is on the deal, **Add to this deal** adds it under that task. If it can't be added that way, there is no button and the window says why.
+
 The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, use **Generate Timeline** on the transaction Overview.
 
 See [Playbooks](./task-templates.mdx) for more.
@@ -6460,7 +6486,7 @@ See [Email Automation](./email-automation.mdx) for the task-email behavior, and 
 
 ## Saving a transaction as a Playbook
 
-Open the deal, go to **Key Dates**, click **Save as Template**, type a **Playbook Name** and click **Save Template**. To save only one group of tasks, go to **Tasks**, open the group's menu and choose **Save as a new Playbook**. You can also ask Sofia to save the deal as a Playbook.
+Open the deal, go to **Key Dates**, click the **...** button (**Template actions**), then **Save as Template**, type a **Playbook Name** and click **Save Template**. To save only one group of tasks, go to **Tasks**, open the group's menu and choose **Save as a new Playbook**. You can also ask Sofia to save the deal as a Playbook.
 
 See [Saving a transaction as a Playbook](../templates/timeline-templates.md#saving-a-transaction-as-a-playbook) for each step and what is saved.
 
@@ -7001,6 +7027,8 @@ You can:
 - Turn **Show on Portal** on or off
 - Leave contact selection empty so all portal contacts can see it
 - Select specific portal contacts when only certain people should see it
+
+A task may be shared only with people who aren't listed, such as someone who no longer has portal access on the deal. **Visible to** then says **This is not shared with anyone listed here. Tick who should see it.** or **This is shared with chosen people only. None of them has portal access now.**
 
 **Example:** Show "Submit buyer's pre-approval letter" to the buyer-side portal contact, but keep internal compliance tasks hidden.
 
@@ -8910,6 +8938,8 @@ DocJacket can:
 
 After applying, the transaction has real key dates and real tasks. Moving key dates can update linked task due dates according to their rules.
 
+A Playbook's key dates can be listed in any order. Each one is worked out as soon as you add the Playbook, including a date that counts from one listed below it. A date stays blank if the date it counts from has none. The preview in the apply window can still show such a date as blank or estimated.
+
 ### "N to sync": when a deal is behind its Playbook
 
 The Overview header shows a chip with the name of the Playbook the deal was set up from. When the chip turns amber and reads **· 10 to sync** (hover: "This deal is 10 item(s) behind the … playbook"), the Playbook has items the deal doesn't, or now says something differently. Nothing is broken, and nothing changes on the deal until you sync.
@@ -9020,7 +9050,7 @@ When a live deal has the key dates, tasks and automations you want to use again,
 **The whole deal**
 
 1. Open the deal and go to **Key Dates**.
-2. Click **Save as Template** in the toolbar.
+2. Click the **...** button (**Template actions**) in the toolbar, then **Save as Template**.
 3. Type a **Playbook Name** and click **Save Template**.
 4. Click **Open in Builder** to clean up names, sections, assignments and automations.
 
@@ -9142,7 +9172,7 @@ Two conveniences:
 
 **Automated texts are set up in the builder, the same way as emails.** On a task, open its automation and use **Deliver by** to choose **Email**, **SMS**, or **Email + SMS** — an automated SMS on a task works just like an automated email. On a key date, open the **Reminders** panel and click **Add reminder**: choose when it goes out (**Days before the key date** — add one or several, e.g. 7 and 3 — **On the key date**, or **When it's marked complete**), who gets it (**Recipients by role**, plus any direct addresses under **Also email**), the **Email template**, **Deliver by**, and whether it should **Require review before sending**. Each reminder shows **Waits for review** or **Sends automatically**, and you can edit or remove it in place; removing one doesn't touch deals you've already created. If SMS isn't on your plan yet, or you haven't set up a business number, the picker says so (**SMS isn't on your plan** / **No SMS number yet**) and the save tells you why — email reminders are never affected. The text itself uses the reminder wording under **Settings › SMS › Message wording**; it is not a template you write per task the way an email is.
 
-You can still build a text reminder on a live deal instead (open the task, expand **My Reminders**, and use **Remind someone…**; key dates have the same composer in their drawer) and then click **Save as Template** on the deal's Key Dates tab — the saved Playbook keeps those reminders, text messages included.
+You can still build a text reminder on a live deal instead (open the task, expand **My Reminders**, and use **Remind someone…**; key dates have the same composer in their drawer) and then choose **Save as Template** from the **...** button (**Template actions**) on the deal's Key Dates tab — the saved Playbook keeps those reminders, text messages included.
 
 **Text messages are shown before they're scheduled.** If a Playbook includes SMS reminders, the apply confirmation lists every text it's about to set up — who it goes to and how many days before its date — and you can untick any of them. Unticking a text keeps its key date or task; it only skips the message. If your organization can't send SMS yet (no texting plan or no business number), DocJacket sets up everything else and skips the texts.
 
@@ -11045,6 +11075,8 @@ The buttons at the top of the page:
 Type into **Message the assistant** and click **Send**, or click **Draft everything** to have the assistant fill in every step for you to review.
 
 - **Paste your existing checklist.** You can paste up to 4,000 characters at once. Task names are kept exactly as you wrote them. If your list is longer, paste the first part, then paste the rest on the **Tasks** step.
+- **Long checklists.** When many lines of a checklist you add are missed on the first reading, they are read once more. If any lines still give no task, key date or document, you're told which: "We found no task, key date or document in…". Add those yourself if you need them.
+- **DocJacket's key dates for your state.** The assistant can find DocJacket's shared key dates for your Playbook's state. For example: *"Add the usual inspection deadline for Washington to this Playbook."* If there are none for that state, she says so.
 - **Two inspection dates are kept apart.** If the checklist for a new Playbook has "Inspection Date" beside a separate inspection deadline, such as "Inspection Contingency Date", "Inspection Date" is saved as the Home Inspection date (the day of the visit) and the other as the Inspection Deadline. A date in your Key Date Library that is for the other side is not attached.
 - **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
 - **An email with its own send time.** If an imported email says when to send it, and that differs from the due date of its task, the task keeps the date from your checklist and the import notes tell you.
@@ -11579,7 +11611,7 @@ DocJacket's AI looks for:
 2. Choose whether the upload should create a transaction, create a listing, or update an existing transaction
 3. Drop in PDFs, JPGs, or PNGs
 4. If you upload a single multi-page PDF, review the **Smart Split** step when it appears
-5. For a single unsplit file, confirm the detected document type and state before extraction starts
+5. For a single unsplit file, confirm the detected document type and state before extraction starts. If you change **Document Type** in **Confirm Before Extracting**, the document is saved as the type you picked
 6. Open the progress page while AI scans the documents
 7. Review the extracted fields, citations, confidence, and any warnings
 8. Correct anything needed
@@ -12152,6 +12184,8 @@ After you approve, the card says "Queued to send from your connected mailbox", n
 Sofia can also email the deal's commission statement to the title rep, the closing attorney or the other agent. Ask *"Email the commission statement to the title rep"*. See [Have Sofia email the commission statement](../reports/transaction-reports.mdx#sofia-emails-the-statement).
 
 ### Questions about a deal's notes, email and texts {#deal-reads}
+
+If a buyer or seller is typed on the deal under one name and saved as a contact under another, Sofia treats them as one person and knows both names, for example *Ann Jones, on the deal as Ann Smith*. You can ask about them by either name. Where DocJacket can't be sure they are the same person, both names stay.
 
 On a deal, Sofia can look up the deal's internal notes, email, text messages, scheduled sends, consistency checks, change history, key-date history, agreements, and TC fees and invoices. Use it for questions like *"What did the lender say in the last email?"* It only reads. It doesn't mark an email as read or change anything on the deal, and it never shows payment links. It reads the deals you can see; if your role is limited to your own deals, that means the deals you are on.
 

@@ -233,6 +233,8 @@ Sofia can also email the deal's commission statement to the title rep, the closi
 
 ### Questions about a deal's notes, email and texts {#deal-reads}
 
+If a buyer or seller is typed on the deal under one name and saved as a contact under another, Sofia treats them as one person and knows both names, for example *Ann Jones, on the deal as Ann Smith*. You can ask about them by either name. Where DocJacket can't be sure they are the same person, both names stay.
+
 On a deal, Sofia can look up the deal's internal notes, email, text messages, scheduled sends, consistency checks, change history, key-date history, agreements, and TC fees and invoices. Use it for questions like *"What did the lender say in the last email?"* It only reads. It doesn't mark an email as read or change anything on the deal, and it never shows payment links. It reads the deals you can see; if your role is limited to your own deals, that means the deals you are on.
 
 AI apps you connect to DocJacket can read the same parts of a deal. See [AI Access](../ai-access/index.mdx).

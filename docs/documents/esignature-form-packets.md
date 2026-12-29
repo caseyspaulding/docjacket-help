@@ -39,6 +39,15 @@ If required office data is missing, sending can be blocked until the office setu
 
 The designated broker name and license are managed from **Offices > Branding**. Packet defaults such as completion CCs, broker approval, expiration, and reminders are managed from **Offices > Defaults & compliance**.
 
+## Send the same forms to several deals
+
+1. Go to **Templates > PDF Forms** and click **Bulk send**
+2. Choose the brokerage or team, the forms and the transactions
+3. Click **Preview resolution** to see which signers each deal fills in
+4. Click **Send to … of …**
+
+The result lists each deal. The ones marked **saved** are unticked and the preview is cleared, so pressing Send again doesn't send them twice. To send one again on purpose, tick it and preview again. **saved** doesn't confirm the emails went out: look under **Forms & signatures** on the deal's **Documents** tab to see who was emailed.
+
 ## Fill out fields
 
 Some templates include flexible fields that the agent or TC completes before sending.
