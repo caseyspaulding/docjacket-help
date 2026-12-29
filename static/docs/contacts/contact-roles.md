@@ -183,6 +183,8 @@ The deal's **shared portal link** is a different link: it keeps working for anyo
 
 Yes, for 7 days. Right after you remove someone, the confirmation message has an **Undo** link. Pressing it shows the person again at once, even if you have switched tabs. If you miss it, scroll to the bottom of the **Contacts** tab, open **Removed in the last 7 days**, and click **Restore** next to their name. The list shows who removed them and when.
 
+You can also take a buyer, seller or agent off a deal from its **Edit Deal** form: clear their name and save. The message after the save has the same **Undo**, and they are in **Removed in the last 7 days** too. If you type the name into the other side in the same save, for example from Buyer to Seller, they stay on the deal in the new place. Clearing a name in the Transactions list does not take the person off.
+
 When you put someone back:
 
 - They return in the same role, and their own portal link for that transaction works again.
