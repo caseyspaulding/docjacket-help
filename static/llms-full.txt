@@ -4673,9 +4673,9 @@ DocJacket shows:
 - Which fields were filled automatically
 - Which fields are missing values
 - Links to fix missing transaction or office data when available
-- Whether the office has the required designated broker setup
+- Whether the office has a designated broker for the PDF footer
 
-If required office data is missing, sending can be blocked until the office setup is corrected. For example, a missing designated broker blocks sending until that office setting is fixed.
+A missing designated broker does not block sending. The PDFs then have no broker footer.
 
 The designated broker name and license are managed from **Offices > Branding**. Packet defaults such as completion CCs, broker approval, expiration, and reminders are managed from **Offices > Defaults & compliance**.
 
@@ -4805,7 +4805,7 @@ The setup is different:
 
 - Uploaded document requests are started from a document row action.
 - Office-approved form packets are started from the transaction **Documents > Forms & signatures** subtab.
-- Form packets require the transaction to have an office, at least one published template for that office, and designated broker information on the office's **Branding** tab.
+- Form packets need an office for the deal and at least one published template. If you have only one active office, DocJacket uses it when the deal has none. Without a designated broker on the office's **Branding** tab, the PDFs have no broker footer.
 
 ## Related docs
 
@@ -22330,7 +22330,7 @@ Use **Branding** to control the identity shown in signer emails and signing flow
 - Designated broker name
 - Designated broker license number
 
-The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the brokerage or team is missing its designated broker, fix it on this tab.
+The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer.
 
 To remove the broker's name or license number, empty that box and click **Save**.
 
@@ -22401,7 +22401,7 @@ Use the **Manage States** button on a brokerage's or team's card to select the s
 
 - Create separate brokerages or teams when branding, PDF forms, or compliance defaults differ.
 - Keep members current so requests and forms route correctly.
-- Set the designated broker before testing form packets.
+- To have the broker footer on form packets, set the designated broker's name and license number first.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.
 
 ---

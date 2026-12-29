@@ -36,9 +36,9 @@ DocJacket shows:
 - Which fields were filled automatically
 - Which fields are missing values
 - Links to fix missing transaction or office data when available
-- Whether the office has the required designated broker setup
+- Whether the office has a designated broker for the PDF footer
 
-If required office data is missing, sending can be blocked until the office setup is corrected. For example, a missing designated broker blocks sending until that office setting is fixed.
+A missing designated broker does not block sending. The PDFs then have no broker footer.
 
 The designated broker name and license are managed from **Offices > Branding**. Packet defaults such as completion CCs, broker approval, expiration, and reminders are managed from **Offices > Defaults & compliance**.
 
