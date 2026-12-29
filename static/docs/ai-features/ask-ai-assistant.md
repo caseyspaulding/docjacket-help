@@ -177,6 +177,10 @@ Ask, for example, *"Move my reminder about the walkthrough prep to January 14."*
 
 A reminder that counts from a key date or a task's due date has no date of its own. She can change how many days before that date it goes (up to 90), but can't set it later than that date.
 
+When you ask for a new reminder a number of days before one of the deal's key dates, for example *"Remind the title company 3 days before closing,"* it follows that date. If closing moves, the reminder moves with it and keeps its time of day. If the date Sofia used is not the one on the deal, the card tells you what the deal's date is. Approve that card and the reminder stays on the day it shows; to have it follow the deal's date, ask her to use that date instead.
+
+There is one exception. If the deal already has a reminder to someone else the same number of days before that date, the new one keeps the day it was made for. Reminders Sofia made for a typed date before December 29, 2026 also keep their day.
+
 ### Internal notes {#internal-notes}
 
 Ask Sofia to add a note to a deal, and it shows the note on a card first. For example:
