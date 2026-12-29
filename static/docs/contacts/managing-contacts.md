@@ -132,7 +132,7 @@ Open a contact to manage their full profile. From the detail page you can:
 - Change the profile photo
 - Edit name, organization, type, tags, emails, phones, address, website, social links, license number, and notes inline
 - Use **Get directions** to open the contact's address in Google Maps, or **Copy map link** to grab a clickable map link you can paste into an email — useful for directions to closing, an earnest-money drop-off, or an alternate closing location
-- Add, change, or clear **Birthday** and **Home Anniversary** under **Overview › Details** (people only). An empty field shows **Add birthday**. Upcoming dates appear on **Contacts > Follow-ups**.
+- Add, change, or clear **Birthday** and **Home Anniversary** under **Overview › Details** (people only). On a computer, an empty field stays blank until you point at it, then shows **Add birthday**. Upcoming dates appear on **Contacts > Follow-ups**.
 - Mark primary email and phone rows
 - Record SMS consent for each phone number
 - Review related transactions, offers, and activity
@@ -141,7 +141,7 @@ Open a contact to manage their full profile. From the detail page you can:
 - Open the agent portal tab to create, copy, open, resend, or revoke an agent portal link
 - Review portal activity and text message history for that contact
 
-Most common edits happen directly on the detail page. Use **Edit all fields** when you need the fuller form for fields that still live there.
+Most common edits happen directly on the detail page. Click a field, or its title, to change it. Use **Edit all fields** when you need the fuller form for fields that still live there.
 
 ## Change a phone number on a deal {#phone-on-a-deal}
 
