@@ -59,6 +59,8 @@ Use **Branding** to control the identity shown in signer emails and signing flow
 
 The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the brokerage or team is missing its designated broker, fix it on this tab.
 
+To remove the broker's name or license number, empty that box and click **Save**.
+
 ## Defaults and compliance
 
 Use **Defaults & compliance** to set:
