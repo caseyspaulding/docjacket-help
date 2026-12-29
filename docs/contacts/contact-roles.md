@@ -29,6 +29,8 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 **Lending**
 - Lender, Loan Officer
 
+If someone is already on the deal as **Lender**, saving the deal doesn't add them again as **Loan Officer**. If you type them in place of a different loan officer, they're listed in both roles.
+
 **Service Providers**
 - Home Inspector, Appraiser, Surveyor, Contractor, Insurance Agent
 
@@ -169,6 +171,14 @@ A transaction contact can also be marked **Primary**. Use this when one buyer, s
 ### Changing someone's role on a deal
 
 On a contact's card on the **Contacts** tab, use the **Role** dropdown to move them to another role on that deal. If they were the primary contact and the new role already has a primary, the existing primary stays primary and the person you moved comes in as not primary. The confirmation says so, for example "Alex is now Seller, not primary. Seller already had a primary." Mark them **Primary** afterward if you want to switch.
+
+### Replacing a buyer or seller {#replace-buyer-or-seller}
+
+When you replace a buyer or seller on **Edit**, scheduled emails and reminders that are still waiting and are typed to the old person's own email address move to the new person's address. A **Person taken off the deal** notice names them.
+
+- With no email for the new person, they stay where they are, and the notice says so.
+- Nothing moves if someone who stays on the deal uses that address, or if you only correct a name.
+- Putting the old person back doesn't move them back.
 
 ### Moving someone between buyer and seller
 

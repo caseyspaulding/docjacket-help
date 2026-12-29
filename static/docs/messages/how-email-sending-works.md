@@ -122,6 +122,12 @@ right address on every deal:
 If a deal is assigned to a login whose mailbox you haven't connected on the
 login you're using, you'll see the note described above and your own default is used.
 
+## If something fails after a send {#after-a-send}
+
+When an email or text has already gone out and something fails right afterwards, DocJacket still says it was sent. This covers approved client updates, deal emails and texts, portal invitations, signing reminders, disclosure links and team invitations.
+
+If DocJacket can't confirm that a portal invitation went out, it says so. Check your Sent folder before you send it again.
+
 ## When the sender has left your organization
 
 Automated deal email never sends from someone who is no longer an active member of your organization, whether they were removed, deactivated, or moved to another organization. DocJacket treats them as having no connected mailbox, and their mailbox is left alone. Reassign their deals to an active member so automated email goes out from that person's mailbox.

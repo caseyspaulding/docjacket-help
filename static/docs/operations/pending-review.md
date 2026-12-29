@@ -109,6 +109,8 @@ Use the **Done** tab to check recent activity from the last several days.
 
 Done items can show what was sent, approved, skipped, dismissed, rejected, or completed, along with the related transaction when available.
 
+When an approved email, reminder or texting consent card isn't fully done, it says **Partly done**, **Not confirmed** or **Nothing changed**, and names what wasn't done and why. For example, an email went out but one person didn't get the text.
+
 ## How it differs from AI Extractions
 
 The **Review queue** is the fast topbar drawer for decisions that need attention. **AI Extractions** is the full extraction history page. If a pending upload is confusing, open **AI Extractions** to see the underlying job status, confidence, start time, and save state.

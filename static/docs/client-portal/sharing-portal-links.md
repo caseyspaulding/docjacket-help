@@ -80,6 +80,8 @@ You can send the portal link by:
 - **Copy and paste** — Copy the link URL and share it however you prefer (email, text, etc.)
 - **Transaction Contacts tab** — Use each contact card to create, copy, regenerate, or revoke that contact's portal link
 
+If DocJacket can't tell whether an invitation email went out, it says it is not confirmed. Check your Sent folder before you send it again. See [If something fails after a send](../messages/how-email-sending-works.mdx#after-a-send).
+
 ### Send the portal as an email instead of a link
 
 A portal is always shared as a link. DocJacket does not put the portal's pages inside an email. If you want to email a client their deal status instead of a portal link, or send the portal as a PDF, use one of these.

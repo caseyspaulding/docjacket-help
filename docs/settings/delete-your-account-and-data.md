@@ -27,7 +27,7 @@ Nothing is erased right away:
 
 ### Change your mind
 
-Until the deletion date, open **Settings > Organization** and click **Keep my workspace**, or use the link in the email. The workspace comes back as it was. After the date it cannot be restored.
+Until the deletion date, open **Settings > Organization** and click **Keep my workspace**, or use the link in the email. The workspace comes back as it was, and you can save changes right away. After the date it cannot be restored.
 
 ### Ask Sofia to start it
 

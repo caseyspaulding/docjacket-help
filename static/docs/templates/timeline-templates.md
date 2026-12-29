@@ -582,6 +582,7 @@ On an archived deal the chip is display-only, because an archived deal can't tak
 You can re-apply a Playbook that is already on the deal, whether or not the chip says **to sync**. Without **Replace previously-applied template items**, re-applying adds what's missing and leaves the rest alone.
 
 - Rows that are already on the deal read **Already on this deal**. They are locked, and they are left out of the sentence at the top and the count on the button.
+- **Renamed Playbooks.** Renaming a Playbook doesn't add its tasks, emails or reminders again when you reapply it.
 - When everything is already there, the dialog says "Everything in this Playbook is already on this deal.", the button reads **Apply**, and the receipt headline is **Deal already set up**.
 - **Subtasks.** A subtask is added to a deal with its main task and is not counted in the dialog or on the button. When you re-apply the whole Playbook with nothing unticked, a subtask that is missing under a task already on the deal is added. If you untick any row, or the Playbook has optional tasks, a task that is already on the deal doesn't get new subtasks. The receipt reports subtasks separately from tasks.
 - **Deleted tasks come back by default.** Click **Leave out the N you removed** to skip them for that one apply. DocJacket doesn't remember the choice for next time.

@@ -1371,6 +1371,8 @@ Use the **Done** tab to check recent activity from the last several days.
 
 Done items can show what was sent, approved, skipped, dismissed, rejected, or completed, along with the related transaction when available.
 
+When an approved email, reminder or texting consent card isn't fully done, it says **Partly done**, **Not confirmed** or **Nothing changed**, and names what wasn't done and why. For example, an email went out but one person didn't get the text.
+
 ## How it differs from AI Extractions
 
 The **Review queue** is the fast topbar drawer for decisions that need attention. **AI Extractions** is the full extraction history page. If a pending upload is confusing, open **AI Extractions** to see the underlying job status, confidence, start time, and save state.
@@ -5153,6 +5155,8 @@ When you change someone's phone number on a deal's **Edit** form and it is still
 
 The deal form also asks before you leave with an unsaved change to the Buyer's or Seller's Representative, or on a new deal where you have only ticked **Pre-open file**.
 
+Sometimes **Save** keeps you on **Edit Deal**. If part of that save fails, such as the representative, extra buyers or sellers, custom fields or the Follow Up Boss link, DocJacket asks before you leave the page. Press **Save** again to send that part.
+
 - **Texting consent.** If they had agreed to texts at the old number, that consent is turned off, and the notice says so.
 - **An earlier number.** If their contact's main number was one the deal never showed, it is kept as a second number.
 - **This deal only.** The contact stays as it is if you also name a different person in the same save, clear the phone box, or are changing a company or trust party. It also stays if the number isn't complete, if you typed two different numbers for one person, or if you are a team leader who can view the contact but not change it. A change on the **Listing** tab changes the deal only.
@@ -5259,6 +5263,8 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 
 **Lending**
 - Lender, Loan Officer
+
+If someone is already on the deal as **Lender**, saving the deal doesn't add them again as **Loan Officer**. If you type them in place of a different loan officer, they're listed in both roles.
 
 **Service Providers**
 - Home Inspector, Appraiser, Surveyor, Contractor, Insurance Agent
@@ -5400,6 +5406,14 @@ A transaction contact can also be marked **Primary**. Use this when one buyer, s
 ### Changing someone's role on a deal
 
 On a contact's card on the **Contacts** tab, use the **Role** dropdown to move them to another role on that deal. If they were the primary contact and the new role already has a primary, the existing primary stays primary and the person you moved comes in as not primary. The confirmation says so, for example "Alex is now Seller, not primary. Seller already had a primary." Mark them **Primary** afterward if you want to switch.
+
+### Replacing a buyer or seller {#replace-buyer-or-seller}
+
+When you replace a buyer or seller on **Edit**, scheduled emails and reminders that are still waiting and are typed to the old person's own email address move to the new person's address. A **Person taken off the deal** notice names them.
+
+- With no email for the new person, they stay where they are, and the notice says so.
+- Nothing moves if someone who stays on the deal uses that address, or if you only correct a name.
+- Putting the old person back doesn't move them back.
 
 ### Moving someone between buyer and seller
 
@@ -5982,6 +5996,9 @@ When an invite doesn't go out, DocJacket says why instead of "Calendar invite se
 - **Not sent: nobody with an email address was selected.**
 - **Not sent: Google Calendar did not create the event.** (or **Outlook Calendar**)
 - **Not sent: this date was not found on this deal.**
+- **Not confirmed: Google Calendar returned an error for this date. Send it again.** (or **Outlook Calendar**)
+
+If you send several dates and your calendar returns an error for one, the others are still sent.
 
 If the organizer's calendar has been disconnected, the message reads **Saved — the invite will send once Google Calendar reconnects.** (or **Outlook Calendar**). Reconnect it under **Settings → Integrations** and the invite goes out.
 
@@ -7785,6 +7802,12 @@ right address on every deal:
 If a deal is assigned to a login whose mailbox you haven't connected on the
 login you're using, you'll see the note described above and your own default is used.
 
+## If something fails after a send {#after-a-send}
+
+When an email or text has already gone out and something fails right afterwards, DocJacket still says it was sent. This covers approved client updates, deal emails and texts, portal invitations, signing reminders, disclosure links and team invitations.
+
+If DocJacket can't confirm that a portal invitation went out, it says so. Check your Sent folder before you send it again.
+
 ## When the sender has left your organization
 
 Automated deal email never sends from someone who is no longer an active member of your organization, whether they were removed, deactivated, or moved to another organization. DocJacket treats them as having no connected mailbox, and their mailbox is left alone. Reassign their deals to an active member so automated email goes out from that person's mailbox.
@@ -8379,6 +8402,10 @@ The reusable pieces a Playbook draws on.
 The **Key Date Library** is the *date logic* (for example, "Final Walkthrough = 1 business day before Closing"). A **Playbook** is the *workflow* that consumes those dates and adds the tasks, due-date offsets, and email automation. Define a date rule once in the library, then reuse it across every Playbook.
 :::
 
+## Unsaved changes
+
+The **Key Date Library**, **Email Signatures**, **Required Documents Lists** and **Deal Folders** editors ask before you lose unsaved changes, whether you open another page or close or reload the tab. If a save is still running, the page waits for it first.
+
 ## Reports
 
 - **Transaction Summary Templates** — Structured templates for transaction status reports. Transaction Summaries were previously called Situation Reports (SitReps).
@@ -8971,6 +8998,7 @@ On an archived deal the chip is display-only, because an archived deal can't tak
 You can re-apply a Playbook that is already on the deal, whether or not the chip says **to sync**. Without **Replace previously-applied template items**, re-applying adds what's missing and leaves the rest alone.
 
 - Rows that are already on the deal read **Already on this deal**. They are locked, and they are left out of the sentence at the top and the count on the button.
+- **Renamed Playbooks.** Renaming a Playbook doesn't add its tasks, emails or reminders again when you reapply it.
 - When everything is already there, the dialog says "Everything in this Playbook is already on this deal.", the button reads **Apply**, and the receipt headline is **Deal already set up**.
 - **Subtasks.** A subtask is added to a deal with its main task and is not counted in the dialog or on the button. When you re-apply the whole Playbook with nothing unticked, a subtask that is missing under a task already on the deal is added. If you untick any row, or the Playbook has optional tasks, a task that is already on the deal doesn't get new subtasks. The receipt reports subtasks separately from tasks.
 - **Deleted tasks come back by default.** Click **Leave out the N you removed** to skip them for that one apply. DocJacket doesn't remember the choice for next time.
@@ -9632,6 +9660,8 @@ New signatures open the template picker automatically. Starter layouts include:
 
 The starter layouts give you editable sample content. Replace the sample name, company, phone, email, and website with the exact text you want recipients to see.
 
+If you leave the editor, or close or reload the tab, with unsaved changes, DocJacket asks first.
+
 ## Ask Sofia to write it
 
 Sofia can write your signature with you while you [set up with her](../ai-features/ask-ai-assistant.mdx#setup-signature). Nothing is saved until you approve the card.
@@ -9692,6 +9722,8 @@ The default signature is selected automatically when DocJacket loads signatures 
 - The signatures list, using **Set as Default**
 
 Only one signature can be the default at a time. The default signature cannot be deleted until another signature is made default.
+
+On your default signature, the **Set as default signature** switch can't be turned off. To change your default, make another signature the default.
 
 ## Using signatures
 
@@ -12048,7 +12080,7 @@ A deal needs a brokerage or team chosen first. Members limited to their own deal
 
 When you ask for a change, the assistant puts it on a card under its answer. For example, it can prepare:
 
-- Adding tasks with due dates, repeats and other details (see [below](#adding-tasks)), and renaming, rescheduling or reassigning them
+- Adding tasks with due dates, repeats and other details (see [below](#adding-tasks)), and renaming, rescheduling or reassigning them (see [several at once](#several-tasks))
 - Completing, skipping or reopening tasks (see [below](#task-outcomes))
 - Moving a key date, or marking it done, waived or not applicable
 - Moving a one-time reminder to another date (see [below](#move-a-reminder))
@@ -12082,6 +12114,22 @@ She can set the due date or a rule that counts from one of the deal's dates, a w
 - **A task with a rule moves with its date.** The card shows the rule and the day it gives now. If Closing Date isn't set yet, the task gets its date when you set it. If the deal has no key date by the name you use, Sofia asks what to do.
 - **A new task goes last** in the Playbook group you name. If you don't name one, it goes under **Other tasks**. The card shows the group, so check it before you approve.
 - **Some things don't go together.** A task has a date or a rule, not both. A repeating task can't use a rule, and a subtask can't repeat or have its own group. The card shows what will be saved, so check it before you approve. If a name could mean more than one group, she asks which one.
+
+### Moving or reassigning several tasks {#several-tasks}
+
+Ask Sofia to move several task dates on a deal, or to give a set of tasks to a teammate. For example:
+
+- *"Move all the open tasks on this deal 7 days later."*
+- *"Give the open tasks on this deal to Dana."*
+
+One card lists every task with its old and new date, or who has it now and who gets it. Nothing changes until you approve it. One card covers up to 200 tasks on one deal.
+
+- Dates move by a number of days, or to one date.
+- A task that follows a key date keeps its new date and stops following the key date. The card says so.
+- Finished and deleted tasks are left out, and so is a task that someone changed after Sofia made the card. The result names them.
+- When you move dates, the card says how many client emails or texts would go out without Review. If more would go out by the time you approve, nothing changes.
+
+There is no **Undo** for this change. You can also ask an assistant you connect, such as ChatGPT or Claude.
 
 ### Completing, skipping or reopening tasks {#task-outcomes}
 
@@ -12409,8 +12457,11 @@ In setup or in any chat, ask Sofia to add or change an item in one of these list
 - Document categories and document sections
 - Vendor categories
 - Brokerages and teams
+- [Holidays](../settings/calendar-and-holidays.md#sofia-holidays)
 
 For example, ask *"Add Waiting on HOA documents to the Waiting On list, under Closing"*. Sofia shows the change on a card, and nothing is saved until you approve it.
+
+If you have the Settings page open for Statuses, Waiting On, Transaction Fields, Contingencies, Documents, Custom Fields, Key Date Statuses, Vendor Categories, Transaction Roles or Brokerages and teams, it updates as soon as you approve or undo the change.
 
 ### Your email signature {#setup-signature}
 
@@ -12485,8 +12536,10 @@ After you approve a card, most changes show **Undo** on the card for 7 days.
 | Reopening tasks that were skipped | Yes, for 7 days. It skips them again. |
 | Reopening tasks that were completed | No. To close one again, complete it, which runs the completion steps again. The card says so. |
 | Deleting tasks | Yes, for 7 days. See [Deleting tasks](#deleting-tasks). |
-| Changing or removing a task's due date, or its rule | Yes, for 7 days. It also puts back the tasks that moved with it and the reminders and emails not yet sent. Sent emails and texts stay sent. It puts nothing back if one of those tasks was changed or deleted since, or if a reminder or email it would put back was changed since or is waiting in Review. It tells you which one, and you set the date yourself. Ask: "Move the inspection task to Friday." |
+| Changing or removing one task's due date, or its rule | Yes, for 7 days. It also puts back the tasks that moved with it and the reminders and emails not yet sent. Sent emails and texts stay sent. It puts nothing back if one of those tasks was changed or deleted since, or if a reminder or email it would put back was changed since or is waiting in Review. It tells you which one, and you set the date yourself. Ask: "Move the inspection task to Friday." |
 | Adding, editing, pinning, removing or bringing back a note | Yes, for 7 days. |
+| Moving or reassigning [several tasks](#several-tasks) on one card | No. |
+| Adding, changing or turning off a holiday | Yes, for 7 days. |
 | Adding key dates | Yes, for 7 days. Undo marks them not applicable; they aren't deleted. |
 | Creating, publishing or sharing an online form | No Undo button on a card, because there is no card. Switch the share link off, or delete a draft that was never published and has no submissions. See [Undoing it](#undoing-it). |
 | Changing a key date's name, notes, time or location | Yes, for 7 days. |
@@ -20537,6 +20590,8 @@ You can send the portal link by:
 - **Copy and paste** — Copy the link URL and share it however you prefer (email, text, etc.)
 - **Transaction Contacts tab** — Use each contact card to create, copy, regenerate, or revoke that contact's portal link
 
+If DocJacket can't tell whether an invitation email went out, it says it is not confirmed. Check your Sent folder before you send it again. See [If something fails after a send](../messages/how-email-sending-works.mdx#after-a-send).
+
 ### Send the portal as an email instead of a link
 
 A portal is always shared as a link. DocJacket does not put the portal's pages inside an email. If you want to email a client their deal status instead of a portal link, or send the portal as a PDF, use one of these.
@@ -22234,7 +22289,7 @@ Click a card to open it. Its tabs are:
 - **Defaults & compliance** — Signer defaults, reminder settings, broker-approval behavior, and compliance activity.
 - **Agents** — The agent contacts that belong to it. See [Adding an agent](#adding-an-agent).
 
-The header summarizes the member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
+The header summarizes the member count and configured states. With unsaved **Branding** or **Defaults & compliance** edits, DocJacket asks before you switch tabs, open another page, or close or reload the browser tab. If a save is still running, the page waits for it before you leave.
 
 ## Office forms
 
@@ -22586,6 +22641,14 @@ From **Settings > Holidays**, you can:
 - Delete holidays that no longer apply
 
 Add office closures and local holidays that should delay automated reminders or task schedules.
+
+### Ask Sofia {#sofia-holidays}
+
+You can ask Sofia to add or turn off holidays. For example, *"We're closed the Friday after Thanksgiving."* She shows a card, nothing changes until you approve it, and you can **Undo** it for 7 days.
+
+She can also rename or move a holiday you added, and turn a holiday back on. A US federal holiday can only be turned off or on, for one year or every listed year. She doesn't delete holidays.
+
+This needs an Owner or Admin, or a role with **Advanced settings** turned on.
 
 ---
 
@@ -23302,7 +23365,7 @@ Nothing is erased right away:
 
 ### Change your mind
 
-Until the deletion date, open **Settings > Organization** and click **Keep my workspace**, or use the link in the email. The workspace comes back as it was. After the date it cannot be restored.
+Until the deletion date, open **Settings > Organization** and click **Keep my workspace**, or use the link in the email. The workspace comes back as it was, and you can save changes right away. After the date it cannot be restored.
 
 ### Ask Sofia to start it
 
