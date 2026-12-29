@@ -157,7 +157,11 @@ When you put someone back:
 
 After 7 days, add the person to the transaction again with **Add Contact**.
 
-Removing an agent does not change the Buyer Agent or Listing Agent field on the transaction itself. If that field still names them, change it with **Edit** on the transaction.
+If the deal's own boxes name the person you remove, such as **Buyer** or **Listing Agent**, DocJacket clears those too, and the confirmation lists what will change. **Undo** and **Restore** put them back, except where you have changed them since.
+
+### Does clearing the loan officer or title contact on the deal remove them?
+
+Yes, if the company box for that role is empty too. When you empty the box and save, that person comes off the deal, and emails and reminders for that role stop going to them. People you added on the **Contacts** tab stay.
 
 ### Can the assistant remove or move someone for me?
 
