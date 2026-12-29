@@ -142,7 +142,11 @@ When nobody besides you (the organizer) was invited, the question names the date
 
 ### When a deal is cancelled or archived
 
-Cancelling or archiving a deal that has calendar invites still ahead asks about those invites too, the same way marking a date Waived or N/A does.
+Cancelling or archiving a deal that has calendar invites still ahead asks about those invites too.
+
+**On the deal and on its Edit form**, the window that ends the deal has a tick box, **Also cancel the calendar invite**, that says how many people it would email. It is unticked: the invites stay unless you tick it. See [The window that ends a deal](../transactions/canceling-a-transaction.mdx#the-window-that-ends-a-deal).
+
+**Everywhere else** it is a separate question, the same way marking a date Waived or N/A asks.
 
 **When it asks**
 
@@ -151,7 +155,7 @@ Cancelling or archiving a deal that has calendar invites still ahead asks about 
 - It only asks when a key date on the deal has a live invite and the date hasn't passed yet. Otherwise the deal is cancelled or archived without the extra question.
 - **Closing a deal never asks.** A closed deal's invites stay on guests' calendars as they are.
 
-**The question**
+**The separate question**
 
 For one key date it reads **Also cancel the calendar invite?** with three buttons: **Cancel the invite**, **Keep the invite** and **Back**. For two or more key dates the title and buttons are plural (**Also cancel the calendar invites?**, **Cancel the invites**, **Keep the invites**). The message says how many key dates are affected, and for a bulk archive or bulk status change, how many deals. As with Waived and N/A, it says each invited person will be emailed a cancellation, or, when no one besides you was invited, that no email is sent.
 
@@ -161,7 +165,7 @@ For one key date it reads **Also cancel the calendar invite?** with three button
 
 - **Keep the invite** is the default. The deal is cancelled or archived and every invite stays on guests' calendars.
 - **Cancel the invite** cancels or archives the deal and then cancels every live invite on it. Each invited person is emailed a cancellation, except for dates that have already passed, which nobody is emailed about. Cancelling also turns off calendar invites for that deal, and its Activity shows **Cancelled all calendar invites**.
-- **Back** changes nothing: the deal isn't cancelled or archived. On the Edit form, Back doesn't save anything, including your other edits.
+- **Back** changes nothing: the deal isn't cancelled or archived.
 
 If the invites can't be cancelled, the deal is still cancelled or archived and a message reads "The deal was updated, but its calendar invites could not be cancelled." Open each key date and click **Cancel invite** to cancel them one at a time.
 
