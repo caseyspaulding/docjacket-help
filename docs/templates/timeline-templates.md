@@ -535,8 +535,6 @@ In the Overview header, the Playbook controls depend on the deal:
 - A deal that was set up from a Playbook shows a chip with that Playbook's name and an **Add another Playbook** button.
 - An archived deal can't take a Playbook: the buttons are disabled and the hover text reads "Archived deals can't take a Playbook. Restore the deal first."
 
-You can also click **Generate Timeline** on the Overview's closing timeline and pick a Playbook.
-
 DocJacket can:
 
 - Scope available Playbooks by the transaction's state, side, and type
@@ -570,7 +568,7 @@ The number is the same one the Apply Playbook dialog shows on its last button. A
 **To sync (re-sync) the deal with its Playbook:**
 
 1. Click the chip. The **Apply Playbook** dialog opens with that Playbook picked.
-2. Read the rows. **Already on this deal · keeps your date** means a date you changed or closed; it is not touched. **Already on this deal · recalculates to …** means a Playbook date nobody changed; it moves to the Playbook's current rule. **Keeps your existing date** means a date you entered or that came from the contract; it keeps its date.
+2. Read the rows. **Already on this deal · keeps your date** means a date you changed or closed; it is not touched. **Already on this deal · this Playbook recalculates it to …** means a Playbook date nobody changed; it moves to the Playbook's current rule. **Keeps your existing date** means a date you entered or that came from the contract; it keeps its date.
 3. If you deleted tasks from the deal, they read **Removed from this deal on** a date and an amber note says they will be added back. If you deleted them on purpose, click **Leave out the N you removed**.
 4. Click **Create N items** (or **Apply** when nothing new is left). Leave **Replace previously-applied template items** unticked.
 
@@ -580,7 +578,7 @@ On an archived deal the chip is display-only, because an archived deal can't tak
 
 ### Applying the same Playbook again
 
-You can re-apply a Playbook that is already on the deal, whether or not the chip says **to sync**. Without **Replace previously-applied template items**, re-applying adds what's missing and leaves the rest alone.
+You can re-apply a Playbook that is already on the deal, whether or not the chip says **to sync**. Without **Replace previously-applied template items**, re-applying adds what's missing and leaves the rest alone, except a key date this Playbook calculated that nobody changed: it moves to the Playbook's current rule.
 
 - Rows that are already on the deal read **Already on this deal**. They are locked, and they are left out of the sentence at the top and the count on the button.
 - **Renamed Playbooks.** Renaming a Playbook doesn't add its tasks, emails or reminders again when you reapply it.
