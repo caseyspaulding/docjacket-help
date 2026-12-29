@@ -477,7 +477,7 @@ Use **Review automations** to see every automation rule in the Playbook, grouped
 
 The Playbook builder includes tools for faster setup:
 
-- **AI Key Date Generator** — Describe the transaction workflow and review proposed key dates before applying them.
+- **AI Key Date Generator** — Describe the transaction workflow and review proposed key dates before applying them. A date that uses your library's timing is marked **In library**, and if a different timing was suggested, it is shown underneath.
 - **AI Task Generator** — Generate proposed tasks linked to the key dates in the Playbook.
 - **Import Tasks from CSV** — Bulk-import tasks from a spreadsheet.
 - **Export** — Download the Playbook's key dates and tasks as a CSV file. See [Print or export a Playbook's key dates and tasks](#print-or-export-a-playbooks-key-dates-and-tasks).
