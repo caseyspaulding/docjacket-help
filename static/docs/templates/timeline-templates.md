@@ -534,8 +534,6 @@ In the Overview header, the Playbook controls depend on the deal:
 - A deal that was set up from a Playbook shows a chip with that Playbook's name and an **Add another Playbook** button.
 - An archived deal can't take a Playbook: the buttons are disabled and the hover text reads "Archived deals can't take a Playbook. Restore the deal first."
 
-You can also click **Generate Timeline** on the Overview's closing timeline and pick a Playbook.
-
 DocJacket can:
 
 - Scope available Playbooks by the transaction's state, side, and type

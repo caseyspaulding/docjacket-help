@@ -773,7 +773,7 @@ In SkySlope, open the loop you want to move and **download its documents** (the 
 2. Choose **Create New Transaction**
 3. Drop the exported PDFs into the upload area
 4. DocJacket extracts the deal details — **property address, buyer/seller and agents, key dates, and price/terms** — and shows them for review
-5. Check the extracted fields, then click **Create Transaction**
+5. Check the extracted fields, then click **Create deal**
 
 The new transaction opens with its documents attached, its timeline and key dates populated, and its Playbook ready — the same as any deal created in DocJacket.
 
@@ -1447,7 +1447,7 @@ Click **Finish saving** for a completed extraction that is awaiting save.
 
 Review the extracted fields, source citations, confidence, warnings, and any changed-field comparison. Correct anything that is wrong, then choose the final save action:
 
-- **Create Transaction**
+- **Create deal**
 - **Create Listing**
 - **Update Transaction**
 
@@ -1489,7 +1489,7 @@ Group progress shows:
 
 If every document fails or is cancelled, use **Try Again**. If at least one document succeeds, DocJacket can continue to review with the successful results and warn that failed or cancelled documents will be skipped.
 
-When the group is complete, use **Review Merged Results**. If a group has only one successful document, DocJacket sends you to the single-document review screen. If two or more documents succeed, DocJacket opens the merged review screen.
+When the group is complete, click **Review Extracted Data** (or **Continue to Review**). If a group has only one successful document, DocJacket sends you to the single-document review screen. If two or more documents succeed, DocJacket opens the merged review screen.
 
 Smart Split uploads may create a group from one original packet. Review the resulting single or merged review screen before creating or updating the transaction.
 
@@ -2158,7 +2158,7 @@ The Overview is customizable. You can hide, pin, or collapse sections with **Cus
 ### Closing Timeline
 The closing timeline appears near the top of the Overview when the section is visible. It shows transaction key dates, status, missing-date warnings, linked task progress, reminders, and the Playbook template that created the timeline when one has been applied.
 
-Use **Generate Timeline** to calculate key dates and linked tasks from one Playbook template. The confirmation step shows the transaction anchor dates, key-date count, task count, owner assignments, phases, and the replacement option before anything is created.
+Use **Apply Playbook** in the Overview header (**Add another Playbook** if the deal has one) to calculate key dates and linked tasks from one Playbook template. The confirmation step shows the transaction anchor dates, key-date count, task count, owner assignments, phases, and the replacement option before anything is created.
 
 If the Playbook chip in the header reads **N to sync**, the deal and its Playbook no longer match: see [When a deal is behind its Playbook](../templates/timeline-templates.md#n-to-sync-when-a-deal-is-behind-its-playbook).
 
@@ -4474,7 +4474,7 @@ The file's row then shows **Out for signature · 0 of N signed**. When everyone 
 
 ### Send a PDF from your File Library
 
-If you send the same PDF to many contacts, upload it once to **Settings › File Library** and send it from there. For example, upload your agent agreement or MSA once, then send it to each new agent from their contact.
+If you send the same PDF to many contacts, upload it once to **Settings › Emails & Alerts › File Library** and send it from there. For example, upload your agent agreement or MSA once, then send it to each new agent from their contact.
 
 1. Open the contact and go to the **Files** tab
 2. Click **Send from File Library** (next to **Upload**)
@@ -5136,7 +5136,7 @@ Email, phone, company, job title, address and website columns are mapped for you
 
 ## Exporting contacts
 
-Click **Export** to download the current contact list as a CSV file. If contacts are selected, use **Export Selected** to export only those rows.
+Click **Export** to download the current contact list as a CSV file. If contacts are selected, use **Export** in the selection bar to export only those rows.
 
 ## Contact detail page
 
@@ -5636,11 +5636,10 @@ The **Key Date Library** holds reusable date rules. **Playbooks** consume those 
 
 1. Open a transaction
 2. Go to the **Overview** tab
-3. Find the closing timeline near the top of the Overview
-4. Click **Generate Timeline**
-5. Choose a Playbook template that matches the transaction type, side, and state
-6. Review the anchor dates, key dates, task counts, owner assignments, phases, and replacement option
-7. Apply the template
+3. In the Overview header, click **Apply Playbook**, or **Add another Playbook** if the deal has one
+4. Choose a Playbook template that matches the transaction type, side, and state
+5. Review the anchor dates, key dates, task counts, owner assignments, phases, and replacement option
+6. Apply the template
 
 This flow applies one Playbook template at a time. It is the best path when you want DocJacket to create or replace the transaction's key-date timeline and linked task workflow from the transaction's anchor dates.
 
@@ -5655,7 +5654,7 @@ The transaction **Tasks** tab also has **Add Playbook**. That picker is task-foc
 - Due dates calculate from the transaction's existing key dates when the Playbook has due-date rules.
 - Mismatched or milestone-only templates may still appear, but DocJacket creates only what the template contains.
 
-Use **Generate Timeline** from Overview for key-date-and-task timeline setup. Use **Add Playbook** from Tasks when you mainly want to add saved task workflows to an existing transaction.
+Use **Apply Playbook** or **Add another Playbook** in the Overview header for key-date-and-task timeline setup. Use **Add Playbook** from Tasks when you mainly want to add saved task workflows to an existing transaction.
 
 ## What's in a template
 
@@ -5753,7 +5752,7 @@ When you use a DocJacket starter Playbook, its **loan date** and **appraisal dat
 
 ## Setting the anchor date
 
-When you generate a timeline, DocJacket uses the transaction dates already entered on the deal. The Generate Timeline dialog shows the available anchor dates before you apply the template, including dates that are not set yet.
+When you apply a Playbook, DocJacket uses the transaction dates already entered on the deal. The **Apply Playbook** window shows the available anchor dates before you apply the template, including dates that are not set yet.
 
 You can review and adjust key dates later from the closing timeline on the transaction **Overview** tab.
 
@@ -5974,7 +5973,7 @@ This is different from [Google Calendar sync](./calendar-view.mdx), which pushes
 
 ## Invite people to several dates at once
 
-1. Open the transaction's **Key Dates** tab and click **Calendar invites**.
+1. On the transaction's **Overview** tab, find **Key Dates** and click **Calendar invites**.
 2. Under **Who gets invited**, tick the people.
 3. Under **Which dates**, tick the dates, or click **All upcoming dates**.
 4. Click **Send invites**. A list shows who gets which dates. Read it, then click **Send invites** again.
@@ -6389,7 +6388,7 @@ DocJacket adds the Playbook's tasks and keeps them grouped under the Playbook na
 
 If a Playbook task isn't on the deal, click **Missing a task?** on the **Tasks** tab to see why. For a missing subtask whose task is on the deal in that Playbook's group, **Add to this deal** adds it under that task. If it can't be added that way, there is no button and the window says why. A subtask whose task is not in the Playbook's group is listed under **Subtasks that can't be added here**. Open it to see which task it belongs to.
 
-The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, use **Generate Timeline** on the transaction Overview.
+The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, click **Apply Playbook** in the transaction's Overview header, or **Add another Playbook** if the deal has one.
 
 See [Playbooks](./task-templates.mdx) for more.
 
@@ -6445,13 +6444,12 @@ A Playbook is different from the **Key Date Library**. The Key Date Library defi
 ## Applying a Playbook
 
 1. Open a transaction
-2. Go to the key-date timeline on the **Overview** tab
-3. Click **Generate Timeline**
-4. Pick the Playbook you want — for a both-sides deal with no both-sides checklist, pick the state's Seller or Buyer checklist here first (see [Both Sides of a Deal](../transactions/both-sides-of-a-deal.mdx))
-5. Review the preview
-6. Assign task owners if needed
-7. Choose which phases to include if the Playbook has phases
-8. Apply the Playbook
+2. On the **Overview** tab, in the header, click **Apply Playbook**, or **Add another Playbook** if the deal has one
+3. Pick the Playbook you want — for a both-sides deal with no both-sides checklist, pick the state's Seller or Buyer checklist here first (see [Both Sides of a Deal](../transactions/both-sides-of-a-deal.mdx))
+4. Review the preview
+5. Assign task owners if needed
+6. Choose which phases to include if the Playbook has phases
+7. Apply the Playbook
 
 The Playbook's key dates and tasks are added to the transaction with priorities, due-date offsets, assignments, phases, and any configured email automation.
 
@@ -8967,8 +8965,6 @@ In the Overview header, the Playbook controls depend on the deal:
 - A deal with no Playbook shows **Apply Playbook**, or **Apply** followed by the name of a Playbook DocJacket suggests for the deal.
 - A deal that was set up from a Playbook shows a chip with that Playbook's name and an **Add another Playbook** button.
 - An archived deal can't take a Playbook: the buttons are disabled and the hover text reads "Archived deals can't take a Playbook. Restore the deal first."
-
-You can also click **Generate Timeline** on the Overview's closing timeline and pick a Playbook.
 
 DocJacket can:
 
@@ -11705,9 +11701,9 @@ This narrated video walks through the whole thing on a sample contract: upload, 
 
 The progress screen shows extraction steps, elapsed time, confidence when complete, warnings when available, and retry/cancel options when something fails.
 
-The review screen is the approval gate. Depending on the destination, the final action is **Create Transaction**, **Create Listing**, or **Update Transaction**. Existing-transaction updates show a changed-field comparison so you can choose which extracted values should overwrite current transaction data.
+The review screen is the approval gate. Depending on the destination, the final action is **Create deal**, **Create Listing**, or **Update Transaction**. Existing-transaction updates show a changed-field comparison so you can choose which extracted values should overwrite current transaction data.
 
-![Extraction review screen showing extraction notes, confidence, review-required status, destination, apply options, and final Create Transaction action](/img/ai-extraction/extraction-review-controls.png)
+![Extraction review screen showing extraction notes, confidence, review-required status, destination, apply options, and the button that creates the deal](/img/ai-extraction/extraction-review-controls.png)
 
 ### Deadlines when you update a deal {#deadlines-on-update}
 

@@ -21,11 +21,10 @@ The **Key Date Library** holds reusable date rules. **Playbooks** consume those 
 
 1. Open a transaction
 2. Go to the **Overview** tab
-3. Find the closing timeline near the top of the Overview
-4. Click **Generate Timeline**
-5. Choose a Playbook template that matches the transaction type, side, and state
-6. Review the anchor dates, key dates, task counts, owner assignments, phases, and replacement option
-7. Apply the template
+3. In the Overview header, click **Apply Playbook**, or **Add another Playbook** if the deal has one
+4. Choose a Playbook template that matches the transaction type, side, and state
+5. Review the anchor dates, key dates, task counts, owner assignments, phases, and replacement option
+6. Apply the template
 
 This flow applies one Playbook template at a time. It is the best path when you want DocJacket to create or replace the transaction's key-date timeline and linked task workflow from the transaction's anchor dates.
 
@@ -40,7 +39,7 @@ The transaction **Tasks** tab also has **Add Playbook**. That picker is task-foc
 - Due dates calculate from the transaction's existing key dates when the Playbook has due-date rules.
 - Mismatched or milestone-only templates may still appear, but DocJacket creates only what the template contains.
 
-Use **Generate Timeline** from Overview for key-date-and-task timeline setup. Use **Add Playbook** from Tasks when you mainly want to add saved task workflows to an existing transaction.
+Use **Apply Playbook** or **Add another Playbook** in the Overview header for key-date-and-task timeline setup. Use **Add Playbook** from Tasks when you mainly want to add saved task workflows to an existing transaction.
 
 ## What's in a template
 

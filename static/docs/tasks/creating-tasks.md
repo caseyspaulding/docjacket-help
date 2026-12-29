@@ -86,7 +86,7 @@ DocJacket adds the Playbook's tasks and keeps them grouped under the Playbook na
 
 If a Playbook task isn't on the deal, click **Missing a task?** on the **Tasks** tab to see why. For a missing subtask whose task is on the deal in that Playbook's group, **Add to this deal** adds it under that task. If it can't be added that way, there is no button and the window says why. A subtask whose task is not in the Playbook's group is listed under **Subtasks that can't be added here**. Open it to see which task it belongs to.
 
-The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, use **Generate Timeline** on the transaction Overview.
+The Tasks tab picker can apply multiple Playbooks. Use it when you mainly want saved task workflows. To create or replace the transaction's key-date timeline and linked task workflow from one Playbook template, click **Apply Playbook** in the transaction's Overview header, or **Add another Playbook** if the deal has one.
 
 See [Playbooks](./task-templates.mdx) for more.
 

@@ -84,7 +84,7 @@ The file's row then shows **Out for signature · 0 of N signed**. When everyone 
 
 ### Send a PDF from your File Library
 
-If you send the same PDF to many contacts, upload it once to **Settings › File Library** and send it from there. For example, upload your agent agreement or MSA once, then send it to each new agent from their contact.
+If you send the same PDF to many contacts, upload it once to **Settings › Emails & Alerts › File Library** and send it from there. For example, upload your agent agreement or MSA once, then send it to each new agent from their contact.
 
 1. Open the contact and go to the **Files** tab
 2. Click **Send from File Library** (next to **Upload**)
