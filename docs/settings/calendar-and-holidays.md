@@ -73,3 +73,11 @@ From **Settings > Holidays**, you can:
 - Delete holidays that no longer apply
 
 Add office closures and local holidays that should delay automated reminders or task schedules.
+
+### Ask Sofia {#sofia-holidays}
+
+You can ask Sofia to add or turn off holidays. For example, *"We're closed the Friday after Thanksgiving."* She shows a card, nothing changes until you approve it, and you can **Undo** it for 7 days.
+
+She can also rename or move a holiday you added, and turn a holiday back on. A US federal holiday can only be turned off or on, for one year or every listed year. She doesn't delete holidays.
+
+This needs an Owner or Admin, or a role with **Advanced settings** turned on.

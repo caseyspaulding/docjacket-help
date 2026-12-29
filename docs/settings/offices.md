@@ -36,7 +36,7 @@ Click a card to open it. Its tabs are:
 - **Defaults & compliance** — Signer defaults, reminder settings, broker-approval behavior, and compliance activity.
 - **Agents** — The agent contacts that belong to it. See [Adding an agent](#adding-an-agent).
 
-The header summarizes the member count and configured states. Leaving the **Branding** or **Defaults & compliance** tabs with unsaved edits prompts you before discarding changes.
+The header summarizes the member count and configured states. With unsaved **Branding** or **Defaults & compliance** edits, DocJacket asks before you switch tabs, open another page, or close or reload the browser tab. If a save is still running, the page waits for it before you leave.
 
 ## Office forms
 

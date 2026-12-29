@@ -34,6 +34,8 @@ New signatures open the template picker automatically. Starter layouts include:
 
 The starter layouts give you editable sample content. Replace the sample name, company, phone, email, and website with the exact text you want recipients to see.
 
+If you leave the editor, or close or reload the tab, with unsaved changes, DocJacket asks first.
+
 ## Ask Sofia to write it
 
 Sofia can write your signature with you while you [set up with her](../ai-features/ask-ai-assistant.mdx#setup-signature). Nothing is saved until you approve the card.
@@ -94,6 +96,8 @@ The default signature is selected automatically when DocJacket loads signatures 
 - The signatures list, using **Set as Default**
 
 Only one signature can be the default at a time. The default signature cannot be deleted until another signature is made default.
+
+On your default signature, the **Set as default signature** switch can't be turned off. To change your default, make another signature the default.
 
 ## Using signatures
 

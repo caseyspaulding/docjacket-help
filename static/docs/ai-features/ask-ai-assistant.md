@@ -96,7 +96,7 @@ A deal needs a brokerage or team chosen first. Members limited to their own deal
 
 When you ask for a change, the assistant puts it on a card under its answer. For example, it can prepare:
 
-- Adding tasks with due dates, repeats and other details (see [below](#adding-tasks)), and renaming, rescheduling or reassigning them
+- Adding tasks with due dates, repeats and other details (see [below](#adding-tasks)), and renaming, rescheduling or reassigning them (see [several at once](#several-tasks))
 - Completing, skipping or reopening tasks (see [below](#task-outcomes))
 - Moving a key date, or marking it done, waived or not applicable
 - Moving a one-time reminder to another date (see [below](#move-a-reminder))
@@ -130,6 +130,22 @@ She can set the due date or a rule that counts from one of the deal's dates, a w
 - **A task with a rule moves with its date.** The card shows the rule and the day it gives now. If Closing Date isn't set yet, the task gets its date when you set it. If the deal has no key date by the name you use, Sofia asks what to do.
 - **A new task goes last** in the Playbook group you name. If you don't name one, it goes under **Other tasks**. The card shows the group, so check it before you approve.
 - **Some things don't go together.** A task has a date or a rule, not both. A repeating task can't use a rule, and a subtask can't repeat or have its own group. The card shows what will be saved, so check it before you approve. If a name could mean more than one group, she asks which one.
+
+### Moving or reassigning several tasks {#several-tasks}
+
+Ask Sofia to move several task dates on a deal, or to give a set of tasks to a teammate. For example:
+
+- *"Move all the open tasks on this deal 7 days later."*
+- *"Give the open tasks on this deal to Dana."*
+
+One card lists every task with its old and new date, or who has it now and who gets it. Nothing changes until you approve it. One card covers up to 200 tasks on one deal.
+
+- Dates move by a number of days, or to one date.
+- A task that follows a key date keeps its new date and stops following the key date. The card says so.
+- Finished and deleted tasks are left out, and so is a task that someone changed after Sofia made the card. The result names them.
+- When you move dates, the card says how many client emails or texts would go out without Review. If more would go out by the time you approve, nothing changes.
+
+There is no **Undo** for this change. You can also ask an assistant you connect, such as ChatGPT or Claude.
 
 ### Completing, skipping or reopening tasks {#task-outcomes}
 
@@ -457,8 +473,11 @@ In setup or in any chat, ask Sofia to add or change an item in one of these list
 - Document categories and document sections
 - Vendor categories
 - Brokerages and teams
+- [Holidays](../settings/calendar-and-holidays.md#sofia-holidays)
 
 For example, ask *"Add Waiting on HOA documents to the Waiting On list, under Closing"*. Sofia shows the change on a card, and nothing is saved until you approve it.
+
+If you have the Settings page open for Statuses, Waiting On, Transaction Fields, Contingencies, Documents, Custom Fields, Key Date Statuses, Vendor Categories, Transaction Roles or Brokerages and teams, it updates as soon as you approve or undo the change.
 
 ### Your email signature {#setup-signature}
 
@@ -533,8 +552,10 @@ After you approve a card, most changes show **Undo** on the card for 7 days.
 | Reopening tasks that were skipped | Yes, for 7 days. It skips them again. |
 | Reopening tasks that were completed | No. To close one again, complete it, which runs the completion steps again. The card says so. |
 | Deleting tasks | Yes, for 7 days. See [Deleting tasks](#deleting-tasks). |
-| Changing or removing a task's due date, or its rule | Yes, for 7 days. It also puts back the tasks that moved with it and the reminders and emails not yet sent. Sent emails and texts stay sent. It puts nothing back if one of those tasks was changed or deleted since, or if a reminder or email it would put back was changed since or is waiting in Review. It tells you which one, and you set the date yourself. Ask: "Move the inspection task to Friday." |
+| Changing or removing one task's due date, or its rule | Yes, for 7 days. It also puts back the tasks that moved with it and the reminders and emails not yet sent. Sent emails and texts stay sent. It puts nothing back if one of those tasks was changed or deleted since, or if a reminder or email it would put back was changed since or is waiting in Review. It tells you which one, and you set the date yourself. Ask: "Move the inspection task to Friday." |
 | Adding, editing, pinning, removing or bringing back a note | Yes, for 7 days. |
+| Moving or reassigning [several tasks](#several-tasks) on one card | No. |
+| Adding, changing or turning off a holiday | Yes, for 7 days. |
 | Adding key dates | Yes, for 7 days. Undo marks them not applicable; they aren't deleted. |
 | Creating, publishing or sharing an online form | No Undo button on a card, because there is no card. Switch the share link off, or delete a draft that was never published and has no submissions. See [Undoing it](#undoing-it). |
 | Changing a key date's name, notes, time or location | Yes, for 7 days. |

@@ -53,6 +53,9 @@ When an invite doesn't go out, DocJacket says why instead of "Calendar invite se
 - **Not sent: nobody with an email address was selected.**
 - **Not sent: Google Calendar did not create the event.** (or **Outlook Calendar**)
 - **Not sent: this date was not found on this deal.**
+- **Not confirmed: Google Calendar returned an error for this date. Send it again.** (or **Outlook Calendar**)
+
+If you send several dates and your calendar returns an error for one, the others are still sent.
 
 If the organizer's calendar has been disconnected, the message reads **Saved — the invite will send once Google Calendar reconnects.** (or **Outlook Calendar**). Reconnect it under **Settings → Integrations** and the invite goes out.
 
