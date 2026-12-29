@@ -10040,6 +10040,8 @@ Through a public share link, a **Contact Picker** shows only names, companies, o
 
 Forms inherit your organization branding by default. You can also set a per-form theme, welcome message, completion message, and section styling.
 
+The theme's **Primary text** color is used for the question labels, the section headings and the text people type into the form. To change it, open the form's **Setup** step, scroll down to **Theme**, click **Colors** and set **Primary text**, for example `#FFFFFF` for white. If that color would be hard to read on the form's card, typed text is shown in a lighter or darker shade of it.
+
 Sections can include:
 
 - Section names
