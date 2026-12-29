@@ -6725,6 +6725,8 @@ Choose **Just notify me in-app** when the date is only a heads-up for *you* — 
 :::info Notify mode only affects the date — completing the task still prepares your email
 This is the part worth remembering. **"Just notify me in-app" changes what happens on the email's date. It does not change what happens when you complete the task.** Check the task off and the email still goes out, even if the notification already went out that morning. It waits for your review. If it is set to send automatically and your organization doesn't review automatic emails, it is sent right away. See [Review before sending](#review-before-sending).
 
+On a Playbook's sample deal, such an email reads **In-app notice, email when completed**.
+
 So a task like "Title commitment received" can quietly notify you when the date passes, and still make the email the moment you actually complete it.
 :::
 
@@ -11140,6 +11142,7 @@ Type into **Message the assistant** and click **Send**, or click **Draft everyth
 - **Two inspection dates are kept apart.** If the checklist for a new Playbook has "Inspection Date" beside a separate inspection deadline, such as "Inspection Contingency Date", "Inspection Date" is saved as the Home Inspection date (the day of the visit) and the other as the Inspection Deadline. A date in your Key Date Library that is for the other side is not attached.
 - **A column of due days is read.** If your checklist has a column such as **DAY DUE** and doesn't say which date the days count from, you're asked that once. Those tasks get no due date until you answer, and each keeps its own number. A heading such as "TASK DAYS AFTER EFFECTIVE DATE" already says it, so there's nothing to ask. This works here and when you give Sofia the checklist in chat.
 - **Email templates after the checklist.** In chat, you can send Sofia your email templates after your checklist, pasted or as a file. She puts each one on the Playbook task that sends it, held for your review, without adding the checklist again.
+- **Timing that isn't one of your dates.** If a task counts from something DocJacket has no date for, such as "1 day after a deal enters this stage", it gets no due date and you're asked when it is due.
 - **An email with its own send time.** If an imported email says when to send it, and that differs from the due date of its task, the task keeps the date from your checklist and the import notes tell you.
 - **Timing that runs onto a second line** is usually read with its task. If only words like "before closing" wrap onto the next line, the task can be left with no date. Check the due dates on **Review**.
 - **Copy from your own Playbooks.** Ask the assistant to copy tasks or documents from another of your Playbooks into this draft. It tells you what it copied and what it skipped.
@@ -11970,7 +11973,7 @@ Here is how it works:
 2. Open the link. If you're signed out, sign in and you land on the same card.
 3. Check the card, then choose **Approve all**, **Edit** or **Dismiss**.
 
-If what she prepared has a note to check, or can't be approved yet, her text also says **There is a note to read before you approve.**
+If what she prepared has a note to check, carries a caution (such as ending a deal), or can't be approved yet, her text also says **There is a note to read before you approve.**
 
 **Nothing changes and nothing is sent until you approve it in DocJacket.** Replying YES doesn't approve anything. Sofia texts the link again instead. This is true for every change you ask for by text, even kinds you let her do without asking in the app.
 
