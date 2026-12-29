@@ -75,6 +75,8 @@ The current field groups are:
 
 Each option can have a stored value and an optional display label. You can add custom options, reorder them, hide options, set the default option for a field, and delete eligible non-system options.
 
+A list won't take a second choice that differs from another only in capitals, such as "lease" beside "Lease".
+
 System options are protected. You can hide or reorder them, but you cannot rename, edit, or delete them. A default option cannot be hidden until another option is set as the default.
 
 ## Waiting On Options

@@ -46,7 +46,7 @@ Use **Custom Notes** for one-off report notes, such as a cover message or client
 The transaction Reports tab includes these file actions:
 
 - **Export file record** — exports the transaction's communication log and documents as one archive for your compliance file. See [File Record & Communication Log](/docs/reports/file-record).
-- **Generate PDF** — downloads the Transaction Summary PDF with the selected sections (file name `Transaction-Summary-yyyy-MM-dd.pdf`). When **Internal Notes** or **Commission Details** is in it, that section's title in the PDF ends with "(TEAM ONLY)".
+- **Generate PDF** — downloads the Transaction Summary PDF with the selected sections (file name `Transaction-Summary-yyyy-MM-dd.pdf`). When **Internal Notes** or **Commission Details** is in it, that section's title in the PDF ends with "(TEAM ONLY)". The PDF prints the sections in the order saved in the template you choose. In the standard layout it leaves out the Tasks or Documents box when there is nothing to put in it.
 - **Print Checklist** (under **More**) — prints the transaction's task list as a checklist PDF, with due dates and completed tasks checked off. The **Print** button on the transaction's **Tasks** tab opens the same PDF. See [Print a task list](/docs/tasks#print-a-task-list).
 - **Commission Statement** (under **More**) — downloads a commission statement PDF for the transaction. See [Commission statement](#commission-statement).
 

@@ -30,6 +30,10 @@ A Pro plan includes up to 5 team members, you included, with no extra charge per
 
 Click **Update Payment Method** on the billing page to change your credit card or payment details.
 
+## If a payment can't be confirmed
+
+When you click **Resume subscription** or switch to annual billing and the payment service gives no answer, the page says so. If it says the payment couldn't be confirmed, wait a minute, reload the page and check your plan before you try again. If it says it couldn't reach the payment service, that try charged nothing and you can try again.
+
 ## If a payment fails
 
 When a subscription charge doesn't go through, owners and admins see an amber banner on every page, with an **Update payment** button. The **Update payment** button opens Stripe's page for updating your card. The billing page shows its own **Payment failed** warning with an **Update Payment** button that opens Stripe's billing portal. Other team members don't see the banner.

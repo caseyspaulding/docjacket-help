@@ -144,7 +144,7 @@ The deal's **shared portal link** is a different link: it keeps working for anyo
 
 ### Can I undo removing a contact?
 
-Yes, for 7 days. Right after you remove someone, the confirmation message has an **Undo** link. If you miss it, scroll to the bottom of the **Contacts** tab, open **Removed in the last 7 days**, and click **Restore** next to their name. The list shows who removed them and when.
+Yes, for 7 days. Right after you remove someone, the confirmation message has an **Undo** link. Pressing it shows the person again at once, even if you have switched tabs. If you miss it, scroll to the bottom of the **Contacts** tab, open **Removed in the last 7 days**, and click **Restore** next to their name. The list shows who removed them and when.
 
 When you put someone back:
 

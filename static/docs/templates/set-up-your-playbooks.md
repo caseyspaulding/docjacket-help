@@ -81,7 +81,7 @@ Click the pencil to open the builder, then **Edit template settings**:
 - **State** and **side** decide which new deals get this Playbook.
 - **Applies to** can limit it to certain agents.
 
-If two of your Playbooks match the same state and side equally, a new deal can't pick between them. Keep one default for each state and side, and archive copies you don't use.
+If two of your Playbooks match the same state and side equally, a new deal can't pick between them. Keep one default for each state and side, and archive copies you don't use. You're also warned about a tie when no state is set, and when two seller Playbooks with no transaction type both fit a seller sale.
 
 ## 3. Check the key dates
 
