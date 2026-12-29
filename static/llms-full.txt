@@ -6701,7 +6701,7 @@ Emails prepared this way send from the deal assignee's default connected Gmail o
 
 Every linked email has a **When this fires** setting that controls what happens **when its date arrives**:
 
-- **Draft email for review** (the default) — DocJacket prepares the email and puts it in your **Review queue** to approve, edit, or skip. This is what most emails should be.
+- **Email** (the default) — DocJacket prepares the email on its date. **Before it sends** decides what happens next: **Hold for review** puts it in your **Review queue** to approve, edit, or skip, and the send automatically choice sends it on its own. This is what most emails should be.
 - **Just notify me in-app** — DocJacket posts an in-app notification telling you the milestone hit, and **prepares no email at all**. Nothing lands in your Review queue.
 
 Choose **Just notify me in-app** when the date is only a heads-up for *you* — "the inspection deadline is coming up" — and you don't want a draft email to clear off your queue every time. Coordinators who review their whole pipeline each morning often prefer this for deadline milestones.
@@ -6751,7 +6751,7 @@ Use Playbook templates when the same task should prepare or schedule the same em
 1. Add the email reminder
 1. Choose the email template
 1. Set the timing — offset, anchor date, and send time
-1. Set **When this fires** — *Draft email for review* or *Just notify me in-app*
+1. Set **When this fires** — *Email* or *Just notify me in-app*
 1. Set recipients and document attachments
 1. Save the Playbook
 
@@ -6839,7 +6839,7 @@ You control whether an automated email waits for your approval or sends on its o
 - **Per email (the default).** Every on-completion email has a **Require review before sending** switch, and it's **on by default**. While it's on, completing the task drafts the email into your **Review queue** instead of sending it. Uncheck it only when you want that specific email to send automatically.
 - **Organization-wide (the safety net).** In **Settings > Organization**, turn on **Review auto-emails before sending** to force *every* automated email across your account to wait in the Review queue for one-click approve, edit, or skip — regardless of the per-email setting. This is the recommended setting if you're new to automation or simply never want an email leaving without a final human look. Drafts auto-expire after your retention window if you don't act on them.
 
-Either way, the promise is the same: **nothing reaches a client or agent until you approve it.** Automation does the tedious part — picking the template, resolving recipients by role, filling smart fields, attaching documents — and leaves the send button to you.
+While an email is held for review, **it doesn't reach a client or agent until you approve it.** An email you set to send automatically goes out on its own, unless the organization setting is on. Automation does the tedious part — picking the template, resolving recipients by role, filling smart fields, attaching documents.
 
 This 46-second video reviews and sends the emails a deal's tasks have ready, and approves the ones waiting in **Review**.
 
@@ -6871,7 +6871,7 @@ If DocJacket can't tell which field you meant, fix it yourself. Use **Edit wordi
 No. A task email has no workflow status of your own to move through, and there is no rule that flags an email as overdue the next business day. The closest things are:
 
 - The **Task emails** section of Task Details, which shows what has happened to each email: **Sent** with a date, or **Notified in-app** with a date for notify-mode emails.
-- The delivery mode **When this fires**: *Draft email for review* puts the email in your Review queue, *Just notify me in-app* only tells you.
+- The delivery mode **When this fires**: *Email* prepares the email, *Just notify me in-app* only tells you.
 - The Review queue: prepared emails wait under **Ready for Review**, and upcoming or held date-based emails sit under **Scheduled**.
 
 ## Runtime review
@@ -6886,7 +6886,7 @@ Review-required emails appear in the topbar **Review queue** under **Ready for R
 
 - Use **Require review before sending** for client-facing or high-risk emails.
 - Use **Just notify me in-app** for date-based deadline heads-ups you don't want to clear off your queue — completing the task still makes the email.
-- Use **Draft email for review** for anything that should actually reach a client or agent on its date.
+- Use **Email** for anything that should actually reach a client or agent on its date.
 - Set the delivery mode on the **Playbook template** so new deals inherit it, rather than fixing each deal one at a time.
 - Set **Recipients by Role** on the email template once, instead of setting recipients on every task that uses it.
 - Test the linked [email template](../templates/email-templates.md) before attaching it to automation.
