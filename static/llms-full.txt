@@ -1506,6 +1506,8 @@ Depending on the extraction, merged review can:
 - Show source document chips and citations
 - Let you choose which eligible extracted dates should be added to the transaction timeline
 
+The page link beside a value (such as **p.3**, or **Source** when the page isn't known) opens words that match that value. If no document's words do, there is no link.
+
 The final button still does the real save: **Create deal**, **Create listing**, or **Update Transaction**.
 
 This 73-second video shows a merged review of a contract and its addendum: settle the date they disagree on, then create the deal.
@@ -2862,6 +2864,8 @@ The seller's own title company (used in split-closing states such as Tennessee) 
 ### Re-applying a Playbook after the reset
 
 Once the listing is back on the market, applying a Playbook (for example when the next offer comes in) creates **fresh key dates** for the new contract. Dates the old contract left behind — closing, loan approval and other dates marked *not applicable* or *waived*, and contract dates that were completed before the reset, such as the old Contract Date — are not reused. The apply preview no longer lists them under **key dates already on this deal**, and the new dates start as pending, dated by the Playbook. The listing's own completed dates, such as the Listing Date, are kept as they are. This only applies to dates set before the listing went back on the market. On a deal that was never put back on the market, re-applying a Playbook keeps waived and not-applicable dates as they are.
+
+If the deal has a cleared date and a current date with the same name, a task added by a Playbook follows the current date.
 
 If your office has an automation that runs when a deal enters the status you picked (a "back to Active" email, say), the dialog tells you so — it will run either way, the same as any other status change.
 
@@ -4669,9 +4673,9 @@ DocJacket shows:
 - Which fields were filled automatically
 - Which fields are missing values
 - Links to fix missing transaction or office data when available
-- Whether the office has the required designated broker setup
+- Whether the office has a designated broker for the PDF footer
 
-If required office data is missing, sending can be blocked until the office setup is corrected. For example, a missing designated broker blocks sending until that office setting is fixed.
+A missing designated broker does not block sending. The PDFs then have no broker footer.
 
 The designated broker name and license are managed from **Offices > Branding**. Packet defaults such as completion CCs, broker approval, expiration, and reminders are managed from **Offices > Defaults & compliance**.
 
@@ -4801,7 +4805,7 @@ The setup is different:
 
 - Uploaded document requests are started from a document row action.
 - Office-approved form packets are started from the transaction **Documents > Forms & signatures** subtab.
-- Form packets require the transaction to have an office, at least one published template for that office, and designated broker information on the office's **Branding** tab.
+- Form packets need an office for the deal and at least one published template for that office. If you have only one active office, DocJacket uses it when the deal has none. Without a designated broker on the office's **Branding** tab, the PDFs have no broker footer.
 
 ## Related docs
 
@@ -11107,7 +11111,7 @@ The buttons at the top of the page:
 
 - **Leave** goes back to Playbooks. Your draft and your conversation with the assistant are kept, and you can pick them up later. If you leave while the assistant is working, its reply is there when you come back.
 - **Start from…** replaces your draft with one based on another Playbook, either one of yours or a DocJacket starter.
-- **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. Pick the **State** and **Who is it for?**, then let it read them. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
+- **Start from my checklist and emails** is in this same row of buttons, between **Start from…** and **Start over**. It opens a window where you add the checklist you use today (upload a PDF, .txt or .csv file, or paste it one task per line) and, if you have them, your email templates. Pick the **State** and **Who is it for?**, then let it read them. It writes a draft from your own task names for you to review, and nothing is created until you press Create Playbook. While DocJacket is reading your checklist, the window stays open until it finishes, so you see your draft or why it could not be read. This button is not on the Playbooks list; you only see it inside the builder after you choose **New Playbook → ✦ Create with AI**. It is also missing when you are improving an existing Playbook with **Improve with Sofia**, because that opens a draft of the Playbook you already have.
 - **Start over** throws the current draft away and opens a blank one. DocJacket asks first: "Your current draft is thrown away and a blank one opens. Nothing has been created in your account yet."
 
 ## Working with the Playbook assistant
@@ -11947,6 +11951,8 @@ Here is how it works:
 1. Sofia prepares the change and texts you one line saying what she prepared, with a link.
 2. Open the link. If you're signed out, sign in and you land on the same card.
 3. Check the card, then choose **Approve all**, **Edit** or **Dismiss**.
+
+If what she prepared has a note to check, or can't be approved yet, her text also says **There is a note to read before you approve.**
 
 **Nothing changes and nothing is sent until you approve it in DocJacket.** Replying YES doesn't approve anything. Sofia texts the link again instead. This is true for every change you ask for by text, even kinds you let her do without asking in the app.
 
@@ -13159,6 +13165,8 @@ Your AI never sends an email on its first try.
 3. If your organization reviews emails, the email goes to a review queue in DocJacket instead. It is not sent until someone approves it.
 
 If you say no, nothing is sent. Your AI should not tell you an email was sent before step 2 or 3 is done.
+
+If you ask your AI again about an email that is still waiting, and that changes the waiting email's recipients, copies, Bcc, attached files or send time, the answer tells you what changed.
 
 ## Copying people on an email
 
@@ -22324,7 +22332,9 @@ Use **Branding** to control the identity shown in signer emails and signing flow
 - Designated broker name
 - Designated broker license number
 
-The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the brokerage or team is missing its designated broker, fix it on this tab.
+The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer.
+
+To remove the broker's name or license number, empty that box and click **Save**.
 
 ## Defaults and compliance
 
@@ -22393,7 +22403,7 @@ Use the **Manage States** button on a brokerage's or team's card to select the s
 
 - Create separate brokerages or teams when branding, PDF forms, or compliance defaults differ.
 - Keep members current so requests and forms route correctly.
-- Set the designated broker before testing form packets.
+- To have the broker footer on form packets, set the designated broker's name and license number first.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.
 
 ---

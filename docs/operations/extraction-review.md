@@ -127,6 +127,8 @@ Depending on the extraction, merged review can:
 - Show source document chips and citations
 - Let you choose which eligible extracted dates should be added to the transaction timeline
 
+The page link beside a value (such as **p.3**, or **Source** when the page isn't known) opens words that match that value. If no document's words do, there is no link.
+
 The final button still does the real save: **Create deal**, **Create listing**, or **Update Transaction**.
 
 This 73-second video shows a merged review of a contract and its addendum: settle the date they disagree on, then create the deal.

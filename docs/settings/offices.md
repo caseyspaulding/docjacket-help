@@ -54,7 +54,9 @@ Use **Branding** to control the identity shown in signer emails and signing flow
 - Designated broker name
 - Designated broker license number
 
-The designated broker fields are required before office-approved e-sign packets can be sent. They also print on signed packet PDFs as the broker footer. If a transaction packet cannot advance because the brokerage or team is missing its designated broker, fix it on this tab.
+The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer.
+
+To remove the broker's name or license number, empty that box and click **Save**.
 
 ## Defaults and compliance
 
@@ -123,5 +125,5 @@ Use the **Manage States** button on a brokerage's or team's card to select the s
 
 - Create separate brokerages or teams when branding, PDF forms, or compliance defaults differ.
 - Keep members current so requests and forms route correctly.
-- Set the designated broker before testing form packets.
+- To have the broker footer on form packets, set the designated broker's name and license number first.
 - Publish templates before expecting them to appear in a transaction's **Forms & signatures** flow.
