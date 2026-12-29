@@ -65,6 +65,37 @@ The **Automations** tab adds rules that act in Follow Up Boss when something hap
 
 A few rules come with each connection. Switch on the ones you want, or click **New rule** to build your own. If you cleared them, **Restore default rules** brings them back. The **Last Fired** column shows when a rule last ran and whether it succeeded.
 
+## More than one Follow Up Boss account
+
+You can connect more than one. Each connection has its own API key, stages and switches. Each deal in DocJacket holds one of them, or none.
+
+To add another, follow [Add a connection](#add-a-connection). Give each one a **Label** you will recognize, such as the agent's name. You can link each agent to only one connection. Linking an agent does not choose the account for that agent's new deals.
+
+### Which account a deal gets
+
+- **A deal that comes in from Follow Up Boss** gets the connection that brought it in. A later sync leaves that choice alone.
+- **A deal you create on the transaction form** gets the one you pick under **FUB Account**, in the **Workflow** section.
+- **If you pick none** and only one account is connected, the deal gets that one. With two or more connected, the deal has no account until someone picks it.
+- **A deal you duplicate** starts with the original's account already picked. Check it before you save.
+
+### See or change the account on a deal
+
+1. Open the deal and stay on the **Overview** tab.
+2. Find the **Integrations** card.
+3. Pick an account under **FUB ACCOUNT**, or **— None —**. It saves as soon as you pick.
+
+To see the account for many deals at once, turn on the **FUB Account** column under **Columns** on the transaction list.
+
+Anyone on your team who can edit deals can change it. People with read-only access cannot.
+
+### What changing it does
+
+- When **Push to FUB** is on for a connection, a deal's [key dates](#send-updates-back-to-follow-up-boss) go to the account on the deal. With **— None —**, they are not sent.
+- Key dates go only to deals that came from Follow Up Boss. Picking an account on a deal you created yourself does not create a deal in Follow Up Boss.
+- Changing the account does not move the deal in Follow Up Boss. On a deal that came from Follow Up Boss, the new account may not have that deal, so keep the one that brought it in unless you know it does.
+- If you set a deal that came from Follow Up Boss to **— None —**, a later sync can set an account on it again.
+- **Automations** do not follow this choice. They run from the first account you connected, using that account's rules.
+
 ## Show DocJacket inside Follow Up Boss
 
 The Embedded App puts a DocJacket panel on a lead's profile in Follow Up Boss. For the person you open, it shows their deal: property address, status, side, contact name, closing date and price, with an **Open in DocJacket** button.

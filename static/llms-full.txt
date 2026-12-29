@@ -2131,7 +2131,7 @@ If you don't have a contract yet or prefer to enter details yourself:
 1. Open the manual transaction form
 2. Enter the required property address
 3. Choose status, type, and side
-4. Add workflow details such as waiting-on status, assignee, or FUB account if needed
+4. Add workflow details such as waiting-on status, assignee, or [FUB account](/docs/integrations/follow-up-boss#more-than-one-follow-up-boss-account) if needed
 5. Add key dates, financials, parties, agents, and other details you already know
 6. Click **Create Transaction**
 
@@ -5423,6 +5423,7 @@ Buyers and sellers on a deal have a **Marital status** menu and a **Signing meth
 - Mail-away
 - Power of attorney
 - Hybrid (e-sign + wet-ink notary)
+- E-sign only (no notary)
 
 **In emails.** The merge fields `{{buyer_marital_status}}` and `{{buyer_signing_method}}` print the choice word for word. For the second buyer and the sellers, use `buyer2_`, `seller_` or `seller2_` in place of `buyer_`, for example `{{seller_signing_method}}`. No client portal, Transaction Summary or report shows these values.
 
@@ -21141,6 +21142,37 @@ The **Automations** tab adds rules that act in Follow Up Boss when something hap
 - **Actions:** post a note in Follow Up Boss, create a task in Follow Up Boss, or move the deal to a stage in Follow Up Boss.
 
 A few rules come with each connection. Switch on the ones you want, or click **New rule** to build your own. If you cleared them, **Restore default rules** brings them back. The **Last Fired** column shows when a rule last ran and whether it succeeded.
+
+## More than one Follow Up Boss account
+
+You can connect more than one. Each connection has its own API key, stages and switches. Each deal in DocJacket holds one of them, or none.
+
+To add another, follow [Add a connection](#add-a-connection). Give each one a **Label** you will recognize, such as the agent's name. You can link each agent to only one connection. Linking an agent does not choose the account for that agent's new deals.
+
+### Which account a deal gets
+
+- **A deal that comes in from Follow Up Boss** gets the connection that brought it in. A later sync leaves that choice alone.
+- **A deal you create on the transaction form** gets the one you pick under **FUB Account**, in the **Workflow** section.
+- **If you pick none** and only one account is connected, the deal gets that one. With two or more connected, the deal has no account until someone picks it.
+- **A deal you duplicate** starts with the original's account already picked. Check it before you save.
+
+### See or change the account on a deal
+
+1. Open the deal and stay on the **Overview** tab.
+2. Find the **Integrations** card.
+3. Pick an account under **FUB ACCOUNT**, or **— None —**. It saves as soon as you pick.
+
+To see the account for many deals at once, turn on the **FUB Account** column under **Columns** on the transaction list.
+
+Anyone on your team who can edit deals can change it. People with read-only access cannot.
+
+### What changing it does
+
+- When **Push to FUB** is on for a connection, a deal's [key dates](#send-updates-back-to-follow-up-boss) go to the account on the deal. With **— None —**, they are not sent.
+- Key dates go only to deals that came from Follow Up Boss. Picking an account on a deal you created yourself does not create a deal in Follow Up Boss.
+- Changing the account does not move the deal in Follow Up Boss. On a deal that came from Follow Up Boss, the new account may not have that deal, so keep the one that brought it in unless you know it does.
+- If you set a deal that came from Follow Up Boss to **— None —**, a later sync can set an account on it again.
+- **Automations** do not follow this choice. They run from the first account you connected, using that account's rules.
 
 ## Show DocJacket inside Follow Up Boss
 
