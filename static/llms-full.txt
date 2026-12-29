@@ -1774,6 +1774,8 @@ When you build an email template, set the recipients as **roles** — Buyer, Sel
 
 So "Intro to Listing Agent" always goes to *this deal's* listing agent — no lookups, no copy-paste, no wrong-recipient mistakes.
 
+If nobody on the deal holds a role, a task email goes to the people in related roles, if there are any. For example, one addressed to Lender goes to the Loan Officer. An email to **Transaction Coordinator** never goes to the other side's coordinator (**Coop TC**) this way. To reach them, address **Coop TC**.
+
 Example wiring from real templates:
 
 | Email | To (roles) | CC (roles) |
@@ -2101,7 +2103,7 @@ A two-minute check here saves fixing emails and dates later. Look at these first
 - **Contract date, effective date and closing date.** Most deadlines count from these, so one wrong date moves every task after it.
 - **Blank dates.** Only dates found on the contract are filled in. A blank date is normal when the contract doesn't have it; add the ones you know.
 
-When it looks right, click **Create deal**. DocJacket then suggests the Playbook for your state and side. Click **Apply this checklist**, or choose another. You can change anything on the deal later.
+When it looks right, click **Create deal**. DocJacket then suggests the Playbook for your state and side. Click **Apply this checklist**, or choose another. If the Playbook can't be added, or DocJacket can't confirm that it was, it says so and lets you try again. You can change anything on the deal later.
 
 ## Fix a field after the deal is created
 
@@ -2996,6 +2998,7 @@ What follows the change:
 - **Computed key dates** anchored to it shift by their rule
 - **Task due dates** that were anchored to it (from a Playbook) move too
 - DocJacket may show a **cascade preview** first, so you can review the affected dates and tasks before saving
+- When you move the closing date, the preview also lists dates in the week before closing that have no rule, under **These won't move. Should they?** Tick the ones to move with closing. If a date came from the contract, check the amendment or extension first
 
 A changed key date's own **reminders** and **scheduled emails** move with it only when the change is made on the deal edit form, on the Listing tab, by approving a counter-offer or an [Amendment changes](./amendments-and-counter-offers.mdx) card, or by Undo. The other ways a date can change above move computed key dates and Playbook task due dates, not that date's reminders and scheduled emails.
 
@@ -4919,7 +4922,7 @@ You need permission to edit the deal. Read-only seats don't see the **Send to co
 3. **Pick the system, if asked.** If DocJacket doesn't know which system this deal files in, it asks. Choose the system, then choose the agent or brokerage to save it on, so you aren't asked next time. You can type an account name if that agent or brokerage uses more than one (for example, a team account). Leave it empty for your main account. Click **Save and continue**.
 4. **Say yes once.** The first time you use a system, DocJacket explains that your sign-in is kept in a browser DocJacket runs for you, so you don't sign in every time. Click **Accept and start**. You can disconnect anytime.
 5. Click **File this deal in** your system (for example, **File this deal in dotloop**).
-6. **Watch and sign in.** The browser shows live in the drawer, with a colored border. Blue means Sofia is working, amber means it's your turn, and green means she's finished. The first time, the system asks you to sign in. Sofia never types your password. She asks you to, and waits.
+6. **Watch and sign in.** The browser shows live in the drawer, with a colored border. Blue means Sofia is working, amber means it's your turn, and green means she's finished. The first time, the system asks you to sign in. Sofia never types your password. She asks you to, and waits. If the site shows an "are you human" check, complete it too, then click **I'm done, give control back**.
 7. Sofia finds this deal's loop (or file, or transaction) in your system, or asks before creating one. She enters the details, people and documents. On a website other than dotloop, SkySlope or KW Command, she doesn't upload documents.
 8. When she's done, **review it in your system and press Submit yourself.** Sofia never presses Submit.
 
@@ -5393,7 +5396,11 @@ When you put someone back:
 
 After 7 days, add the person to the transaction again with **Add Contact**.
 
-Removing an agent does not change the Buyer Agent or Listing Agent field on the transaction itself. If that field still names them, change it with **Edit** on the transaction.
+If the deal's own boxes name the person you remove, such as **Buyer** or **Listing Agent**, DocJacket clears those too, and the confirmation lists what will change. **Undo** and **Restore** put them back, except where you have changed them since.
+
+### Does clearing the loan officer or title contact on the deal remove them?
+
+Yes, if the company box for that role is empty too. When you empty the box and save, that person comes off the deal, and emails and reminders for that role stop going to them. People you added on the **Contacts** tab, or whose role you changed there, stay.
 
 ### Can the assistant remove or move someone for me?
 
@@ -5413,9 +5420,10 @@ On a contact's card on the **Contacts** tab, use the **Role** dropdown to move t
 
 ### Replacing a buyer or seller {#replace-buyer-or-seller}
 
-When you replace a buyer or seller on **Edit**, scheduled emails and reminders that are still waiting and are typed to the old person's own email address move to the new person's address. A **Person taken off the deal** notice names them.
+When you replace a buyer or seller on **Edit**, scheduled emails, reminders, task emails and status reports that are still waiting and are typed to the old person's own email address move to the new person's address. An approved task email that moves needs your approval again. A **Person taken off the deal** notice names them.
 
 - With no email for the new person, they stay where they are, and the notice says so.
+- Messages that stay, such as one you wrote to send later, are listed so you can check them.
 - Nothing moves if someone who stays on the deal uses that address, or if you only correct a name.
 - Putting the old person back doesn't move them back.
 
@@ -11722,6 +11730,8 @@ On a packet, you can also turn dates off under **Add to timeline?**:
 
 - **Packet, updating a deal:** a date you turn off isn't saved. If the deal already has it, the deal's own date stays.
 - **New deal from a packet:** a date you turn off isn't saved on the deal. If you turn them all off, DocJacket asks you first and then saves none of them.
+
+**A closing given only as a number of days.** If DocJacket can't add a Closing Date from it, it says so and why, and keeps a pinned note on the deal. Set the date on **Key Dates**, then unpin the note.
 
 **Playbooks use their own days for a date you leave off.** When you empty a date, untick it or turn it off, a Playbook you add later uses its own number of days for that date instead of the contract's.
 
@@ -22336,7 +22346,7 @@ Use **Branding** to control the identity shown in signer emails and signing flow
 - Designated broker name
 - Designated broker license number
 
-The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer.
+The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer, and the Certificate of Completion leaves the broker and license out.
 
 To remove the broker's name or license number, empty that box and click **Save**.
 

@@ -154,7 +154,11 @@ When you put someone back:
 
 After 7 days, add the person to the transaction again with **Add Contact**.
 
-Removing an agent does not change the Buyer Agent or Listing Agent field on the transaction itself. If that field still names them, change it with **Edit** on the transaction.
+If the deal's own boxes name the person you remove, such as **Buyer** or **Listing Agent**, DocJacket clears those too, and the confirmation lists what will change. **Undo** and **Restore** put them back, except where you have changed them since.
+
+### Does clearing the loan officer or title contact on the deal remove them?
+
+Yes, if the company box for that role is empty too. When you empty the box and save, that person comes off the deal, and emails and reminders for that role stop going to them. People you added on the **Contacts** tab, or whose role you changed there, stay.
 
 ### Can the assistant remove or move someone for me?
 
@@ -174,9 +178,10 @@ On a contact's card on the **Contacts** tab, use the **Role** dropdown to move t
 
 ### Replacing a buyer or seller {#replace-buyer-or-seller}
 
-When you replace a buyer or seller on **Edit**, scheduled emails and reminders that are still waiting and are typed to the old person's own email address move to the new person's address. A **Person taken off the deal** notice names them.
+When you replace a buyer or seller on **Edit**, scheduled emails, reminders, task emails and status reports that are still waiting and are typed to the old person's own email address move to the new person's address. An approved task email that moves needs your approval again. A **Person taken off the deal** notice names them.
 
 - With no email for the new person, they stay where they are, and the notice says so.
+- Messages that stay, such as one you wrote to send later, are listed so you can check them.
 - Nothing moves if someone who stays on the deal uses that address, or if you only correct a name.
 - Putting the old person back doesn't move them back.
 

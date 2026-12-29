@@ -14,6 +14,8 @@ When you build an email template, set the recipients as **roles** — Buyer, Sel
 
 So "Intro to Listing Agent" always goes to *this deal's* listing agent — no lookups, no copy-paste, no wrong-recipient mistakes.
 
+If nobody on the deal holds a role, a task email goes to the people in related roles, if there are any. For example, one addressed to Lender goes to the Loan Officer. An email to **Transaction Coordinator** never goes to the other side's coordinator (**Coop TC**) this way. To reach them, address **Coop TC**.
+
 Example wiring from real templates:
 
 | Email | To (roles) | CC (roles) |

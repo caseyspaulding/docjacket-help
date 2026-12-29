@@ -54,7 +54,7 @@ Use **Branding** to control the identity shown in signer emails and signing flow
 - Designated broker name
 - Designated broker license number
 
-The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer.
+The designated broker's name and license number print on signed packet PDFs as the broker footer. You can send packets without them; the PDFs then have no broker footer, and the Certificate of Completion leaves the broker and license out.
 
 To remove the broker's name or license number, empty that box and click **Save**.
 
