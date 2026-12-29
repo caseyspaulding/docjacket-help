@@ -2756,7 +2756,7 @@ Cancelling is a status change. Move the transaction into any status whose type i
 3. **From the Transactions list** — use the inline status control
 4. **From the transaction's Edit form** — change the **Status** field and save
 
-All four do the same thing. On the Edit form, picking a status that ends the deal shows the same line under **Status** as the status chip does (*"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."*). Saving then does what the status chip does: the change is recorded as **Changed Status** in the deal's activity, your Automation Rules for that status run, and a cancel asks the calendar-invite question described below. Closing a completed deal works the same way, using a **Closed**-type status. See [Transaction Statuses](./transaction-statuses.mdx) for how status types work and how to add your own.
+All four end the deal the same way. The status chip and the Edit form also let you [note why the deal ended](#note-why-the-deal-ended). On the Edit form, picking a status that ends the deal shows the same line under **Status** as the status chip does (*"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."*). Saving then does what the status chip does: the change is recorded as **Changed Status** in the deal's activity, your Automation Rules for that status run, and a cancel asks the calendar-invite question described below. Closing a completed deal works the same way, using a **Closed**-type status. See [Transaction Statuses](./transaction-statuses.mdx) for how status types work and how to add your own.
 
 ![Edit form with Status set to a status that ends the deal, showing the line "Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable." under the Status field](/img/transactions/edit-form-status-ends-the-deal.png)
 
@@ -2772,6 +2772,16 @@ This 41-second video marks a deal Cancelled, so its open tasks and dates stop, t
     style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
   />
 </div>
+
+### Note why the deal ended
+
+When you move an open deal to a **Cancelled**-type status with the status chip or on the Edit form, a **Reason (optional)** box shows. Type a short note, such as *Financing fell through*, or leave it empty. It holds up to 500 characters.
+
+- **Where it shows.** The reason is added to the **Changed Status** line in the deal's **Activity**. Everyone in your workspace who can open the deal can read it there, agents included. The client and agent portals never show it.
+- **When it is saved.** It is saved together with the status. **Keep** (for example **Keep Under Contract**), or **Back** on the calendar-invite question, saves nothing. After **Back** your text is still in the box.
+- **If the status changes again.** Reopening the deal clears its current reason. The earlier Activity line keeps it.
+
+The Pipeline, the Transactions list and a **Closed**-type status do not ask for a reason.
 
 ## Closing out a file
 
@@ -3332,9 +3342,11 @@ Deletion is a separate, heavier action, and it lives away from the list on purpo
 2. In the footer, click **Delete Transaction**
 3. Confirm with **Delete Transaction**
 
+**Did the deal fall through?** You can keep it instead. On an open deal the box first offers **Change status instead**. That button deletes nothing: it closes the box and takes you to the **Status** field, where you pick the status that fits, such as **Cancelled**, and click **Save Changes**. See [Cancelling or Closing a Transaction](./canceling-a-transaction.mdx).
+
 ![Delete Transaction dialog explaining what deleting does and that an Owner or Admin can restore the deal from Recently deleted, with Cancel and Delete Transaction buttons](/img/transactions/delete-transaction-dialog.png)
 
-The confirmation reads: *"This deletes the transaction. It disappears from every list, including the Archived view. Its unsent scheduled emails, reminders and messages are cancelled and do not come back, and its client portal links stop working."* Underneath: *"An Owner or Admin can restore it from Recently deleted on the Transactions page. To take it off your list without deleting it, use Archive instead."* Its client portal and agent portal links stop working everywhere, including the portal message board, until the deal is restored. The deal's documents also leave the **Documents** page and the document lists that your AI assistant and connected apps read. They come back if you restore the deal.
+The picture shows the box on a deal that has already ended. The confirmation reads: *"This deletes the transaction. It disappears from every list, including the Archived view. Its unsent scheduled emails, reminders and messages are cancelled and do not come back, and its client portal links stop working."* Underneath: *"An Owner or Admin can restore it from Recently deleted on the Transactions page. To take it off your list without deleting it, use Archive instead."* Its client portal and agent portal links stop working everywhere, including the portal message board, until the deal is restored. The deal's documents also leave the **Documents** page and the document lists that your AI assistant and connected apps read. They come back if you restore the deal.
 
 If someone who isn't an Owner or Admin reaches the delete anyway, it is refused with *"Only an Owner or Admin can permanently delete a transaction. You can archive it instead."*
 

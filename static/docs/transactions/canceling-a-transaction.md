@@ -20,7 +20,7 @@ Cancelling is a status change. Move the transaction into any status whose type i
 3. **From the Transactions list** — use the inline status control
 4. **From the transaction's Edit form** — change the **Status** field and save
 
-All four do the same thing. On the Edit form, picking a status that ends the deal shows the same line under **Status** as the status chip does (*"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."*). Saving then does what the status chip does: the change is recorded as **Changed Status** in the deal's activity, your Automation Rules for that status run, and a cancel asks the calendar-invite question described below. Closing a completed deal works the same way, using a **Closed**-type status. See [Transaction Statuses](./transaction-statuses.mdx) for how status types work and how to add your own.
+All four end the deal the same way. The status chip and the Edit form also let you [note why the deal ended](#note-why-the-deal-ended). On the Edit form, picking a status that ends the deal shows the same line under **Status** as the status chip does (*"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."*). Saving then does what the status chip does: the change is recorded as **Changed Status** in the deal's activity, your Automation Rules for that status run, and a cancel asks the calendar-invite question described below. Closing a completed deal works the same way, using a **Closed**-type status. See [Transaction Statuses](./transaction-statuses.mdx) for how status types work and how to add your own.
 
 ![Edit form with Status set to a status that ends the deal, showing the line "Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable." under the Status field](/img/transactions/edit-form-status-ends-the-deal.png)
 
@@ -36,6 +36,16 @@ This 41-second video marks a deal Cancelled, so its open tasks and dates stop, t
     style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: 8 }}
   />
 </div>
+
+### Note why the deal ended
+
+When you move an open deal to a **Cancelled**-type status with the status chip or on the Edit form, a **Reason (optional)** box shows. Type a short note, such as *Financing fell through*, or leave it empty. It holds up to 500 characters.
+
+- **Where it shows.** The reason is added to the **Changed Status** line in the deal's **Activity**. Everyone in your workspace who can open the deal can read it there, agents included. The client and agent portals never show it.
+- **When it is saved.** It is saved together with the status. **Keep** (for example **Keep Under Contract**), or **Back** on the calendar-invite question, saves nothing. After **Back** your text is still in the box.
+- **If the status changes again.** Reopening the deal clears its current reason. The earlier Activity line keeps it.
+
+The Pipeline, the Transactions list and a **Closed**-type status do not ask for a reason.
 
 ## Closing out a file
 

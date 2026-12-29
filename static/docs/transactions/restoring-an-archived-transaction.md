@@ -59,9 +59,11 @@ Deletion is a separate, heavier action, and it lives away from the list on purpo
 2. In the footer, click **Delete Transaction**
 3. Confirm with **Delete Transaction**
 
+**Did the deal fall through?** You can keep it instead. On an open deal the box first offers **Change status instead**. That button deletes nothing: it closes the box and takes you to the **Status** field, where you pick the status that fits, such as **Cancelled**, and click **Save Changes**. See [Cancelling or Closing a Transaction](./canceling-a-transaction.mdx).
+
 ![Delete Transaction dialog explaining what deleting does and that an Owner or Admin can restore the deal from Recently deleted, with Cancel and Delete Transaction buttons](/img/transactions/delete-transaction-dialog.png)
 
-The confirmation reads: *"This deletes the transaction. It disappears from every list, including the Archived view. Its unsent scheduled emails, reminders and messages are cancelled and do not come back, and its client portal links stop working."* Underneath: *"An Owner or Admin can restore it from Recently deleted on the Transactions page. To take it off your list without deleting it, use Archive instead."* Its client portal and agent portal links stop working everywhere, including the portal message board, until the deal is restored. The deal's documents also leave the **Documents** page and the document lists that your AI assistant and connected apps read. They come back if you restore the deal.
+The picture shows the box on a deal that has already ended. The confirmation reads: *"This deletes the transaction. It disappears from every list, including the Archived view. Its unsent scheduled emails, reminders and messages are cancelled and do not come back, and its client portal links stop working."* Underneath: *"An Owner or Admin can restore it from Recently deleted on the Transactions page. To take it off your list without deleting it, use Archive instead."* Its client portal and agent portal links stop working everywhere, including the portal message board, until the deal is restored. The deal's documents also leave the **Documents** page and the document lists that your AI assistant and connected apps read. They come back if you restore the deal.
 
 If someone who isn't an Owner or Admin reaches the delete anyway, it is refused with *"Only an Owner or Admin can permanently delete a transaction. You can archive it instead."*
 
