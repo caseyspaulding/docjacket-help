@@ -106,6 +106,10 @@ You can schedule by:
 
 Scheduled one-off emails appear in **Email > Scheduled** with a **One-off** badge. You can cancel them there. Click **Edit** on its row to open the composer with the message prefilled, change the wording, then click **Save changes** (the button where **Send** normally is). Saving cancels the original scheduled send and creates a new one. If the original send time has already passed, pick a new time under **When to send** before you click **Save changes**.
 
+### When a scheduled email says Not sent
+
+If DocJacket holds a scheduled email, its row on the deal says **Not sent** and gives the reason. For example, the recipient is no longer on the deal, the address can't be emailed, or the email has numbers that may be bank details. Click **Edit** on the deal's **Email** tab, fix what the reason names, and pick a new time. If you no longer need the email, cancel it.
+
 ### Scheduling for a time that has already passed
 
 When you schedule from **Add scheduled email** on the deal's **Email > Scheduled** tab, the **Schedule Email** window checks the send time as you pick it. If the time is already behind you, a note appears under the date:

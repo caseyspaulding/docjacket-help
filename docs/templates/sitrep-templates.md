@@ -43,6 +43,10 @@ Categories include:
 
 Use categories to keep report templates organized and to make scheduling choices easier.
 
+## See a sample before you use it
+
+Open a saved template and click **Sample PDF**. DocJacket downloads the report with that template's sections, order and layout, filled in with an invented deal, so you can check how it looks before a client sees it. The sample is marked as a sample, uses no real deal, and is not sent to anyone. A new template needs to be saved first.
+
 ## Available sections
 
 Transaction Summary templates can include these sections:
