@@ -139,6 +139,8 @@ To take a person off a transaction, expand their card on the **Contacts** tab an
 - Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
+The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia or a connected assistant gave you when you asked for the deal's portal link, even if nobody has opened it yet.
+
 ### Can I undo removing a contact?
 
 Yes, for 7 days. Right after you remove someone, the confirmation message has an **Undo** link. If you miss it, scroll to the bottom of the **Contacts** tab, open **Removed in the last 7 days**, and click **Restore** next to their name. The list shows who removed them and when.

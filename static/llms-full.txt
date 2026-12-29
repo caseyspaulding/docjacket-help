@@ -5344,6 +5344,8 @@ To take a person off a transaction, expand their card on the **Contacts** tab an
 - Their own portal link for that transaction stops working. This includes a link you made for them under **More link options** on the **Portal** tab.
 - Their contact record stays in your directory, and nothing is deleted.
 
+The deal's **shared portal link** is a different link: it keeps working for anyone who has it. The Remove window says so when that link has been given out, and offers **Turn off the shared link too**. This includes a link that Sofia or a connected assistant gave you when you asked for the deal's portal link, even if nobody has opened it yet.
+
 ### Can I undo removing a contact?
 
 Yes, for 7 days. Right after you remove someone, the confirmation message has an **Undo** link. If you miss it, scroll to the bottom of the **Contacts** tab, open **Removed in the last 7 days**, and click **Restore** next to their name. The list shows who removed them and when.
@@ -7996,6 +7998,10 @@ You can schedule by:
 - **Absolute date** - choose a specific date, time, and timezone
 
 Scheduled one-off emails appear in **Email > Scheduled** with a **One-off** badge. You can cancel them there. Click **Edit** on its row to open the composer with the message prefilled, change the wording, then click **Save changes** (the button where **Send** normally is). Saving cancels the original scheduled send and creates a new one. If the original send time has already passed, pick a new time under **When to send** before you click **Save changes**.
+
+### When a scheduled email says Not sent
+
+If DocJacket holds a scheduled email, its row on the deal says **Not sent** and gives the reason. For example, the recipient is no longer on the deal, the address can't be emailed, or the email has numbers that may be bank details. Click **Edit** on the deal's **Email** tab, fix what the reason names, and pick a new time. If you no longer need the email, cancel it.
 
 ### Scheduling for a time that has already passed
 
@@ -10858,6 +10864,10 @@ Categories include:
 
 Use categories to keep report templates organized and to make scheduling choices easier.
 
+## See a sample before you use it
+
+Open a saved template and click **Sample PDF**. DocJacket downloads the report with that template's sections, order and layout, filled in with an invented deal, so you can check how it looks before a client sees it. The sample is marked as a sample, uses no real deal, and is not sent to anyone. A new template needs to be saved first.
+
 ## Available sections
 
 Transaction Summary templates can include these sections:
@@ -12608,7 +12618,7 @@ The [Text the Assistant (SMS)](../ai-features/text-the-assistant.mdx) feature le
 | In the text | DocJacket proposes |
 | --- | --- |
 | An action someone asked for — *"Can you send the inspection report to the buyer?"* | A **task** — "Send inspection report to buyer" |
-| A date someone confirmed — *"Inspection is set for Thursday"* | A **key date** — Inspection = that Thursday |
+| A date someone confirmed — *"Inspection is set for Thursday"* | A **key date** — Home Inspection = that Thursday. The contract's Inspection Deadline does not move |
 | Ordinary chatter — *"thanks," "lol," "sounds good"* | Nothing |
 
 Every proposal waits for your approval — see [What it proposes & how to approve](./what-it-proposes.mdx).
@@ -12712,7 +12722,9 @@ When someone states or confirms a date, DocJacket proposes a **key date** on the
 
 > *Buyer's agent:* "Inspection is confirmed for Thursday."
 
-→ **Proposed key date:** *Inspection = (that Thursday's date)*
+→ **Proposed key date:** *Home Inspection = (that Thursday's date)*
+
+A booked inspection visit goes on the **Home Inspection** date, so approving it never moves the contract's **Inspection Deadline**. When a message says the inspection period itself changes, such as "the inspection period is extended to Friday," the proposal is for the **Inspection Deadline**.
 
 :::note Action items and dates only, for now
 Today DocJacket detects **action items** and **dates**. It doesn't detect status changes ("we're under contract," "the deal fell through") or answer questions directly in the thread.

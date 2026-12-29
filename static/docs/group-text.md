@@ -32,7 +32,7 @@ The [Text the Assistant (SMS)](../ai-features/text-the-assistant.mdx) feature le
 | In the text | DocJacket proposes |
 | --- | --- |
 | An action someone asked for — *"Can you send the inspection report to the buyer?"* | A **task** — "Send inspection report to buyer" |
-| A date someone confirmed — *"Inspection is set for Thursday"* | A **key date** — Inspection = that Thursday |
+| A date someone confirmed — *"Inspection is set for Thursday"* | A **key date** — Home Inspection = that Thursday. The contract's Inspection Deadline does not move |
 | Ordinary chatter — *"thanks," "lol," "sounds good"* | Nothing |
 
 Every proposal waits for your approval — see [What it proposes & how to approve](./what-it-proposes.mdx).
