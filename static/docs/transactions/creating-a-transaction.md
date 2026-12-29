@@ -119,7 +119,7 @@ If you don't have a contract yet or prefer to enter details yourself:
 1. Open the manual transaction form
 2. Enter the required property address
 3. Choose status, type, and side
-4. Add workflow details such as waiting-on status, assignee, or FUB account if needed
+4. Add workflow details such as waiting-on status, assignee, or [FUB account](/docs/integrations/follow-up-boss#more-than-one-follow-up-boss-account) if needed
 5. Add key dates, financials, parties, agents, and other details you already know
 6. Click **Create Transaction**
 
