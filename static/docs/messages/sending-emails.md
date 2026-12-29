@@ -120,6 +120,19 @@ When you schedule from **Add scheduled email** on the deal's **Email > Scheduled
 
 You can't schedule a reply. **Schedule** is unavailable while you **Reply** or **Reply all**, so send the reply now, or compose a new message and schedule that.
 
+## Hours when Sofia sends your email {#sofia-send-hours}
+
+You can set the hours during which Sofia sends email for you. It is off until you turn it on.
+
+1. Go to **Settings > Profile > Sofia** and find **Sofia's emails**.
+2. Click **Change**, then check **Only send during set hours**.
+3. Set **Not before** and, if you want one, **Not after**. Leave **Not after** empty for no end time. You can also check **Weekdays only**.
+4. Click **Save**. The times are in your own time zone.
+
+An email of Sofia's that you approve outside your hours waits until they start. If the deal changes first, or is put on hold while the email waits, it comes back to Review. A follow-up that sends without review waits for the hours of the person who coordinates the deal.
+
+A time you name yourself is kept. Your own emails, template and Playbook emails and reminders you wrote are not held by this setting.
+
 ## Attachments
 
 Use **Attach** to choose files already stored on the transaction, or choose **Upload from computer** to add new files. You can also drag files from your computer onto the composer: while you drag, it shows **Drop files to attach**. An image dropped into the message body stays inline in the body, and other files attach.
