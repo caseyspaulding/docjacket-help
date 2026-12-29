@@ -15,7 +15,7 @@ Access Settings from the sidebar — it's at the bottom of the navigation.
 - [Organization Settings](./organization-settings.mdx) — Organization identity, report branding, reminders, automation review, and email subject defaults
 - [Brand and Profile](./brand-and-profile.md) — Brand presets, public-page attribution, profile details, timezone, and SMS consent
 - [Front Door](../front-door/index.mdx) — Public intake, services, leads, and branded landing surfaces
-- [Offices](./offices.md) — Office locations, states, members, approved forms, branding, and compliance defaults
+- [Offices](./offices.md) — Office locations, states, members, approved forms and branding
 - [User Management](./user-management.mdx) — Add and manage team members
 - [Referrals](./referrals.md) — Share your referral link and track earned credits
 - [Contact Settings](./contact-settings.md) — Contact types, service providers, and tags

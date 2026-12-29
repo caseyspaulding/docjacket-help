@@ -60,9 +60,13 @@ You'll see **Converted — This is now a Purchase deal**. The same closing-check
 
 **Convert to Purchase** only appears on a listing that is in an open status and has both a property address and a seller filled in.
 
+### Which deadlines move to the contract's date
+
+When the listing goes under contract and the deal has a contract date, deadlines given as a number of days, such as the inspection period, are counted from the contract's date instead of the listing agreement's date. This happens with either option above, and when you change the status or the type yourself. Deadlines you set by hand, completed or waived stay as they are.
+
 ### Changing the type by hand
 
-You can also change the deal's **Type** from the transaction's **Edit** form. That only changes the label: it doesn't move the status or apply a closing checklist, so the two options above are usually better when a listing goes under contract.
+You can also change the deal's **Type** from the transaction's **Edit** form. That doesn't move the status or apply a closing checklist, so the two options above are usually better when a listing goes under contract.
 
 Converted a listing by mistake? See [Undo "Mark under contract"](./undo-mark-under-contract.md) to turn the deal back into a listing.
 
