@@ -73,6 +73,12 @@ describe('DealControlsCopyTests', () => {
     }
   });
 
+  it('no page says every key date on the deal stays when a Playbook is added', async () => {
+    assert.deepEqual(await filesSaying(/key dates already on the deal keep their dates/i), []);
+    const t = await readFile('docs/templates/timeline-templates.md', 'utf8');
+    assert.match(t, /Already on this deal · this Playbook recalculates it to/);
+  });
+
   it('Calendar invites is reached from Key Dates on the Overview tab', async () => {
     const t = await readFile('docs/calendar/calendar-invites.md', 'utf8');
     assert.doesNotMatch(t, /Key Dates\*{0,2} tab/);

@@ -36,7 +36,8 @@ The transaction **Tasks** tab also has **Add Playbook**. It opens the same windo
 
 - You add one Playbook at a time. To add another, click **Add Playbook** again.
 - In the preview, uncheck the key dates and tasks you don't want.
-- Key dates already on the deal keep their dates.
+- Dates you set, dates from the contract and dates another Playbook set stay as they are. A key date with no date yet gets one if this Playbook can calculate it.
+- If you add the same Playbook again, a date it calculated that nobody changed moves to the Playbook's current rule. The preview shows the new date.
 - The created tasks stay grouped under the Playbook name.
 - Due dates calculate from the transaction's existing key dates when the Playbook has due-date rules.
 
