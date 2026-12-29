@@ -20,13 +20,12 @@ A Playbook is different from the **Key Date Library**. The Key Date Library defi
 ## Applying a Playbook
 
 1. Open a transaction
-2. Go to the key-date timeline on the **Overview** tab
-3. Click **Generate Timeline**
-4. Pick the Playbook you want — for a both-sides deal with no both-sides checklist, pick the state's Seller or Buyer checklist here first (see [Both Sides of a Deal](../transactions/both-sides-of-a-deal.mdx))
-5. Review the preview
-6. Assign task owners if needed
-7. Choose which phases to include if the Playbook has phases
-8. Apply the Playbook
+2. On the **Overview** tab, in the header, click **Apply Playbook**, or **Add another Playbook** if the deal has one
+3. Pick the Playbook you want — for a both-sides deal with no both-sides checklist, pick the state's Seller or Buyer checklist here first (see [Both Sides of a Deal](../transactions/both-sides-of-a-deal.mdx))
+4. Review the preview
+5. Assign task owners if needed
+6. Choose which phases to include if the Playbook has phases
+7. Apply the Playbook
 
 The Playbook's key dates and tasks are added to the transaction with priorities, due-date offsets, assignments, phases, and any configured email automation.
 

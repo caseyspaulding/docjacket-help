@@ -71,7 +71,7 @@ Click **Finish saving** for a completed extraction that is awaiting save.
 
 Review the extracted fields, source citations, confidence, warnings, and any changed-field comparison. Correct anything that is wrong, then choose the final save action:
 
-- **Create Transaction**
+- **Create deal**
 - **Create Listing**
 - **Update Transaction**
 
@@ -113,7 +113,7 @@ Group progress shows:
 
 If every document fails or is cancelled, use **Try Again**. If at least one document succeeds, DocJacket can continue to review with the successful results and warn that failed or cancelled documents will be skipped.
 
-When the group is complete, use **Review Merged Results**. If a group has only one successful document, DocJacket sends you to the single-document review screen. If two or more documents succeed, DocJacket opens the merged review screen.
+When the group is complete, click **Review Extracted Data** (or **Continue to Review**). If a group has only one successful document, DocJacket sends you to the single-document review screen. If two or more documents succeed, DocJacket opens the merged review screen.
 
 Smart Split uploads may create a group from one original packet. Review the resulting single or merged review screen before creating or updating the transaction.
 

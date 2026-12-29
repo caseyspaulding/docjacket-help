@@ -14,7 +14,7 @@ This is different from [Google Calendar sync](./calendar-view.mdx), which pushes
 
 ## Invite people to several dates at once
 
-1. Open the transaction's **Key Dates** tab and click **Calendar invites**.
+1. On the transaction's **Overview** tab, find **Key Dates** and click **Calendar invites**.
 2. Under **Who gets invited**, tick the people.
 3. Under **Which dates**, tick the dates, or click **All upcoming dates**.
 4. Click **Send invites**. A list shows who gets which dates. Read it, then click **Send invites** again.

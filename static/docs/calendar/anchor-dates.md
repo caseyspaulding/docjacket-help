@@ -25,7 +25,7 @@ When you use a DocJacket starter Playbook, its **loan date** and **appraisal dat
 
 ## Setting the anchor date
 
-When you generate a timeline, DocJacket uses the transaction dates already entered on the deal. The Generate Timeline dialog shows the available anchor dates before you apply the template, including dates that are not set yet.
+When you apply a Playbook, DocJacket uses the transaction dates already entered on the deal. The **Apply Playbook** window shows the available anchor dates before you apply the template, including dates that are not set yet.
 
 You can review and adjust key dates later from the closing timeline on the transaction **Overview** tab.
 
