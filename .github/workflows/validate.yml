@@ -76,6 +76,8 @@ jobs:
         run: npm run test-calendar-invites-copy
       - name: Test the Playbook task editing copy
         run: npm run test-playbook-task-copy
+      - name: Test the deal controls copy
+        run: npm run test-deal-controls-copy
 
       - name: Check archive claims match the product
         run: npm run check-archive-claims
