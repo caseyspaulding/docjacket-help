@@ -141,7 +141,7 @@ Buyers and sellers on a deal have a **Marital status** menu and a **Signing meth
 
 **Who has them.** Anyone in the **Buyer**, **Seller**, **Tenant** or **Landlord** role. Some older workspaces also have the menus on their own Buyer 2 and Spouse roles. Buyer's and Seller's Representatives (POA / Trustee), agents, lenders, title and roles you create do not have them.
 
-**Where they are.** On the **Contacts** tab, open the person's card. For the buyers and sellers shown in **Client Information**, the menus are also there, on the **Overview** tab. The choice saves as soon as you pick it. A dash means that nothing is chosen. Someone with view-only access can read them and not change them.
+**Where they are.** On the **Contacts** tab, open the person's card. For the buyers and sellers shown in **Client Information**, the menus are also there, on the **Overview** tab. The choice saves as soon as you pick it. A dash means that nothing is chosen. When you add someone who already has a choice on another of your deals, DocJacket fills in the latest one, and you can change it on this deal. Someone with view-only access can read them and not change them.
 
 **Marital status choices:**
 
