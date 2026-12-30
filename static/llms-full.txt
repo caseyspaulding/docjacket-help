@@ -1249,7 +1249,7 @@ This is the fix when an automatic suggestion linked something to the wrong trans
 
 ## Replies from clients
 
-When you send email from a deal, replies file themselves automatically. When a client, agent, or title company replies to that message, DocJacket forwards a copy to the assignee's inbox — or the account owner's, if the deal is not assigned yet — so the reply is not missed. The forwarded copy keeps the sender's name and the original subject so you can see at a glance who replied and about what.
+When a client, agent, or title company replies to an email you sent from a deal, the reply goes to your own mailbox. **A forwarded reply to an email you sent from a deal is filed on that deal.** Once a forwarding rule or filter in your mail app sends the reply to your intake address, DocJacket recognizes it from its email threading headers and files it on the same deal: message on the **Email** tab, attachments in **Documents**. A reply that also goes to the deal's DocDrop address is filed there too. A reply that is not forwarded or copied stays in your mailbox, unless DocJacket reads that mailbox ([Outlook](../integrations/outlook-mail-reading.mdx) or [Zoho](../integrations/zoho-mail.mdx) with email reading on). See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx).
 
 ## Bulk actions
 
@@ -7978,10 +7978,11 @@ you — which matters more on a deal than knowing whether someone opened it.
 
 :::note What you can always see
 Regardless of how a message was sent, the transaction's **Email** tab lists what was
-sent and what came back. Replies file themselves onto the deal when you started the
-thread from DocJacket — see
-[Getting Email Into DocJacket](./getting-email-into-docjacket.mdx). Read receipts and
-"has my client seen this" are the only things that depend on the sending path.
+sent and the replies that reached DocJacket. A reply is filed on the deal only when it
+is forwarded or copied to a DocJacket address, or when DocJacket reads the mailbox it
+went to (Outlook or Zoho with email reading on). See
+[Getting Email Into DocJacket](./getting-email-into-docjacket.mdx). Whether you can see
+that a client opened an email depends on how it was sent, as the table above shows.
 :::
 
 ---
