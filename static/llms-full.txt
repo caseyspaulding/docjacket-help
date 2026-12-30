@@ -369,7 +369,7 @@ A limited member is "on" a deal when any one of these is true:
 
 - The deal is **assigned** to them
 - They **created** the deal
-- They are **listed on the deal as an agent** (a contact on the deal with their email address and an agent role, such as Listing Agent or Buyer's Agent)
+- They are **listed on the deal as an agent** (a contact on the deal with their email address and an agent role, such as Listing Agent or Buying Agent)
 - They are **assigned a task** on the deal. An assigned task shares the whole deal with that person, so assign a task to bring someone onto a deal without reassigning it.
 
 For a limited member, a deal they aren't on behaves as if it doesn't exist. It doesn't appear in the deal list, pipeline, search, Tasks, Calendar, the dashboard, Sofia's answers, or the morning brief, and opening its link shows **Transaction not found** (or **Listing not found** for a listing).
@@ -437,7 +437,7 @@ You assign these roles when adding contacts to a transaction. Common examples in
 
 **Agents**
 
-- Listing Agent, Buyer's Agent
+- Listing Agent, Buying Agent
 
 **Legal & Title**
 
@@ -449,11 +449,11 @@ You assign these roles when adding contacts to a transaction. Common examples in
 
 **Service Providers**
 
-- Home Inspector, Appraiser, Surveyor, Contractor
+- Home Inspector, Appraiser, Surveyor
 
 **Other**
 
-- Property Manager, HOA Contact, Insurance Agent
+- Property Manager, HOA Contact, Insurance Rep
 
 These roles help DocJacket organize contacts, fill smart fields, resolve recipient roles in emails, and show the right people on reports.
 
@@ -3823,7 +3823,7 @@ From a transaction's **Documents** tab, you can:
 - **Track completeness** — Use **Documents Needed** to add requirements, apply document templates, link uploads, and track received/overdue/blocking items.
 - **Review received documents** — Search, filter, reorder, rename, batch-rename, change document type/status, download, share, delete, and mark documents as sent.
 - **Extract data** — Use **Extract Data** to upload documents, run extraction, review changed fields, and update an existing transaction.
-- **Control portal visibility** — Use the eye icon to show or hide documents on the Agent and Client Portals, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
+- **Control portal visibility** — Use the file's **...** menu to show or hide documents on the Agent and Client Portals, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
 - **Connect to Google Drive** — From the **⋯** menu, import from Drive, export selected/all documents, and link or change the transaction's Drive folder.
 - **Share disclosure packages** — From the **⋯** menu, curate received documents and share them with recipients.
 - **Send for e-signature** — Use the **Forms & signatures** subtab for office-approved form packets and packet tracking, or send a single uploaded document for signature from its row actions.
@@ -4026,7 +4026,7 @@ This is different from the **Upload Documents** flow you use when creating a new
 
 Nothing changes on the transaction until you finish the review-and-save step.
 
-![Transaction Documents tab with the Files subtab selected, document requirements, Documents Received, and the Extract Data action](/img/ai-extraction/transaction-documents-extract-data.png)
+![Transaction Documents tab with the Files subtab selected, document requirements, and the Extract Data action](/img/ai-extraction/transaction-documents-extract-data.png)
 
 Use the transaction-level **Extract Data** shortcut when the deal already exists and you want new documents to update that deal instead of creating a new transaction.
 
@@ -4034,7 +4034,7 @@ If extraction finishes but you leave before clicking **Update Transaction**, ret
 
 ## What happens to uploaded files
 
-Files uploaded through transaction **Extract Data** are linked to that transaction and appear in the **Documents Received** table. The upload accepts PDFs, JPGs, JPEGs, and PNGs up to 25MB each. Multiple files are supported.
+Files uploaded through transaction **Extract Data** are linked to that transaction and appear in the file list on the **Documents** tab, **Files** subtab. The upload accepts PDFs, JPGs, JPEGs, and PNGs up to 25MB each. Multiple files are supported.
 
 If you upload multiple files, DocJacket runs grouped extraction and then opens a merged review. If only one document succeeds, DocJacket can send you straight to the single-document review screen.
 
@@ -4306,16 +4306,16 @@ Use portal visibility when someone should have ongoing access to a document from
 1. Open a transaction
 2. Go to **Documents**
 3. Stay on the **Files** subtab
-4. Find the document in **Documents Received**
-5. Use the eye icon in the row actions
+4. Find the document. It may be inside a folder
+5. Open the file's **...** menu and choose **Show on Agent & Client Portals**
 
-The eye icon toggles whether the document appears on Agent and Client Portals. When you turn visibility on, DocJacket opens the **Portal Visibility** dialog so you can choose who can see it and whether downloads are allowed.
+DocJacket opens the **Portal Visibility** panel so you can choose who can see it and whether downloads are allowed.
 
 ## Are there visibility triggers?
 
 No. There is no automatic or scheduled visibility trigger that shows a document, task, or field on a portal at a set time or when something happens. Visibility is something you set:
 
-- **Documents**: per document with the eye icon, as described above.
+- **Documents**: per document from the file's **...** menu, as described above.
 - **Tasks**: per task with **Show on Portal**. See [Task options](../tasks/task-options.md).
 - **Custom fields**: a **Show when** rule can show or hide a custom field depending on the deal. See [Transaction Configuration](../settings/transaction-configuration.md#show-a-field-only-on-some-deals-show-when-rules).
 - **Playbook tasks**: tasks in a Playbook can be conditional, so they only appear on deals that match. See [Conditional tasks](../templates/timeline-templates.md#conditional-tasks).
@@ -4327,7 +4327,7 @@ The **Portal Visibility** panel lists the transaction's portal contacts, each wi
 - **Everyone with portal access**: leave every contact unchecked.
 - **Only some people**: check the contacts who should see it.
 
-Then click **Show on Portals** (or **Save** when the document is already visible). To hide the document from the portal entirely, turn its eye icon off.
+Then click **Show on Portals** (or **Save** when the document is already visible). To hide the document from the portal entirely, open the **...** menu again and choose **Hide from Agent & Client Portals**. It is hidden right away.
 
 Contact restrictions use the transaction's portal contacts. If no contacts have portal access on the transaction, there may be no contact list to choose from yet.
 
@@ -4355,7 +4355,7 @@ A document may be shared only with people who aren't listed, such as someone who
 
 Portal visibility is not the same as these other document actions:
 
-- **Share** — Creates an individual document share flow from the document row.
+- **Share link** — Creates an individual document share flow from the file's **...** menu.
 - **Share disclosure package** (in the **⋯** menu on the Documents tab) — Creates a grouped packet of documents with recipient links and package-level activity.
 - **Send for Signature** — Sends an uploaded document or form packet for e-signature.
 - **Email/SMS attachment** — Sends a copy or link through a message workflow.
@@ -5297,7 +5297,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 
 **Primary (Clients)**
 - Buyer, Seller
-- Buyer's Representative (POA / Trustee), Seller's Representative (POA / Trustee) — someone acting for the buyer or seller under a power of attorney, or as trustee, executor, or guardian. This is **not** the buyer's agent or listing agent; add agents under Buyer Agent or Listing Agent. See [Buyer's Representative is not the buyer's agent](../templates/smart-fields.md#buyers-representative-is-not-the-buyers-agent).
+- Buyer's Representative (POA / Trustee), Seller's Representative (POA / Trustee) — someone acting for the buyer or seller under a power of attorney, or as trustee, executor, or guardian. This is **not** the buyer's agent or listing agent; add agents under Buying Agent or Listing Agent. See [Buyer's Representative is not the buyer's agent](../templates/smart-fields.md#buyers-representative-is-not-the-buyers-agent).
 - When the buyer or seller is a company, trust, or LLC, add the company itself as the Buyer or Seller (an organization name alone is enough; see [Adding a company, trust, or LLC as a contact](./managing-contacts.mdx#adding-a-company-trust-or-llc-as-a-contact)). Add the officer, trustee, or manager who signs for it under Buyer's Representative (POA / Trustee) or Seller's Representative (POA / Trustee).
 
 **Professional (Agents)**
@@ -5313,7 +5313,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 If someone is already on the deal as **Lender**, saving the deal doesn't add them again as **Loan Officer**. If you type them in place of a different loan officer, they're listed in both roles.
 
 **Service Providers**
-- Home Inspector, Appraiser, Surveyor, Contractor, Insurance Agent
+- Home Inspector, Appraiser, Surveyor, Insurance Rep
 
 **Other**
 - Property Manager, HOA Contact, and custom roles
@@ -23097,7 +23097,7 @@ Document statuses with existing usage cannot be deleted. Change the affected doc
 
 For the full steps, including how to approve a file, see [Approve a document or set its review status](../documents/uploading-documents.mdx#approve-a-document-or-set-its-review-status).
 
-Statuses you create here appear on a transaction's **Documents** tab, **Files** subtab (Documents Received). Only active statuses are offered. There are three ways to set one:
+Statuses you create here appear on a transaction's **Documents** tab, **Files** subtab. Only active statuses are offered. There are three ways to set one:
 
 - Click the status badge on a file's row (its tooltip reads "Click to change status") and pick a status.
 - Open the row's **...** menu, or right-click the row, and choose **Set status**. Use this when the **Document Status** column is out of view on a smaller window.
