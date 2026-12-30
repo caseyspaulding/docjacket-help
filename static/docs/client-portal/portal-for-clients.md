@@ -39,6 +39,10 @@ Clients can use the portal actions to:
 - Copy a live calendar feed for the visible key dates
 - Switch between properties when the same contact has access to more than one active transaction
 
+## Reading the portal in Spanish
+
+When your coordinator offers it, a globe button in the portal header lists **English** and **Español**. Pick **Español** to read headings, statuses, dates, tasks and key dates in Spanish. The portal remembers the choice on that device. Addresses, names, prices, phone numbers and email addresses stay as written. The translation is automatic, so some parts may be in English, and the English text is the official one.
+
 ## What clients don't see
 
 - Internal notes

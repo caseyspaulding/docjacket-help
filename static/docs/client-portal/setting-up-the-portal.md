@@ -56,6 +56,17 @@ The card's title follows these rules:
 
 If you still see yourself as the agent, check three things: **Portal branding** is **My company**, your sign-in email isn't the email on the deal's Buying Agent or Listing Agent contact, and the deal's agent contact is filled in. The **Portal** tab preview shows the result for a given link.
 
+## Language choice
+
+You can let clients and agents read their portal in another language. Spanish is available today.
+
+1. Go to **Settings > Advanced > Client Portal**.
+2. Under **Language choice**, turn on **Let clients and agents read their portal in another language.** **Español** is ticked with it.
+
+Every client portal and agent portal of your organization then shows a language menu in its header. The choice is off until you turn it on, and only someone who can change your organization's settings can change it. To stop offering Spanish, turn the switch off or untick **Español**; the portals show English again the next time they are opened.
+
+The translation is automatic. Some text may stay in English for a few seconds, or until the next visit. Prices, addresses, names, phone numbers and email addresses stay as written, and the portal says the English text is the official one. PDFs, emails and calendar feeds stay in English. Translation counts toward your organization's AI usage.
+
 ## Live preview
 
 The preview panel shows the selected portal link in an embedded mobile or desktop frame. Use it to confirm what that exact recipient will see before you send the link.
