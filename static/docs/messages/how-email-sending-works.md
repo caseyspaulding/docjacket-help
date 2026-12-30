@@ -14,7 +14,7 @@ Gmail or Outlook account** — not from a generic DocJacket address. The message
 goes out from your email address, a copy lands in your **Sent** folder, and any
 reply comes back to **your inbox**, exactly as if you'd sent it yourself.
 
-DocJacket only ever **sends** on your behalf. It does **not** read your inbox.
+DocJacket does **not** read Gmail. It reads an Outlook or Zoho inbox only after you connect that mailbox and approve access to your mail on Microsoft's or Zoho's screen. Reading is then on by default, unless you have a read-only seat or your organization has turned email reading off. DocJacket and Sofia, its AI assistant, read the inbox, starting with the last 30 days. Mail about your deals is filed on the deal, where your team can see it. Mail that matches no deal is not shown to your team. The sent folder is read only to match replies. You can turn reading off for each mailbox under **Settings > Integrations**. See [Outlook mail reading](../integrations/outlook-mail-reading.mdx) and [Zoho Mail](../integrations/zoho-mail.mdx).
 
 ## Connect your mailbox first
 
@@ -145,10 +145,10 @@ A one-off email that a departed member scheduled is not sent. It is marked faile
 
 Because the email is sent from your real mailbox, replies go straight back to
 **your inbox** in Gmail or Outlook — the normal way. You reply from your own inbox
-like any other email. (Sent and received messages from a deal are also listed on
-the transaction's **Email** tab for reference.)
+like any other email. (Email you send from a deal, and replies that reach DocJacket,
+are also listed on the transaction's **Email** tab.)
 
-DocJacket does not read Gmail, and reads an Outlook inbox only if you [turn on email reading](../integrations/outlook-mail-reading.mdx) for that mailbox. So a reply that only went to Gmail, or to an Outlook mailbox with reading off, does **not** appear on the deal by itself. To file replies and their attachments on the deal, CC the deal's DocDrop address or auto-forward deal mail to your intake address — see [Getting Email Into DocJacket](./getting-email-into-docjacket.mdx).
+DocJacket does not read Gmail. It reads a connected [Outlook](../integrations/outlook-mail-reading.mdx) or [Zoho](../integrations/zoho-mail.mdx) inbox while email reading is on for that mailbox, which is the default once you approve access to your mail. A reply it finds there to an email you sent from a deal is filed on that deal. A reply that only went to Gmail, or to a mailbox with reading off, does **not** appear on the deal by itself. To file replies and their attachments on the deal, CC the deal's DocDrop address or auto-forward deal mail to your intake address — see [Getting Email Into DocJacket](./getting-email-into-docjacket.mdx).
 
 ## Requiring a connected mailbox
 

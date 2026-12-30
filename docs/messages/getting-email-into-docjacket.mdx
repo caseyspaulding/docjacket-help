@@ -1,22 +1,22 @@
 ---
 sidebar_label: Getting Email Into DocJacket
 sidebar_position: 5
-description: Why replies to your Gmail or Outlook don't appear on a deal by themselves, and the ways to get email and attachments onto the right transaction — the deal's DocDrop address, your intake address with a Gmail forwarding filter, and the Inbox.
+description: Why replies to your Gmail don't appear on a deal by themselves, and the ways to get email and attachments onto the right transaction — the deal's DocDrop address, your intake address with a Gmail forwarding filter, and the Inbox.
 ---
 
 # Getting Email Into DocJacket
 
 **Connecting Gmail lets DocJacket send email as you. It does not let DocJacket read your inbox.** DocJacket only asks Google for permission to *send* mail, so it never sees what lands in your Gmail — including replies to emails you sent from a deal.
 
-Connecting Outlook also lets DocJacket send as you, and it reads that inbox only if you turn on [email reading](../integrations/outlook-mail-reading.mdx) for the mailbox.
+Connecting Outlook or Zoho also lets DocJacket send as you. It reads that inbox too, by default, once you approve access to your mail on Microsoft's or Zoho's screen. You can turn reading off for each mailbox. See [Outlook mail reading](../integrations/outlook-mail-reading.mdx) and [Zoho Mail](../integrations/zoho-mail.mdx).
 
-That is why the most common question here is: *"My Gmail replies aren't showing up on the deal."* The reply went to your Gmail inbox, and DocJacket has no way to see it until the email is sent or forwarded to a DocJacket address. This page covers the ways to do that, and where emails and attachments end up.
+Because DocJacket does not read Gmail, the most common question here is: *"My Gmail replies aren't showing up on the deal."* The reply went to your Gmail inbox, and DocJacket has no way to see it until the email is sent or forwarded to a DocJacket address. This page covers the ways to do that, and where emails and attachments end up.
 
 ## Why replies land in your inbox, not on the deal
 
 When you send from a transaction's **Email** tab with Gmail connected, the message goes out **from your Gmail address**. A copy lands in your Gmail **Sent** folder, and **replies come back to your Gmail inbox** — exactly as if you'd sent it from Gmail yourself. Outlook works the same way. Automated emails that go out without a connected mailbox are sent by DocJacket with **Reply-To** set to your email address (or the account owner's), so those replies also go to an inbox — not to the deal.
 
-Either way, a reply only reaches the deal if it is also sent or forwarded to a DocJacket address. Your sent email does appear on the deal's **Email** tab; the reply doesn't, unless you use one of the options below. See [How Email Sending Works](./how-email-sending-works.mdx) for the details of sending.
+Either way, the reply arrives in a mailbox, not on the deal. It reaches the deal only when it is also sent or forwarded to a DocJacket address, or when DocJacket reads the mailbox it went to: [Outlook](../integrations/outlook-mail-reading.mdx) or [Zoho](../integrations/zoho-mail.mdx) with email reading on, not Gmail. Your sent email appears on the deal's **Email** tab. For a reply in a mailbox DocJacket does not read, use one of the options below. See [How Email Sending Works](./how-email-sending-works.mdx) for the details of sending.
 
 ## Option 1: CC the deal's DocDrop address
 
@@ -80,7 +80,7 @@ Forwarding your **whole** mailbox works, but newsletters, marketing, and other n
 
 Looking for an **email rule**, **inbox rule** or **filter** that files incoming email into the right transaction on its own? DocJacket has no rule builder where you pick a sender or subject and a deal to file it to. The same result comes from three things working together:
 
-1. **A rule or filter in your own mail app** that forwards deal mail to your DocJacket **intake address**. In Gmail, that is the filter in [Option 3](#option-3-auto-forward-your-gmail-to-your-intake-address) above. In Outlook or another mail app, use that app's own rule or forwarding feature, pointed at the same address.
+1. **A rule or filter in your own mail app** that forwards deal mail to your DocJacket **intake address**. In Gmail, that is the filter in [Option 3](#option-3-auto-forward-your-gmail-to-your-intake-address) above. In Outlook or another mail app, use that app's own rule or forwarding feature, pointed at the same address. If DocJacket reads your Outlook or Zoho mailbox, replies to email you sent from a deal are filed without this rule. See [Outlook mail reading](../integrations/outlook-mail-reading.mdx) and [Zoho Mail](../integrations/zoho-mail.mdx).
 2. **DocJacket matching the email to a deal.** A forwarded reply to an email you sent from DocJacket is filed on its deal with no sorting. Other mail is matched to a deal when DocJacket can, based on whether the sender has been linked to a deal before and what the message is about. It links automatically when it is confident and suggests a deal when it isn't.
 3. **The Inbox for the rest.** Anything DocJacket can't match waits in **More → Inbox**. Open the email and click **Assign transaction** to file it, attachments included.
 
