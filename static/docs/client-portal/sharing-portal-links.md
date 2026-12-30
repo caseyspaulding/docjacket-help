@@ -80,6 +80,8 @@ You can send the portal link by:
 - **Copy and paste** — Copy the link URL and share it however you prefer (email, text, etc.)
 - **Transaction Contacts tab** — Use each contact card to create, copy, regenerate, or revoke that contact's portal link
 
+For the other side's agent, open the deal's **Portal** tab and click **Send this deal's link** on the **Agent portal** card. See [The other side's agent](./portal-for-agents.mdx#the-other-sides-agent).
+
 If DocJacket can't tell whether an invitation email went out, it says it is not confirmed. Check your Sent folder before you send it again. See [If something fails after a send](../messages/how-email-sending-works.mdx#after-a-send).
 
 ### Send the portal as an email instead of a link
