@@ -122,7 +122,11 @@ document by hand — rather than expecting an already-applied list to change on 
 
 ## Does a required document list mark items complete when a file is uploaded?
 
-No. A list only decides which rows appear in **Documents Needed**; it never marks a row complete on its own, and there is no setting that does. A row counts as received when a file is uploaded into that row, when a file is linked to it, or when you tick the row's received checkbox. A file added with the general upload button is only suggested for a matching row, and nothing is filed until you confirm. See [Does uploading a document check off Documents Needed?](../documents/uploading-documents.mdx#does-uploading-a-document-check-off-documents-needed).
+A list decides which rows appear in **Documents Needed**. A row counts as received when a file is uploaded into that row, when a file is linked to it, or when you tick the row's received checkbox.
+
+Adding a list also looks at files already on the deal. When a file's name plainly matches one of the new rows, and no other file or row fits, Sofia puts it on that row within a few minutes and notes it in the deal's Activity. She does the same for a file you upload later. Otherwise nothing is filed until you confirm. If she put a file on the wrong row, untick **Received** on that row. The file stays on the deal and she will not put it back.
+
+See [Does uploading a document check off Documents Needed?](../documents/uploading-documents.mdx#does-uploading-a-document-check-off-documents-needed).
 
 ## Default, active, and inactive lists
 
