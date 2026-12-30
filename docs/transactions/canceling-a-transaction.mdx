@@ -17,7 +17,9 @@ Cancelling is a status change. Move the transaction into any status whose type i
 3. **From the Transactions list** — use the inline status control
 4. **From the transaction's Edit form** — change the **Status** field and save
 
-All four do the same thing. On the Edit form, picking a status that ends the deal shows the same line under **Status** as the status chip does (*"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."*). Saving then does what the status chip does: the change is recorded as **Changed Status** in the deal's activity, your Automation Rules for that status run, and a cancel asks the calendar-invite question described below. Closing a completed deal works the same way, using a **Closed**-type status. See [Transaction Statuses](./transaction-statuses.mdx) for how status types work and how to add your own.
+All four end the deal the same way. The status chip and the Edit form open [one window](#the-window-that-ends-a-deal) that says what stops and asks what you want to do. The Pipeline and the Transactions list ask with a shorter confirmation of their own.
+
+On the Edit form, a line under **Status** says what a status that ends the deal does (*"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."*). The window opens when you click **Save Changes**. The change is recorded as **Changed Status** in the deal's activity, and your Automation Rules for that status run. Closing a completed deal works the same way, using a **Closed**-type status. See [Transaction Statuses](./transaction-statuses.mdx) for how status types work and how to add your own.
 
 ![Edit form with Status set to a status that ends the deal, showing the line "Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable." under the Status field](/img/transactions/edit-form-status-ends-the-deal.png)
 
@@ -34,6 +36,30 @@ This 41-second video marks a deal Cancelled, so its open tasks and dates stop, t
   />
 </div>
 
+### The window that ends a deal
+
+When you move an open deal to a **Cancelled**-type status with the status chip or on the Edit form, a window opens, for example **Mark as Terminated?** Nothing is saved until you confirm. It shows:
+
+- **The deal's address**, so you can check you are on the right deal.
+- **Is the seller still selling?** Only on a listing that is under contract. **Put back on market** keeps the listing and [clears the buyer out](#a-deal-fell-through--putting-a-listing-back-on-the-market) instead of ending the deal.
+- **What stops:** unsent reminders and scheduled emails are cancelled for good, open tasks are skipped, and key dates are marked not applicable.
+- **Also cancel the calendar invite.** Only when a [calendar invite](#calendar-invites-when-you-cancel) is still ahead.
+- **Reason (optional).** See [Note why the deal ended](#note-why-the-deal-ended).
+
+Click the red button, such as **Mark Terminated**, to end the deal, or **Keep Under Contract** (it names the status the deal has now) to change nothing. On the Edit form the buttons are **Mark Terminated and save**, which saves the whole form, and **Keep editing**, which saves nothing. If the change can't be saved, the window stays open, says so and keeps your text. If someone else already gave the deal that status, a message says so, and your reason and calendar-invite choice are not used.
+
+![Mark as Terminated? window with the deal's address, what stops, the optional reason box, and the Keep Under Contract and Mark Terminated buttons](/img/transactions/end-deal-window.png)
+
+### Note why the deal ended
+
+Type a short note in **Reason (optional)**, such as *Financing fell through*, or leave it empty. It holds up to 500 characters.
+
+- **Where it shows.** The reason is added to the **Changed Status** line in the deal's **Activity**. Agents and anyone else in your workspace who can open the deal can read it there. The client and agent portals never show it.
+- **When it is saved.** It is saved together with the status.
+- **If the status changes again.** Reopening the deal clears its current reason. The earlier Activity line keeps it.
+
+The Pipeline, the Transactions list and a **Closed**-type status do not ask for a reason.
+
 ## Closing out a file
 
 When a deal has closed and you want to close out the file — mark it as closed — change its status to a **Closed**-type status:
@@ -41,7 +67,7 @@ When a deal has closed and you want to close out the file — mark it as closed 
 1. Open the transaction
 2. Click the **status chip** next to the property address at the top of the page (it shows the current status, such as **Under Contract**, with a small arrow; tooltip **Click to change status**)
 3. Pick **Closed** (or your own status whose type is Closed)
-4. A confirmation appears under the header: *"Ends the deal: cancels unsent reminders and scheduled emails, skips open tasks, marks key dates not applicable."* Click **Mark Closed** to confirm, or the **Keep** button (for example **Keep Under Contract**) to back out
+4. A window asks **Mark as Closed?** and lists what stops. A **Possession Date** that is still ahead is kept. If required documents are still missing, or the file is not marked as submitted yet, it says so, and you can still close. Click **Mark Closed** to confirm, or the **Keep** button (for example **Keep Under Contract**) to back out
 
 You'll see **Status updated to Closed**. What a status does depends on its **type**, not its name — a custom status like "Funded" or "Recorded" closes the deal only if its type is Closed. Check or change types in **Settings > Statuses** (the **Transaction Statuses** page).
 
@@ -65,11 +91,12 @@ Moving a transaction from an open status into a **Closed** or **Cancelled** stat
 
 ### Calendar invites when you cancel
 
-If the deal has live [calendar invites](../calendar/calendar-invites.md) on key dates that haven't passed yet, moving it to a **Cancelled**-type status (including from Closed) asks **Also cancel the calendar invite?** (plural when more than one key date is affected) with **Cancel the invite**, **Keep the invite** and **Back**.
+If the deal has live [calendar invites](../calendar/calendar-invites.md) on key dates that haven't passed yet, the window has a tick box: **Also cancel the calendar invite** (for several key dates, **Also cancel 3 calendar invites**). It says how many people would be emailed.
 
-- **Keep the invite** is the default. The deal is cancelled and the invites stay on guests' calendars.
-- **Cancel the invite** cancels the deal, then cancels every live invite and emails each invited person a cancellation.
-- **Back** changes nothing. On the Edit form that means nothing is saved, including your other edits.
+- **Unticked** is the default. The deal is cancelled and the invites stay on guests' calendars.
+- **Ticked** cancels the deal, then cancels every live invite and emails each invited person a cancellation.
+
+The Pipeline, the Transactions list, archiving, and moving a deal from **Closed** to a Cancelled-type status ask the same thing as a separate question, with **Cancel the invite**, **Keep the invite** and **Back**. **Back** changes nothing.
 
 A **Closed** status never asks, and closing leaves the invites as they are. Changes made through the API or by the assistant never cancel invites. For the full wording and what each answer does, see [When a deal is cancelled or archived](../calendar/calendar-invites.md#when-a-deal-is-cancelled-or-archived).
 
