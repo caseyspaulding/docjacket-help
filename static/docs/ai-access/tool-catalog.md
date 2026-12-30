@@ -621,7 +621,6 @@ Get the structured Key Date list for one transaction. For questions such as what
 **Gotchas**
 
 - Empty array is a valid response — distinguish from TRANSACTION_NOT_FOUND, which means the id is missing or cross-tenant.
-- daysUntil is computed against server-side UtcNow.Date; for displaying to the user, prefer their local date.
 - howCalculated describes the stored rule only; it never recalculates, and a contract rule is named, not expanded.
 - overdue and canBeOverdue are the server's rule (Milestone.IsOverdue); a past Effective Date with overdue=false is correct, not stale.
 
@@ -658,7 +657,7 @@ Get merge fields. With a transactionId it returns every field's value for that d
 
 ### `get_missing_documents`
 
-List the required documents that haven't been uploaded yet on a transaction. For questions such as what documents a deal is still waiting on. Takes a transactionId. When the org has configured document requirements for this deal (from a document set, Playbook, or required document categories), those are the source of truth for any deal type (Purchase / Listing / Lease), and each missing doc carries its due date and required side. When the deal has no configured requirements, it falls back to a generic purchase baseline (Purchase Agreement, Seller Property Disclosure, Earnest Money Receipt when EM > 0, Lead-Based Paint Disclosure, Wire Fraud Advisory). Each missing doc comes with a severity (critical / recommended) and a one-line rationale. The response `source` field says which path ran ('configured' vs 'baseline'); the generic baseline is purchase-only, so a non-purchase deal with no configured set returns nothing. On configured items, neededFrom names the party who owes it, lastRequestedAt is when a request last went out, and alreadyChased says Sofia or a follow-up plan is already chasing it; do not request an item that is already being chased.
+List the required documents that haven't been uploaded yet on a transaction. For questions such as what documents a deal is still waiting on. Takes a transactionId. When the org has configured document requirements for this deal (from a document set, Playbook, or required document categories), those are the source of truth for any deal type (Purchase / Listing / Lease), and each missing doc carries its due date and required side. When the deal has no configured requirements, it falls back to a generic purchase baseline (Purchase Agreement, Seller Property Disclosure, Earnest Money Receipt when EM > 0, Lead-Based Paint Disclosure, Wire Fraud Advisory). Each missing doc comes with a severity (critical / recommended) and a one-line rationale. The response `source` field says which path ran ('configured' vs 'baseline'); the generic baseline is purchase-only, so a non-purchase deal with no configured set returns nothing. On configured items, neededFrom names the party who owes it, lastRequestedAt is when a request last went out, and alreadyChased says Sofia or a follow-up plan is already chasing it. possibleFile names a file on the deal that may be the item; it is not confirmed, so say so.
 
 *Requires `read`.*
 
@@ -696,14 +695,15 @@ Get a single buyer offer with its full revision history. Returns the thread summ
 
 ### `get_open_tasks`
 
-Get open tasks (not completed, not skipped), across the whole org or filtered to one transaction. For questions such as what tasks the user has, what is open or overdue on a deal, or whether a task is on the report or was sent to someone. Returns name, due date, priority, assigned user, the transaction the task belongs to, and each task's SitRep report flag, the parties it was marked sent to, its status from its status list, and any waiting portal "marked done" request. Takes optional transactionId, scope, assigneeUserId, search and includeSubtasks; status "closed" reads completed or skipped tasks, and taskId reads one task in full, including the names in its status list. With transactionId, the result also has summary: the deal's total, complete, pending and overdue task counts. It returns tasks only, not contract key dates.
+Get open tasks (not completed, not skipped), across the whole org or filtered to one transaction. For questions such as what tasks the user has, what is open or overdue on a deal, or whether a task is on the report or was sent to someone. Returns name, due date, priority, assigned user, the transaction the task belongs to, and each task's SitRep report flag, the parties it was marked sent to, its status from its status list, and any waiting portal "marked done" request. Takes optional transactionId, scope, assigneeUserId, search and includeSubtasks; dueFrom and dueTo (inclusive, the same date twice for one day) list the tasks due on a day or in a range, and skip continues a dated list that was cut; status "closed" reads completed or skipped tasks, and taskId reads one task in full, including the names in its status list. With transactionId, the result also has summary: the deal's total, complete, pending and overdue task counts. It returns tasks only, not contract key dates.
 
 *Requires `read`.*
 
 **Gotchas**
 
 - Lists open top-level tasks by default; pass status "closed" for completed or skipped tasks and includeSubtasks to add subtasks.
-- totalCount is the number of tasks returned (capped by limit). when the list was cut, matchingCount is how many matched and hasMore is true; say "N of matchingCount", and pass `search` to narrow.
+- totalCount is the number of tasks returned (capped by limit). when the list was cut, matchingCount is how many matched and hasMore is true; say "N of matchingCount", and pass dueFrom and dueTo, or search for words in the task's name, to narrow.
+- For tasks due on a day or in a range pass dueFrom and dueTo (yyyy-MM-dd); a cut dated list is continued with the skip the result names.
 - Pass taskId for one task's full detail; list lines show the report flag, sent-to boxes, status and portal request only when they differ from the default.
 - With transactionId, summary counts every top-level task on the deal (total, complete, pending, overdue), whatever search, status or limit narrowed the list to.
 
@@ -788,7 +788,7 @@ Get one Playbook's contents: its name, scope (transaction type / side / category
 
 ### `get_portal_link`
 
-Get the deal's client portal link: the newest active Buyer/Seller link that is not tied to one recipient, which lets the buyer or seller view the deal timeline and the documents shared with them; for when the user wants to send a client their portal link. It never returns the Agent link (which shows commissions and the TC fee, and showing and lockbox details when the organization turns them on) or a link made for one person. People cannot upload documents through a portal link. Also returns the iCal feed URL (for subscribing to deadlines in Apple Calendar / Google Calendar / Outlook). Returns PORTAL_NOT_FOUND when the deal has no such link, even if it has an Agent link or a recipient's link; this tool cannot create a link (a Buyer/Seller link is created in the DocJacket UI).
+Get the deal's client portal link: the newest active Buyer/Seller link that is not tied to one recipient, which lets the buyer or seller view the deal timeline and the documents shared with them; for when the user wants to send a client their portal link. It never returns the Agent link (which shows commissions and the TC fee, and showing and lockbox details when the organization turns them on) or a link made for one person. People cannot upload documents through a portal link. Also returns the iCal feed URL (for subscribing to deadlines in Apple Calendar / Google Calendar / Outlook). Returns PORTAL_NOT_FOUND when the deal has no such link, even if it has an Agent link or a recipient's link; this tool creates no link (a general Buyer/Seller link is made in the DocJacket UI).
 
 *Requires `read`.*
 
@@ -1039,7 +1039,7 @@ Get the reviewed real-estate rules that govern this deal's key dates and tasks: 
 
 ### `get_upcoming_key_dates`
 
-Get upcoming Key Dates across all active transactions in the current organization in one call, for questions such as what is due this week. Returns dates due within the next N days (default 14, max 60), joined with the transaction address and sorted soonest-first, each with appointmentTime (HH:mm in timeZone) when it has a time. Completed / waived / closed deals are already excluded. It does not return overdue dates (summary.overdue is always 0). totalCount is every date due inside the horizon; when truncated is true the page is not all of them, and hint says how to page with offset or lower horizonDays. summary counts cover the returned page only.
+Get upcoming Key Dates across all active transactions in the current organization in one call. It holds no tasks. Returns dates due within the next N days (default 14, max 60), joined with the transaction address and sorted soonest-first, each with appointmentTime (HH:mm in timeZone) when it has a time. Completed / waived / closed deals and deals On Hold are already excluded. It does not return overdue dates (summary.overdue is always 0). totalCount is every date due inside the horizon; when truncated is true the page is not all of them, and hint says how to page with offset or lower horizonDays. summary counts cover the returned page only.
 
 *Requires `read`.*
 
@@ -1208,7 +1208,7 @@ List recently-uploaded documents in the caller's organization, with enough metad
 
 ### `list_earnest_money`
 
-List the earnest-money (EMD) status of this organization's active deals in one call; status not_received returns only deals missing their deposit. For questions such as whether all the EMD is in across the deals. Each deal shows its address, the amount, who holds it, the Earnest Money Due date, the received date, any additional (second) deposit amount and due date, and a status of received (a recorded receipt, or Earnest Money Due marked done), not_received (with overdue true when the due date has passed), waived, or none_on_file (nothing records a deposit); the counts per status cover every active deal. Returns up to 100 deals (default 50, newest first; truncated is true when more exist). Active means the Deals list's open view. It changes nothing. A member limited to their own deals sees only those.
+List the earnest-money (EMD) status of this organization's active deals in one call; status not_received returns only deals missing their deposit. For questions such as whether all the EMD is in across the deals. Each deal shows its address, the amount, who holds it, the Earnest Money Due date, the received date, any additional (second) deposit amount and due date, and a status of received (a recorded receipt, or Earnest Money Due marked done), not_received (with overdue true when the due date has passed and the deal is not On Hold), waived, or none_on_file (nothing records a deposit); the counts per status cover every active deal. Returns up to 100 deals (default 50, newest first; truncated is true when more exist). Active means the Deals list's open view. It changes nothing. A member limited to their own deals sees only those.
 
 *Requires `read`.*
 
@@ -1474,14 +1474,14 @@ List DocJacket's starter Playbooks (ready-made deal checklists) for one US state
 
 ### `list_playbooks`
 
-List THIS organization's Playbooks (the checklists under Templates → Playbooks → My Playbooks): name, state, side, transaction type, whether active, default or preferred, whether it was copied from a DocJacket starter, how many deals use it, and how many key dates, tasks, documents and emails it holds. For questions such as which Playbooks exist for a state or why a deal got a checklist. It returns counts, not the items. Archived Playbooks are left out unless include_archived is true. Each Playbook carries lifecycle_status (active, inactive or archived), and duplicate_group names a set of identical copies (same source, state, side and counts).
+List THIS organization's Playbooks (the checklists under Templates → Playbooks → My Playbooks): name, state, side, transaction type, active, default or preferred, copied from a DocJacket starter, deals using it, and counts of key dates, tasks, documents and emails. For questions such as which Playbooks exist for a state or why a deal got a checklist. Counts only, not the items. Archived Playbooks are left out unless include_archived is true. Each has lifecycle_status (active, inactive or archived), and duplicate_group names likely copies of one Playbook (same name apart from a copy suffix, and the same source, state, side and counts).
 
 *Requires `read`.*
 
 **Gotchas**
 
 - A Playbook is a checklist — the rows on Templates → Playbooks → My Playbooks. Inactive ones are listed (marked is_active=false); archived ones only with include_archived=true (lifecycle_status=archived).
-- duplicate_group is set only when two or more listed Playbooks share a source, state, side and all four counts: likely copies of each other.
+- duplicate_group is set only when two or more listed Playbooks are likely copies of one Playbook (same name apart from a copy suffix, and the same source, state, side and counts).
 - is_system_copy = true means the Playbook began as a DocJacket starter; copying made it the organization's, but its content was not authored by the firm.
 - docjacket_library.count is DocJacket's shared library (the DocJacket Playbooks tab). Those are NOT this organization's Playbooks. A starter is copied into the organization when a draft is started from it or when it is applied to a deal (apply_playbook takes the starter's templateId from the DocJacket Playbooks list).
 - deal_folders are the legacy Playbook wrappers (Deal Folders) — a bundle of one of these checklists plus document lists. Most organizations have none; that does not mean they have no Playbooks.
@@ -1498,7 +1498,7 @@ List THIS organization's Playbooks (the checklists under Templates → Playbooks
 
 ### `list_setup_items`
 
-List this organization's items of one setup kind (contact roles, custom fields, document categories, document sections, vendor categories, deal field options (type, side, financing type, property type), financing programs, key-date statuses, the order of key-date statuses, the order of each list Settings can drag, the deal stage of each Playbook phase, deal statuses, Waiting On options, contingency types or brokerages and teams), each with its id, name, whether it is active or a DocJacket system item, and its current fields. For finding the id and the field names needed to edit or archive one of these items. Archived items are listed only with includeArchived true. It reads and changes nothing, except that, like the vendor directory page, it adds the default vendor categories or deal field options to an organization that has none yet. The phase_status kind holds the saved answer to which deal status, also called the stage, a new task starts in for each Playbook phase: Pre-Contract, Under Contract, Due Diligence, Pre-Closing, Closing and Post-Closing.
+List this organization's items of one setup kind (contact roles, custom fields, document categories, document sections, vendor categories, deal field options (type, side, financing type, property type), financing programs, key-date statuses, the order of key-date statuses, the order of each list Settings can drag, the deal stage of each Playbook phase, deal statuses, Waiting On options, contingency types, holidays or brokerages and teams), each with its id, name, whether it is active or a DocJacket system item, and its current fields. For finding the id and the field names needed to edit or archive one of these items. Archived items are listed only with includeArchived true. It reads and changes nothing, except that, like the vendor directory page, it adds the default vendor categories or deal field options to an organization that has none yet. The phase_status kind holds the saved answer to which deal status, also called the stage, a new task starts in for each Playbook phase: Pre-Contract, Under Contract, Due Diligence, Pre-Closing, Closing and Post-Closing.
 
 *Requires `read`.*
 
@@ -1511,6 +1511,7 @@ List this organization's items of one setup kind (contact roles, custom fields, 
 - document_section lists organization folders only; the folders of one deal are not listed.
 - vendor_category: an organization with no vendor categories gets the defaults on the first read, as the vendor directory page does.
 - deal_field_option: the options of a deal's Type, Side, Financing Type and Property Type pickers; field is the list. A built-in one can be hidden, shown and made the default but not edited, as in Settings.
+- holiday: this year's and next year's dates, and those that repeat; turned-off ones are listed too, marked. year lists another year.
 - financing_program: the organization's named loan programs; baseLoanType is the loan type each counts as.
 - contingency_type: the contingencies deals track; name is what the Contingencies card shows. missingDefaults names built-in ones this organization does not have; save_setup_item with that name brings one back.
 - waiting_on_status: the options of a deal's Waiting On picker; name is what the picker shows. A seeded option can be archived and shown but not edited, as in Settings.
@@ -1754,7 +1755,7 @@ Read the text of a document on a deal, a part at a time. Takes a documentId and 
 
 ### `read_playbook`
 
-Read one of the user's own Playbooks, filtered: its tasks (name, key date, phase, due rule, condition, how many emails, and each task's subtasks) or its document lists (conditions and documents). For questions such as which Playbook uses which list, or picking tasks and lists to copy into the draft. Only the account's own active Playbooks can be read, never a DocJacket starter. Read only. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
+Read one of the user's own Playbooks, or the ready-made task list that fits the draft (ready_made), filtered: its tasks (name, key date, phase, due rule, condition, how many emails, and each task's subtasks) or its document lists (conditions and documents). For questions such as which Playbook uses which list, or picking tasks and lists to copy into the draft. Only the account's own active Playbooks can be read, and the tasks of that list. Read only. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
 
 *Requires `read`.*
 
@@ -1813,7 +1814,7 @@ Diagnose what is wrong with one deal in one call: its key dates, tasks, side, ag
 - TRANSACTION_NOT_FOUND covers a missing id, another organization's deal, and a deal the caller's role may not see.
 - A not_overdue_contract_start note means nothing to do: never suggest completing an Effective Date or Contract Date to clear a badge.
 - fix.available false means the fixing tool is not built yet; tell the user what is wrong and where, and do not invent a control.
-- Checked: key dates, open tasks (overdue ones too), the side, who holds the agent seats (and anyone added automatically), the portal's Team Member Card, Documents Needed rows not received, items waiting for approval in Review, and failed or held scheduled emails. Email threads, file contents, signatures, reminders and send-later emails are not.
+- Checked: key dates, open tasks (overdue ones too), the side, who holds the agent seats (and anyone added automatically), the portal's Team Member Card, Documents Needed rows not received, items waiting for approval in Review, failed or held scheduled emails, and failed send-later emails. Email threads, file contents, signatures, reminders, task emails and waiting send-later emails are not.
 - contract_dates_compared lists the key dates compared with the contract. Empty means none could be compared, never that they match.
 - key_date_check_against_contract means it is not clear which date is right: ask the user one short question, and never say the saved date is wrong.
 - documents_not_tracked means the deal has no Documents Needed rows: say documents are not tracked, never that one is missing or received.
@@ -2111,7 +2112,7 @@ Copy document lists from another of the user's own Playbooks into the draft. For
 
 ### `copy_tasks`
 
-Copy tasks from another of the user's own Playbooks into the draft in one call, with their emails: the server picks the tasks, points each at the draft's own key dates, keeps the timing, conditions, assignee and email settings as they are, and skips tasks already in the draft by name. For reusing tasks from an existing Playbook. A task's subtasks come with it; a subtask is never copied on its own. Tasks are chosen with all, keyDates, phases or names. It returns the counts and what was skipped; nothing is saved to the account. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
+Copy tasks from another of the user's own Playbooks into the draft in one call, with their emails, or without emails from the ready-made list that fits the draft (ready_made): the server picks the tasks, points each at the draft's own key dates, keeps the timing, conditions, assignee and email settings as they are, and skips tasks already in the draft by name. For reusing tasks from an existing Playbook. A task's subtasks come with it; a subtask is never copied on its own. Tasks are chosen with all, refs, keyDates, phases or names. It returns the counts and what was skipped; nothing is saved to the account. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
 
 *Requires `draft`.*
 
@@ -2213,7 +2214,7 @@ Change some fields on several existing tasks in the draft at once, for example m
 
 ### `import_playbook_materials`
 
-Turn the user's own checklist (and, optionally, their own email templates) into a Playbook draft: key dates, tasks with the user's exact task names, drafted email templates, and each template attached to the task that sends it, held for review. For when the user has an existing checklist to bring into a new Playbook or add to one they have (an improve_playbook draft): there it adds only what the Playbook lacks and names what was already there. It takes the draft's sessionId, the text of the checklist and, optionally, a template pack. It writes draft lines only, adds to what the draft already has, and returns counts, questions for the user (what is missing) and any items it left out because the checklist does not contain them. It also drafts the Required Documents List the checklist names, and with part documents it drafts only that list. It never invents tasks or documents and never changes what a Playbook already has. Nothing is saved to the account until the draft is committed. Over MCP, send the checklist's text; an attachment id works only in the DocJacket app.
+Turn the user's own checklist (and, optionally, their own email templates) into a Playbook draft: key dates, tasks with the user's exact task names, drafted email templates, and each template attached to the task that sends it, held for review. For when the user has an existing checklist to bring into a new Playbook or add to one they have (an improve_playbook draft): there it adds only what the Playbook lacks and names what was already there. It takes the draft's sessionId, the text of the checklist and, optionally, a template pack. It writes draft lines only, adds to what the draft already has, and returns counts, questions for the user (what is missing) and any items it left out because the checklist does not contain them. It also drafts the Required Documents List the checklist names, and with part documents it drafts only that list. Part templates drafts only email templates, onto the tasks the draft has. It never invents tasks or documents and never changes what a Playbook already has. A checklist that holds several lists, each for its own kind of deal, returns their names in lists and writes nothing until you call again with list. Nothing is saved to the account until the draft is committed. Over MCP, send the checklist's text; an attachment id works only in the DocJacket app.
 
 *Requires `draft`.*
 
@@ -2223,6 +2224,7 @@ Turn the user's own checklist (and, optionally, their own email templates) into 
 
 - On a new Playbook, calling it twice adds the lines twice; on an existing one the second call adds nothing new. Part documents twice adds a second list.
 - Document names are the checklist's own words; one the checklist does not contain is left out and listed in dropped. A document with no matching category is added without one and counted in the no_category question.
+- Part templates takes exactly one of emailTemplatesText and emailTemplatesAttachmentId and no checklist, and needs a draft that has tasks. Sending the same emails again adds nothing.
 - Task names are the user's own words; a name the checklist does not contain is left out and listed in dropped.
 - A refused call (for example AI_USAGE_PAUSED) wrote nothing.
 
@@ -2242,7 +2244,7 @@ Log a non-send activity against a transaction: phone call, meeting, in-person ha
 
 ### `manage_document`
 
-Change files on one deal, up to 10 in one call: approve, reject, mark reviewed or ask for a revision; rename; change the document type or category; move to one of the deal's folders; archive a file or bring an archived one back. For reviewing, renaming, filing or archiving documents already on a deal. Nothing is ever deleted. Takes the transactionId and items as [\{documentId, action\}] with the field each action needs, using the deal's own document ids, folders and the organization's categories. Each change runs at once and comes back with before and after for each file and an undo handle good for 7 days; a category change also moves the file's Documents Needed link, and the result says which row. It does not upload, extract, share, or send a file for signature, or change what the client portal shows. To move every file in a folder, pass one item with action move_to_folder, fromFolder and toFolder.
+Change files on one deal, up to 10 in one call: approve, reject, mark reviewed or ask for a revision; rename; change the document type or category; move to one of the deal's folders; archive a file or bring an archived one back. For reviewing, renaming, filing or archiving documents already on a deal. It never deletes a file; a person can delete one for good on the deal's Documents tab. Takes the transactionId and items as [\{documentId, action\}] with the field each action needs, using the deal's own document ids, folders and the organization's categories. Each change runs at once and comes back with before and after for each file and an undo handle good for 7 days; a category change also moves the file's Documents Needed link, and the result says which row. It does not upload, extract, share, or send a file for signature, or change what the client portal shows. To move every file in a folder, pass one item with action move_to_folder, fromFolder and toFolder.
 
 *Requires `draft`.*
 
@@ -2256,7 +2258,7 @@ Change files on one deal, up to 10 in one call: approve, reject, mark reviewed o
 
 ### `manage_document_checklist`
 
-Change rows on one deal's Documents Needed list, up to 10 in one call: mark a row received without a file or undo that, attach a document already on the deal to a row or detach it, mark any row as not needed on this deal or put it back, and mark a received row fully executed or undo that. For keeping a deal's Documents Needed list in step with what has arrived. Takes the transactionId and items as [\{rowId, action\}], with documentId for link_file, using the deal's own row and document ids. Each change is checked the way the Documents Needed list checks it, runs at once, and comes back with before and after for each row and an undo handle good for 7 days. It does not upload, rename or remove a document, add or remove a row, or send a document request.
+Change rows on one deal's Documents Needed list, up to 10 in one call: mark a row received without a file or undo that, attach a deal document to a row, move it, or detach it, mark any row as not needed on this deal or put it back, and mark a received row fully executed or undo that. For keeping a deal's Documents Needed list in step with what has arrived. Takes the transactionId and items as [\{rowId, action\}], with documentId for link_file or move_file, using the deal's own row and document ids. Each change is checked the way the Documents Needed list checks it, runs at once, and comes back with before and after for each row and an undo handle good for 7 days. It does not upload, rename or remove a document, add or remove a row, or send a document request.
 
 *Requires `draft`.*
 
@@ -2394,13 +2396,19 @@ Suggest a whole set of tasks for the Playbook draft from what the user described
 
 ### `reassign_task`
 
-Assign a task to ONE of: a team member (assigneeUserId), a contact on this deal (contactId), or a contact role (contactRoleId), or remove an assignee: clearAssignedToUser = true removes the team member, clearAssignee = true removes the contact/role assignee (send both to remove both). For when the user says who a task should belong to. Takes the taskId and one of those fields, with a teammate's member id. assignToSofia = true gives any open task on a deal to Sofia, on its own; with it, requiredDocumentId names the open Documents Needed row that finishes the task: Sofia completes the task when that document is filed. The change is made immediately.
+Assign a task to ONE of: a team member (assigneeUserId), a contact on this deal (contactId), or a contact role (contactRoleId), or remove an assignee: clearAssignedToUser = true removes the team member, clearAssignee = true removes the contact/role assignee (send both to remove both). For when the user says who a task should belong to. Takes the taskId and one of those fields, with a teammate's member id. assignToSofia = true gives any open task on a deal to Sofia, on its own; with it, requiredDocumentId names the open Documents Needed row that finishes the task: Sofia completes the task when that document is filed. The change is made immediately. Several tasks of one deal: taskIds or allOpenTasks, with assigneeUserId only; previewed first, no undo.
 
 *Requires `draft`.*
 
+**Example call**
+
+```json
+{"taskId":"5b7d9f1a-2c3e-4a5b-8c7d-9e0f1a2b3c4d","assigneeUserId":"1a2b3c4d-5e6f-4a1b-9c2d-3e4f5a6b7c8d"}
+```
+
 ### `reschedule_task`
 
-Moves a task's due date (dueDate, YYYY-MM-DD) or removes it (clearDueDate = true). A date set on a task that follows a rule stays on that date and no longer follows the rule. Sets a relative rule (dueRule: days 0-365 before or after a key date such as Closing Date), lets a held task follow its stored rule again (followRule), or drops the rule and keeps the date (dropRule). Tasks due 'N days after' this one are re-dated too. A task that is already completed or skipped cannot be rescheduled; that is refused.
+Moves a task's due date (dueDate, YYYY-MM-DD) or removes it (clearDueDate = true). A date set on a task that follows a rule stays on that date and no longer follows the rule. Sets a relative rule (dueRule: days 0-365 before or after a key date such as Closing Date), lets a held task follow its stored rule again (followRule), or drops the rule and keeps the date (dropRule). Tasks due 'N days after' this one are re-dated too. A task that is already completed or skipped cannot be rescheduled; that is refused. Several tasks of one deal: taskIds or allOpenTasks, with shiftDays or dueDate; previewed first, no undo.
 
 *Requires `draft`.*
 
@@ -2782,7 +2790,7 @@ Archive up to 50 of this organization's Playbooks by id, for example duplicate o
 
 - Archive is not delete: an archived Playbook can be restored with restore_playbooks, and deals that used it keep everything.
 - A default Playbook is refused (is_default): make another Playbook of that kind the default, or stop this one being the default (set_default_playbook with isDefault: false), then archive it.
-- duplicate_group on list_playbooks groups identical copies; keep one and archive the rest.
+- duplicate_group on list_playbooks groups likely copies of one Playbook (same name apart from a copy suffix, and the same source, state, side and counts). Keep one and archive the rest only when the person asks for the copies to be removed.
 
 **Pairs with** [`list_playbooks`](#list_playbooks) · [`undo_playbook_archive`](#undo_playbook_archive) · [`restore_playbooks`](#restore_playbooks)
 
@@ -2794,7 +2802,7 @@ Archive up to 50 of this organization's Playbooks by id, for example duplicate o
 
 ### `archive_setup_item`
 
-Archive one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, a contingency type or a custom field, by kind and id (ids come from reading the organization's setup items). For when the user wants to remove one of them. Archived means inactive: it is hidden from pickers and lists and stays on every deal that already uses it. For a custom field, archiving hides it from deals and forms but keeps every value, and editing it with fields.isActive true brings it back with its values. It can be undone for 7 days, or the item made active again from Settings. It never deletes anything, and it does not rename or edit an item. DocJacket's own system roles cannot be archived.
+Archive one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, a contingency type, a holiday or a custom field, by kind and id (ids come from reading the organization's setup items). For when the user wants to remove one of them. Archived means inactive: it is hidden from pickers and lists and stays on every deal that already uses it. For a custom field, archiving hides it from deals and forms but keeps every value, and editing it with fields.isActive true brings it back with its values. It can be undone for 7 days, or the item made active again from Settings. It never deletes anything, and it does not rename or edit an item. DocJacket's own system roles cannot be archived. Archiving a deal status retires it everywhere; taking only its column off the pipeline is a different change, which this does not make.
 
 *Requires `actions`.*
 
@@ -2807,9 +2815,10 @@ Archive one item in an organization list: a contact role, a document category or
 - document_section: the categories and documents filed in an archived section keep it.
 - waiting_on_status: hiding keeps the option on the deals that have it; it leaves the picker and the dashboard's Waiting On widget stops counting those deals. Show it again with save_setup_item isActive true.
 - contingency_type: hiding takes it off every deal's Contingencies card and keeps the statuses already set; show it again with save_setup_item isActive true.
+- holiday: turns off the one date (every year when it repeats) and deletes nothing. For every year of a US federal holiday use save_setup_item with fields.observed false and allYears true.
 - financing_program: archiving hides the program from the picker; deals and Playbooks already on it keep it.
 - key_date_status: key dates that have an archived status keep it; it is no longer offered in the Status list.
-- transaction_status: archiving hides the status, and live deals on it leave the Deals list and Pipeline. The default status can't be archived.
+- transaction_status: archiving hides the status, and live deals on it leave the Deals list and Pipeline. The default status can't be archived. "Hide" a deal status can mean only its pipeline column (save_setup_item, transaction_status, fields.showInPipeline false) or everywhere (archive_setup_item). Unless the user said which, or the column is already off, ask which, offering both "only off the pipeline" and "archive it everywhere", before proposing either.
 - email_template: turning off keeps the template and its text; Playbook steps that name it stop sending until it is turned on. If it refuses with IMPACT_NOT_ACKNOWLEDGED, show the user the counts, then call again with acknowledgeImpact true. \{"kind":"email_template","id":"\<id from list_email_templates>"\}.
 - contact_field: a retired contact field leaves contacts and template pickers and every contact's value is kept; restore it with save_setup_item and fields.isActive true. Ids come from get_custom_fields with entity contact.
 - custom_field: a retired field disappears from deals and forms and frees its AI-extraction slot, and every stored value is kept; restore it with save_setup_item and fields.isActive true.
@@ -3842,7 +3851,7 @@ Add a 'When answered' rule to an online form, or change one: when the answer to 
 
 ### `save_setup_item`
 
-Create or edit one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, the order of key-date statuses or of another list, the deal stage a Playbook phase gives new tasks, a Waiting On option, a contingency type, a choice in a deal's Type, Side, Financing Type or Property Type picker, or a custom field (an extra field on every deal, Settings > Custom Fields). For when the user wants a new role, category, section or custom field, or to change one. It takes kind and fields, plus id to edit an existing item; the ids and each kind's fields come from reading the organization's setup items. The change is made at once and can be undone for 7 days; undoing a created item archives it. It never deletes. DocJacket's own system roles cannot be edited. It does not set a custom field's value on a deal, and a retired custom field comes back when edited with fields.isActive true.
+Create or edit one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, the order of key-date statuses or of another list, the deal stage a Playbook phase gives new tasks, a Waiting On option, a contingency type, a holiday (day off), a choice in a deal's Type, Side, Financing Type or Property Type picker, or a custom field (an extra field on every deal, Settings > Custom Fields). For when the user wants a new role, category, section or custom field, or to change one. It takes kind and fields, plus id to edit an existing item; the ids and each kind's fields come from reading the organization's setup items. The change is made at once and can be undone for 7 days; undoing a created item archives it. It never deletes. DocJacket's own system roles cannot be edited. It does not set a custom field's value on a deal, and a retired custom field comes back when edited with fields.isActive true.
 
 *Requires `actions`.*
 
@@ -3854,10 +3863,11 @@ Create or edit one item in an organization list: a contact role, a document cate
 - list_setup_items(kind) lists any kind's items with their ids and current fields; call it before an edit.
 - document_section: a folder of one deal is not an organization section and is refused (NOT_FOUND).
 - vendor_category: creating one in an organization that never opened the vendor directory adds the default categories first.
-- office: a brokerage or team. create needs name; parentOfficeId makes it a team. Logo, colour, broker, signing defaults, members and agents are changed on its page: say so and open it (navigate offices).
+- office: a brokerage or team. create needs name; parentOfficeId makes it a team. Logo, colour, broker, members and agents are changed on its page: say so and open it (navigate offices).
 - waiting_on_status: an option in the deal's Waiting On picker; create needs name and phaseGroup. DocJacket's own options cannot be renamed: hide them (archive_setup_item) and add your own. isActive true shows a hidden one.
 - contingency_type: a contingency deals track (Settings > Contingencies); create needs name only. Name a built-in one that is missing (list_setup_items lists them) to bring it back. A deal's Contingencies card lists it by appliesTo (listing: deals of type Listing; purchase: all other deals; both: every deal), and also where the deal has a status saved for it, so narrowing appliesTo takes it off the other deals; hiding (archive_setup_item) keeps the statuses deals have, and isActive true shows it again. \{"kind":"contingency_type","fields":\{"name":"HOA Document Review","appliesTo":"purchase"\}\}.
 - deal_field_option: a choice in a deal's Type, Side, Financing Type or Property Type picker; create needs field and name. An option that deals use keeps its name: change displayLabel. A side counts as Buyer, Seller or Dual, whatever it is shown as. isDefault can only be true. Built-in options cannot be edited: hide them (archive_setup_item) and add your own. isActive true shows a hidden one. \{"kind":"deal_field_option","fields":\{"field":"type","name":"Lease"\}\}.
+- holiday: create needs name and date; work out the date with its year ("the Friday after Thanksgiving"). A US federal holiday is only turned off or on. To stop observing one: archive_setup_item turns off that one date; for every year send fields.observed false and allYears true with any of its ids. \{"kind":"holiday","fields":\{"name":"Day after Thanksgiving","date":"2027-11-26"\}\}.
 - financing_program: a named loan program (e.g. PHFA Keystone Government) that counts as one base loan type; create needs name and baseLoanType. A Playbook can be limited to it and a deal can be put on it (update_deal financingProgram).
 - key_date_status: name is the label. An organization's first change makes its own copy of DocJacket's statuses; a DocJacket status id then edits that copy.
 - key_date_status_order: id order. Send fields.order with the status ids first to last (ids from list_setup_items); ones left out follow in their present order, so to put one second send the first id and then it. \{"kind":"key_date_status_order","id":"order","fields":\{"order":["1","4"]\}\}.
@@ -3972,7 +3982,7 @@ Prepares a preview of an email that carries chosen PDF documents of a deal to th
 
 ### `send_document_request`
 
-Prepares a preview of an email requesting a missing document (inspection report, seller disclosure, etc.) from a specific contact on the deal, and sends nothing. For chasing a document the deal is still missing. Pass requiredDocumentIds when the request is for items on the deal's Documents Needed list. It returns one of two statuses. "parked_for_review": the email waits in DocJacket's review queue for a team member to approve and has not been sent (reviewReason says why). "awaiting_confirmation": the result carries the complete email as preview (recipients, subject, full body, attachments) and a confirmCode; sending happens only through confirm_email_send with that confirmCode, and an unconfirmed email waits in the review queue. The recipient must be a contact on the deal. With sendAt (and optionally sendAtTimezone) the preview shows the resolved send time, and a confirmed email is scheduled for that time.
+Prepares a preview of an email requesting a missing document (inspection report, seller disclosure, etc.) from a specific contact on the deal, and sends nothing. For chasing a document the deal is still missing. Only the deal is required: from recipientRole alone, DocJacket picks the person, the open items needed from them and the words; items all_missing adds the open items nobody is marked for. Picked items that may already be on the deal or are being asked for are left out. Pass requiredDocumentIds when the request is for items on the deal's Documents Needed list; without them, named items are matched by name. The preview says when an item is already received, may be on the deal or is being asked for. It returns one of two statuses. "parked_for_review": the email waits in DocJacket's review queue for a team member to approve and has not been sent (reviewReason says why). "awaiting_confirmation": the result carries the complete email as preview (recipients, subject, full body, attachments) and a confirmCode; sending happens only through confirm_email_send with that confirmCode, and an unconfirmed email waits in the review queue. The recipient must be a contact on the deal. With sendAt (and optionally sendAtTimezone) the preview shows the resolved send time, and a confirmed email is scheduled for that time.
 
 *Requires `actions`.*
 
@@ -3987,7 +3997,7 @@ Prepares a preview of an email requesting a missing document (inspection report,
 **Example call**
 
 ```json
-{"transactionId":"00000000-0000-0000-0000-000000000000","recipientRole":"lender","recipientContactId":"00000000-0000-0000-0000-000000000001","documentTypes":["appraisal"],"subject":"Appraisal for 123 Main","bodyHtml":"<p>Hi Dana, could you send the appraisal as soon as it is ready?</p>"}
+{"transactionId":"00000000-0000-0000-0000-000000000000","recipientRole":"lender"}
 ```
 
 ### `send_email_to_agent`
@@ -4386,7 +4396,7 @@ Change fields that are already on a form template: rename a label, make it requi
 
 ### `update_reminder`
 
-Change an UNSENT reminder: how many days before its deadline it fires (daysBeforeReminder), the time of day, who it goes to (recipientEmails / recipientRoles; role names match EXACTLY, e.g. 'Listing Agent'; teammates via recipientUserIds; isInternalOnly for team-only), the email template or the note. For when the user wants a scheduled reminder changed. Takes the reminderId and only the fields to change; the rest are kept. A reminder that was already sent, or a personal 'My Reminders' reminder, cannot be changed; that is refused. One that waits for approval is changed in Review.
+Change an UNSENT reminder: how many days before its deadline it fires (daysBeforeReminder), the time of day, who it goes to (recipientEmails / recipientRoles; role names match EXACTLY, e.g. 'Listing Agent'; teammates via recipientUserIds; isInternalOnly for team-only), the email template or the note. deadlineDate moves a one-time (Quick:) reminder to another date. One counted from a key date or a task due date moves only by daysBeforeReminder. For when the user wants a scheduled reminder changed. Takes the reminderId and only the fields to change; the rest are kept. A reminder that was already sent, or a personal 'My Reminders' reminder, cannot be changed; that is refused. One that waits for approval is changed in Review.
 
 *Requires `actions`.*
 
