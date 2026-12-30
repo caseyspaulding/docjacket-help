@@ -54,7 +54,7 @@ Document statuses with existing usage cannot be deleted. Change the affected doc
 
 For the full steps, including how to approve a file, see [Approve a document or set its review status](../documents/uploading-documents.mdx#approve-a-document-or-set-its-review-status).
 
-Statuses you create here appear on a transaction's **Documents** tab, **Files** subtab (Documents Received). Only active statuses are offered. There are three ways to set one:
+Statuses you create here appear on a transaction's **Documents** tab, **Files** subtab. Only active statuses are offered. There are three ways to set one:
 
 - Click the status badge on a file's row (its tooltip reads "Click to change status") and pick a status.
 - Open the row's **...** menu, or right-click the row, and choose **Set status**. Use this when the **Document Status** column is out of view on a smaller window.
