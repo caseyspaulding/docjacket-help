@@ -97,11 +97,11 @@ Sometimes. What happens depends on where you upload:
 - **Upload from the row itself** (in **Documents Needed**): the file is linked to that row immediately and counted as received.
 - **Upload from the Documents tab's general upload button**: Sofia puts the file on a row only when it plainly matches, as described below. When DocJacket thinks other uploads match open rows, a banner above the checklist offers **Review & file** and **Skip for now**. These are suggested matches.
 
-When a file's name plainly matches one open row, and no other file or row fits, Sofia puts it on that row within a few minutes and notes it in the deal's Activity. She does not do this when the names only partly match, when the file looks like another kind of document, or when the row already has a file, was ticked by hand or doesn't apply. Those are offered above the checklist, and nothing is filed until you confirm.
+When a file's name plainly matches one open row, and no other file or row fits, Sofia puts it on that row within a few minutes and notes it in the deal's Activity. She does not do this when the names only partly match, when the file looks like another kind of document, or when the row already has a file, was ticked by hand or doesn't apply. Those files stay off the checklist until you confirm a suggested match or link them yourself.
 
 If she put a file on the wrong row, untick **Received** on that row. The file stays on the deal and she will not put it back.
 
-This is for PDF files on open deals. If **Ask me first** is on for **Documents Needed** (**Settings > Profile**, under **Sofia**), or your Owner set it to always ask, she only offers.
+This covers PDF files on open deals. A file that arrives by email is not put on a row this way. If you or your Owner told Sofia to ask first before she changes **Documents Needed**, she leaves the row for you.
 
 Two things file without a click. One is Sofia putting an upload on its row, as above. The other: a document emailed in from certain transactional platforms (e-signature, title and escrow, and transaction-management senders) can be filed onto the matching deal automatically. When that happens, the document's row on the Documents tab shows an undo button (hover text: **Auto-filed from an email — not this deal? Remove & unfile**). An Owner or Admin can turn this off with the **Document auto-filing** switch on the **AI controls** card, in **Settings → API & AI access → AI** (see [AI controls](../ai-features/ai-controls.mdx)). See [Documents Needed](./audit-mode.mdx#does-uploading-check-items-off-automatically) for the checklist side.
 

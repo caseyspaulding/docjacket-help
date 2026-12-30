@@ -136,7 +136,7 @@ DocJacket does not have a "flag" button that writes a note to the deal. Setting 
 
 A required document counts as received when a file is uploaded into its row, when a file is linked to it, or when you tick its received checkbox. Sofia can also put a file you upload on its row.
 
-When a file's name plainly matches one open row, and no other file or row fits, Sofia puts it on that row within a few minutes and notes it in the deal's Activity. She does not do this when the names only partly match, when the file looks like another kind of document, or when the row already has a file, was ticked by hand or doesn't apply. Those are offered above the checklist, and nothing is filed until you confirm. [Which files this covers, and when she only offers](./uploading-documents.mdx#does-uploading-a-document-check-off-documents-needed).
+When a file's name plainly matches one open row, and no other file or row fits, Sofia puts it on that row within a few minutes and notes it in the deal's Activity. She does not do this when the names only partly match, when the file looks like another kind of document, or when the row already has a file, was ticked by hand or doesn't apply. Those files stay off the checklist until you confirm a suggested match or link them yourself. [Which files this covers, and when she only offers](./uploading-documents.mdx#does-uploading-a-document-check-off-documents-needed).
 
 If she put a file on the wrong row, untick **Received** on that row. The file stays on the deal and she will not put it back.
 

@@ -4,7 +4,7 @@ import {readFile, readdir} from 'node:fs/promises';
 import path from 'node:path';
 
 // Sofia puts an upload that plainly matches one open Documents Needed row on that row. The pages that
-// explain uploads must say when she does, that everything else is only offered, and how to undo it.
+// explain uploads must say when she does, that any other file waits for a person, and how to undo it.
 
 async function docFiles(dir) {
   const out = [];
@@ -32,18 +32,19 @@ const PAGES = [
 
 describe('UploadsFillRowsCopyTests', () => {
   for (const f of PAGES) {
-    it(`${f} says when Sofia files, what is only offered and how to undo it`, async () => {
+    it(`${f} says when Sofia files, what stays off the checklist and how to undo it`, async () => {
       const text = await readFile(f, 'utf8');
       assert.match(text, /plainly matches one (open row|of the new rows), and no other file or row fits, Sofia puts it on that row/);
-      assert.match(text, /nothing is filed until you confirm/);
+      assert.match(text, /off the checklist until you confirm a suggested match or link/);
       assert.match(text, /untick \*\*Received\*\*/);
     });
   }
 
-  it('the uploading page says which files and deals, and when she only offers', async () => {
+  it('the uploading page says which files and deals, and when she leaves the row alone', async () => {
     const text = await readFile('docs/documents/uploading-documents.mdx', 'utf8');
     assert.match(text, /PDF files on open deals/);
-    assert.match(text, /\*\*Ask me first\*\* is on for \*\*Documents Needed\*\*/);
+    assert.match(text, /A file that arrives by email is not put on a row this way/);
+    assert.match(text, /told Sofia to ask first before she changes \*\*Documents Needed\*\*/);
   });
 
   it('no page says an upload is never filed by itself', async () => {
