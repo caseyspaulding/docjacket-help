@@ -19,7 +19,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 
 **Primary (Clients)**
 - Buyer, Seller
-- Buyer's Representative (POA / Trustee), Seller's Representative (POA / Trustee) — someone acting for the buyer or seller under a power of attorney, or as trustee, executor, or guardian. This is **not** the buyer's agent or listing agent; add agents under Buyer Agent or Listing Agent. See [Buyer's Representative is not the buyer's agent](../templates/smart-fields.md#buyers-representative-is-not-the-buyers-agent).
+- Buyer's Representative (POA / Trustee), Seller's Representative (POA / Trustee) — someone acting for the buyer or seller under a power of attorney, or as trustee, executor, or guardian. This is **not** the buyer's agent or listing agent; add agents under Buying Agent or Listing Agent. See [Buyer's Representative is not the buyer's agent](../templates/smart-fields.md#buyers-representative-is-not-the-buyers-agent).
 - When the buyer or seller is a company, trust, or LLC, add the company itself as the Buyer or Seller (an organization name alone is enough; see [Adding a company, trust, or LLC as a contact](./managing-contacts.mdx#adding-a-company-trust-or-llc-as-a-contact)). Add the officer, trustee, or manager who signs for it under Buyer's Representative (POA / Trustee) or Seller's Representative (POA / Trustee).
 
 **Professional (Agents)**
@@ -35,7 +35,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 If someone is already on the deal as **Lender**, saving the deal doesn't add them again as **Loan Officer**. If you type them in place of a different loan officer, they're listed in both roles.
 
 **Service Providers**
-- Home Inspector, Appraiser, Surveyor, Contractor, Insurance Agent
+- Home Inspector, Appraiser, Surveyor, Insurance Rep
 
 **Other**
 - Property Manager, HOA Contact, and custom roles
