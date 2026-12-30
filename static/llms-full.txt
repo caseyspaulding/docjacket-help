@@ -20276,6 +20276,17 @@ The card's title follows these rules:
 
 If you still see yourself as the agent, check three things: **Portal branding** is **My company**, your sign-in email isn't the email on the deal's Buying Agent or Listing Agent contact, and the deal's agent contact is filled in. The **Portal** tab preview shows the result for a given link.
 
+## Language choice
+
+You can let clients and agents read their portal in another language. Spanish is available today.
+
+1. Go to **Settings > Advanced > Client Portal**.
+2. Under **Language choice**, turn on **Let clients and agents read their portal in another language.** **Español** is ticked with it.
+
+Every client portal and agent portal of your organization then shows a language menu in its header. The choice is off until you turn it on, and only someone who can change your organization's settings can change it. To stop offering Spanish, turn the switch off or untick **Español**; the portals show English again the next time they are opened.
+
+The translation is automatic. Some text may stay in English for a few seconds, or until the next visit. Prices, addresses, names, phone numbers and email addresses stay as written, and the portal says the English text is the official one. PDFs, emails and calendar feeds stay in English. Translation counts toward your organization's AI usage.
+
 ## Live preview
 
 The preview panel shows the selected portal link in an embedded mobile or desktop frame. Use it to confirm what that exact recipient will see before you send the link.
@@ -20370,6 +20381,10 @@ Clients can use the portal actions to:
 - Download shared documents when downloads are enabled
 - Copy a live calendar feed for the visible key dates
 - Switch between properties when the same contact has access to more than one active transaction
+
+## Reading the portal in Spanish
+
+When your coordinator offers it, a globe button in the portal header lists **English** and **Español**. Pick **Español** to read headings, statuses, dates, tasks and key dates in Spanish. The portal remembers the choice on that device. Addresses, names, prices, phone numbers and email addresses stay as written. The translation is automatic, so some parts may be in English, and the English text is the official one.
 
 ## What clients don't see
 
@@ -20476,6 +20491,10 @@ Each transaction card can show:
 ![Agent portal hub with active transaction cards, calendar shortcuts, document counts, pending task counts, and View Details actions](/img/client-portal/agent-portal-hub.png)
 
 The cards never show the TC fee or commissions; only a deal's own portal does (see [Commissions and the TC fee](#commissions-and-the-tc-fee)). The hub is meant for quick triage. Agents can see which deals are active, how many visible documents and pending tasks are available, then use **Calendar** for the transaction feed or **View Details** to open the full portal for one deal.
+
+## Reading the agent portal in Spanish
+
+When your coordinator offers it, a globe button in the header lists **English** and **Español**. The choice applies to the agent portal and to the deals you open from it on that device. See [Language choice](./setting-up-the-portal.mdx#language-choice).
 
 ## The other side's agent
 
