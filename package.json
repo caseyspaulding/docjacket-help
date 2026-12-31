@@ -29,6 +29,7 @@
     "test-playbook-task-copy": "node --test scripts/playbook-task-editing-copy.test.mjs",
     "test-compliance-filing-copy": "node --test scripts/compliance-filing-copy.test.mjs",
     "test-deal-controls-copy": "node --test scripts/deal-controls-copy.test.mjs",
+    "test-uploads-fill-rows-copy": "node --test scripts/uploads-fill-rows-copy.test.mjs",
     "build-corpus": "node scripts/build-help-corpus.mjs",
     "prebuild": "node scripts/regen-llms-full.mjs && node scripts/mirror-docs-md.mjs && node scripts/build-help-corpus.mjs",
     "build": "docusaurus build",

@@ -134,11 +134,15 @@ DocJacket does not have a "flag" button that writes a note to the deal. Setting 
 
 ## Does uploading check items off automatically?
 
-A required document counts as received when a file is uploaded into its row, when a file is linked to it, or when you tick its received checkbox.
+A required document counts as received when a file is uploaded into its row, when a file is linked to it, or when you tick its received checkbox. Sofia can also put a file you upload on its row.
 
-A file you add with the general upload button is not linked to a row automatically. When DocJacket classifies the uploads and some look like they belong to open checklist rows, a banner appears above the checklist: it says how many uploaded documents look like they belong to this checklist, with **Review & file** and **Skip for now** buttons. Nothing is filed until you confirm in the dialog.
+When a file's name plainly matches one open row, and no other file or row fits, Sofia puts it on that row within a few minutes and notes it in the deal's Activity. She does not do this when the names only partly match, when the file looks like another kind of document, or when the row already has a file, was ticked by hand or doesn't apply. Those files stay off the checklist until you confirm a suggested match or link them yourself. [Which files this covers, and when she only offers](./uploading-documents.mdx#does-uploading-a-document-check-off-documents-needed).
 
-There is no setting that marks a document check or a task complete when a file is uploaded. To complete a task, complete it on the task.
+If she put a file on the wrong row, untick **Received** on that row. The file stays on the deal and she will not put it back.
+
+When DocJacket classifies other uploads and some look like they belong to open checklist rows, a banner appears above the checklist: it says how many uploaded documents look like they belong to this checklist, with **Review & file** and **Skip for now** buttons.
+
+There is no setting that marks a task complete when a file is uploaded. To complete a task, complete it on the task.
 
 ## Why this matters
 
