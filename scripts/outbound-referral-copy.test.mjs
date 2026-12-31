@@ -66,6 +66,13 @@ describe('OutboundReferralCopyTests', () => {
     assert.match(t, /incoming referral/i);
   });
 
+  it('the Referral Fee bullet says where the box is', async () => {
+    const t = await readFile(PAGE, 'utf8');
+    for (const label of ['**Edit**', '**Details**', '**Listing Details**', '**Financial Summary**']) {
+      assert.ok(t.includes(label), `page names ${label}`);
+    }
+  });
+
   it('the transactions index links to the page', async () => {
     const t = await readFile(INDEX, 'utf8');
     assert.match(t, /\(\.\/track-an-outbound-referral\.md\)/);
