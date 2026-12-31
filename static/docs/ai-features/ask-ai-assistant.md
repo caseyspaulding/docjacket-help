@@ -111,11 +111,27 @@ The card's heading reads **Ready to do — nothing happens until you approve**. 
 
 - **Approve all** applies everything on the card.
 - **Dismiss** on a row leaves that change out. **Dismiss all** drops the whole card. Nothing changes either way.
-- **Edit** appears on a row you can adjust before you approve it.
+- **Edit** appears on a row you can adjust before you approve it. What it changes depends on the card (see [below](#card-edit)).
 - After you approve, **Show me** takes you to where the change landed and points at it.
 - When a change can be undone, its row shows **Undo** after you approve it. For example, taking someone off a deal can be undone for 7 days.
 
 If your seat is view-only, the card says *"Your seat is view-only, so this can't be applied."*
+
+### What Edit changes on a card {#card-edit}
+
+The **Edit** button on a card in the chat changes only a few things. For example:
+
+| Card | What **Edit** changes |
+|---|---|
+| Email to someone on a deal | The send time only. Not the wording, the subject or who it goes to |
+| Text message | The message |
+| One new task | The title and the due date. A task that follows one of the deal's dates has no due date to edit |
+| New date for a key date | The date |
+| New internal note | The note's text |
+
+To change anything else, tell Sofia in the chat, for example *"Make that email shorter."* She makes a new card for you to approve, and nothing is sent until you do. To send an email to someone else, ask her to write to that person, then dismiss the first card if you don't want it.
+
+This is about cards in the chat. Emails in the [Review Queue](../operations/pending-review.md) open in their own window, where you can edit the subject and the text.
 
 ### Adding tasks {#adding-tasks}
 
