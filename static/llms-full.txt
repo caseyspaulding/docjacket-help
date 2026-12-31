@@ -5608,12 +5608,16 @@ The most common case: every time you add a particular escrow officer to a deal, 
 5. Pick the assistant's **role on the deal** (for example, the escrow or title assistant role your office uses).
 6. Click **Add**.
 
-From then on, whenever the officer is added to a deal, DocJacket adds the assistant to the same deal with that role. You don't have to remember to add the assistant separately. This works whether the officer is added by hand, from contract extraction, as a default contact, or from a form submission.
+From then on, whenever the officer is added to a deal, DocJacket adds the assistant to the same deal with that role. You don't have to remember to add the assistant separately. This works whether the officer is added to the deal's contacts by hand, read from a contract, added as a default contact, or picked on a form.
+
+If the officer is already on open deals, DocJacket asks right after you click **Add** whether to add the assistant to those deals too.
 
 Good to know:
 
 - **It's one-way.** The link goes *from* the officer *to* the assistant. Adding the assistant to a deal does not bring in the officer. If you want both directions, add the link on each contact.
-- **It only affects deals going forward.** Deals the officer is already on aren't changed. Removing the link later doesn't remove the assistant from deals they were already added to.
+- **You set it up on the contact page.** Sofia can tell you how, but she can't add the link for you in the chat.
+- **It doesn't run for every way onto a deal.** Nobody is brought along when the officer is typed into the deal's buyer, seller, agent, title company, or lender boxes, or comes in with an import. A third or later buyer or seller does bring their people. If the assistant is missing, add them to the deal's contacts by hand.
+- **Removing the link changes nothing on existing deals.** The assistant stays on the deals they were already added to.
 - **You can add more than one companion.** An officer with two assistants, or a lender with a processor and a loan officer assistant, can bring all of them.
 - **The same pattern works for any team**: a lender and their processor, an agent and their showing assistant, a transaction attorney and their paralegal.
 
