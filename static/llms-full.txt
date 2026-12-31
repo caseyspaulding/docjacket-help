@@ -3162,13 +3162,13 @@ You only have to do this once. After that, sending an invoice is a two-click flo
 
 1. Open the transaction you want to bill against
 2. Go to the **Payments** tab
-3. Click **Create Invoice**
+3. Click **+ Invoice**
 4. Fill in the invoice:
    - **Fee name** — defaults to *Transaction Coordination Fee*; rename it if you like (or add multiple fee lines)
    - **Amount** — the fee you're collecting
    - **Payer name and email** — who's paying. DocJacket pre-fills this from the agent on the transaction, so you can usually leave it as-is
    - **Due date** — optional
-5. Save it. The invoice starts as a **Draft** so you can review it before it goes out.
+5. Click **Create invoice**. The invoice starts as a **Draft** so you can review it before it goes out.
 
 ### If DocJacket won't create the invoice
 
