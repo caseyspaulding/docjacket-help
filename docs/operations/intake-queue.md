@@ -81,7 +81,7 @@ This is the fix when an automatic suggestion linked something to the wrong trans
 
 ## Replies from clients
 
-When you send email from a deal, replies file themselves automatically. When a client, agent, or title company replies to that message, DocJacket forwards a copy to the assignee's inbox — or the account owner's, if the deal is not assigned yet — so the reply is not missed. The forwarded copy keeps the sender's name and the original subject so you can see at a glance who replied and about what.
+When a client, agent, or title company replies to an email you sent from a deal, the reply goes to your own mailbox. **A forwarded reply to an email you sent from a deal is filed on that deal.** Once a forwarding rule or filter in your mail app sends the reply to your intake address, DocJacket recognizes it from its email threading headers and files it on the same deal: message on the **Email** tab, attachments in **Documents**. A reply that also goes to the deal's DocDrop address is filed there too. A reply that is not forwarded or copied stays in your mailbox, unless DocJacket reads that mailbox ([Outlook](../integrations/outlook-mail-reading.mdx) or [Zoho](../integrations/zoho-mail.mdx) with email reading on). See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx).
 
 ## Bulk actions
 

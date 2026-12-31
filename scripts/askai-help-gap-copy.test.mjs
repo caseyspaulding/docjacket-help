@@ -59,6 +59,17 @@ describe('AskAiHelpGapCopyTests', () => {
     assert.match(t, /cannot be undone/i);
   });
 
+  it('both status pages say Sofia can add a status in any chat, on a card awaiting approval', async () => {
+    for (const p of [
+      'docs/transactions/transaction-statuses.mdx',
+      'docs/settings/transaction-configuration.md',
+    ]) {
+      const t = await read(p);
+      assert.match(t, /ask Sofia in any chat/);
+      assert.match(t, /until you approve it/);
+    }
+  });
+
   it('intake-queue says the checkbox only selects and the row opens the message', async () => {
     const t = await read('docs/operations/intake-queue.md');
     assert.match(t, /checkbox[^\n]{0,40}only selects/i);

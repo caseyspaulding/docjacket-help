@@ -369,7 +369,7 @@ A limited member is "on" a deal when any one of these is true:
 
 - The deal is **assigned** to them
 - They **created** the deal
-- They are **listed on the deal as an agent** (a contact on the deal with their email address and an agent role, such as Listing Agent or Buyer's Agent)
+- They are **listed on the deal as an agent** (a contact on the deal with their email address and an agent role, such as Listing Agent or Buying Agent)
 - They are **assigned a task** on the deal. An assigned task shares the whole deal with that person, so assign a task to bring someone onto a deal without reassigning it.
 
 For a limited member, a deal they aren't on behaves as if it doesn't exist. It doesn't appear in the deal list, pipeline, search, Tasks, Calendar, the dashboard, Sofia's answers, or the morning brief, and opening its link shows **Transaction not found** (or **Listing not found** for a listing).
@@ -437,7 +437,7 @@ You assign these roles when adding contacts to a transaction. Common examples in
 
 **Agents**
 
-- Listing Agent, Buyer's Agent
+- Listing Agent, Buying Agent
 
 **Legal & Title**
 
@@ -449,11 +449,11 @@ You assign these roles when adding contacts to a transaction. Common examples in
 
 **Service Providers**
 
-- Home Inspector, Appraiser, Surveyor, Contractor
+- Home Inspector, Appraiser, Surveyor
 
 **Other**
 
-- Property Manager, HOA Contact, Insurance Agent
+- Property Manager, HOA Contact, Insurance Rep
 
 These roles help DocJacket organize contacts, fill smart fields, resolve recipient roles in emails, and show the right people on reports.
 
@@ -1249,7 +1249,7 @@ This is the fix when an automatic suggestion linked something to the wrong trans
 
 ## Replies from clients
 
-When you send email from a deal, replies file themselves automatically. When a client, agent, or title company replies to that message, DocJacket forwards a copy to the assignee's inbox — or the account owner's, if the deal is not assigned yet — so the reply is not missed. The forwarded copy keeps the sender's name and the original subject so you can see at a glance who replied and about what.
+When a client, agent, or title company replies to an email you sent from a deal, the reply goes to your own mailbox. **A forwarded reply to an email you sent from a deal is filed on that deal.** Once a forwarding rule or filter in your mail app sends the reply to your intake address, DocJacket recognizes it from its email threading headers and files it on the same deal: message on the **Email** tab, attachments in **Documents**. A reply that also goes to the deal's DocDrop address is filed there too. A reply that is not forwarded or copied stays in your mailbox, unless DocJacket reads that mailbox ([Outlook](../integrations/outlook-mail-reading.mdx) or [Zoho](../integrations/zoho-mail.mdx) with email reading on). See [Getting Email Into DocJacket](../messages/getting-email-into-docjacket.mdx).
 
 ## Bulk actions
 
@@ -2657,6 +2657,8 @@ If the default statuses don't match your workflow, create custom statuses in **S
 - **Clear to Close** — All conditions met, just waiting for the closing date
 - **Post-Closing** — Deal is closed but still has outstanding items
 
+You can also ask Sofia in any chat, for example *"Add an open status called Clear to Close"*. She shows the new status on a card, and nothing is saved until you approve it. This is for people who can change your organization's settings.
+
 In settings, you can add statuses, choose an Open/Closed/Cancelled type, set a custom color, reorder statuses, set the default for new transactions, hide statuses you no longer use, and delete eligible non-system statuses. The default status cannot be hidden until another status is set as the default. A non-system status cannot be deleted while transactions still use it.
 
 Active non-offer statuses appear as columns in the main Pipeline view and as options in transaction status filters. Hidden statuses stop appearing in new status pickers, but historical transactions keep their saved status. Reminders that come due while a deal's status is hidden are not sent.
@@ -2953,7 +2955,7 @@ Creating statuses, custom fields and document types needs an owner or admin. Do 
 
 :::note Two traps
 - **Do not name the field "Commission Amount".** That name is a built-in DocJacket field, so DocJacket refuses a custom field with that name. Use **Referral Fee Amount** instead.
-- **Do not use the deal's built-in Referral Fee box for this.** That box is for a fee on an incoming referral, where someone referred a client to you. It is not used for a fee you are owed on a client you refer out.
+- **Do not use the deal's built-in Referral Fee box for this.** That box is for a fee on an incoming referral, where someone referred a client to you. It is not used for a fee you are owed on a client you refer out. To record a fee on an incoming referral, open the deal, click **Edit**, open the **Details** section and fill in **Referral Fee** under **Listing Details**. The fee then shows in **Financial Summary** on the deal's **Overview** tab.
 :::
 
 ## For each referral
@@ -3162,13 +3164,13 @@ You only have to do this once. After that, sending an invoice is a two-click flo
 
 1. Open the transaction you want to bill against
 2. Go to the **Payments** tab
-3. Click **Create Invoice**
+3. Click **+ Invoice**
 4. Fill in the invoice:
    - **Fee name** — defaults to *Transaction Coordination Fee*; rename it if you like (or add multiple fee lines)
    - **Amount** — the fee you're collecting
    - **Payer name and email** — who's paying. DocJacket pre-fills this from the agent on the transaction, so you can usually leave it as-is
    - **Due date** — optional
-5. Save it. The invoice starts as a **Draft** so you can review it before it goes out.
+5. Click **Create invoice**. The invoice starts as a **Draft** so you can review it before it goes out.
 
 ### If DocJacket won't create the invoice
 
@@ -3823,7 +3825,7 @@ From a transaction's **Documents** tab, you can:
 - **Track completeness** — Use **Documents Needed** to add requirements, apply document templates, link uploads, and track received/overdue/blocking items.
 - **Review received documents** — Search, filter, reorder, rename, batch-rename, change document type/status, download, share, delete, and mark documents as sent.
 - **Extract data** — Use **Extract Data** to upload documents, run extraction, review changed fields, and update an existing transaction.
-- **Control portal visibility** — Use the eye icon to show or hide documents on the Agent and Client Portals, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
+- **Control portal visibility** — Use the file's **...** menu to show or hide documents on the Agent and Client Portals, optionally restrict visibility to selected portal contacts, and decide whether portal viewers can download the file.
 - **Connect to Google Drive** — From the **⋯** menu, import from Drive, export selected/all documents, and link or change the transaction's Drive folder.
 - **Share disclosure packages** — From the **⋯** menu, curate received documents and share them with recipients.
 - **Send for e-signature** — Use the **Forms & signatures** subtab for office-approved form packets and packet tracking, or send a single uploaded document for signature from its row actions.
@@ -4026,7 +4028,7 @@ This is different from the **Upload Documents** flow you use when creating a new
 
 Nothing changes on the transaction until you finish the review-and-save step.
 
-![Transaction Documents tab with the Files subtab selected, document requirements, Documents Received, and the Extract Data action](/img/ai-extraction/transaction-documents-extract-data.png)
+![Transaction Documents tab with the Files subtab selected, document requirements, and the Extract Data action](/img/ai-extraction/transaction-documents-extract-data.png)
 
 Use the transaction-level **Extract Data** shortcut when the deal already exists and you want new documents to update that deal instead of creating a new transaction.
 
@@ -4034,7 +4036,7 @@ If extraction finishes but you leave before clicking **Update Transaction**, ret
 
 ## What happens to uploaded files
 
-Files uploaded through transaction **Extract Data** are linked to that transaction and appear in the **Documents Received** table. The upload accepts PDFs, JPGs, JPEGs, and PNGs up to 25MB each. Multiple files are supported.
+Files uploaded through transaction **Extract Data** are linked to that transaction and appear in the file list on the **Documents** tab, **Files** subtab. The upload accepts PDFs, JPGs, JPEGs, and PNGs up to 25MB each. Multiple files are supported.
 
 If you upload multiple files, DocJacket runs grouped extraction and then opens a merged review. If only one document succeeds, DocJacket can send you straight to the single-document review screen.
 
@@ -4306,16 +4308,16 @@ Use portal visibility when someone should have ongoing access to a document from
 1. Open a transaction
 2. Go to **Documents**
 3. Stay on the **Files** subtab
-4. Find the document in **Documents Received**
-5. Use the eye icon in the row actions
+4. Find the document. It may be inside a folder
+5. Open the file's **...** menu and choose **Show on Agent & Client Portals**
 
-The eye icon toggles whether the document appears on Agent and Client Portals. When you turn visibility on, DocJacket opens the **Portal Visibility** dialog so you can choose who can see it and whether downloads are allowed.
+DocJacket opens the **Portal Visibility** panel so you can choose who can see it and whether downloads are allowed.
 
 ## Are there visibility triggers?
 
 No. There is no automatic or scheduled visibility trigger that shows a document, task, or field on a portal at a set time or when something happens. Visibility is something you set:
 
-- **Documents**: per document with the eye icon, as described above.
+- **Documents**: per document from the file's **...** menu, as described above.
 - **Tasks**: per task with **Show on Portal**. See [Task options](../tasks/task-options.md).
 - **Custom fields**: a **Show when** rule can show or hide a custom field depending on the deal. See [Transaction Configuration](../settings/transaction-configuration.md#show-a-field-only-on-some-deals-show-when-rules).
 - **Playbook tasks**: tasks in a Playbook can be conditional, so they only appear on deals that match. See [Conditional tasks](../templates/timeline-templates.md#conditional-tasks).
@@ -4327,7 +4329,7 @@ The **Portal Visibility** panel lists the transaction's portal contacts, each wi
 - **Everyone with portal access**: leave every contact unchecked.
 - **Only some people**: check the contacts who should see it.
 
-Then click **Show on Portals** (or **Save** when the document is already visible). To hide the document from the portal entirely, turn its eye icon off.
+Then click **Show on Portals** (or **Save** when the document is already visible). To hide the document from the portal entirely, open the **...** menu again and choose **Hide from Agent & Client Portals**. It is hidden right away.
 
 Contact restrictions use the transaction's portal contacts. If no contacts have portal access on the transaction, there may be no contact list to choose from yet.
 
@@ -4355,7 +4357,7 @@ A document may be shared only with people who aren't listed, such as someone who
 
 Portal visibility is not the same as these other document actions:
 
-- **Share** — Creates an individual document share flow from the document row.
+- **Share link** — Creates an individual document share flow from the file's **...** menu.
 - **Share disclosure package** (in the **⋯** menu on the Documents tab) — Creates a grouped packet of documents with recipient links and package-level activity.
 - **Send for Signature** — Sends an uploaded document or form packet for e-signature.
 - **Email/SMS attachment** — Sends a copy or link through a message workflow.
@@ -5297,7 +5299,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 
 **Primary (Clients)**
 - Buyer, Seller
-- Buyer's Representative (POA / Trustee), Seller's Representative (POA / Trustee) — someone acting for the buyer or seller under a power of attorney, or as trustee, executor, or guardian. This is **not** the buyer's agent or listing agent; add agents under Buyer Agent or Listing Agent. See [Buyer's Representative is not the buyer's agent](../templates/smart-fields.md#buyers-representative-is-not-the-buyers-agent).
+- Buyer's Representative (POA / Trustee), Seller's Representative (POA / Trustee) — someone acting for the buyer or seller under a power of attorney, or as trustee, executor, or guardian. This is **not** the buyer's agent or listing agent; add agents under Buying Agent or Listing Agent. See [Buyer's Representative is not the buyer's agent](../templates/smart-fields.md#buyers-representative-is-not-the-buyers-agent).
 - When the buyer or seller is a company, trust, or LLC, add the company itself as the Buyer or Seller (an organization name alone is enough; see [Adding a company, trust, or LLC as a contact](./managing-contacts.mdx#adding-a-company-trust-or-llc-as-a-contact)). Add the officer, trustee, or manager who signs for it under Buyer's Representative (POA / Trustee) or Seller's Representative (POA / Trustee).
 
 **Professional (Agents)**
@@ -5313,7 +5315,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 If someone is already on the deal as **Lender**, saving the deal doesn't add them again as **Loan Officer**. If you type them in place of a different loan officer, they're listed in both roles.
 
 **Service Providers**
-- Home Inspector, Appraiser, Surveyor, Contractor, Insurance Agent
+- Home Inspector, Appraiser, Surveyor, Insurance Rep
 
 **Other**
 - Property Manager, HOA Contact, and custom roles
@@ -5608,12 +5610,16 @@ The most common case: every time you add a particular escrow officer to a deal, 
 5. Pick the assistant's **role on the deal** (for example, the escrow or title assistant role your office uses).
 6. Click **Add**.
 
-From then on, whenever the officer is added to a deal, DocJacket adds the assistant to the same deal with that role. You don't have to remember to add the assistant separately. This works whether the officer is added by hand, from contract extraction, as a default contact, or from a form submission.
+From then on, whenever the officer is added to a deal, DocJacket adds the assistant to the same deal with that role. You don't have to remember to add the assistant separately. This works whether the officer is added to the deal's contacts by hand, read from a contract, added as a default contact, or picked on a form.
+
+If the officer is already on open deals, DocJacket asks right after you click **Add** whether to add the assistant to those deals too.
 
 Good to know:
 
 - **It's one-way.** The link goes *from* the officer *to* the assistant. Adding the assistant to a deal does not bring in the officer. If you want both directions, add the link on each contact.
-- **It only affects deals going forward.** Deals the officer is already on aren't changed. Removing the link later doesn't remove the assistant from deals they were already added to.
+- **You set it up on the contact page.** Sofia can tell you how, but she can't add the link for you in the chat.
+- **It doesn't run for every way onto a deal.** Nobody is brought along when the officer is typed into the deal's buyer, seller, agent, title company, or lender boxes, or comes in with an import. A third or later buyer or seller does bring their people. If the assistant is missing, add them to the deal's contacts by hand.
+- **Removing the link changes nothing on existing deals.** The assistant stays on the deals they were already added to.
 - **You can add more than one companion.** An officer with two assistants, or a lender with a processor and a loan officer assistant, can bring all of them.
 - **The same pattern works for any team**: a lender and their processor, an agent and their showing assistant, a transaction attorney and their paralegal.
 
@@ -7793,7 +7799,7 @@ Gmail or Outlook account** — not from a generic DocJacket address. The message
 goes out from your email address, a copy lands in your **Sent** folder, and any
 reply comes back to **your inbox**, exactly as if you'd sent it yourself.
 
-DocJacket only ever **sends** on your behalf. It does **not** read your inbox.
+DocJacket does **not** read Gmail. It reads an Outlook or Zoho inbox only after you connect that mailbox and approve access to your mail on Microsoft's or Zoho's screen. Reading is then on by default, unless you have a read-only seat or your organization has turned email reading off. DocJacket and Sofia, its AI assistant, read the inbox, starting with the last 30 days. Mail about your deals is filed on the deal, where your team can see it. Mail that matches no deal is not shown to your team. The sent folder is read only to match replies. You can turn reading off for each mailbox under **Settings > Integrations**. See [Outlook mail reading](../integrations/outlook-mail-reading.mdx) and [Zoho Mail](../integrations/zoho-mail.mdx).
 
 ## Connect your mailbox first
 
@@ -7924,10 +7930,10 @@ A one-off email that a departed member scheduled is not sent. It is marked faile
 
 Because the email is sent from your real mailbox, replies go straight back to
 **your inbox** in Gmail or Outlook — the normal way. You reply from your own inbox
-like any other email. (Sent and received messages from a deal are also listed on
-the transaction's **Email** tab for reference.)
+like any other email. (Email you send from a deal, and replies that reach DocJacket,
+are also listed on the transaction's **Email** tab.)
 
-DocJacket does not read Gmail, and reads an Outlook inbox only if you [turn on email reading](../integrations/outlook-mail-reading.mdx) for that mailbox. So a reply that only went to Gmail, or to an Outlook mailbox with reading off, does **not** appear on the deal by itself. To file replies and their attachments on the deal, CC the deal's DocDrop address or auto-forward deal mail to your intake address — see [Getting Email Into DocJacket](./getting-email-into-docjacket.mdx).
+DocJacket does not read Gmail. It reads a connected [Outlook](../integrations/outlook-mail-reading.mdx) or [Zoho](../integrations/zoho-mail.mdx) inbox while email reading is on for that mailbox, which is the default once you approve access to your mail. A reply it finds there to an email you sent from a deal is filed on that deal. A reply that only went to Gmail, or to a mailbox with reading off, does **not** appear on the deal by itself. To file replies and their attachments on the deal, CC the deal's DocDrop address or auto-forward deal mail to your intake address — see [Getting Email Into DocJacket](./getting-email-into-docjacket.mdx).
 
 ## Requiring a connected mailbox
 
@@ -7978,10 +7984,11 @@ you — which matters more on a deal than knowing whether someone opened it.
 
 :::note What you can always see
 Regardless of how a message was sent, the transaction's **Email** tab lists what was
-sent and what came back. Replies file themselves onto the deal when you started the
-thread from DocJacket — see
-[Getting Email Into DocJacket](./getting-email-into-docjacket.mdx). Read receipts and
-"has my client seen this" are the only things that depend on the sending path.
+sent and the replies that reached DocJacket. A reply is filed on the deal only when it
+is forwarded or copied to a DocJacket address, or when DocJacket reads the mailbox it
+went to (Outlook or Zoho with email reading on). See
+[Getting Email Into DocJacket](./getting-email-into-docjacket.mdx). Whether you can see
+that a client opened an email depends on how it was sent, as the table above shows.
 :::
 
 ---
@@ -8341,15 +8348,15 @@ Older drafts may store the signature inside the message instead of separately. R
 
 **Connecting Gmail lets DocJacket send email as you. It does not let DocJacket read your inbox.** DocJacket only asks Google for permission to *send* mail, so it never sees what lands in your Gmail — including replies to emails you sent from a deal.
 
-Connecting Outlook also lets DocJacket send as you, and it reads that inbox only if you turn on [email reading](../integrations/outlook-mail-reading.mdx) for the mailbox.
+Connecting Outlook or Zoho also lets DocJacket send as you. It reads that inbox too, by default, once you approve access to your mail on Microsoft's or Zoho's screen. You can turn reading off for each mailbox. See [Outlook mail reading](../integrations/outlook-mail-reading.mdx) and [Zoho Mail](../integrations/zoho-mail.mdx).
 
-That is why the most common question here is: *"My Gmail replies aren't showing up on the deal."* The reply went to your Gmail inbox, and DocJacket has no way to see it until the email is sent or forwarded to a DocJacket address. This page covers the ways to do that, and where emails and attachments end up.
+Because DocJacket does not read Gmail, the most common question here is: *"My Gmail replies aren't showing up on the deal."* The reply went to your Gmail inbox, and DocJacket has no way to see it until the email is sent or forwarded to a DocJacket address. This page covers the ways to do that, and where emails and attachments end up.
 
 ## Why replies land in your inbox, not on the deal
 
 When you send from a transaction's **Email** tab with Gmail connected, the message goes out **from your Gmail address**. A copy lands in your Gmail **Sent** folder, and **replies come back to your Gmail inbox** — exactly as if you'd sent it from Gmail yourself. Outlook works the same way. Automated emails that go out without a connected mailbox are sent by DocJacket with **Reply-To** set to your email address (or the account owner's), so those replies also go to an inbox — not to the deal.
 
-Either way, a reply only reaches the deal if it is also sent or forwarded to a DocJacket address. Your sent email does appear on the deal's **Email** tab; the reply doesn't, unless you use one of the options below. See [How Email Sending Works](./how-email-sending-works.mdx) for the details of sending.
+Either way, the reply arrives in a mailbox, not on the deal. It reaches the deal only when it is also sent or forwarded to a DocJacket address, or when DocJacket reads the mailbox it went to: [Outlook](../integrations/outlook-mail-reading.mdx) or [Zoho](../integrations/zoho-mail.mdx) with email reading on, not Gmail. Your sent email appears on the deal's **Email** tab. For a reply in a mailbox DocJacket does not read, use one of the options below. See [How Email Sending Works](./how-email-sending-works.mdx) for the details of sending.
 
 ## Option 1: CC the deal's DocDrop address
 
@@ -8395,7 +8402,7 @@ Your organization also has one **intake address** for all your deals. Set Gmail 
 
 **What happens to forwarded mail:**
 
-- **Replies to emails you sent from a deal file themselves.** If you sent the email from DocJacket through your connected Gmail, DocJacket recognizes the reply from its email threading headers and files it on that same deal — message on the **Email** tab, attachments in **Documents** — with no sorting.
+- **Forwarded replies to emails you sent from a deal are filed on that deal.** Once your filter forwards the reply to your intake address, DocJacket recognizes it from its email threading headers and files it on the same deal: message on the **Email** tab, attachments in **Documents**. A reply that is not forwarded stays in your Gmail.
 - **Other mail is matched to a deal when DocJacket can.** It suggests a transaction (or links it automatically when it is confident), based on whether the sender has been linked to a deal before and what the message is about.
 - **Anything it can't match waits in More → Inbox.** Open the email and click **Assign transaction**, pick the deal, and it is filed there with its attachments. See [Intake Queue](../operations/intake-queue.md).
 
@@ -8406,15 +8413,15 @@ Your organization also has one **intake address** for all your deals. Set Gmail 
 3. Back in Gmail **Settings**, open **Filters and Blocked Addresses** → **Create a new filter**. Describe the mail you want in DocJacket — for example, messages from your title companies, lenders, and agents — then choose **Forward it to** your intake address and save.
 
 :::tip Filter, don't forward everything
-Forwarding your **whole** mailbox works, but newsletters, marketing, and other non-deal mail will pile up in the Inbox for you to dismiss. A filter that only forwards deal-related mail keeps the Inbox short. Replies to emails you sent from DocJacket are filed on their deal either way.
+Forwarding your **whole** mailbox works, but newsletters, marketing, and other non-deal mail will pile up in the Inbox for you to dismiss. A filter that only forwards deal-related mail keeps the Inbox short. Make sure the filter also covers the people you email from deals: only a reply that is forwarded is filed on its deal.
 :::
 
 ## Email rules: file incoming email into deals automatically {#email-rules}
 
 Looking for an **email rule**, **inbox rule** or **filter** that files incoming email into the right transaction on its own? DocJacket has no rule builder where you pick a sender or subject and a deal to file it to. The same result comes from three things working together:
 
-1. **A rule or filter in your own mail app** that forwards deal mail to your DocJacket **intake address**. In Gmail, that is the filter in [Option 3](#option-3-auto-forward-your-gmail-to-your-intake-address) above. In Outlook or another mail app, use that app's own rule or forwarding feature, pointed at the same address.
-2. **DocJacket matching the email to a deal.** Replies to emails you sent from DocJacket are filed on their deal with no sorting. Other mail is matched to a deal when DocJacket can, based on whether the sender has been linked to a deal before and what the message is about. It links automatically when it is confident and suggests a deal when it isn't.
+1. **A rule or filter in your own mail app** that forwards deal mail to your DocJacket **intake address**. In Gmail, that is the filter in [Option 3](#option-3-auto-forward-your-gmail-to-your-intake-address) above. In Outlook or another mail app, use that app's own rule or forwarding feature, pointed at the same address. If DocJacket reads your Outlook or Zoho mailbox, replies to email you sent from a deal are filed without this rule. See [Outlook mail reading](../integrations/outlook-mail-reading.mdx) and [Zoho Mail](../integrations/zoho-mail.mdx).
+2. **DocJacket matching the email to a deal.** A forwarded reply to an email you sent from DocJacket is filed on its deal with no sorting. Other mail is matched to a deal when DocJacket can, based on whether the sender has been linked to a deal before and what the message is about. It links automatically when it is confident and suggests a deal when it isn't.
 3. **The Inbox for the rest.** Anything DocJacket can't match waits in **More → Inbox**. Open the email and click **Assign transaction** to file it, attachments included.
 
 For a deal that is already running, the most dependable "rule" is to **CC the deal's DocDrop address** on your emails, or give it to the people who send you documents (see [Option 1](#option-1-cc-the-deals-docdrop-address)). Everything sent to a deal's DocDrop address is filed on that deal.
@@ -9681,7 +9688,7 @@ If the card says **No files yet**, nothing has been uploaded to the File Library
 
 Two limits to know:
 
-- **Task reminder emails don't include File Library files.**
+- **Which automatic emails carry it.** Emails that a task, a schedule or an Automation Rule sends with the template carry the file. Reminder emails don't; they carry only the deal documents the template asks for.
 - **Who sees File Library in Settings.** The **File Library** page (under **Emails & Alerts**) shows in the Settings menu for owners and admins. Other team members see it only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**. Only an owner or admin can upload, edit or remove files. Anyone editing a template can tick the library's files in the template editor.
 
 ## Preview and testing
@@ -12221,11 +12228,27 @@ The card's heading reads **Ready to do — nothing happens until you approve**. 
 
 - **Approve all** applies everything on the card.
 - **Dismiss** on a row leaves that change out. **Dismiss all** drops the whole card. Nothing changes either way.
-- **Edit** appears on a row you can adjust before you approve it.
+- **Edit** appears on a row you can adjust before you approve it. What it changes depends on the card (see [below](#card-edit)).
 - After you approve, **Show me** takes you to where the change landed and points at it.
 - When a change can be undone, its row shows **Undo** after you approve it. For example, taking someone off a deal can be undone for 7 days.
 
 If your seat is view-only, the card says *"Your seat is view-only, so this can't be applied."*
+
+### What Edit changes on a card {#card-edit}
+
+The **Edit** button on a card in the chat changes only a few things. For example:
+
+| Card | What **Edit** changes |
+|---|---|
+| Email to someone on a deal | The send time only. Not the wording, the subject or who it goes to |
+| Text message | The message |
+| One new task | The title and the due date. A task that follows one of the deal's dates has no due date to edit |
+| New date for a key date | The date |
+| New internal note | The note's text |
+
+To change anything else, tell Sofia in the chat, for example *"Make that email shorter."* She makes a new card for you to approve, and nothing is sent until you do. To send an email to someone else, ask her to write to that person, then dismiss the first card if you don't want it.
+
+This is about cards in the chat. Emails in the [Review Queue](../operations/pending-review.md) open in their own window, where you can edit the subject and the text.
 
 ### Adding tasks {#adding-tasks}
 
@@ -14612,7 +14635,6 @@ Get the structured Key Date list for one transaction. For questions such as what
 **Gotchas**
 
 - Empty array is a valid response — distinguish from TRANSACTION_NOT_FOUND, which means the id is missing or cross-tenant.
-- daysUntil is computed against server-side UtcNow.Date; for displaying to the user, prefer their local date.
 - howCalculated describes the stored rule only; it never recalculates, and a contract rule is named, not expanded.
 - overdue and canBeOverdue are the server's rule (Milestone.IsOverdue); a past Effective Date with overdue=false is correct, not stale.
 
@@ -14649,7 +14671,7 @@ Get merge fields. With a transactionId it returns every field's value for that d
 
 ### `get_missing_documents`
 
-List the required documents that haven't been uploaded yet on a transaction. For questions such as what documents a deal is still waiting on. Takes a transactionId. When the org has configured document requirements for this deal (from a document set, Playbook, or required document categories), those are the source of truth for any deal type (Purchase / Listing / Lease), and each missing doc carries its due date and required side. When the deal has no configured requirements, it falls back to a generic purchase baseline (Purchase Agreement, Seller Property Disclosure, Earnest Money Receipt when EM > 0, Lead-Based Paint Disclosure, Wire Fraud Advisory). Each missing doc comes with a severity (critical / recommended) and a one-line rationale. The response `source` field says which path ran ('configured' vs 'baseline'); the generic baseline is purchase-only, so a non-purchase deal with no configured set returns nothing. On configured items, neededFrom names the party who owes it, lastRequestedAt is when a request last went out, and alreadyChased says Sofia or a follow-up plan is already chasing it; do not request an item that is already being chased.
+List the required documents that haven't been uploaded yet on a transaction. For questions such as what documents a deal is still waiting on. Takes a transactionId. When the org has configured document requirements for this deal (from a document set, Playbook, or required document categories), those are the source of truth for any deal type (Purchase / Listing / Lease), and each missing doc carries its due date and required side. When the deal has no configured requirements, it falls back to a generic purchase baseline (Purchase Agreement, Seller Property Disclosure, Earnest Money Receipt when EM > 0, Lead-Based Paint Disclosure, Wire Fraud Advisory). Each missing doc comes with a severity (critical / recommended) and a one-line rationale. The response `source` field says which path ran ('configured' vs 'baseline'); the generic baseline is purchase-only, so a non-purchase deal with no configured set returns nothing. On configured items, neededFrom names the party who owes it, lastRequestedAt is when a request last went out, and alreadyChased says Sofia or a follow-up plan is already chasing it. possibleFile names a file on the deal that may be the item; it is not confirmed, so say so.
 
 *Requires `read`.*
 
@@ -14687,14 +14709,15 @@ Get a single buyer offer with its full revision history. Returns the thread summ
 
 ### `get_open_tasks`
 
-Get open tasks (not completed, not skipped), across the whole org or filtered to one transaction. For questions such as what tasks the user has, what is open or overdue on a deal, or whether a task is on the report or was sent to someone. Returns name, due date, priority, assigned user, the transaction the task belongs to, and each task's SitRep report flag, the parties it was marked sent to, its status from its status list, and any waiting portal "marked done" request. Takes optional transactionId, scope, assigneeUserId, search and includeSubtasks; status "closed" reads completed or skipped tasks, and taskId reads one task in full, including the names in its status list. With transactionId, the result also has summary: the deal's total, complete, pending and overdue task counts. It returns tasks only, not contract key dates.
+Get open tasks (not completed, not skipped), across the whole org or filtered to one transaction. For questions such as what tasks the user has, what is open or overdue on a deal, or whether a task is on the report or was sent to someone. Returns name, due date, priority, assigned user, the transaction the task belongs to, and each task's SitRep report flag, the parties it was marked sent to, its status from its status list, and any waiting portal "marked done" request. Takes optional transactionId, scope, assigneeUserId, search and includeSubtasks; dueFrom and dueTo (inclusive, the same date twice for one day) list the tasks due on a day or in a range, and skip continues a dated list that was cut; status "closed" reads completed or skipped tasks, and taskId reads one task in full, including the names in its status list. With transactionId, the result also has summary: the deal's total, complete, pending and overdue task counts. It returns tasks only, not contract key dates.
 
 *Requires `read`.*
 
 **Gotchas**
 
 - Lists open top-level tasks by default; pass status "closed" for completed or skipped tasks and includeSubtasks to add subtasks.
-- totalCount is the number of tasks returned (capped by limit). when the list was cut, matchingCount is how many matched and hasMore is true; say "N of matchingCount", and pass `search` to narrow.
+- totalCount is the number of tasks returned (capped by limit). when the list was cut, matchingCount is how many matched and hasMore is true; say "N of matchingCount", and pass dueFrom and dueTo, or search for words in the task's name, to narrow.
+- For tasks due on a day or in a range pass dueFrom and dueTo (yyyy-MM-dd); a cut dated list is continued with the skip the result names.
 - Pass taskId for one task's full detail; list lines show the report flag, sent-to boxes, status and portal request only when they differ from the default.
 - With transactionId, summary counts every top-level task on the deal (total, complete, pending, overdue), whatever search, status or limit narrowed the list to.
 
@@ -14779,7 +14802,7 @@ Get one Playbook's contents: its name, scope (transaction type / side / category
 
 ### `get_portal_link`
 
-Get the deal's client portal link: the newest active Buyer/Seller link that is not tied to one recipient, which lets the buyer or seller view the deal timeline and the documents shared with them; for when the user wants to send a client their portal link. It never returns the Agent link (which shows commissions and the TC fee, and showing and lockbox details when the organization turns them on) or a link made for one person. People cannot upload documents through a portal link. Also returns the iCal feed URL (for subscribing to deadlines in Apple Calendar / Google Calendar / Outlook). Returns PORTAL_NOT_FOUND when the deal has no such link, even if it has an Agent link or a recipient's link; this tool cannot create a link (a Buyer/Seller link is created in the DocJacket UI).
+Get the deal's client portal link: the newest active Buyer/Seller link that is not tied to one recipient, which lets the buyer or seller view the deal timeline and the documents shared with them; for when the user wants to send a client their portal link. It never returns the Agent link (which shows commissions and the TC fee, and showing and lockbox details when the organization turns them on) or a link made for one person. People cannot upload documents through a portal link. Also returns the iCal feed URL (for subscribing to deadlines in Apple Calendar / Google Calendar / Outlook). Returns PORTAL_NOT_FOUND when the deal has no such link, even if it has an Agent link or a recipient's link; this tool creates no link (a general Buyer/Seller link is made in the DocJacket UI).
 
 *Requires `read`.*
 
@@ -15030,7 +15053,7 @@ Get the reviewed real-estate rules that govern this deal's key dates and tasks: 
 
 ### `get_upcoming_key_dates`
 
-Get upcoming Key Dates across all active transactions in the current organization in one call, for questions such as what is due this week. Returns dates due within the next N days (default 14, max 60), joined with the transaction address and sorted soonest-first, each with appointmentTime (HH:mm in timeZone) when it has a time. Completed / waived / closed deals are already excluded. It does not return overdue dates (summary.overdue is always 0). totalCount is every date due inside the horizon; when truncated is true the page is not all of them, and hint says how to page with offset or lower horizonDays. summary counts cover the returned page only.
+Get upcoming Key Dates across all active transactions in the current organization in one call. It holds no tasks. Returns dates due within the next N days (default 14, max 60), joined with the transaction address and sorted soonest-first, each with appointmentTime (HH:mm in timeZone) when it has a time. Completed / waived / closed deals and deals On Hold are already excluded. It does not return overdue dates (summary.overdue is always 0). totalCount is every date due inside the horizon; when truncated is true the page is not all of them, and hint says how to page with offset or lower horizonDays. summary counts cover the returned page only.
 
 *Requires `read`.*
 
@@ -15199,7 +15222,7 @@ List recently-uploaded documents in the caller's organization, with enough metad
 
 ### `list_earnest_money`
 
-List the earnest-money (EMD) status of this organization's active deals in one call; status not_received returns only deals missing their deposit. For questions such as whether all the EMD is in across the deals. Each deal shows its address, the amount, who holds it, the Earnest Money Due date, the received date, any additional (second) deposit amount and due date, and a status of received (a recorded receipt, or Earnest Money Due marked done), not_received (with overdue true when the due date has passed), waived, or none_on_file (nothing records a deposit); the counts per status cover every active deal. Returns up to 100 deals (default 50, newest first; truncated is true when more exist). Active means the Deals list's open view. It changes nothing. A member limited to their own deals sees only those.
+List the earnest-money (EMD) status of this organization's active deals in one call; status not_received returns only deals missing their deposit. For questions such as whether all the EMD is in across the deals. Each deal shows its address, the amount, who holds it, the Earnest Money Due date, the received date, any additional (second) deposit amount and due date, and a status of received (a recorded receipt, or Earnest Money Due marked done), not_received (with overdue true when the due date has passed and the deal is not On Hold), waived, or none_on_file (nothing records a deposit); the counts per status cover every active deal. Returns up to 100 deals (default 50, newest first; truncated is true when more exist). Active means the Deals list's open view. It changes nothing. A member limited to their own deals sees only those.
 
 *Requires `read`.*
 
@@ -15465,14 +15488,14 @@ List DocJacket's starter Playbooks (ready-made deal checklists) for one US state
 
 ### `list_playbooks`
 
-List THIS organization's Playbooks (the checklists under Templates → Playbooks → My Playbooks): name, state, side, transaction type, whether active, default or preferred, whether it was copied from a DocJacket starter, how many deals use it, and how many key dates, tasks, documents and emails it holds. For questions such as which Playbooks exist for a state or why a deal got a checklist. It returns counts, not the items. Archived Playbooks are left out unless include_archived is true. Each Playbook carries lifecycle_status (active, inactive or archived), and duplicate_group names a set of identical copies (same source, state, side and counts).
+List THIS organization's Playbooks (the checklists under Templates → Playbooks → My Playbooks): name, state, side, transaction type, active, default or preferred, copied from a DocJacket starter, deals using it, and counts of key dates, tasks, documents and emails. For questions such as which Playbooks exist for a state or why a deal got a checklist. Counts only, not the items. Archived Playbooks are left out unless include_archived is true. Each has lifecycle_status (active, inactive or archived), and duplicate_group names likely copies of one Playbook (same name apart from a copy suffix, and the same source, state, side and counts).
 
 *Requires `read`.*
 
 **Gotchas**
 
 - A Playbook is a checklist — the rows on Templates → Playbooks → My Playbooks. Inactive ones are listed (marked is_active=false); archived ones only with include_archived=true (lifecycle_status=archived).
-- duplicate_group is set only when two or more listed Playbooks share a source, state, side and all four counts: likely copies of each other.
+- duplicate_group is set only when two or more listed Playbooks are likely copies of one Playbook (same name apart from a copy suffix, and the same source, state, side and counts).
 - is_system_copy = true means the Playbook began as a DocJacket starter; copying made it the organization's, but its content was not authored by the firm.
 - docjacket_library.count is DocJacket's shared library (the DocJacket Playbooks tab). Those are NOT this organization's Playbooks. A starter is copied into the organization when a draft is started from it or when it is applied to a deal (apply_playbook takes the starter's templateId from the DocJacket Playbooks list).
 - deal_folders are the legacy Playbook wrappers (Deal Folders) — a bundle of one of these checklists plus document lists. Most organizations have none; that does not mean they have no Playbooks.
@@ -15489,7 +15512,7 @@ List THIS organization's Playbooks (the checklists under Templates → Playbooks
 
 ### `list_setup_items`
 
-List this organization's items of one setup kind (contact roles, custom fields, document categories, document sections, vendor categories, deal field options (type, side, financing type, property type), financing programs, key-date statuses, the order of key-date statuses, the order of each list Settings can drag, the deal stage of each Playbook phase, deal statuses, Waiting On options, contingency types or brokerages and teams), each with its id, name, whether it is active or a DocJacket system item, and its current fields. For finding the id and the field names needed to edit or archive one of these items. Archived items are listed only with includeArchived true. It reads and changes nothing, except that, like the vendor directory page, it adds the default vendor categories or deal field options to an organization that has none yet. The phase_status kind holds the saved answer to which deal status, also called the stage, a new task starts in for each Playbook phase: Pre-Contract, Under Contract, Due Diligence, Pre-Closing, Closing and Post-Closing.
+List this organization's items of one setup kind (contact roles, custom fields, document categories, document sections, vendor categories, deal field options (type, side, financing type, property type), financing programs, key-date statuses, the order of key-date statuses, the order of each list Settings can drag, the deal stage of each Playbook phase, deal statuses, Waiting On options, contingency types, holidays or brokerages and teams), each with its id, name, whether it is active or a DocJacket system item, and its current fields. For finding the id and the field names needed to edit or archive one of these items. Archived items are listed only with includeArchived true. It reads and changes nothing, except that, like the vendor directory page, it adds the default vendor categories or deal field options to an organization that has none yet. The phase_status kind holds the saved answer to which deal status, also called the stage, a new task starts in for each Playbook phase: Pre-Contract, Under Contract, Due Diligence, Pre-Closing, Closing and Post-Closing.
 
 *Requires `read`.*
 
@@ -15502,6 +15525,7 @@ List this organization's items of one setup kind (contact roles, custom fields, 
 - document_section lists organization folders only; the folders of one deal are not listed.
 - vendor_category: an organization with no vendor categories gets the defaults on the first read, as the vendor directory page does.
 - deal_field_option: the options of a deal's Type, Side, Financing Type and Property Type pickers; field is the list. A built-in one can be hidden, shown and made the default but not edited, as in Settings.
+- holiday: this year's and next year's dates, and those that repeat; turned-off ones are listed too, marked. year lists another year.
 - financing_program: the organization's named loan programs; baseLoanType is the loan type each counts as.
 - contingency_type: the contingencies deals track; name is what the Contingencies card shows. missingDefaults names built-in ones this organization does not have; save_setup_item with that name brings one back.
 - waiting_on_status: the options of a deal's Waiting On picker; name is what the picker shows. A seeded option can be archived and shown but not edited, as in Settings.
@@ -15745,7 +15769,7 @@ Read the text of a document on a deal, a part at a time. Takes a documentId and 
 
 ### `read_playbook`
 
-Read one of the user's own Playbooks, filtered: its tasks (name, key date, phase, due rule, condition, how many emails, and each task's subtasks) or its document lists (conditions and documents). For questions such as which Playbook uses which list, or picking tasks and lists to copy into the draft. Only the account's own active Playbooks can be read, never a DocJacket starter. Read only. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
+Read one of the user's own Playbooks, or the ready-made task list that fits the draft (ready_made), filtered: its tasks (name, key date, phase, due rule, condition, how many emails, and each task's subtasks) or its document lists (conditions and documents). For questions such as which Playbook uses which list, or picking tasks and lists to copy into the draft. Only the account's own active Playbooks can be read, and the tasks of that list. Read only. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
 
 *Requires `read`.*
 
@@ -15804,7 +15828,7 @@ Diagnose what is wrong with one deal in one call: its key dates, tasks, side, ag
 - TRANSACTION_NOT_FOUND covers a missing id, another organization's deal, and a deal the caller's role may not see.
 - A not_overdue_contract_start note means nothing to do: never suggest completing an Effective Date or Contract Date to clear a badge.
 - fix.available false means the fixing tool is not built yet; tell the user what is wrong and where, and do not invent a control.
-- Checked: key dates, open tasks (overdue ones too), the side, who holds the agent seats (and anyone added automatically), the portal's Team Member Card, Documents Needed rows not received, items waiting for approval in Review, and failed or held scheduled emails. Email threads, file contents, signatures, reminders and send-later emails are not.
+- Checked: key dates, open tasks (overdue ones too), the side, who holds the agent seats (and anyone added automatically), the portal's Team Member Card, Documents Needed rows not received, items waiting for approval in Review, failed or held scheduled emails, and failed send-later emails. Email threads, file contents, signatures, reminders, task emails and waiting send-later emails are not.
 - contract_dates_compared lists the key dates compared with the contract. Empty means none could be compared, never that they match.
 - key_date_check_against_contract means it is not clear which date is right: ask the user one short question, and never say the saved date is wrong.
 - documents_not_tracked means the deal has no Documents Needed rows: say documents are not tracked, never that one is missing or received.
@@ -16102,7 +16126,7 @@ Copy document lists from another of the user's own Playbooks into the draft. For
 
 ### `copy_tasks`
 
-Copy tasks from another of the user's own Playbooks into the draft in one call, with their emails: the server picks the tasks, points each at the draft's own key dates, keeps the timing, conditions, assignee and email settings as they are, and skips tasks already in the draft by name. For reusing tasks from an existing Playbook. A task's subtasks come with it; a subtask is never copied on its own. Tasks are chosen with all, keyDates, phases or names. It returns the counts and what was skipped; nothing is saved to the account. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
+Copy tasks from another of the user's own Playbooks into the draft in one call, with their emails, or without emails from the ready-made list that fits the draft (ready_made): the server picks the tasks, points each at the draft's own key dates, keeps the timing, conditions, assignee and email settings as they are, and skips tasks already in the draft by name. For reusing tasks from an existing Playbook. A task's subtasks come with it; a subtask is never copied on its own. Tasks are chosen with all, refs, keyDates, phases or names. It returns the counts and what was skipped; nothing is saved to the account. It acts on the Playbook draft named by sessionId, from starting or listing the caller's drafts.
 
 *Requires `draft`.*
 
@@ -16204,7 +16228,7 @@ Change some fields on several existing tasks in the draft at once, for example m
 
 ### `import_playbook_materials`
 
-Turn the user's own checklist (and, optionally, their own email templates) into a Playbook draft: key dates, tasks with the user's exact task names, drafted email templates, and each template attached to the task that sends it, held for review. For when the user has an existing checklist to bring into a new Playbook or add to one they have (an improve_playbook draft): there it adds only what the Playbook lacks and names what was already there. It takes the draft's sessionId, the text of the checklist and, optionally, a template pack. It writes draft lines only, adds to what the draft already has, and returns counts, questions for the user (what is missing) and any items it left out because the checklist does not contain them. It also drafts the Required Documents List the checklist names, and with part documents it drafts only that list. It never invents tasks or documents and never changes what a Playbook already has. Nothing is saved to the account until the draft is committed. Over MCP, send the checklist's text; an attachment id works only in the DocJacket app.
+Turn the user's own checklist (and, optionally, their own email templates) into a Playbook draft: key dates, tasks with the user's exact task names, drafted email templates, and each template attached to the task that sends it, held for review. For when the user has an existing checklist to bring into a new Playbook or add to one they have (an improve_playbook draft): there it adds only what the Playbook lacks and names what was already there. It takes the draft's sessionId, the text of the checklist and, optionally, a template pack. It writes draft lines only, adds to what the draft already has, and returns counts, questions for the user (what is missing) and any items it left out because the checklist does not contain them. It also drafts the Required Documents List the checklist names, and with part documents it drafts only that list. Part templates drafts only email templates, onto the tasks the draft has. It never invents tasks or documents and never changes what a Playbook already has. A checklist that holds several lists, each for its own kind of deal, returns their names in lists and writes nothing until you call again with list. Nothing is saved to the account until the draft is committed. Over MCP, send the checklist's text; an attachment id works only in the DocJacket app.
 
 *Requires `draft`.*
 
@@ -16214,6 +16238,7 @@ Turn the user's own checklist (and, optionally, their own email templates) into 
 
 - On a new Playbook, calling it twice adds the lines twice; on an existing one the second call adds nothing new. Part documents twice adds a second list.
 - Document names are the checklist's own words; one the checklist does not contain is left out and listed in dropped. A document with no matching category is added without one and counted in the no_category question.
+- Part templates takes exactly one of emailTemplatesText and emailTemplatesAttachmentId and no checklist, and needs a draft that has tasks. Sending the same emails again adds nothing.
 - Task names are the user's own words; a name the checklist does not contain is left out and listed in dropped.
 - A refused call (for example AI_USAGE_PAUSED) wrote nothing.
 
@@ -16233,7 +16258,7 @@ Log a non-send activity against a transaction: phone call, meeting, in-person ha
 
 ### `manage_document`
 
-Change files on one deal, up to 10 in one call: approve, reject, mark reviewed or ask for a revision; rename; change the document type or category; move to one of the deal's folders; archive a file or bring an archived one back. For reviewing, renaming, filing or archiving documents already on a deal. Nothing is ever deleted. Takes the transactionId and items as [\{documentId, action\}] with the field each action needs, using the deal's own document ids, folders and the organization's categories. Each change runs at once and comes back with before and after for each file and an undo handle good for 7 days; a category change also moves the file's Documents Needed link, and the result says which row. It does not upload, extract, share, or send a file for signature, or change what the client portal shows. To move every file in a folder, pass one item with action move_to_folder, fromFolder and toFolder.
+Change files on one deal, up to 10 in one call: approve, reject, mark reviewed or ask for a revision; rename; change the document type or category; move to one of the deal's folders; archive a file or bring an archived one back. For reviewing, renaming, filing or archiving documents already on a deal. It never deletes a file; a person can delete one for good on the deal's Documents tab. Takes the transactionId and items as [\{documentId, action\}] with the field each action needs, using the deal's own document ids, folders and the organization's categories. Each change runs at once and comes back with before and after for each file and an undo handle good for 7 days; a category change also moves the file's Documents Needed link, and the result says which row. It does not upload, extract, share, or send a file for signature, or change what the client portal shows. To move every file in a folder, pass one item with action move_to_folder, fromFolder and toFolder.
 
 *Requires `draft`.*
 
@@ -16247,7 +16272,7 @@ Change files on one deal, up to 10 in one call: approve, reject, mark reviewed o
 
 ### `manage_document_checklist`
 
-Change rows on one deal's Documents Needed list, up to 10 in one call: mark a row received without a file or undo that, attach a document already on the deal to a row or detach it, mark any row as not needed on this deal or put it back, and mark a received row fully executed or undo that. For keeping a deal's Documents Needed list in step with what has arrived. Takes the transactionId and items as [\{rowId, action\}], with documentId for link_file, using the deal's own row and document ids. Each change is checked the way the Documents Needed list checks it, runs at once, and comes back with before and after for each row and an undo handle good for 7 days. It does not upload, rename or remove a document, add or remove a row, or send a document request.
+Change rows on one deal's Documents Needed list, up to 10 in one call: mark a row received without a file or undo that, attach a deal document to a row, move it, or detach it, mark any row as not needed on this deal or put it back, and mark a received row fully executed or undo that. For keeping a deal's Documents Needed list in step with what has arrived. Takes the transactionId and items as [\{rowId, action\}], with documentId for link_file or move_file, using the deal's own row and document ids. Each change is checked the way the Documents Needed list checks it, runs at once, and comes back with before and after for each row and an undo handle good for 7 days. It does not upload, rename or remove a document, add or remove a row, or send a document request.
 
 *Requires `draft`.*
 
@@ -16385,13 +16410,19 @@ Suggest a whole set of tasks for the Playbook draft from what the user described
 
 ### `reassign_task`
 
-Assign a task to ONE of: a team member (assigneeUserId), a contact on this deal (contactId), or a contact role (contactRoleId), or remove an assignee: clearAssignedToUser = true removes the team member, clearAssignee = true removes the contact/role assignee (send both to remove both). For when the user says who a task should belong to. Takes the taskId and one of those fields, with a teammate's member id. assignToSofia = true gives any open task on a deal to Sofia, on its own; with it, requiredDocumentId names the open Documents Needed row that finishes the task: Sofia completes the task when that document is filed. The change is made immediately.
+Assign a task to ONE of: a team member (assigneeUserId), a contact on this deal (contactId), or a contact role (contactRoleId), or remove an assignee: clearAssignedToUser = true removes the team member, clearAssignee = true removes the contact/role assignee (send both to remove both). For when the user says who a task should belong to. Takes the taskId and one of those fields, with a teammate's member id. assignToSofia = true gives any open task on a deal to Sofia, on its own; with it, requiredDocumentId names the open Documents Needed row that finishes the task: Sofia completes the task when that document is filed. The change is made immediately. Several tasks of one deal: taskIds or allOpenTasks, with assigneeUserId only; previewed first, no undo.
 
 *Requires `draft`.*
 
+**Example call**
+
+```json
+{"taskId":"5b7d9f1a-2c3e-4a5b-8c7d-9e0f1a2b3c4d","assigneeUserId":"1a2b3c4d-5e6f-4a1b-9c2d-3e4f5a6b7c8d"}
+```
+
 ### `reschedule_task`
 
-Moves a task's due date (dueDate, YYYY-MM-DD) or removes it (clearDueDate = true). A date set on a task that follows a rule stays on that date and no longer follows the rule. Sets a relative rule (dueRule: days 0-365 before or after a key date such as Closing Date), lets a held task follow its stored rule again (followRule), or drops the rule and keeps the date (dropRule). Tasks due 'N days after' this one are re-dated too. A task that is already completed or skipped cannot be rescheduled; that is refused.
+Moves a task's due date (dueDate, YYYY-MM-DD) or removes it (clearDueDate = true). A date set on a task that follows a rule stays on that date and no longer follows the rule. Sets a relative rule (dueRule: days 0-365 before or after a key date such as Closing Date), lets a held task follow its stored rule again (followRule), or drops the rule and keeps the date (dropRule). Tasks due 'N days after' this one are re-dated too. A task that is already completed or skipped cannot be rescheduled; that is refused. Several tasks of one deal: taskIds or allOpenTasks, with shiftDays or dueDate; previewed first, no undo.
 
 *Requires `draft`.*
 
@@ -16773,7 +16804,7 @@ Archive up to 50 of this organization's Playbooks by id, for example duplicate o
 
 - Archive is not delete: an archived Playbook can be restored with restore_playbooks, and deals that used it keep everything.
 - A default Playbook is refused (is_default): make another Playbook of that kind the default, or stop this one being the default (set_default_playbook with isDefault: false), then archive it.
-- duplicate_group on list_playbooks groups identical copies; keep one and archive the rest.
+- duplicate_group on list_playbooks groups likely copies of one Playbook (same name apart from a copy suffix, and the same source, state, side and counts). Keep one and archive the rest only when the person asks for the copies to be removed.
 
 **Pairs with** [`list_playbooks`](#list_playbooks) · [`undo_playbook_archive`](#undo_playbook_archive) · [`restore_playbooks`](#restore_playbooks)
 
@@ -16785,7 +16816,7 @@ Archive up to 50 of this organization's Playbooks by id, for example duplicate o
 
 ### `archive_setup_item`
 
-Archive one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, a contingency type or a custom field, by kind and id (ids come from reading the organization's setup items). For when the user wants to remove one of them. Archived means inactive: it is hidden from pickers and lists and stays on every deal that already uses it. For a custom field, archiving hides it from deals and forms but keeps every value, and editing it with fields.isActive true brings it back with its values. It can be undone for 7 days, or the item made active again from Settings. It never deletes anything, and it does not rename or edit an item. DocJacket's own system roles cannot be archived.
+Archive one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, a contingency type, a holiday or a custom field, by kind and id (ids come from reading the organization's setup items). For when the user wants to remove one of them. Archived means inactive: it is hidden from pickers and lists and stays on every deal that already uses it. For a custom field, archiving hides it from deals and forms but keeps every value, and editing it with fields.isActive true brings it back with its values. It can be undone for 7 days, or the item made active again from Settings. It never deletes anything, and it does not rename or edit an item. DocJacket's own system roles cannot be archived. Archiving a deal status retires it everywhere; taking only its column off the pipeline is a different change, which this does not make.
 
 *Requires `actions`.*
 
@@ -16798,9 +16829,10 @@ Archive one item in an organization list: a contact role, a document category or
 - document_section: the categories and documents filed in an archived section keep it.
 - waiting_on_status: hiding keeps the option on the deals that have it; it leaves the picker and the dashboard's Waiting On widget stops counting those deals. Show it again with save_setup_item isActive true.
 - contingency_type: hiding takes it off every deal's Contingencies card and keeps the statuses already set; show it again with save_setup_item isActive true.
+- holiday: turns off the one date (every year when it repeats) and deletes nothing. For every year of a US federal holiday use save_setup_item with fields.observed false and allYears true.
 - financing_program: archiving hides the program from the picker; deals and Playbooks already on it keep it.
 - key_date_status: key dates that have an archived status keep it; it is no longer offered in the Status list.
-- transaction_status: archiving hides the status, and live deals on it leave the Deals list and Pipeline. The default status can't be archived.
+- transaction_status: archiving hides the status, and live deals on it leave the Deals list and Pipeline. The default status can't be archived. "Hide" a deal status can mean only its pipeline column (save_setup_item, transaction_status, fields.showInPipeline false) or everywhere (archive_setup_item). Unless the user said which, or the column is already off, ask which, offering both "only off the pipeline" and "archive it everywhere", before proposing either.
 - email_template: turning off keeps the template and its text; Playbook steps that name it stop sending until it is turned on. If it refuses with IMPACT_NOT_ACKNOWLEDGED, show the user the counts, then call again with acknowledgeImpact true. \{"kind":"email_template","id":"\<id from list_email_templates>"\}.
 - contact_field: a retired contact field leaves contacts and template pickers and every contact's value is kept; restore it with save_setup_item and fields.isActive true. Ids come from get_custom_fields with entity contact.
 - custom_field: a retired field disappears from deals and forms and frees its AI-extraction slot, and every stored value is kept; restore it with save_setup_item and fields.isActive true.
@@ -17833,7 +17865,7 @@ Add a 'When answered' rule to an online form, or change one: when the answer to 
 
 ### `save_setup_item`
 
-Create or edit one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, the order of key-date statuses or of another list, the deal stage a Playbook phase gives new tasks, a Waiting On option, a contingency type, a choice in a deal's Type, Side, Financing Type or Property Type picker, or a custom field (an extra field on every deal, Settings > Custom Fields). For when the user wants a new role, category, section or custom field, or to change one. It takes kind and fields, plus id to edit an existing item; the ids and each kind's fields come from reading the organization's setup items. The change is made at once and can be undone for 7 days; undoing a created item archives it. It never deletes. DocJacket's own system roles cannot be edited. It does not set a custom field's value on a deal, and a retired custom field comes back when edited with fields.isActive true.
+Create or edit one item in an organization list: a contact role, a document category or section, a vendor category, a key-date or deal status, the order of key-date statuses or of another list, the deal stage a Playbook phase gives new tasks, a Waiting On option, a contingency type, a holiday (day off), a choice in a deal's Type, Side, Financing Type or Property Type picker, or a custom field (an extra field on every deal, Settings > Custom Fields). For when the user wants a new role, category, section or custom field, or to change one. It takes kind and fields, plus id to edit an existing item; the ids and each kind's fields come from reading the organization's setup items. The change is made at once and can be undone for 7 days; undoing a created item archives it. It never deletes. DocJacket's own system roles cannot be edited. It does not set a custom field's value on a deal, and a retired custom field comes back when edited with fields.isActive true.
 
 *Requires `actions`.*
 
@@ -17845,10 +17877,11 @@ Create or edit one item in an organization list: a contact role, a document cate
 - list_setup_items(kind) lists any kind's items with their ids and current fields; call it before an edit.
 - document_section: a folder of one deal is not an organization section and is refused (NOT_FOUND).
 - vendor_category: creating one in an organization that never opened the vendor directory adds the default categories first.
-- office: a brokerage or team. create needs name; parentOfficeId makes it a team. Logo, colour, broker, signing defaults, members and agents are changed on its page: say so and open it (navigate offices).
+- office: a brokerage or team. create needs name; parentOfficeId makes it a team. Logo, colour, broker, members and agents are changed on its page: say so and open it (navigate offices).
 - waiting_on_status: an option in the deal's Waiting On picker; create needs name and phaseGroup. DocJacket's own options cannot be renamed: hide them (archive_setup_item) and add your own. isActive true shows a hidden one.
 - contingency_type: a contingency deals track (Settings > Contingencies); create needs name only. Name a built-in one that is missing (list_setup_items lists them) to bring it back. A deal's Contingencies card lists it by appliesTo (listing: deals of type Listing; purchase: all other deals; both: every deal), and also where the deal has a status saved for it, so narrowing appliesTo takes it off the other deals; hiding (archive_setup_item) keeps the statuses deals have, and isActive true shows it again. \{"kind":"contingency_type","fields":\{"name":"HOA Document Review","appliesTo":"purchase"\}\}.
 - deal_field_option: a choice in a deal's Type, Side, Financing Type or Property Type picker; create needs field and name. An option that deals use keeps its name: change displayLabel. A side counts as Buyer, Seller or Dual, whatever it is shown as. isDefault can only be true. Built-in options cannot be edited: hide them (archive_setup_item) and add your own. isActive true shows a hidden one. \{"kind":"deal_field_option","fields":\{"field":"type","name":"Lease"\}\}.
+- holiday: create needs name and date; work out the date with its year ("the Friday after Thanksgiving"). A US federal holiday is only turned off or on. To stop observing one: archive_setup_item turns off that one date; for every year send fields.observed false and allYears true with any of its ids. \{"kind":"holiday","fields":\{"name":"Day after Thanksgiving","date":"2027-11-26"\}\}.
 - financing_program: a named loan program (e.g. PHFA Keystone Government) that counts as one base loan type; create needs name and baseLoanType. A Playbook can be limited to it and a deal can be put on it (update_deal financingProgram).
 - key_date_status: name is the label. An organization's first change makes its own copy of DocJacket's statuses; a DocJacket status id then edits that copy.
 - key_date_status_order: id order. Send fields.order with the status ids first to last (ids from list_setup_items); ones left out follow in their present order, so to put one second send the first id and then it. \{"kind":"key_date_status_order","id":"order","fields":\{"order":["1","4"]\}\}.
@@ -17963,7 +17996,7 @@ Prepares a preview of an email that carries chosen PDF documents of a deal to th
 
 ### `send_document_request`
 
-Prepares a preview of an email requesting a missing document (inspection report, seller disclosure, etc.) from a specific contact on the deal, and sends nothing. For chasing a document the deal is still missing. Pass requiredDocumentIds when the request is for items on the deal's Documents Needed list. It returns one of two statuses. "parked_for_review": the email waits in DocJacket's review queue for a team member to approve and has not been sent (reviewReason says why). "awaiting_confirmation": the result carries the complete email as preview (recipients, subject, full body, attachments) and a confirmCode; sending happens only through confirm_email_send with that confirmCode, and an unconfirmed email waits in the review queue. The recipient must be a contact on the deal. With sendAt (and optionally sendAtTimezone) the preview shows the resolved send time, and a confirmed email is scheduled for that time.
+Prepares a preview of an email requesting a missing document (inspection report, seller disclosure, etc.) from a specific contact on the deal, and sends nothing. For chasing a document the deal is still missing. Only the deal is required: from recipientRole alone, DocJacket picks the person, the open items needed from them and the words; items all_missing adds the open items nobody is marked for. Picked items that may already be on the deal or are being asked for are left out. Pass requiredDocumentIds when the request is for items on the deal's Documents Needed list; without them, named items are matched by name. The preview says when an item is already received, may be on the deal or is being asked for. It returns one of two statuses. "parked_for_review": the email waits in DocJacket's review queue for a team member to approve and has not been sent (reviewReason says why). "awaiting_confirmation": the result carries the complete email as preview (recipients, subject, full body, attachments) and a confirmCode; sending happens only through confirm_email_send with that confirmCode, and an unconfirmed email waits in the review queue. The recipient must be a contact on the deal. With sendAt (and optionally sendAtTimezone) the preview shows the resolved send time, and a confirmed email is scheduled for that time.
 
 *Requires `actions`.*
 
@@ -17978,7 +18011,7 @@ Prepares a preview of an email requesting a missing document (inspection report,
 **Example call**
 
 ```json
-{"transactionId":"00000000-0000-0000-0000-000000000000","recipientRole":"lender","recipientContactId":"00000000-0000-0000-0000-000000000001","documentTypes":["appraisal"],"subject":"Appraisal for 123 Main","bodyHtml":"<p>Hi Dana, could you send the appraisal as soon as it is ready?</p>"}
+{"transactionId":"00000000-0000-0000-0000-000000000000","recipientRole":"lender"}
 ```
 
 ### `send_email_to_agent`
@@ -18377,7 +18410,7 @@ Change fields that are already on a form template: rename a label, make it requi
 
 ### `update_reminder`
 
-Change an UNSENT reminder: how many days before its deadline it fires (daysBeforeReminder), the time of day, who it goes to (recipientEmails / recipientRoles; role names match EXACTLY, e.g. 'Listing Agent'; teammates via recipientUserIds; isInternalOnly for team-only), the email template or the note. For when the user wants a scheduled reminder changed. Takes the reminderId and only the fields to change; the rest are kept. A reminder that was already sent, or a personal 'My Reminders' reminder, cannot be changed; that is refused. One that waits for approval is changed in Review.
+Change an UNSENT reminder: how many days before its deadline it fires (daysBeforeReminder), the time of day, who it goes to (recipientEmails / recipientRoles; role names match EXACTLY, e.g. 'Listing Agent'; teammates via recipientUserIds; isInternalOnly for team-only), the email template or the note. deadlineDate moves a one-time (Quick:) reminder to another date. One counted from a key date or a task due date moves only by daysBeforeReminder. For when the user wants a scheduled reminder changed. Takes the reminderId and only the fields to change; the rest are kept. A reminder that was already sent, or a personal 'My Reminders' reminder, cannot be changed; that is refused. One that waits for approval is changed in Review.
 
 *Requires `actions`.*
 
@@ -20269,6 +20302,17 @@ The card's title follows these rules:
 
 If you still see yourself as the agent, check three things: **Portal branding** is **My company**, your sign-in email isn't the email on the deal's Buying Agent or Listing Agent contact, and the deal's agent contact is filled in. The **Portal** tab preview shows the result for a given link.
 
+## Language choice
+
+You can let clients and agents read their portal in another language. Spanish is available today.
+
+1. Go to **Settings > Advanced > Client Portal**.
+2. Under **Language choice**, turn on **Let clients and agents read their portal in another language.** **Español** is ticked with it.
+
+Every client portal and agent portal of your organization then shows a language menu in its header. The choice is off until you turn it on, and only someone who can change your organization's settings can change it. To stop offering Spanish, turn the switch off or untick **Español**; the portals show English again the next time they are opened.
+
+The translation is automatic. Some text may stay in English for a few seconds, or until the next visit. Prices, addresses, names, phone numbers and email addresses stay as written, and the portal says the English text is the official one. PDFs, emails and calendar feeds stay in English. Translation counts toward your organization's AI usage.
+
 ## Live preview
 
 The preview panel shows the selected portal link in an embedded mobile or desktop frame. Use it to confirm what that exact recipient will see before you send the link.
@@ -20363,6 +20407,10 @@ Clients can use the portal actions to:
 - Download shared documents when downloads are enabled
 - Copy a live calendar feed for the visible key dates
 - Switch between properties when the same contact has access to more than one active transaction
+
+## Reading the portal in Spanish
+
+When your coordinator offers it, a globe button in the portal header lists **English** and **Español**. Pick **Español** to read headings, statuses, dates, tasks and key dates in Spanish. The portal remembers the choice on that device. Addresses, names, prices, phone numbers and email addresses stay as written. The translation is automatic, so some parts may be in English, and the English text is the official one.
 
 ## What clients don't see
 
@@ -20469,6 +20517,10 @@ Each transaction card can show:
 ![Agent portal hub with active transaction cards, calendar shortcuts, document counts, pending task counts, and View Details actions](/img/client-portal/agent-portal-hub.png)
 
 The cards never show the TC fee or commissions; only a deal's own portal does (see [Commissions and the TC fee](#commissions-and-the-tc-fee)). The hub is meant for quick triage. Agents can see which deals are active, how many visible documents and pending tasks are available, then use **Calendar** for the transaction feed or **View Details** to open the full portal for one deal.
+
+## Reading the agent portal in Spanish
+
+When your coordinator offers it, a globe button in the header lists **English** and **Español**. The choice applies to the agent portal and to the deals you open from it on that device. See [Language choice](./setting-up-the-portal.mdx#language-choice).
 
 ## The other side's agent
 
@@ -20733,6 +20785,8 @@ You can send the portal link by:
 - **Contacts tab > Send Portal Links** — Select transaction contacts and choose email, text, or both for each one
 - **Copy and paste** — Copy the link URL and share it however you prefer (email, text, etc.)
 - **Transaction Contacts tab** — Use each contact card to create, copy, regenerate, or revoke that contact's portal link
+
+For the other side's agent, open the deal's **Portal** tab and click **Send this deal's link** on the **Agent portal** card. See [The other side's agent](./portal-for-agents.mdx#the-other-sides-agent).
 
 If DocJacket can't tell whether an invitation email went out, it says it is not confirmed. Check your Sent folder before you send it again. See [If something fails after a send](../messages/how-email-sending-works.mdx#after-a-send).
 
@@ -22876,6 +22930,8 @@ From this page, you can:
 - Hide statuses that should no longer appear
 - Delete eligible custom statuses
 
+You can also ask Sofia in any chat to add or change a status. She shows the change on a card, and nothing is saved until you approve it. This is for people who can change your organization's settings.
+
 Active non-offer statuses appear as columns on the Pipeline page's **Transactions** tab and as options in transaction status filters. Closed and cancelled status types are terminal; moving a transaction from an open status into one of those types closes out related pending workflow.
 
 System statuses are protected. You can hide or reorder them, but you cannot rename, edit, or delete system statuses. The default status cannot be hidden until another status is set as the default. Non-system statuses can be edited or deleted when allowed by the current data; statuses currently used by transactions must be reassigned before deletion.
@@ -23088,7 +23144,7 @@ Document statuses with existing usage cannot be deleted. Change the affected doc
 
 For the full steps, including how to approve a file, see [Approve a document or set its review status](../documents/uploading-documents.mdx#approve-a-document-or-set-its-review-status).
 
-Statuses you create here appear on a transaction's **Documents** tab, **Files** subtab (Documents Received). Only active statuses are offered. There are three ways to set one:
+Statuses you create here appear on a transaction's **Documents** tab, **Files** subtab. Only active statuses are offered. There are three ways to set one:
 
 - Click the status badge on a file's row (its tooltip reads "Click to change status") and pick a status.
 - Open the row's **...** menu, or right-click the row, and choose **Set status**. Use this when the **Document Status** column is out of view on a smaller window.

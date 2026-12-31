@@ -54,7 +54,7 @@ A limited member is "on" a deal when any one of these is true:
 
 - The deal is **assigned** to them
 - They **created** the deal
-- They are **listed on the deal as an agent** (a contact on the deal with their email address and an agent role, such as Listing Agent or Buyer's Agent)
+- They are **listed on the deal as an agent** (a contact on the deal with their email address and an agent role, such as Listing Agent or Buying Agent)
 - They are **assigned a task** on the deal. An assigned task shares the whole deal with that person, so assign a task to bring someone onto a deal without reassigning it.
 
 For a limited member, a deal they aren't on behaves as if it doesn't exist. It doesn't appear in the deal list, pipeline, search, Tasks, Calendar, the dashboard, Sofia's answers, or the morning brief, and opening its link shows **Transaction not found** (or **Listing not found** for a listing).
@@ -122,7 +122,7 @@ You assign these roles when adding contacts to a transaction. Common examples in
 
 **Agents**
 
-- Listing Agent, Buyer's Agent
+- Listing Agent, Buying Agent
 
 **Legal & Title**
 
@@ -134,11 +134,11 @@ You assign these roles when adding contacts to a transaction. Common examples in
 
 **Service Providers**
 
-- Home Inspector, Appraiser, Surveyor, Contractor
+- Home Inspector, Appraiser, Surveyor
 
 **Other**
 
-- Property Manager, HOA Contact, Insurance Agent
+- Property Manager, HOA Contact, Insurance Rep
 
 These roles help DocJacket organize contacts, fill smart fields, resolve recipient roles in emails, and show the right people on reports.
 
