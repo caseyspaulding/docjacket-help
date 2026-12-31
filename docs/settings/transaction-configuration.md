@@ -58,6 +58,8 @@ From this page, you can:
 - Hide statuses that should no longer appear
 - Delete eligible custom statuses
 
+You can also ask Sofia in any chat to add or change a status. She shows the change on a card, and nothing is saved until you approve it. This is for people who can change your organization's settings.
+
 Active non-offer statuses appear as columns on the Pipeline page's **Transactions** tab and as options in transaction status filters. Closed and cancelled status types are terminal; moving a transaction from an open status into one of those types closes out related pending workflow.
 
 System statuses are protected. You can hide or reorder them, but you cannot rename, edit, or delete system statuses. The default status cannot be hidden until another status is set as the default. Non-system statuses can be edited or deleted when allowed by the current data; statuses currently used by transactions must be reassigned before deletion.

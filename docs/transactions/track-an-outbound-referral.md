@@ -25,7 +25,7 @@ Creating statuses, custom fields and document types needs an owner or admin. Do 
 
 :::note Two traps
 - **Do not name the field "Commission Amount".** That name is a built-in DocJacket field, so DocJacket refuses a custom field with that name. Use **Referral Fee Amount** instead.
-- **Do not use the deal's built-in Referral Fee box for this.** That box is for a fee on an incoming referral, where someone referred a client to you. It is not used for a fee you are owed on a client you refer out.
+- **Do not use the deal's built-in Referral Fee box for this.** That box is for a fee on an incoming referral, where someone referred a client to you. It is not used for a fee you are owed on a client you refer out. To record a fee on an incoming referral, open the deal, click **Edit**, open the **Details** section and fill in **Referral Fee** under **Listing Details**. The fee then shows in **Financial Summary** on the deal's **Overview** tab.
 :::
 
 ## For each referral
