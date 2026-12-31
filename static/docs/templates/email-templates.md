@@ -177,7 +177,7 @@ If the card says **No files yet**, nothing has been uploaded to the File Library
 
 Two limits to know:
 
-- **Task reminder emails don't include File Library files.**
+- **Which automatic emails carry it.** Emails that a task, a schedule or an Automation Rule sends with the template carry the file. Reminder emails don't; they carry only the deal documents the template asks for.
 - **Who sees File Library in Settings.** The **File Library** page (under **Emails & Alerts**) shows in the Settings menu for owners and admins. Other team members see it only when an owner or admin has turned on **Advanced settings** for their role in **Settings > Roles**. Only an owner or admin can upload, edit or remove files. Anyone editing a template can tick the library's files in the template editor.
 
 ## Preview and testing
