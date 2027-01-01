@@ -3639,6 +3639,41 @@ If you don't see the **Calculators** tab, you may have hidden it. Open the **Ove
 - **Agent Net** — What the agent takes home after fees. You can also save a client agent's default TC fee from here. See [Add your client agents](../contacts/add-your-client-agents.mdx).
 - **Seller Net Sheet** — Estimated proceeds to the seller
 
+## TRID Dates: Loan Estimate and Closing Disclosure dates
+
+Use **TRID Dates** to work out the Loan Estimate and Closing Disclosure dates under the federal 3-business-day rule. Open **Calculators** on a deal and pick **TRID Dates** (it opens first).
+
+### What you enter
+
+- **Application received**: the date the lender received the application.
+- **Loan Estimate sent**: the date the Loan Estimate went out.
+- **Closing Disclosure sent**: the date the Closing Disclosure went out.
+- **CD delivery method**: **Mail or email (3 BD presumption)** counts the Closing Disclosure as received 3 business days after it was sent. **In person (same-day receipt)** counts it as received the day it was sent.
+- **Planned closing date**: filled in from the deal's closing date when the deal has one. You can change it.
+
+Here **BD** means business day. The calculator counts every calendar day except Sundays and federal holidays; Saturdays count as business days.
+
+### What it shows
+
+- **LE deadline (3 BD after app)**: 3 business days after **Application received**.
+- **CD presumed received**: the date the Closing Disclosure counts as received, from **Closing Disclosure sent** and the delivery method you pick.
+- **Earliest legal closing**: 3 business days after **CD presumed received**.
+
+The results area stays empty until you enter at least the application date or the Closing Disclosure sent date.
+
+### Warnings
+
+It shows a **Compliance warnings** box when:
+
+- **Loan Estimate sent** is more than 3 business days after **Application received**. The warning says the Loan Estimate was sent that many business days after the application, and that TRID requires delivery within 3 business days.
+- **Planned closing date** is fewer than 3 business days after **CD presumed received**. The warning says the planned closing is only that many business days after CD receipt, and that TRID requires at least 3.
+
+### What it does not do
+
+- It does not work backwards from the closing date to a last day for sending or receiving the Closing Disclosure. Enter the Closing Disclosure sent date to see the earliest legal closing.
+- It does not cover a revised Closing Disclosure.
+- It does not save what you enter to the deal.
+
 ## Seller Net Sheet: estimate the seller's net proceeds
 
 Use the **Seller Net Sheet** to answer "what will my seller walk away with?" on a listing or any deal where you represent the seller. Click **Calculators**, then **Seller Net Sheet**.
@@ -4114,6 +4149,30 @@ The checklist can show:
 - Linked uploaded file, when one exists
 
 Open the checklist's options menu (the button in the header titled "Documents Needed options") and choose **Sort A-Z** or **Custom order** to switch between alphabetical sorting and your own order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
+
+## What Blocking means
+
+**Blocking** marks a required document as one that is required to close. You set it on the document list, not on the deal.
+
+### Where you see it
+
+- **On the row:** a **Blocking** chip sits next to the document name in **Documents Needed** while the document has not been received. It disappears once the row is ticked as received or marked **N/A**.
+- **In the header:** a **2 blocking** chip shows how many blocking documents are still missing. It counts rows that are not received, apply to this deal and are blocking; rows marked **N/A** are left out.
+- **In Broker Review:** the **Compliance Review** lists the missing blocking documents, the file shows **High risk**, and **Approve File** is disabled with the note "Clear blocking flags to approve".
+
+### Where you set it
+
+Blocking is set on the document list, not on the deal:
+
+- **In a Required Documents List:** go to **Templates > Required Documents Lists**, edit the list, open the document's details (the settings icon on its row) and tick the **Blocking** checkbox. The checkbox reads **Blocking** and adds "required to close". Save the list. Rows created from that list on a deal are blocking.
+- **In a Playbook:** in the **Playbook builder**, on the **Documents** step, tick **Must be in the file before closing** for the document. The row shows a **Required to close** badge. When the Playbook is applied, its required documents carry that setting.
+- **A document added on the deal is not blocking.** When you use **Add required document** on a deal, the form asks for the name, side and due date only, and the row has no Blocking control. Only a row that came from a list with Blocking ticked is blocking.
+
+### What it stops and what it does not stop
+
+**It stops:** in **Broker Review**, a file with a blocking document not received shows **High risk** and cannot be approved. **Approve File** is disabled until the missing blocking document is received or the row is marked **N/A**. A file can also show High risk for a missing legally-required document or a critical compliance warning.
+
+**It does not stop:** closing the deal. Moving the deal to **Closed** is not blocked. The confirmation window shows "Before you close:" and how many required documents are still missing on Documents Needed, counting every missing required document, and you can still confirm the close.
 
 ## Add or apply requirements
 
@@ -11930,23 +11989,6 @@ If you resolve a concern, re-run the assessment so the displayed result reflects
 
 Sometimes you get a single PDF that contains multiple documents — a contract, addenda, disclosures, and amendments all bundled together. DocJacket's AI can detect where one document ends and another begins, pick likely extractable documents, and send the selected documents into extraction.
 
-## How to use it
-
-1. Start **Upload Documents** and upload one PDF
-2. If the PDF has multiple pages, DocJacket opens the **Smart Split** step
-3. AI identifies the documents, page ranges, document types, and likely primary contract
-4. Review the selected documents, extractable-document selection, and primary contract
-5. Edit boundaries, split a document, remove a document, add a document, or change the selected contract if needed
-6. Click **Split & Extract** to create the split files and start extraction
-
-If DocJacket detects one document spanning the full PDF, it skips the split step and continues to extraction. If the detected split is high-confidence, DocJacket shows a 5-second auto-extract countdown. Click **Cancel & review** during that countdown if you want to inspect or change the split before extraction starts.
-
-Smart Split appears in the broader **Upload Documents** extraction wizard. The transaction **Documents > Files > Extract Data** flow uploads directly into an existing transaction and then opens extraction progress/review.
-
-## Splitting documents for a transaction you already have
-
-You can run Smart Split into an existing deal. Start **Upload Documents**, upload the combined PDF, and under where the documents should go choose **Add to Existing Transaction**, then pick the deal. The split files and extracted data go to that transaction.
-
 ## Can I split a document that's already in my transaction?
 
 **Yes.** You can split a combined PDF that's already on a deal without uploading it again or starting a new transaction.
@@ -11962,6 +12004,23 @@ Each part becomes its own document on the same deal. A part is filed under the d
 **Split into documents** appears only on PDFs.
 
 If you use DocJacket's [API or AI Access](../ai-access/index.mdx), the public API can split a document that's already stored: `POST /api/v1/documents/{id}/split` with the page ranges you want.
+
+## How to use it
+
+1. Start **Upload Documents** and upload one PDF
+2. If the PDF has multiple pages, DocJacket opens the **Smart Split** step
+3. AI identifies the documents, page ranges, document types, and likely primary contract
+4. Review the selected documents, extractable-document selection, and primary contract
+5. Edit boundaries, split a document, remove a document, add a document, or change the selected contract if needed
+6. Click **Split & Extract** to create the split files and start extraction
+
+If DocJacket detects one document spanning the full PDF, it skips the split step and continues to extraction. If the detected split is high-confidence, DocJacket shows a 5-second auto-extract countdown. Click **Cancel & review** during that countdown if you want to inspect or change the split before extraction starts.
+
+Smart Split appears in the broader **Upload Documents** extraction wizard. The transaction **Documents > Files > Extract Data** flow uploads directly into an existing transaction and then opens extraction progress/review.
+
+## Uploading a new PDF into an existing deal
+
+To split a combined PDF that is not on a deal yet and add the parts to an existing deal, start **Upload Documents**, upload the combined PDF, and under where the documents should go choose **Add to Existing Transaction**, then pick the deal. The split files and extracted data go to that transaction.
 
 ## What the review screen shows
 
@@ -20281,6 +20340,13 @@ The branding panel uses your organization defaults unless you set a transaction-
 - **Accent color** — Used with the primary color in the hero area and banner styling.
 - **Banner text** — Adds a short colored message bar above the portal header.
 - **Reset** — Remove transaction overrides and return to organization defaults.
+
+### What the colors change
+
+- **Primary color** sets the banner bar, buttons, links, the active tab, the progress bar and the first color of the hero header.
+- **Accent color** is the second color in the hero header gradient.
+
+The white cards and light grey page background do not change with either color. There is no setting for the background color.
 
 ## Default status note
 

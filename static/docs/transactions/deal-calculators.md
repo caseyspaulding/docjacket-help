@@ -27,6 +27,41 @@ If you don't see the **Calculators** tab, you may have hidden it. Open the **Ove
 - **Agent Net** — What the agent takes home after fees. You can also save a client agent's default TC fee from here. See [Add your client agents](../contacts/add-your-client-agents.mdx).
 - **Seller Net Sheet** — Estimated proceeds to the seller
 
+## TRID Dates: Loan Estimate and Closing Disclosure dates
+
+Use **TRID Dates** to work out the Loan Estimate and Closing Disclosure dates under the federal 3-business-day rule. Open **Calculators** on a deal and pick **TRID Dates** (it opens first).
+
+### What you enter
+
+- **Application received**: the date the lender received the application.
+- **Loan Estimate sent**: the date the Loan Estimate went out.
+- **Closing Disclosure sent**: the date the Closing Disclosure went out.
+- **CD delivery method**: **Mail or email (3 BD presumption)** counts the Closing Disclosure as received 3 business days after it was sent. **In person (same-day receipt)** counts it as received the day it was sent.
+- **Planned closing date**: filled in from the deal's closing date when the deal has one. You can change it.
+
+Here **BD** means business day. The calculator counts every calendar day except Sundays and federal holidays; Saturdays count as business days.
+
+### What it shows
+
+- **LE deadline (3 BD after app)**: 3 business days after **Application received**.
+- **CD presumed received**: the date the Closing Disclosure counts as received, from **Closing Disclosure sent** and the delivery method you pick.
+- **Earliest legal closing**: 3 business days after **CD presumed received**.
+
+The results area stays empty until you enter at least the application date or the Closing Disclosure sent date.
+
+### Warnings
+
+It shows a **Compliance warnings** box when:
+
+- **Loan Estimate sent** is more than 3 business days after **Application received**. The warning says the Loan Estimate was sent that many business days after the application, and that TRID requires delivery within 3 business days.
+- **Planned closing date** is fewer than 3 business days after **CD presumed received**. The warning says the planned closing is only that many business days after CD receipt, and that TRID requires at least 3.
+
+### What it does not do
+
+- It does not work backwards from the closing date to a last day for sending or receiving the Closing Disclosure. Enter the Closing Disclosure sent date to see the earliest legal closing.
+- It does not cover a revised Closing Disclosure.
+- It does not save what you enter to the deal.
+
 ## Seller Net Sheet: estimate the seller's net proceeds
 
 Use the **Seller Net Sheet** to answer "what will my seller walk away with?" on a listing or any deal where you represent the seller. Click **Calculators**, then **Seller Net Sheet**.
