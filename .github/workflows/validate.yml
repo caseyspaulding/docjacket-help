@@ -80,6 +80,10 @@ jobs:
         run: npm run test-playbook-task-copy
       - name: Test the deal controls copy
         run: npm run test-deal-controls-copy
+      - name: Test the portal and split copy
+        run: npm run test-portal-and-split-copy
+      - name: Test the Documents Needed Blocking and TRID Dates copy
+        run: npm run test-documents-blocking-and-trid-copy
 
       - name: Check archive claims match the product
         run: npm run check-archive-claims
