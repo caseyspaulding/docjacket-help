@@ -8,23 +8,6 @@ description: DocJacket's AI detects document boundaries in multi-document PDFs, 
 
 Sometimes you get a single PDF that contains multiple documents — a contract, addenda, disclosures, and amendments all bundled together. DocJacket's AI can detect where one document ends and another begins, pick likely extractable documents, and send the selected documents into extraction.
 
-## How to use it
-
-1. Start **Upload Documents** and upload one PDF
-2. If the PDF has multiple pages, DocJacket opens the **Smart Split** step
-3. AI identifies the documents, page ranges, document types, and likely primary contract
-4. Review the selected documents, extractable-document selection, and primary contract
-5. Edit boundaries, split a document, remove a document, add a document, or change the selected contract if needed
-6. Click **Split & Extract** to create the split files and start extraction
-
-If DocJacket detects one document spanning the full PDF, it skips the split step and continues to extraction. If the detected split is high-confidence, DocJacket shows a 5-second auto-extract countdown. Click **Cancel & review** during that countdown if you want to inspect or change the split before extraction starts.
-
-Smart Split appears in the broader **Upload Documents** extraction wizard. The transaction **Documents > Files > Extract Data** flow uploads directly into an existing transaction and then opens extraction progress/review.
-
-## Splitting documents for a transaction you already have
-
-You can run Smart Split into an existing deal. Start **Upload Documents**, upload the combined PDF, and under where the documents should go choose **Add to Existing Transaction**, then pick the deal. The split files and extracted data go to that transaction.
-
 ## Can I split a document that's already in my transaction?
 
 **Yes.** You can split a combined PDF that's already on a deal without uploading it again or starting a new transaction.
@@ -40,6 +23,23 @@ Each part becomes its own document on the same deal. A part is filed under the d
 **Split into documents** appears only on PDFs.
 
 If you use DocJacket's [API or AI Access](../ai-access/index.mdx), the public API can split a document that's already stored: `POST /api/v1/documents/{id}/split` with the page ranges you want.
+
+## How to use it
+
+1. Start **Upload Documents** and upload one PDF
+2. If the PDF has multiple pages, DocJacket opens the **Smart Split** step
+3. AI identifies the documents, page ranges, document types, and likely primary contract
+4. Review the selected documents, extractable-document selection, and primary contract
+5. Edit boundaries, split a document, remove a document, add a document, or change the selected contract if needed
+6. Click **Split & Extract** to create the split files and start extraction
+
+If DocJacket detects one document spanning the full PDF, it skips the split step and continues to extraction. If the detected split is high-confidence, DocJacket shows a 5-second auto-extract countdown. Click **Cancel & review** during that countdown if you want to inspect or change the split before extraction starts.
+
+Smart Split appears in the broader **Upload Documents** extraction wizard. The transaction **Documents > Files > Extract Data** flow uploads directly into an existing transaction and then opens extraction progress/review.
+
+## Uploading a new PDF into an existing deal
+
+To split a combined PDF that is not on a deal yet and add the parts to an existing deal, start **Upload Documents**, upload the combined PDF, and under where the documents should go choose **Add to Existing Transaction**, then pick the deal. The split files and extracted data go to that transaction.
 
 ## What the review screen shows
 

@@ -27,6 +27,30 @@ The checklist can show:
 
 Open the checklist's options menu (the button in the header titled "Documents Needed options") and choose **Sort A-Z** or **Custom order** to switch between alphabetical sorting and your own order. Custom order is saved, while alphabetical mode is best when you just need to scan by name.
 
+## What Blocking means
+
+**Blocking** marks a required document as one that is required to close. You set it on the document list, not on the deal.
+
+### Where you see it
+
+- **On the row:** a **Blocking** chip sits next to the document name in **Documents Needed** while the document has not been received. It disappears once the row is ticked as received or marked **N/A**.
+- **In the header:** a **2 blocking** chip shows how many blocking documents are still missing. It counts rows that are not received, apply to this deal and are blocking; rows marked **N/A** are left out.
+- **In Broker Review:** the **Compliance Review** lists the missing blocking documents, the file shows **High risk**, and **Approve File** is disabled with the note "Clear blocking flags to approve".
+
+### Where you set it
+
+Blocking is set on the document list, not on the deal:
+
+- **In a Required Documents List:** go to **Templates > Required Documents Lists**, edit the list, open the document's details (the settings icon on its row) and tick the **Blocking** checkbox. The checkbox reads **Blocking** and adds "required to close". Save the list. Rows created from that list on a deal are blocking.
+- **In a Playbook:** in the **Playbook builder**, on the **Documents** step, tick **Must be in the file before closing** for the document. The row shows a **Required to close** badge. When the Playbook is applied, its required documents carry that setting.
+- **A document added on the deal is not blocking.** When you use **Add required document** on a deal, the form asks for the name, side and due date only, and the row has no Blocking control. Only a row that came from a list with Blocking ticked is blocking.
+
+### What it stops and what it does not stop
+
+**It stops:** in **Broker Review**, a file with a blocking document not received shows **High risk** and cannot be approved. **Approve File** is disabled until the missing blocking document is received or the row is marked **N/A**. A file can also show High risk for a missing legally-required document or a critical compliance warning.
+
+**It does not stop:** closing the deal. Moving the deal to **Closed** is not blocked. The confirmation window shows "Before you close:" and how many required documents are still missing on Documents Needed, counting every missing required document, and you can still confirm the close.
+
 ## Add or apply requirements
 
 You can build the list in two ways:
