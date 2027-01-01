@@ -29,14 +29,14 @@ Open a transaction and go to **Portal**. The page is split into a management are
 The branding panel uses your organization defaults unless you set a transaction-specific override:
 
 - **Logo** — Upload the logo that appears in the portal header. Supported image types are JPG, PNG, GIF, and WebP, up to 5 MB.
-- **Primary color** — Used for the portal navbar, buttons, and links.
+- **Primary color** — Used for the portal's banner bar and highlights.
 - **Accent color** — Used with the primary color in the hero area and banner styling.
 - **Banner text** — Adds a short colored message bar above the portal header.
 - **Reset** — Remove transaction overrides and return to organization defaults.
 
 ### What the colors change
 
-- **Primary color** sets the banner bar, buttons, links, the active tab, the progress bar and the first color of the hero header.
+- **Primary color** sets the banner bar, the first color of the hero header, and highlights such as the progress bar, the current key date, party role labels and document icons. Most buttons and links on the portal do not change color.
 - **Accent color** is the second color in the hero header gradient.
 
 The white cards and light grey page background do not change with either color. There is no setting for the background color.

@@ -38,7 +38,7 @@ Open the checklist's options menu (the button in the header titled "Documents Ne
 
 - **On the row:** a **Blocking** chip sits next to the document name in **Documents Needed** while the document has not been received. It disappears once the row is ticked as received or marked **N/A**.
 - **In the header:** a **2 blocking** chip shows how many blocking documents are still missing. It counts rows that are not received, apply to this deal and are blocking; rows marked **N/A** are left out.
-- **In Broker Review:** the **Compliance Review** lists the missing blocking documents, the file shows **High risk**, and **Approve File** is disabled with the note "Clear blocking flags to approve".
+- **In Broker Review** (when **Enable Broker Review & Compliance** is on under **Settings > Organization**): the file shows **High risk**, **Compliance Review** shows how many blocking documents are missing, and **Required Checklist** names them. Once the file is submitted for review, **Approve File** is disabled with the note "Clear blocking flags to approve".
 
 ### Where you set it
 
