@@ -55,7 +55,7 @@ This **Transaction Coordinator** role is a deal role. It is separate from the **
 Adding yourself as a Transaction Coordinator contact puts you on the deal's contact list and in emails addressed to that role. It does not change the title on the client portal's **Agents** card. That title comes from the portal's branding and Team Member Card settings. See [Who shows as the agent or Transaction Coordinator](../client-portal/setting-up-the-portal.mdx#who-shows-as-the-agent-or-transaction-coordinator).
 :::
 
-To label a buyer-side or listing-side coordinator separately, add custom roles in **Settings > Transactions > Roles** (the page is titled **Transaction Roles**). A custom role has a **Party group** (**Buyer side** or **Listing side**, among others) that sets where the role appears in the Assign Contacts dropdown. The built-in roles are marked **System** and can't be edited, so their party group stays as it is.
+To label a buyer-side or listing-side coordinator separately, add custom roles in **Settings > Transactions > Roles** (the page is titled **Transaction Roles**). For the coordinator on your side, pick the matching **Party group** (**Buyer side** or **Listing side**); see [What the Party group does](#party-group). The built-in roles are marked **System** and can't be edited, so their party group stays as it is.
 
 Your team role (Owner, Admin, and so on) is separate from deal roles and doesn't appear on deals.
 
@@ -213,7 +213,37 @@ Yes. In **Ask DocJacket**, on the transaction, say who should come off the deal,
 
 ## Custom roles
 
-If the built-in roles do not cover your workflow, create or edit roles in **Settings > Transactions > Roles**. Roles can be grouped by party so the Add Contact drawer stays organized.
+If the built-in roles do not cover your workflow, create or edit roles in **Settings > Transactions > Roles**. Each role you add needs a name, a category and a party group.
+
+### What the Party group does {#party-group}
+
+The **Party group** of a role decides three things:
+
+- **Private documents.** Whether the role counts as your side for private documents, such as a payoff or W-9. A document is private when its document type is marked **Private to our side**. If it has no type, or is filed under **Other**, DocJacket goes by its name. When you send one to someone who doesn't count as your side, DocJacket shows a notice first, and you can still send it. An automatic email with a private document is held instead.
+- **Emails when nobody has the role.** If a role in a group is empty on a deal, its email can go to someone else on the deal with a role in the same group.
+- **Where the role is listed** when you pick a role for a contact on a deal.
+
+| Party group | Your side for private documents? | If the role is empty on a deal |
+|---|---|---|
+| **Buyer side** | When you represent the buyer | Its email can go to someone else in the group, but not to the buyer |
+| **Listing side** | When you represent the seller | Its email can go to someone else in the group, but not to the seller |
+| **Title** | On every deal | Its email can go to someone else in the group |
+| **Lender** | When you represent the buyer | Its email can go to someone else in the group |
+| **Inspection**, **Appraisal**, **Services** | No | Its email can go to someone else in the group |
+| **Transaction** | On every deal, so don't pick it for the other side's people | Its email can go to someone else in the group |
+| **None of these** | No | Its email is not passed to anyone else |
+
+DocJacket looks at every role a person has on the deal. Someone with two roles counts as your side only if both roles do. Your active team members always count as your side.
+
+**Which one should I pick?** Pick the group the person works with. If none fits, pick **None of these**, the last choice in the list. That is fine for most vendors, such as a mover or a cleaner.
+
+**Where can I see a role's group?** On the **Transaction Roles** page, the card of each role you added ends with its **Party group**, or **None**. Built-in roles don't show theirs, because it can't be changed.
+
+**Can I change it later?** Yes. Click the pencil on the role's card, pick another group and click **Save**. Roles you added earlier without a group stay as they are until you change them.
+
+**Settings > Default Contacts** shows a note under a default contact whose role has no party group.
+
+If you ask Sofia to add a role and don't name a group, her card says **Party group: None** and what that means. Nothing is added until you approve it.
 
 ## Primary contacts
 
