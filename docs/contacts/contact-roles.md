@@ -24,7 +24,7 @@ Transaction contacts are grouped by role category on the transaction **Contacts*
 - Transaction Coordinator, and Coop TC (the co-op transaction coordinator on the other side)
 
 **Legal & Title**
-- Title Company, Closing Attorney, Escrow Officer
+- Title Company, Closing Attorney, Closing Paralegal, Escrow Officer
 
 **Lending**
 - Lender, Loan Officer
@@ -58,6 +58,16 @@ Adding yourself as a Transaction Coordinator contact puts you on the deal's cont
 To label a buyer-side or listing-side coordinator separately, add custom roles in **Settings > Transactions > Roles** (the page is titled **Transaction Roles**). A custom role has a **Party group** (**Buyer side** or **Listing side**, among others) that sets where the role appears in the Assign Contacts dropdown. The built-in roles are marked **System** and can't be edited, so their party group stays as it is.
 
 Your team role (Owner, Admin, and so on) is separate from deal roles and doesn't appear on deals.
+
+## Add the closing attorney's paralegal
+
+**Closing Paralegal** is a built-in role for the paralegal at the closing attorney's firm, so you don't need to create it. Add them from the deal's **Contacts** tab with **Add Contact**, and choose **Closing Paralegal** in the **Role** list. A deal can have more than one.
+
+- Email addressed to **Closing Attorney** does not also go to the paralegal. To include them, add **Closing Paralegal** to the email's To, Cc, or Bcc roles.
+- If an email is addressed to **Closing Paralegal** and nobody on the deal has that role, it can go to a related role on the deal instead, such as the Closing Attorney.
+- If your account already had its own active role named Closing Paralegal before this one was built in, your lists keep showing yours.
+
+For a paralegal who works for the buyer's or seller's attorney, use **Buyer Paralegal** or **Seller Paralegal**.
 
 ## Why roles matter
 

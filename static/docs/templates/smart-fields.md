@@ -249,6 +249,10 @@ A map link builds from the **address on file** (street, city, state, ZIP) for th
 | Seller's Paralegal Email | `{{seller_paralegal_email}}` |
 | Seller's Paralegal Phone | `{{seller_paralegal_phone}}` |
 | Seller's Paralegal Firm | `{{seller_paralegal_company}}` |
+| Closing Paralegal Name | `{{closing_paralegal_name}}` |
+| Closing Paralegal Email | `{{closing_paralegal_email}}` |
+| Closing Paralegal Phone | `{{closing_paralegal_phone}}` |
+| Closing Paralegal Firm | `{{closing_paralegal_company}}` |
 | HOA Contact Name | `{{hoa_contact_name}}` |
 | HOA Contact Email | `{{hoa_contact_email}}` |
 | HOA Contact Phone | `{{hoa_contact_phone}}` |
