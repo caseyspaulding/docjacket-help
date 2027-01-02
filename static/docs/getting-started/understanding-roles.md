@@ -126,7 +126,7 @@ You assign these roles when adding contacts to a transaction. Common examples in
 
 **Legal & Title**
 
-- Title Company, Closing Attorney, Escrow Officer
+- Title Company, Closing Attorney, Closing Paralegal, Escrow Officer
 
 **Lending**
 
