@@ -31,6 +31,7 @@
     "test-deal-controls-copy": "node --test scripts/deal-controls-copy.test.mjs",
     "test-portal-and-split-copy": "node --test scripts/portal-and-split-copy.test.mjs",
     "test-documents-blocking-and-trid-copy": "node --test scripts/documents-blocking-and-trid-copy.test.mjs",
+    "test-help-answer-gaps-copy": "node --test scripts/help-answer-gaps-copy.test.mjs",
     "build-corpus": "node scripts/build-help-corpus.mjs",
     "prebuild": "node scripts/regen-llms-full.mjs && node scripts/mirror-docs-md.mjs && node scripts/build-help-corpus.mjs",
     "build": "docusaurus build",
