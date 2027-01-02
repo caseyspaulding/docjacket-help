@@ -74,7 +74,9 @@ Naming a key date "Executed Contract" or "Fully Executed" sets Binding Agreement
 
 You don't have to adopt DocJacket's vocabulary. A key date has a **Name** that you choose and a **Key Date Type** that connects it to the rest of the system, and the two are independent.
 
-To rename one:
+DocJacket's own key dates are read-only. On the **DocJacket Key Dates** tab, click **Copy to My Key Dates**, rename your copy, then add the copy to your Playbook in place of DocJacket's. A Playbook that still holds DocJacket's keeps its name.
+
+To rename a key date of your own:
 
 1. Go to **Templates → Key Date Library** (`/library/milestones`).
 2. Find the key date and click the pencil to edit it.

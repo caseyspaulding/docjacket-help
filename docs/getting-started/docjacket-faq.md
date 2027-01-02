@@ -14,6 +14,8 @@ The questions people ask first, with short answers and a link to the page that c
 
 DocJacket is transaction coordination software for real estate. You upload a contract, and the AI reads it, pulls out the parties, price and key dates, and prepares the timeline, tasks and emails for the deal. You review and approve what it prepares. See [Contract Extraction](../ai-features/contract-extraction.mdx) and [Your First Transaction](./your-first-transaction.mdx).
 
+DocJacket is its own product. It is not a Keller Williams product and is not part of KW Command. If your brokerage uses KW Command, you can [download a deal's documents as a bundle for it](../documents/send-to-compliance.mdx).
+
 ### Who is DocJacket for?
 
 Transaction coordinators, solo brokers, small brokerage teams, and agents who coordinate their own deals. The agents and clients a coordinator serves can follow their deals through a free [portal](../client-portal/index.mdx) without logging in to DocJacket.

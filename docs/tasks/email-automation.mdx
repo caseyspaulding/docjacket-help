@@ -52,6 +52,10 @@ This 60-second video marks a task done and skips its email, then shows where the
   />
 </div>
 
+### Can a task stay open until its email is sent?
+
+Yes. A task you have not checked off stays open while its email waits to be sent. To have DocJacket check it off once the email goes out, tick **Mark this task complete when the email sends** under **Scheduled emails** on the task in your Playbook, or tick **Complete task after sending** when you send from the task.
+
 ### Can an email fire when a document arrives?
 
 Yes, with an Automation Rule, but only when a document is filed under a document category, and the email is only ever prepared and held for your review. It never sends on its own.
@@ -204,6 +208,8 @@ Task email automation can use:
 - Document categories or selected document attachments
 
 The linked email template still controls the subject, body, smart fields, and any template-level auto-attachments.
+
+To attach documents by category, pick the categories under **Attach documents** on the task's email in the Playbook. When it is sent, DocJacket attaches the deal's documents in those categories. To do it for every task that uses a template, tick them under **Auto-Attach Documents** on the email template.
 
 Build and test the template in **Templates > Email Templates** first. The Playbook automation controls decide when the email is prepared or sent, while the email template controls the content, default recipient logic, and template-level document attachments.
 
