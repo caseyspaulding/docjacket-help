@@ -22,7 +22,7 @@ From the Transaction Roles page, you can:
 - Filter roles by category
 - Add custom roles
 - Set the role category
-- Assign a party group, such as Buyer side, Listing side, Title, Lender, Inspection, Services, or Transaction
+- Choose a party group: Buyer side, Listing side, Title, Lender, Inspection, Appraisal, Services, Transaction, or **None of these**. It decides whether the role counts as your side for private documents and who can get its email when nobody has it. See [What the Party group does](../contacts/contact-roles.md#party-group)
 - Choose the default phone type
 - Allow multiple contacts for a role and set the maximum number per transaction
 - Make custom roles active or inactive
